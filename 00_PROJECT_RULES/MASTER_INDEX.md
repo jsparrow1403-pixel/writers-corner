@@ -1,0 +1,151 @@
+## 1. PROJECT OVERVIEW
+
+Writers Corner is a creator-owned fictional universe development project.
+
+The objective is to create an original universe from scratch, developing its history, geography, mythology, civilizations, cultures, languages, characters and interconnected stories.
+
+Multiple AI agents contribute through specialised responsibilities under the authority of the human creator.
+
+---
+
+## 2. PROJECT GOVERNANCE
+
+| Document | Purpose | Status |
+|---|---|---|
+| CREATORS_LAW.md | Establishes creator authority and ownership | APPROVED |
+| AI_COLLABORATION_RULES.md | Defines agent responsibilities and workflows | APPROVED |
+| MASTER_INDEX.md | Central project directory | ACTIVE |
+| PROJECT_TRACKER.md | Tracks tasks, progress and decisions | PENDING |
+
+---
+
+## 3. UNIVERSE DEVELOPMENT DEPARTMENTS
+
+### 00 — PROJECT RULES
+Purpose: Project governance and operational instructions.
+
+### 01 — UNIVERSE FOUNDATION
+Purpose: Original concept, universe identity, fundamental principles and rules.
+
+### 02 — COSMOLOGY
+Purpose: Creation, existence, time, space, celestial bodies and planes of existence.
+
+### 03 — HISTORY
+Purpose: Historical eras, timelines, events, discoveries and the rise and fall of civilizations.
+
+### 04 — GEOGRAPHY
+Purpose: Continents, oceans, mountains, rivers, forests, deserts, climates and ecosystems.
+
+### 05 — CIVILIZATIONS
+Purpose: Kingdoms, empires, settlements, politics, trade, warfare and governance.
+
+### 06 — MYTHOLOGY AND RELIGION
+Purpose: Gods, divine beings, creation myths, legends, beliefs, rituals and folklore.
+
+### 07 — CULTURE AND SOCIETY
+Purpose: Customs, traditions, food, clothing, architecture, art, music and social structures.
+
+### 08 — LANGUAGES AND WRITING
+Purpose: Languages, dialects, grammar, vocabulary, scripts, alphabets, symbols and glyphs.
+
+### 09 — CHARACTERS
+Purpose: Personal histories, genealogies, relationships, motivations, rivalries and character development.
+
+### 10 — STORY LIBRARY
+Purpose: Main novels, independent stories, historical accounts, short stories and interconnected narratives.
+
+### 11 — RESEARCH LIBRARY
+Purpose: Historical references, archaeological evidence, mythology, cultural inspirations and research sources.
+
+### 12 — AI CONTRIBUTIONS
+Purpose: Agent assignments, research reports, creative proposals and independent reviews.
+
+### 13 — CANON ARCHIVE
+Purpose: Approved universe material, historical versions and documented canon changes.
+
+### 14 — PROJECT TRACKER
+Purpose: Tasks, milestones, decisions, progress and development records.
+
+---
+
+## 4. CANON CLASSIFICATION
+
+All universe-related contributions must follow these classifications:
+
+| Status | Meaning |
+|---|---|
+| DRAFT | Work in progress |
+| PROPOSAL | Submitted for creator consideration |
+| UNDER REVIEW | Awaiting creator decision |
+| APPROVED CANON | Explicitly approved by creator |
+| REJECTED | Not accepted into the universe |
+
+No proposal becomes canon automatically.
+
+---
+
+## 5. AI COLLABORATION DIRECTORY
+
+| Agent | Assigned Department |
+|---|---|
+| ChatGPT | Architecture and continuity |
+| Claude | Novel writing and storytelling |
+| Gemini | Creative exploration |
+| Hermes | Operations and file management |
+| Perplexity | Research and verification |
+| NotebookLM | Knowledge archives |
+| Arena AI | Independent reviews |
+
+All agents operate under the Creator's Law.
+
+---
+
+## 6. DEVELOPMENT ROADMAP
+
+1. Establish project governance.
+2. Create the universe's foundational concept.
+3. Develop cosmology and creation.
+4. Construct geography and natural systems.
+5. Establish historical eras.
+6. Develop civilizations and societies.
+7. Create mythology and religious systems.
+8. Develop languages and writing systems.
+9. Document culture and traditions.
+10. Develop characters and genealogies.
+11. Build interconnected storylines.
+12. Develop novels and narratives.
+
+The roadmap is flexible and subject to creator decisions.
+
+---
+
+## 7. DOCUMENT MANAGEMENT PRINCIPLES
+
+- Every major subject should have its own dedicated document.
+- Use consistent naming conventions.
+- Record the status of every important document.
+- Preserve approved versions.
+- Record major decisions and changes.
+- Keep research separate from fictional canon.
+- Never overwrite approved material without explicit creator permission.
+
+---
+
+## 8. PROJECT EXPANSION
+
+New departments, subdepartments and documents may be introduced as the universe develops.
+
+The creator must approve significant structural changes.
+
+This index should be updated whenever new project departments or important documents are established.
+
+---
+
+**FINAL PRINCIPLE**
+
+This index is the map of our creative workspace.
+
+The universe may expand without limits, but its documentation must remain organised, traceable and protected.
+
+**One universe. One central archive. Creator-owned canon.**
+:::
