@@ -143,4 +143,3 @@ Creative suggestions do not grant decision-making authority.
 The creator's approved vision always takes precedence.
 
 **One universe. Multiple perspectives. One creator.**
-:::
