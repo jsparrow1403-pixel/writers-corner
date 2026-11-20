@@ -15,7 +15,7 @@ Multiple AI agents contribute through specialised responsibilities under the aut
 | CREATORS_LAW.md | Establishes creator authority and ownership | APPROVED |
 | AI_COLLABORATION_RULES.md | Defines agent responsibilities and workflows | APPROVED |
 | MASTER_INDEX.md | Central project directory | ACTIVE |
-| PROJECT_TRACKER.md | Tracks tasks, progress and decisions | PENDING |
+| PROJECT_TRACKER.md | Tracks tasks, progress and decisions | CREATED |
 
 ---
 
@@ -148,4 +148,3 @@ This index is the map of our creative workspace.
 The universe may expand without limits, but its documentation must remain organised, traceable and protected.
 
 **One universe. One central archive. Creator-owned canon.**
-:::
