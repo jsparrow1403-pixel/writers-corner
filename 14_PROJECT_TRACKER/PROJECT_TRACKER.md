@@ -2,8 +2,8 @@
 ## PROJECT TRACKER
 
 **Project Owner:** Human Creator  
-**Workflow:** Manual AI Collaboration  
-**Current Phase:** Foundation Complete — AI Workspace Setup Next
+**Workflow:** GitHub-first, manual AI collaboration  
+**Current Phase:** Universe Foundation
 
 ---
 
@@ -16,9 +16,9 @@
 | AI Collaboration Rules | APPROVED |
 | Master Index | CREATED |
 | Project Tracker | CREATED |
-| Hermes Workspace | PENDING |
-| AI Agent Setup | PENDING |
-| Universe Development | NOT STARTED |
+| Hermes Workspace | POSTPONED |
+| Manual AI Collaboration | AVAILABLE |
+| Universe Foundation | IN PROGRESS |
 
 ---
 
@@ -34,7 +34,7 @@
 
 **Status: COMPLETE**
 
-### MILESTONE 2 — AI WORKSPACE
+### MILESTONE 2 — AI WORKSPACE (OPTIONAL / POSTPONED)
 
 - [ ] Configure Hermes Desktop workspace.
 - [ ] Establish local project directory.
@@ -44,16 +44,26 @@
 - [ ] Create NotebookLM archive.
 - [ ] Establish Perplexity research workflow.
 - [ ] Establish Arena review workflow.
-- [ ] Test all agent instructions.
+- [ ] Test agent instructions.
 
-**Status: PENDING**
+**Status: POSTPONED — Not a blocker for project development.**
 
-### MILESTONE 3 — UNIVERSE CREATION
+The project will continue through GitHub and manual AI collaboration. Hermes may be reconsidered when hardware and internet connectivity are suitable.
 
-- [ ] Define original universe concept.
-- [ ] Establish foundational principles.
+### MILESTONE 3 — UNIVERSE FOUNDATION
+
+- [ ] Define the original universe concept.
+- [ ] Establish the universe's identity and central premise.
+- [ ] Identify foundational principles and boundaries.
+- [ ] Record the creator's initial vision.
+- [ ] Review and approve the foundation document.
+
+**Status: IN PROGRESS**
+
+### MILESTONE 4 — WORLD DEVELOPMENT
+
 - [ ] Develop cosmology.
-- [ ] Develop geography.
+- [ ] Develop geography and natural systems.
 - [ ] Establish historical framework.
 - [ ] Develop civilizations.
 - [ ] Create mythology and religions.
@@ -70,12 +80,14 @@
 | Agent | Responsibility | Status |
 |---|---|---|
 | ChatGPT | Architecture and continuity | ACTIVE |
-| Claude | Novel writing | PENDING |
-| Gemini | Creative exploration | PENDING |
-| Hermes | Operations | PENDING |
-| Perplexity | Research | PENDING |
-| NotebookLM | Knowledge archives | PENDING |
-| Arena AI | Independent review | PENDING |
+| Claude | Novel writing | OPTIONAL / NOT SET UP |
+| Gemini | Creative exploration | OPTIONAL / NOT SET UP |
+| Hermes | Operations and file management | POSTPONED |
+| Perplexity | Research and verification | OPTIONAL / NOT SET UP |
+| NotebookLM | Knowledge archives | OPTIONAL / NOT SET UP |
+| Arena AI | Independent review | OPTIONAL / NOT SET UP |
+
+Agents are optional contributors. Their setup is not a prerequisite for creating the universe.
 
 ---
 
@@ -86,9 +98,9 @@ Every assignment must receive a unique Task ID.
 | Task ID | Task | Assigned Agent | Status |
 |---|---|---|---|
 | WC-001 | Establish project foundation | ChatGPT | COMPLETE |
-| WC-002 | Configure Hermes workspace | Hermes | PENDING |
-| WC-003 | Configure AI collaboration team | All agents | PENDING |
-| WC-004 | Establish universe concept | Creator + ChatGPT | PENDING |
+| WC-002 | Configure Hermes workspace | Hermes | POSTPONED |
+| WC-003 | Configure optional AI collaboration team | Creator + ChatGPT | PENDING |
+| WC-004 | Establish universe concept | Creator + ChatGPT | IN PROGRESS |
 
 New tasks must be added as the project develops.
 
@@ -103,6 +115,8 @@ Record significant creator decisions here.
 | DEC-001 | Repository visibility | Private | 2026-11-19 |
 | DEC-002 | Collaboration approach | Manual handoffs | 2026-11-19 |
 | DEC-003 | Canon authority | Creator has final approval | 2026-11-19 |
+| DEC-004 | Hermes installation | Postponed due to hardware and connectivity limitations; project continues without Hermes | 2026-11-23 |
+| DEC-005 | Development workflow | GitHub-first development with ChatGPT and manual AI collaboration | 2026-11-23 |
 
 No AI-generated decision may be entered as a creator decision without confirmation.
 
@@ -137,6 +151,7 @@ At the end of each working week, review:
 - Preserve previous versions.
 - Keep rejected proposals available for reference.
 - Update task statuses only when their completion is verified.
+- Do not treat optional agent setup as a blocker to universe development.
 
 ---
 
