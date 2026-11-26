@@ -8,11 +8,13 @@
 
 ---
 
-## 1. PURPOSE
+## 1. PURPOSE AND RELATIONSHIP RULE
 
-This document records relationships explicitly established by the creator. It is an initial relationship map, not a complete account of the characters' personal histories or story dynamics.
+This document records relationships established by the creator.
 
-No additional relationships, legal assumptions, family structures, or story events should be inferred beyond what is stated here. A recorded marriage or spousal relationship does not by itself establish a parent-child relationship; only explicitly stated parentage is recorded as such.
+**Family-connection rule:** When the creator identifies a character as the mother or father of a child, and identifies that parent's spouse, the spouse is also understood and recorded as the child's other parent. This connection applies to the currently established families unless the creator specifies another marriage, spouse, or different parentage. The creator will explicitly identify such exceptions.
+
+This rule is applied to the relationships below. No other family connections or story dynamics are to be inferred.
 
 ## 2. SIBLING RELATIONSHIPS
 
@@ -26,22 +28,19 @@ These three are siblings.
 | Yuvi | Middle brother |
 | Dhruvi | Younger sister |
 
-**Mother recorded:** Aditi.  
-**Additional connection recorded:** Madhav is Aditi's husband. His parentage of the three siblings has not been separately specified yet.
+**Parents:** Aditi (mother) and Madhav (father; husband of Aditi).
 
 ### 2.2 Dharma and Bheema
 
 - Dharma and Bheema are twin brothers.
 
-**Father recorded:** Saarang.  
-**Additional connection recorded:** Anamika is Saarang's wife. Her parentage of the twins has not been separately specified yet.
+**Parents:** Saarang (father) and Anamika (mother; wife of Saarang).
 
 ### 2.3 Anandi and Meera
 
 - Anandi is the elder sister of Meera.
 
-**Mother recorded:** Vidhi.  
-**Additional connection recorded:** Bhushan is Vidhi's husband. His parentage of the sisters has not been separately specified yet.
+**Parents:** Vidhi (mother) and Bhushan (father; husband of Vidhi).
 
 ## 3. CHILDHOOD-FRIEND RELATIONSHIPS
 
@@ -54,31 +53,31 @@ These three are siblings.
 
 ## 4. PARENTAL / FAMILY CONNECTIONS RECORDED
 
-| Character | Explicitly stated relationship | Child / Connected Character |
+| Parent | Relationship | Child / Children |
 |---|---|---|
 | Aditi | Mother | Ravi, Yuvi, Dhruvi |
-| Madhav | Husband of Aditi | — |
+| Madhav | Father; husband of Aditi | Ravi, Yuvi, Dhruvi |
 | Vidhi | Mother | Anandi, Meera |
-| Bhushan | Husband of Vidhi | — |
+| Bhushan | Father; husband of Vidhi | Anandi, Meera |
 | Abhir | Father | Anjali |
 | Rukmi | Mother | Anjali |
 | Vayu | Father | Jai |
-| Kriti | Wife of Vayu | — |
+| Kriti | Mother; wife of Vayu | Jai |
 | Saarang | Father | Dharma, Bheema |
-| Anamika | Wife of Saarang | — |
+| Anamika | Mother; wife of Saarang | Dharma, Bheema |
 | Vardha | Father | Vasu |
 | Radha | Mother | Vasu |
 
 ## 5. RELATIONSHIPS NOT YET DEFINED
 
-The following details remain open and must not be assumed:
+The following details remain open:
 
 - Whether any of the separate families are related to one another.
-- Parentage not explicitly specified above.
-- Further relationships between the childhood friends and their families.
 - Extended family connections, including grandparents, cousins and other relatives.
+- Further relationships between the childhood friends and their families.
 - The characters' ages, personalities, histories and individual story roles.
 - Any additional friendships, rivalries, romances or conflicts.
+- Any alternate marriages, spouses or parentage arrangements not yet specified by the creator.
 
 ## 6. CREATOR'S DEVELOPMENT PLAN
 
@@ -88,4 +87,4 @@ These records are preliminary. Deeper exploration and development will take plac
 
 ---
 
-**Canon discipline:** Only creator-established relationships are recorded. No inferred connections are canon.
+**Canon discipline:** Apply the creator's stated relationship rules. Record only supported connections; the creator decides all exceptions and canon.
