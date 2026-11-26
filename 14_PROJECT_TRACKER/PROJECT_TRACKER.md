@@ -3,7 +3,7 @@
 
 **Project Owner:** Human Creator  
 **Workflow:** GitHub-first, manual AI collaboration  
-**Current Phase:** Universe Foundation
+**Current Phase:** Universe Foundation — Earth-2319
 
 ---
 
@@ -14,11 +14,12 @@
 | GitHub Repository | CREATED |
 | Creator's Law | APPROVED |
 | AI Collaboration Rules | APPROVED |
-| Master Index | CREATED |
-| Project Tracker | CREATED |
+| Master Index | UPDATED |
+| Project Tracker | ACTIVE |
 | Hermes Workspace | POSTPONED |
 | Manual AI Collaboration | AVAILABLE |
 | Universe Foundation | IN PROGRESS |
+| Earth-2319 Initial World Brief | RECORDED — DRAFT |
 
 ---
 
@@ -52,26 +53,26 @@ The project will continue through GitHub and manual AI collaboration. Hermes may
 
 ### MILESTONE 3 — UNIVERSE FOUNDATION
 
-- [ ] Define the original universe concept.
+- [x] Record the creator's initial Earth-2319 world concept.
+- [x] Create the initial world foundation document as a DRAFT.
+- [ ] Resolve open questions and continuity clarifications.
 - [ ] Establish the universe's identity and central premise.
-- [ ] Identify foundational principles and boundaries.
-- [ ] Record the creator's initial vision.
 - [ ] Review and approve the foundation document.
 
-**Status: IN PROGRESS**
+**Status: IN PROGRESS — Earth-2319 development has officially begun.**
 
 ### MILESTONE 4 — WORLD DEVELOPMENT
 
 - [ ] Develop cosmology.
 - [ ] Develop geography and natural systems.
-- [ ] Establish historical framework.
+- [ ] Establish historical framework and detailed timelines.
 - [ ] Develop civilizations.
 - [ ] Create mythology and religions.
 - [ ] Develop languages and cultures.
 - [ ] Develop characters.
 - [ ] Develop interconnected stories.
 
-**Status: NOT STARTED**
+**Status: NOT STARTED AS A SEPARATE MILESTONE — Initial world foundation is underway.**
 
 ---
 
@@ -101,6 +102,7 @@ Every assignment must receive a unique Task ID.
 | WC-002 | Configure Hermes workspace | Hermes | POSTPONED |
 | WC-003 | Configure optional AI collaboration team | Creator + ChatGPT | PENDING |
 | WC-004 | Establish universe concept | Creator + ChatGPT | IN PROGRESS |
+| WC-005 | Record initial Earth-2319 world foundation and prepare clarifications | Creator + ChatGPT | IN PROGRESS |
 
 New tasks must be added as the project develops.
 
@@ -117,6 +119,7 @@ Record significant creator decisions here.
 | DEC-003 | Canon authority | Creator has final approval | 2026-11-19 |
 | DEC-004 | Hermes installation | Postponed due to hardware and connectivity limitations; project continues without Hermes | 2026-11-23 |
 | DEC-005 | Development workflow | GitHub-first development with ChatGPT and manual AI collaboration | 2026-11-23 |
+| DEC-006 | World foundation | Begin original world development with Earth-2319; initial material is recorded as a draft pending further clarification | 2026-11-26 |
 
 No AI-generated decision may be entered as a creator decision without confirmation.
 
@@ -126,7 +129,7 @@ No AI-generated decision may be entered as a creator decision without confirmati
 
 | Proposal ID | Description | Agent | Status |
 |---|---|---|---|
-| None yet | No universe proposals submitted | — | — |
+| None yet | No formal universe proposals submitted | — | — |
 
 ---
 
@@ -152,6 +155,8 @@ At the end of each working week, review:
 - Keep rejected proposals available for reference.
 - Update task statuses only when their completion is verified.
 - Do not treat optional agent setup as a blocker to universe development.
+- Record unresolved questions explicitly; do not fill gaps with assumptions.
+- Creator-provided explanations take precedence over provisional AI interpretations.
 
 ---
 
