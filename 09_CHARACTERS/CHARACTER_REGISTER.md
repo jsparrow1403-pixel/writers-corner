@@ -1,45 +1,62 @@
 # CHARACTER REGISTER
-## Starter Character Roster
+## Initial Cast and Additional Characters
 
 **Project:** Writers Corner  
 **Department:** 09 — Characters  
-**Register Status:** INITIAL ROSTER RECORDED  
-**Last Updated:** 2026-11-24
+**Register Status:** INITIAL CAST AND FAMILY/FRIEND CHARACTERS RECORDED  
+**Last Updated:** 2026-11-26
 
 ---
 
 ## 1. PURPOSE
 
-This document records characters belonging to the fictional universe. It begins with the creator's initial starter roster and will expand as new characters are introduced.
+This register records the characters named by the creator. It includes the ten initial story-centred characters and the additional characters introduced to establish family relationships.
 
-The names below are recorded as supplied by the creator. No personalities, relationships, histories, roles, appearances, or story events have been assumed or added.
+Names and relationships are recorded as supplied. Personalities, appearances, biographies, motivations, story roles and events remain undeveloped unless separately provided and approved by the creator.
 
-## 2. STARTER ROSTER
+## 2. INITIAL STORY-CENTRED CAST
 
 | No. | Character Name | Record Status |
 |---:|---|---|
-| 01 | Jai | Name recorded — details pending |
-| 02 | Bheema | Name recorded — details pending |
-| 03 | Anjali | Name recorded — details pending |
-| 04 | Yuvi | Name recorded — details pending |
-| 05 | Dhruvi | Name recorded — details pending |
-| 06 | Meera | Name recorded — details pending |
-| 07 | Vasu | Name recorded — details pending |
-| 08 | Ravi | Name recorded — details pending |
-| 09 | Dharma | Name recorded — details pending |
-| 10 | Anandi | Name recorded — details pending |
+| 01 | Jai | Recorded |
+| 02 | Bheema | Recorded |
+| 03 | Anjali | Recorded |
+| 04 | Yuvi | Recorded |
+| 05 | Dhruvi | Recorded |
+| 06 | Meera | Recorded |
+| 07 | Vasu | Recorded |
+| 08 | Ravi | Recorded |
+| 09 | Dharma | Recorded |
+| 10 | Anandi | Recorded |
 
-## 3. CREATOR'S INSTRUCTION
+## 3. ADDITIONAL CHARACTERS
 
-- These ten characters form the starter set around which the story will flow.
-- The creator will provide further characters as the universe develops.
-- New characters may be submitted for recording before they are introduced into the story.
-- A character being recorded does not automatically establish their story role or make any proposed details approved canon.
-- Character details will be developed only from information supplied or explicitly approved by the creator.
+| No. | Character Name | Known Connection | Record Status |
+|---:|---|---|---|
+| 11 | Aditi | Mother of Ravi, Yuvi and Dhruvi | Recorded |
+| 12 | Madhav | Husband of Aditi | Recorded |
+| 13 | Vidhi | Mother of Meera and Anandi | Recorded |
+| 14 | Bhushan | Husband of Vidhi | Recorded |
+| 15 | Abhir | Father of Anjali | Recorded |
+| 16 | Rukmi | Mother of Anjali | Recorded |
+| 17 | Vayu | Father of Jai | Recorded |
+| 18 | Kriti | Wife of Vayu | Recorded |
+| 19 | Saarang | Father of Dharma and Bheema | Recorded |
+| 20 | Anamika | Wife of Saarang | Recorded |
+| 21 | Vardha | Father of Vasu | Recorded |
+| 22 | Radha | Mother of Vasu | Recorded |
 
-## 4. NEXT DEVELOPMENT
+## 4. CREATOR'S INSTRUCTIONS
 
-Character profiles will be developed in a later working session. Until then, this register serves as the authoritative name list for the initial cast.
+- The ten initial characters are the starter set around which the story will flow.
+- Additional characters may be recorded before their introduction into the story.
+- Relationships are being documented before deeper character development.
+- A recorded character or relationship does not automatically establish any further story details.
+- The creator retains final authority over all canon decisions.
+
+## 5. RELATED DOCUMENT
+
+See `CHARACTER_RELATIONSHIPS.md` for the currently established family and childhood-friend relationships.
 
 ---
 
