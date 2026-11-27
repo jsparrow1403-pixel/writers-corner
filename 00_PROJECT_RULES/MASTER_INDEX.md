@@ -60,6 +60,10 @@ Purpose: Main novels, independent stories, historical accounts, short stories an
 ### 11 — RESEARCH LIBRARY
 Purpose: Historical references, archaeological evidence, mythology, cultural inspirations and research sources.
 
+**Earth-2319 research archive:**
+- [Earth-2319 Research Archive](../11_RESEARCH_LIBRARY/EARTH-2319/README.md) — Assignment folders, original research exports and review workflow.
+- [Research Master Index](../11_RESEARCH_LIBRARY/EARTH-2319/RESEARCH_MASTER_INDEX.md) — Tracks all eight ecological research assignments.
+
 ### 12 — AI CONTRIBUTIONS
 Purpose: Agent assignments, research reports, creative proposals and independent reviews.
 
