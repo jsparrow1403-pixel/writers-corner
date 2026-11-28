@@ -20,6 +20,7 @@
 | Manual AI Collaboration | AVAILABLE |
 | Universe Foundation | IN PROGRESS |
 | Earth-2319 Initial World Brief | RECORDED — DRAFT |
+| Earth-2319 Continents and Oceans Register | RECORDED — DRAFT |
 
 ---
 
@@ -103,6 +104,7 @@ Every assignment must receive a unique Task ID.
 | WC-003 | Configure optional AI collaboration team | Creator + ChatGPT | PENDING |
 | WC-004 | Establish universe concept | Creator + ChatGPT | IN PROGRESS |
 | WC-005 | Record initial Earth-2319 world foundation and prepare clarifications | Creator + ChatGPT | IN PROGRESS |
+| WC-006 | Record Earth-2319 continents, oceans, ocean connections and navigable routes | Creator + ChatGPT | RECORDED — DRAFT |
 
 New tasks must be added as the project develops.
 
