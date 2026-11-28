@@ -39,6 +39,9 @@ Purpose: Historical eras, timelines, events, discoveries and the rise and fall o
 ### 04 — GEOGRAPHY
 Purpose: Continents, oceans, mountains, rivers, forests, deserts, climates and ecosystems.
 
+**Earth-2319 geography:**
+- [EARTH-2319_CONTINENTS_AND_OCEANS.md](../04_GEOGRAPHY/EARTH-2319_CONTINENTS_AND_OCEANS.md) — Creator-discussion register for the eight historical continents, four oceans, ocean connections, colours and navigable routes. Status: DRAFT.
+
 ### 05 — CIVILIZATIONS
 Purpose: Kingdoms, empires, settlements, politics, trade, warfare and governance.
 
