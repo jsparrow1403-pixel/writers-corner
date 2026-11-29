@@ -28,7 +28,8 @@ Purpose: Project governance and operational instructions.
 Purpose: Original concept, universe identity, fundamental principles and rules.
 
 **Current document:**
-- [EARTH-2319_WORLD_FOUNDATION.md](../01_UNIVERSE_FOUNDATION/EARTH-2319_WORLD_FOUNDATION.md) — Initial creator brief for Earth-2319. Status: DRAFT; creator discussion in progress.
+- [EARTH-2319_WORLD_FOUNDATION.md](../01_UNIVERSE_FOUNDATION/EARTH-2319_WORLD_FOUNDATION.md) — Initial creator brief for Earth-2319, updated with later clarifications. Status: DRAFT.
+- [EARTH-2319_CREATOR_CLARIFICATIONS_01.md](../01_UNIVERSE_FOUNDATION/EARTH-2319_CREATOR_CLARIFICATIONS_01.md) — Consolidated record of the first continuity review and creator answers. Status: RECORDED — DRAFT.
 
 ### 02 — COSMOLOGY
 Purpose: Creation, existence, time, space, celestial bodies and planes of existence.
