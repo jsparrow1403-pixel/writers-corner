@@ -14,7 +14,7 @@ The world is named **EARTH-2319**.
 
 Earth-2319 resembles our real Earth in its broad geography, human civilization and living species, but has environmental and natural variations.
 
-The creator has stated that the world / its geographical scale is smaller than our Earth. The exact meaning of "smaller" remains open for clarification: it is not yet established whether the planet itself is smaller, whether its geographical features are scaled down, or both.
+The planet itself has a smaller diameter than Earth. Its exact diameter, mass, density and surface gravity remain undecided. The creator has authorised future calculations to explore physically plausible combinations.
 
 The continents, oceans, mountains and rivers are otherwise intended to correspond to those of our Earth, subject to the scale clarification and later worldbuilding.
 
@@ -22,14 +22,14 @@ The continents, oceans, mountains and rivers are otherwise intended to correspon
 
 ### Atmosphere
 - The atmosphere contains the same gases found on our Earth.
-- Oxygen is more abundant than on our Earth.
-- Carbon dioxide is less abundant than on our Earth.
-- Exact atmospheric percentages have not been established.
+- Atmospheric gas composition is intended to remain approximately Earth-like, including oxygen, nitrogen, carbon dioxide and other gases.
+- Greater biodiversity is attributed to environmental conditions; the exact ecological mechanisms require research.
 
 ### Animals and plants
 - The animal species known on our Earth also exist on Earth-2319.
-- Animals can reach approximately 1 to 1.5 times the size of their counterparts on our Earth.
-- The creator attributes this difference to the ecosystem providing sufficient food and water for organisms to reach their full extent.
+- Only selected animal species will be larger than their Earth counterparts; there is no universal size multiplier.
+- Examples named by the creator include sabertooth tiger, elephant, snake, bee, turtle and eagle.
+- Each species will be evaluated individually using evidence, evolutionary constraints, habitat and ecological role.
 - Plant life also exists and is part of the world's living ecosystem. Further differences in plant species or size have not yet been specified.
 
 ### Humans and civilization
@@ -69,6 +69,7 @@ The world has the same Sun and Moon as the reference Earth.
 - The calendar has **12 months**.
 - Month names are not yet established. They will be developed alongside the world's language and literature.
 - The number of days in a year remains open for creator discussion.
+- The planetary system, celestial bodies and orbital rules are to be developed before selecting the year length and final calendar.
 
 **Calendar calculation — exploratory, not canon:** If Earth-2319 has a 22-hour day but retains an orbital year equal in duration to Earth's 365.2422 Earth days, its year would be approximately 398.45 Earth-2319 days. A 398-day calendar could be a practical starting model, but neither the orbital period nor this calendar has been approved by the creator.
 
@@ -80,7 +81,7 @@ There are five seasons:
 4. Autumn
 5. Winter
 
-Their order and seasonal pattern are intended to follow a familiar cycle. Exact durations and calendar placement remain to be developed.
+All five seasons occur globally, following a broadly familiar pattern but at different times between hemispheres/regions. Polar regions have different seasonal patterns. Monsoon is a global season, but its local expression varies: Wetland has unpredictable rainfall, while Wasteland rarely receives rain. Exact durations and calendar placement remain to be developed.
 
 ## 5. THE GREAT CALAMITY — PAST TIMELINE
 
@@ -90,6 +91,8 @@ The great calamity occurred approximately **240 years before the village's prese
 - An unknown phenomenon caused a natural disaster.
 - The natural disaster also spread an unknown disease.
 - Almost half of all living beings were lost, including humans, animals and plants.
+- The creator defines intelligent life broadly to include humans, reptiles, animals, insects and aquatic animals; plants are also nature-connected and included among intelligent beings in the creator's framework.
+- The precise relationship between the earlier statement that intelligent life was not affected and the reported losses remains unresolved. Do not reconcile without creator clarification.
 - There was no war causing the calamity.
 - Survival depended heavily on willpower.
 - Certain intelligent, nature-connected individuals guided survivors and helped them learn how to live again.
@@ -114,24 +117,27 @@ The present-day story focuses on a small, peaceful village in a mountainous regi
 - The exact location, terrain layout and relationship between the three rivers remain to be established.
 
 ### Population and livelihood
-- Estimated population: **250–400 people**.
+- Estimated population: **250–500 people**, including children and elders. This supersedes the earlier estimate of 250–400.
 - The villagers farm, make pottery and keep cattle.
 - The settlement is self-sufficient in producing its own necessities.
-- It also trades with neighbouring settlements.
+- It has no neighbouring villages; details of trade and outside exchange remain to be developed.
 - Both barter and currency are used; markets and monetary exchange exist.
 
 ### Relationship with the outside world
 - The village is socially reserved and values peace.
 - Its people generally avoid involvement in outside affairs unless their village is affected.
-- They are not completely disconnected from the wider world.
+- The settlement was established by people who left the wider kingdom after the calamity and chose to live close to nature, creating a different civilisation.
+- It takes approximately 4–6 hours of travel to reach the outside world.
+- Outsiders, travellers, trekkers and explorers are welcome, but many ordinary people do not know the village exists.
 - Villagers occasionally travel outside to receive updates and understand the situation beyond their settlement.
+- The village has a governing body; its structure remains undecided.
 
 ### What makes the villagers extraordinary
-The villagers' extraordinary qualities are rooted in their connection with nature. The creator has confirmed that this can involve physical, intellectual, spiritual and supernatural abilities, inherited traits and collective qualities. The exact nature and distribution of these abilities are still to be explained.
+The villagers' extraordinary qualities are rooted in their connection with nature. Everyone can connect with nature, but only some people inherit specific powers or abilities. Different connections have distinct origins and stories. Powers are associated with families or clans, and an entire family/clan may use its associated abilities. The rules and origins remain to be explained by the creator.
 
 ## 7. ANCESTRAL WORSHIP, RITUALS AND TEACHING
 
-- The villagers follow the same God and shared tradition.
+- The villagers follow the same shared worship/tradition. Multiple religions exist across the wider world, with a central connection to nature that the creator will explain later.
 - Their worship and connection with nature predate the great calamity.
 - Their ancestors continued worshipping their God and nature even during the calamity.
 - Different families have responsibility for different rituals.
@@ -158,9 +164,7 @@ The future timeline will introduce the main-character generation. The detailed c
 
 ## 9. FAMILY CONNECTION TO THE CALAMITY AND NATURE-CONNECTED PEOPLE
 
-The creator has indicated that the present generation knows about the calamity, and that their parents were among the survivors. One family is connected to the nature-connected individuals who helped survivors, but the family members do not know of this connection.
-
-The exact family, nature of the connection, how it was preserved and when it will be discovered remain open.
+One family is connected to the nature-connected individuals who helped survivors, but the family members do not know their ancestry or understand the connection. Nature continues to help them. Some elders know about the connection. The family does not currently possess inherited abilities from this connection; someone must eventually remind them who they are. The identity of the family and the person who reveals the truth remain undisclosed.
 
 ## 10. OPEN QUESTIONS — NEXT DISCUSSION
 
