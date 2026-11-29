@@ -30,7 +30,10 @@ Earth-2319 has eight continents in its geographical history: seven present-day c
 
 3. **Midland**
    - Connected by land to Suvarna Mahadweep.
-   - Its wider geographical relationship with Wetland and Wasteland includes separate navigable routes through Suvarna Mahasagar.
+   - It lies east of Wetland and Wasteland and is connected by land to Uttar Himdweep and Suvarna Mahadweep.
+- Its arrangement is inspired by Africa: it is surrounded by water to the east, south and west.
+- Its north-western part has some coastline facing Paschim Mahasagar, which has many islands in this region.
+- Its wider geographical relationship with Wetland and Wasteland includes separate navigable routes through Suvarna Mahasagar.
 
 4. **Uttar Himdweep**
    - The northern continent.
@@ -46,6 +49,7 @@ Earth-2319 has eight continents in its geographical history: seven present-day c
 6. **Wetland**
    - Lies north of Wasteland.
    - Has ocean connections/coastlines associated with three oceans: Kaal Mahasagar, Paschim Mahasagar and Suvarna Mahasagar.
+- Kaal Mahasagar lies predominantly in the western hemisphere and has a coastline along Wetland.
    - A single navigable route through Paschim Mahasagar connects Wetland and Uttar Himdweep.
    - A separate navigable route through Suvarna Mahasagar connects Wetland with Midland.
 
@@ -61,7 +65,9 @@ Earth-2319 has eight continents in its geographical history: seven present-day c
 
 - It once existed between Dakhkan Himdweep and Suvarna Mahadweep.
 - It is now submerged beneath Suvarna Mahasagar.
-- Ruins of the continent / its former civilisation can still be seen on the lower seabed, according to the creator's description.
+- Ruins of the continent / its former civilisation can still be seen on the lower seabed, according to the creator's description; divers must descend approximately **300–400 metres** to see them.
+- Some structures remain recognisable; others are completely devastated.
+- A portion of the former land that did not submerge remains as an island-like country, not at the southern part of Suvarna Mahadweep. The creator offered Sri Lanka as a geographical comparison. Its present-day political/cultural identity remains open.
 - It has an important role in the world's history.
 - Its history, civilisation, submergence, chronology and cause of disappearance remain a mystery for now.
 
@@ -92,6 +98,8 @@ There are four oceans. The following names supersede earlier provisional names:
 ### 2.2 Dakhkan Mahasagar
 - Its water is turquoise.
 - It surrounds Dakhkan Himdweep.
+- Dakhkan Himdweep is entirely ice-covered; the surrounding region is extremely cold, and ice also exists beneath the ocean.
+- Its depth cannot currently be measured. Exploration is considered too dangerous because explorers risk being buried beneath ice. No numerical depth is established.
 - It lies south of Dakhkan Mahadweep.
 - It connects with Kaal Mahasagar and Suvarna Mahasagar.
 
@@ -115,32 +123,28 @@ There are four oceans. The following names supersede earlier provisional names:
 - The ruins are visible, but further exploration is dangerous because of deadly creatures.
 
 ### 2.5 Historical identity of Suvarna Mahasagar
-Before the submergence of Forgotten Kingdom, two separate bodies of water existed:
+Before the submergence of Forgotten Kingdom, two separate **seas** existed:
 - **Purva Suvarna Sagar**
 - **Pachim Suvarna Sagar**
 
-After Forgotten Kingdom submerged, these two seas became the present **Suvarna Mahasagar**.
+The creator clarified that *Sagar* here means sea. Forgotten Kingdom was connected to both Dakhkan Himdweep and Suvarna Mahadweep. When the continent submerged, it created a passage between those landmasses; the two seas met through this passage and became the present **Suvarna Mahasagar**.
 
-The event's date, cause, sequence, geological mechanism and historical consequences are not yet established. Preserve these as mysteries.
+The event's date, cause, sequence and historical consequences are not yet established. Preserve these as mysteries.
 
 ---
 
 ## 3. OCEAN CONNECTIONS AND VISIBLE MEETING POINTS
 
-The four oceans are naturally connected through open water. The creator has stated that two ocean meeting points can visibly be seen, while the waters retain their distinct appearances rather than immediately mixing.
+The four oceans are naturally connected through open water. The creator has clarified that there are **four visible ocean meeting points**, where two oceans meet while their differently coloured waters remain visibly distinct. The creator uses real-world visible ocean-boundary locations as inspiration.
 
-The creator-established pairwise connections are:
+The four creator-established meeting points are:
 
 - Kaal Mahasagar ↔ Dakhkan Mahasagar
 - Kaal Mahasagar ↔ Paschim Mahasagar
-- Dakhkan Mahasagar ↔ Suvarna Mahasagar
 - Paschim Mahasagar ↔ Suvarna Mahasagar
+- Suvarna Mahasagar ↔ Dakhkan Mahasagar
 
-No direct connection has yet been specified between:
-- Kaal Mahasagar and Suvarna Mahasagar.
-- Dakhkan Mahasagar and Paschim Mahasagar.
-
-The exact locations and physical nature of the two visible meeting points have not yet been mapped.
+The exact locations will be named and mapped later. Do not reduce the count to two. The physical explanation for the visible boundaries remains a research question.
 
 The reason the ocean waters maintain visibly distinct colours is an open research question. Do not invent a scientific mechanism. Earth-2319's visible ocean-boundary phenomenon is creator-established; its explanation remains undecided.
 
