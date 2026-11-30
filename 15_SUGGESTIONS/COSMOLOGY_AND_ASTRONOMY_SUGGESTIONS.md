@@ -113,3 +113,12 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - The five-season model should distinguish four astronomical seasons from Monsoon as a climatic circulation/rainfall regime.
 - Detailed climate needs latitude/longitude, elevation, ocean currents, sea-surface temperatures, surface pressure, total atmospheric mass and the selected periapsis orientation.
 - Atmospheric gas composition is specified as Earth-like; pressure and total mass remain open physical inputs.
+
+
+## Leap-year and orbital calibration
+
+- Preserve the creator-established 22-hour mean solar day and the 396-day common year.
+- Provisional mean orbital year target: 396.2422 local solar days = 8,717.3284 hours = 363.2220167 Earth-standard days.
+- Proposed 128-year leap cycle: add one intercalary day every fourth year except the 128th year; 31 leap days per 128 years. Mean civil year = 396.2421875 days, about 2 minutes 18 seconds short of the target over the full 128-year cycle.
+- Revised one-solar-mass-star semi-major axis: about 0.996295 AU. Recalculate all ephemerides and lunar phase alignment.
+- The leap day should provisionally sit outside the twelve months, preserving their normal 2/8/2 length distribution.
