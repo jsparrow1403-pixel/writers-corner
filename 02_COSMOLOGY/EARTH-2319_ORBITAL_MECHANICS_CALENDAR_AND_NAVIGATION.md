@@ -149,11 +149,11 @@ The creator established that the polar regions have distinctive seasonal pattern
 ## 6. THE MOON AND THE 33-DAY MONTH
 
 The proposed Moon has:
-- Calibrated semi-major axis: approximately 376,681 km in the full star + eight planets + Earth-2319 + Moon point-mass model.
+- Previous full-system calibrated semi-major axis: approximately 376,681 km, from the pre-leap 363-day year model; revalidation is required.
 - Sidereal orbital period: approximately 30.4615 local day-length units, or 27.923 Earth days.
 - Synodic phase cycle: exactly 33 local solar days in the design model.
 
-The synodic cycle is the time from one matching lunar phase to the next (for example, new Moon to new Moon). It differs from the sidereal orbital period because Earth-2319 moves around the star while the Moon orbits the planet. The 376,681 km semi-major axis is calibrated using the full planetary point-mass model; it supersedes earlier isolated two-body and star–planet–Moon estimates.
+The synodic cycle is the time from one matching lunar phase to the next (for example, new Moon to new Moon). It differs from the sidereal orbital period because Earth-2319 moves around the star while the Moon orbits the planet. The 376,681 km value was calibrated using the earlier full planetary point-mass model. It is historical pending recalibration against the revised 363.2220167-day orbital year.
 
 This gives a natural alignment:
 
