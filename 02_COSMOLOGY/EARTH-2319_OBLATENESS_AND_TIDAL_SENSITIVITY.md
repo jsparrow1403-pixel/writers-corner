@@ -60,34 +60,25 @@ For a satellite orbiting an oblate central body, the leading secular J₂ terms 
 
 where n is lunar mean motion, R is the planet's reference radius, a is lunar semi-major axis, e is lunar eccentricity and i is lunar inclination to the planet's equator.
 
+Important geometry correction: the Moon's 5.145° inclination in the current model is measured relative to the planetary orbital plane, not Earth-2319's equator. The proposed planetary axial tilt is 23.5°. The Moon's inclination to the equator therefore varies approximately between 18.355° and 28.645° as its node orientation changes relative to the tilted equator.
+
 Using:
 - J₂ = 0.00122 (illustrative estimate).
 - R = 5,989 km.
 - a = 376,706 km.
 - e = 0.055.
-- i = 5.145°.
+- Equatorial inclination range = 18.355°–28.645°.
 
-The approximate J₂-only contributions are:
+The approximate J₂-only secular contributions across that range are:
 
-| Effect | J₂ contribution |
+| Effect | Approximate range |
 |---|---:|
-| Nodal regression | −0.00219° per Earth-standard year |
-| Apsidal advance | +0.00435° per Earth-standard year |
+| Nodal regression in the equatorial reference frame | −0.00208 to −0.00193° per Earth-standard year |
+| Apsidal advance in the equatorial reference frame | +0.00385 to +0.00313° per Earth-standard year |
 
-Compared with the 100-year point-mass model's measured rates:
-- Nodal regression: approximately −20.0760°/year.
-- Apsidal advance: approximately +42.8570°/year.
+Compared with the 100-year point-mass model's measured ecliptic-reference rates (node ≈−20.0760°/year; apsidal line ≈+42.8570°/year), the J₂ terms remain very small in magnitude. However, they are defined in the equatorial frame. They must be vector-transformed into the inertial/ecliptic frame before being combined with the measured point-mass rates. The earlier simple addition of J₂ rates to the ecliptic rates is therefore withdrawn.
 
-The estimated J₂ contribution is very small in this particular wide lunar orbit — roughly one ten-thousandth of the third-body precession rate. It is still worth including for precision and long-term phase tracking.
-
-If the illustrative J₂ estimate is simply added to the measured point-mass rates, the first-order combined values become:
-- Nodal regression: approximately −20.0782°/year.
-- Apsidal advance: approximately +42.8614°/year.
-- Nodal period: approximately 17.9299 Earth-standard years.
-- Apsidal period: approximately 8.3992 Earth-standard years.
-- Corresponding first-order eclipse year: approximately 344.1352 Earth-standard days.
-
-These combined values are estimates, not a new numerical integration with J₂ included.
+The exact effect requires the spin-axis pole orientation (not just the 23.5° tilt magnitude), the time evolution of that pole and a numerical integration with the J₂ acceleration. The azimuth of the spin axis relative to the reference ecliptic frame is still an open orbital-element input.
 
 ---
 
