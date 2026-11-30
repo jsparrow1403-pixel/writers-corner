@@ -1,0 +1,33 @@
+Body,Event_Type,Elapsed_Earth_Days,Calendar_Day,Local_Time
+Planet I,Station: Retrograde-to-direct,11.081,13,01:56
+Planet VI,Solar longitude conjunction,30.592,34,08:12
+Planet I,Solar longitude conjunction,59.491,65,19:47
+Planet VIII,Solar opposition,73.201,80,18:49
+Planet VII,Station: Direct-to-retrograde,96.823,106,13:46
+Planet V,Solar longitude conjunction,101.140,111,07:22
+Planet I,Station: Direct-to-retrograde,105.052,115,13:14
+Planet II,Station: Direct-to-retrograde,113.505,124,18:07
+Planet I,Solar longitude conjunction,116.702,128,06:51
+Planet I,Station: Retrograde-to-direct,128.582,141,05:58
+Planet II,Solar longitude conjunction,134.553,147,17:16
+Planet IV,Solar longitude conjunction,140.668,154,10:02
+Planet VI,Station: Direct-to-retrograde,151.669,166,10:03
+Planet VIII,Station: Retrograde-to-direct,153.070,167,21:41
+Planet II,Station: Retrograde-to-direct,155.397,170,11:32
+Planet VII,Solar opposition,173.386,190,03:16
+Planet I,Solar longitude conjunction,175.244,192,03:51
+Planet VI,Solar opposition,221.651,242,17:37
+Planet I,Station: Direct-to-retrograde,223.694,245,00:39
+Planet I,Solar longitude conjunction,235.320,257,15:41
+Planet V,Station: Direct-to-retrograde,239.292,262,01:01
+Planet I,Station: Retrograde-to-direct,246.566,269,21:35
+Planet VII,Station: Retrograde-to-direct,247.334,270,18:00
+Planet VIII,Solar longitude conjunction,257.818,282,05:38
+Planet VI,Station: Retrograde-to-direct,289.398,316,15:33
+Planet I,Solar longitude conjunction,293.621,321,06:54
+Planet V,Solar opposition,298.787,326,20:53
+Planet I,Station: Direct-to-retrograde,341.864,373,20:44
+Planet I,Solar longitude conjunction,353.161,386,05:52
+Planet VII,Solar longitude conjunction,353.623,386,16:57
+Planet V,Station: Retrograde-to-direct,358.565,392,03:34
+Planet VIII,Station: Direct-to-retrograde,360.243,393,21:49
