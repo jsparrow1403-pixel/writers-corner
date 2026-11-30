@@ -97,7 +97,7 @@ For a prograde satellite, a rough outer stability guide is around 0.5 of the pla
 | Planet VII | 70,863,360 km | 34,723,047 km |
 | Planet VIII | 115,826,046 km | 56,754,762 km |
 
-The listed major moons lie well inside these approximate outer limits. Earth-2319's Moon, at about 374,295 km, lies at roughly 0.262 of the planet's Hill radius.
+The listed major moons lie well inside these approximate outer limits. Earth-2319's Moon, at a calibrated semi-major axis of about 376,697 km, lies at roughly 0.264 of the planet's Hill radius. The earlier 374,295 km value was the isolated two-body estimate and is superseded by the star–Earth-2319–Moon calibration.
 
 This is encouraging, but it does not test collisions or resonances among moons.
 
@@ -149,7 +149,7 @@ Because Earth-2319 itself moves around its star, the Moon's sidereal orbital per
 
 Using 30.25 Earth days for the synodic month and 363 Earth days for the year gives a sidereal month of approximately **27.923 Earth days**.
 
-For a Moon mass of 0.0123 Earth masses and an Earth-2319 mass of 0.88 Earth masses, the corresponding two-body orbital distance is approximately **374,295 km**.
+For a Moon mass of 0.0123 Earth masses and an Earth-2319 mass of 0.88 Earth masses, the isolated two-body distance is approximately 374,295 km. A later star–Earth-2319–Moon integration recalibrated the semi-major axis to approximately **376,697 km** to match the 33-local-day mean synodic target; see the dedicated lunar perturbation report.
 
 ### Corrected working lunar values
 
@@ -159,7 +159,7 @@ For a Moon mass of 0.0123 Earth masses and an Earth-2319 mass of 0.88 Earth mass
 | Synodic period in Earth hours | 726 hours |
 | Synodic period in Earth days | 30.25 days |
 | Sidereal orbital period | 27.923 Earth days |
-| Mean orbital distance | 374,295 km |
+| Calibrated semi-major axis | 376,697 km |
 | Eccentricity | 0.055 (provisional) |
 | Approximate periapsis | 353,709 km |
 | Approximate apoapsis | 394,881 km |
