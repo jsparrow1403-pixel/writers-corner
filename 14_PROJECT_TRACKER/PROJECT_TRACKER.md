@@ -37,6 +37,7 @@
 | Earth-2319 Celestial Observation Calendar | PROPOSAL — first geometric annual event framework recorded |
 | Earth-2319 396-Day Geometric Ephemeris | DATASET — 396 daily samples recorded; geometric approximations only |
 | Earth-2319 27-Sector Boundary Crossings | DATASET — 464 interpolated boundary events recorded; provisional |
+| Earth-2319 Resonance Candidate Analysis | PROPOSAL — 5:2 and near-2:1 candidates identified; resonant-angle libration not yet tested |
 | Project-Wide Suggestions Archive | CREATED — master register and domain suggestion documents recorded |
 
 ---
@@ -134,6 +135,7 @@ Every assignment must receive a unique Task ID.
 | WC-016 | Generate the first 396-day geometric ephemeris and 27-sector crossing event table | ChatGPT (creator-authorised technical work) | RECORDED — DATASETS CREATED; PRECISION APPARENT EPHEMERIS PENDING |
 | WC-017 | Create a celestial observation calendar from solar turning points, lunar phases and planetary motion | ChatGPT (creator-authorised proposal) | RECORDED — FIRST GEOMETRIC FRAMEWORK; REFINEMENT PENDING |
 | WC-018 | Establish a project-wide Suggestions archive containing past, active, planned and future suggestions | ChatGPT | CREATED — MASTER REGISTER AND DOMAIN FILES RECORDED; CONTINUOUS UPDATES REQUIRED |
+| WC-019 | Screen outer-planet period ratios and document critical angles required to test candidate mean-motion resonances | ChatGPT (technical proposal) | RECORDED — CANDIDATES ONLY; LIBRATION TEST PENDING |
 
 New tasks must be added as the project develops.
 
