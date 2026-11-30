@@ -53,7 +53,7 @@ Purpose: Creation, existence, time, space, celestial bodies and planes of existe
 - [EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md](../02_COSMOLOGY/EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) — Calibrated Moon semi-major axis, full planetary perturbations, phase interval variation, nodal regression and apsidal precession. Status: 1,000-YEAR FULL-SYSTEM MODEL; oblateness and tides pending.
 - [EARTH-2319_VARIABLE_MONTH_AND_INTERCALATION_MODEL.md](../02_COSMOLOGY/EARTH-2319_VARIABLE_MONTH_AND_INTERCALATION_MODEL.md) — 32/33/34-day observational month experiment and balanced 396-day correction options. Status: PROPOSAL.
 - [EARTH-2319_27_PLUS_SPECIAL_28TH_CELESTIAL_DIVISION_MODEL.md](../02_COSMOLOGY/EARTH-2319_27_PLUS_SPECIAL_28TH_CELESTIAL_DIVISION_MODEL.md) — Comparison of 27 equal sectors, historical unequal 28-member scheme and rare special 28th event concept. Status: PROPOSAL — names deferred.
-- [EPHEMERIS archive](../02_COSMOLOGY/EPHEMERIS/README.md) — Daily 396-day geometric ephemeris, 27-sector crossing events and Year 1 lunar phase events. Status: PROVISIONAL DATA.
+- [EPHEMERIS archive](../02_COSMOLOGY/EPHEMERIS/README.md) — Daily 396-day geometric ephemeris, 27-sector crossing events, Year 1 lunar phase events and Year 1 planetary stationary/solar aspect events. Status: PROVISIONAL DATA.
 
 ### 03 — HISTORY
 Purpose: Historical eras, timelines, events, discoveries and the rise and fall of civilizations.
