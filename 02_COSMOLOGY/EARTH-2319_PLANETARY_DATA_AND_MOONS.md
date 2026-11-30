@@ -46,11 +46,12 @@ The orbital periods below are calculated from the proposed semi-major axes using
 | Sidereal rotation period | Approximately 21 h 56 min 40 s |
 | Axial tilt | 23.5° |
 | Orbital eccentricity | 0.0167 |
-| Semi-major axis | 0.996295 AU |
-| Mean distance from star | 149.044 million km |
-| Periapsis distance | Approximately 146.555 million km |
-| Apoapsis distance | Approximately 151.533 million km |
-| Mean orbital period | 363.2220167 Earth-standard days |
+| Semi-major axis | 0.996290 AU |
+| Mean distance from star | 149.043 million km |
+| Periapsis distance | Approximately 146.554 million km |
+| Apoapsis distance | Approximately 151.532 million km |
+| Keplerian two-body orbital period | Approximately 363.21927 Earth-standard days |
+| 100-year mean apparent solar-longitude cycle | Approximately 363.221996 Earth-standard days |
 | Calendar year | 396 local solar days |
 
 ### Why these dimensions?
@@ -59,7 +60,7 @@ The creator established that Earth-2319 has a smaller diameter than Earth, but h
 This is physically possible as a composition choice, though the planet's internal structure and iron/silicate ratio should be examined in a later geophysics pass.
 
 ### Stellar energy received
-At 0.996295 AU from a one-solar-luminosity star, Earth-2319 receives approximately **1.00745 times Earth's present solar irradiance** at the top of the atmosphere, averaged for the same orbital geometry. This is close to Earth-like and does not by itself require a radically different atmosphere.
+At 0.996290 AU from a one-solar-luminosity star, Earth-2319 receives approximately **1.00746 times Earth's present solar irradiance** at the top of the atmosphere, averaged for the same orbital geometry. This is close to Earth-like and does not by itself require a radically different atmosphere.
 
 ---
 
@@ -125,7 +126,7 @@ This gives:
 12 	imes 33 = 396	ext{ local days}
 ]
 
-The first-order revised target gives a mean lunar sidereal period of approximately 27.92439 Earth-standard days (30.46297 local-day units) for a 30.25-Earth-day / 33-local-day synodic cycle. The former 376,681 km full-system calibration belongs to the earlier 363-day orbital-year model and is historical pending a new N-body calibration. A two-body Kepler scaling gives an indicative 376,693 km, not a verified new full-system result. See the Leap-Year Recalculation and Lunar Phase reports.
+The revised 100-year full-system point-mass model calibrates the lunar semi-major axis to approximately **376,706 km** for a mean synodic interval of 30.2499996 Earth-standard days (32.9999996 local days). The measured mean geocentric sidereal-longitude cycle is approximately 27.9253 Earth-standard days. This replaces the historical 376,681 km calibration from the former 363-day orbital model. See the 100-Year Lunar N-Body Recalibration Report for model scope and limitations.
 
 ### Tides
 A Moon with roughly lunar mass at this distance can create substantial tides, with the exact strength depending on the planet's oceans, coastlines, seafloor geometry and orbital inclination. The four ocean meeting points and unusual ocean colours are not explained by this lunar model; those remain separate worldbuilding and research topics.
@@ -205,3 +206,8 @@ The Oort-like cloud is a theoretical outer-system feature, not a directly observ
 ## 10. LEAP-YEAR RECALCULATION STATUS
 
 The common civil year remains 396 local days, with a 397th intercalary day under the proposed 128-year rule (31 leap days per cycle). The mean astronomical-year target is 396.2422 local days. The revised semi-major axis of 0.996295 AU and mean period of 363.2220167 Earth-standard days are first-order Keplerian proposals. The old lunar N-body calibration must be rerun; do not treat the former 376,681 km value or its derived precession rates as current.
+
+
+## 11. 100-YEAR LEAP-MODEL RECALIBRATION
+
+The Earth-2319 semi-major axis is now provisionally 0.996290 AU, calibrated against a 100-year Newtonian point-mass integration of the star, eight planets and Moon. The model's mean apparent solar-longitude cycle is 363.221996 Earth-standard days (396.242177 local days). The Moon's newly calibrated semi-major axis is approximately 376,706 km, yielding a 30.2499996-Earth-day mean synodic cycle (32.9999996 local days) over 1,207 sampled lunations. See [100-Year Full-System Lunar Recalibration](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md). Axial precession, tides and oblateness remain excluded.
