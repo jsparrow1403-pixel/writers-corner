@@ -96,3 +96,11 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - Do not assume every civil month begins at a new Moon. The 40-year conjunction-date sample is dominated by 33-day intervals, so it does not naturally yield exactly two 32-day and two 34-day months every year.
 - Current recommendation: treat 2/8/2 as the civil month structure and record lunar phases independently until a phase-to-civil-date rule is tested. Alternatively, a lunation-led calendar could allow the count of 32/33/34-day months to vary from year to year.
 - Provisional seasonal month order: 33,33,34 / 33,33,34 / 32,33,33 / 32,33,33, creating 100/100/98/98-day blocks. This is a candidate only and depends on the still-unselected orbital periapsis orientation.
+
+
+## Eclipse geometry and the special 28th
+
+- First-pass eclipse year: approximately 343.92 Earth-standard days; successive eclipse-season opportunities about 171.96 Earth-standard days (187.59 local days) apart.
+- Approximate partial solar-eclipse node window: ±5.9°; partial umbral lunar-eclipse window: ±10.2°; penumbral lunar-eclipse window: ±16.3°.
+- These are spherical-body, mean-distance estimates. Exact contacts, paths and visibility require an apparent ephemeris.
+- Ordinary eclipse seasons occur roughly twice per 396-local-day year; therefore they are not rare enough by themselves to define the auspicious 28th event. Investigate combinations with perigee, solstice/equinox or planetary aspects only after a recurrence calculation.
