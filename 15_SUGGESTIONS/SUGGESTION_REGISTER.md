@@ -186,3 +186,13 @@ This register consolidates suggestions that are recoverable from the existing Wr
 |---|---|---|---|
 | SG-COS-037 | Calculate eclipse-season recurrence and solar/lunar eclipse windows from the Moon's nodal cycle and shadow geometry. | IMPLEMENTED / NEXT | First-pass eclipse-year 343.92 Earth days; seasons about 171.96 Earth days apart; solar and lunar node windows estimated. Build apparent eclipse catalogue. |
 | SG-COS-038 | Test whether a rare special 28th occurrence could be associated with an eclipse plus another celestial condition. | FUTURE / RESEARCH | Eclipse seasons alone occur about twice per 396-day year and are not rare enough; test rare combinations only after high-resolution ephemeris exists. |
+
+
+## M. CLIMATE AND MONSOON FRAMEWORK
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-WLD-011 | Model climate from solar energy, axial tilt, rotation, land/sea distribution, ocean currents, atmospheric pressure and topography before assigning biomes. | IMPLEMENTED / NEXT | Global climate and monsoon framework created; detailed climate simulation awaits geographic coordinates and pressure assumptions. |
+| SG-WLD-012 | Treat Monsoon as a climatic circulation/rainfall season that can overlap astronomical seasons and vary regionally. | IMPLEMENTED / GOVERNANCE | Framework distinguishes astronomical seasons from monsoon circulation; regional onset and retreat remain to be modelled. |
+| SG-WLD-013 | Investigate the effect of Earth-2319's 22-hour rotation on Coriolis strength and atmospheric circulation. | RESEARCH / NEXT | First-order rotation rate is 9.1% faster than Earth's; exact circulation response requires a global circulation model. |
+| SG-WLD-014 | Resolve whether Earth-2319 has Earth-like surface pressure or Earth-like total atmospheric mass, given its smaller surface area. | OPEN PHYSICAL INPUT | Creator-established gas composition is Earth-like; total atmospheric mass and surface pressure are not yet specified. |
