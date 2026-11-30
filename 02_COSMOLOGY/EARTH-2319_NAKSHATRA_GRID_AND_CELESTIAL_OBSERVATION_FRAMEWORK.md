@@ -184,7 +184,7 @@ Before names are assigned, the following work remains:
 
 1. Confirm whether the 27-sector grid is retained after full system review.
 2. Define the sidereal reference frame and zero point.
-3. Select a reference epoch and specify how precession is handled.
+3. Adopt the proposed Year 1 Day 1 vernal-equinox epoch and fixed zero direction, then specify how spin-axis precession and reference-plane changes are handled.
 4. Map the actual visible starfield from Earth-2319.
 5. Calculate apparent ecliptic longitudes and latitudes for the Moon and all planets.
 6. Build an ephemeris showing sector crossings, retrograde loops, conjunctions and oppositions.
@@ -207,6 +207,10 @@ The calculation uses the proposed masses and treats the listed mean separation a
 - *The Nakṣatras: India's Lunar Asterisms*, Pustakalaya — historical development and 27 equal ecliptic divisions: https://pustakalaya-org.github.io/vol12-jyotisa/chapter04_nakshatra_system.html
 - India Meteorological Department, Rashtriya Panchanga astronomical information — sidereal and synodic lunar periods and planetary data: https://packolkata.imd.gov.in/panchang/en/astronomical-info
 - Durham University, Lunar Sidereal and Synodic Periods — explanation of the difference between the two lunar periods: https://astro.dur.ac.uk/~ams/users/lunar_sid_syn.html
+- NASA/JPL Horizons Manual — apparent and observer-centred ephemeris output and reference-plane conventions: https://ssd.jpl.nasa.gov/horizons/manual.html
+- NASA/JPL Horizons API — reference-plane and ephemeris parameter documentation: https://ssd-api.jpl.nasa.gov/doc/horizons.html
+- U.S. Naval Observatory — sidereal and synodic month definitions: https://aa.usno.navy.mil/faq/asa_glossary
+- U.S. Naval Observatory — explanation of equinox-based sidereal time and the equinox's motion: https://aa.usno.navy.mil/data/siderealtime
 
 These references support the astronomical and historical framework. They do not establish celestial divisions as physical causes of weather.
 
@@ -250,6 +254,51 @@ For a 27-sector grid:
 - The longitude is always recorded with its numerical value; the sector number is a compact label, not a substitute for the measurement.
 
 No sector names are assigned.
+
+
+### 13.5 Proposed zero-point convention
+
+For the working blueprint, use the **northern vernal equinox at the start of Calendar Year 1** as the initial zero-longitude direction. Freeze that direction and the reference orbital plane at the defined epoch in an inertial frame. This is a convenient epoch convention, not a claim that the equinox is permanently fixed against the stars.
+
+The grid will therefore behave as a fixed sidereal-style coordinate grid after Year 1 Day 1. The seasonal equinox will continue to be calculated separately as the planet's spin-axis orientation evolves. This avoids silently moving all sector boundaries whenever the equinox precesses.
+
+The exact absolute epoch can be an internally defined fictional astronomical epoch; it does not need to correspond to a date in Earth's Gregorian calendar. The exact physical direction of the zero line will be tied to the completed Earth-2319 sky atlas later.
+
+### 13.6 Complete 27-sector index (unnamed)
+
+The following is the complete mathematical index. Labels are identifiers only; they are not names and carry no cultural, religious or astrological meanings.
+
+| Sector ID | Start longitude | End longitude |
+|---:|---:|---:|
+| 01 | 0°00′ | 13°20′ |
+| 02 | 13°20′ | 26°40′ |
+| 03 | 26°40′ | 40°00′ |
+| 04 | 40°00′ | 53°20′ |
+| 05 | 53°20′ | 66°40′ |
+| 06 | 66°40′ | 80°00′ |
+| 07 | 80°00′ | 93°20′ |
+| 08 | 93°20′ | 106°40′ |
+| 09 | 106°40′ | 120°00′ |
+| 10 | 120°00′ | 133°20′ |
+| 11 | 133°20′ | 146°40′ |
+| 12 | 146°40′ | 160°00′ |
+| 13 | 160°00′ | 173°20′ |
+| 14 | 173°20′ | 186°40′ |
+| 15 | 186°40′ | 200°00′ |
+| 16 | 200°00′ | 213°20′ |
+| 17 | 213°20′ | 226°40′ |
+| 18 | 226°40′ | 240°00′ |
+| 19 | 240°00′ | 253°20′ |
+| 20 | 253°20′ | 266°40′ |
+| 21 | 266°40′ | 280°00′ |
+| 22 | 280°00′ | 293°20′ |
+| 23 | 293°20′ | 306°40′ |
+| 24 | 306°40′ | 320°00′ |
+| 25 | 320°00′ | 333°20′ |
+| 26 | 333°20′ | 346°40′ |
+| 27 | 346°40′ | 360°00′ |
+
+Intervals use the convention **start inclusive, end exclusive**. Sector 27 ends at 360°, which wraps to 0° at the start of Sector 01.
 
 ### 13.4 What position is being recorded?
 
