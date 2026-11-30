@@ -36,7 +36,7 @@ Because the lunar nodes regress, the star returns to the same node direction on 
 
 - Eclipse year: approximately 343.92 Earth-standard days.
 - Time between successive eclipse seasons: approximately 171.96 Earth-standard days.
-- In 22-hour local days: approximately 187.55 local days between seasons.
+- In 22-hour local days: approximately 187.59 local days between seasons.
 - Expected mean number of eclipse-season opportunities per 396-local-day year: about 2.11.
 
 This means eclipse seasons are not locked to one fixed civil month or one fixed season.
