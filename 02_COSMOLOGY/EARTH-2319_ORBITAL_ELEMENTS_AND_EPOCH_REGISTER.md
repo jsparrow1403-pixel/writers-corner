@@ -53,7 +53,7 @@ The Earth-2319 orbit defines the reference plane. Its inclination is therefore 0
 |---|---:|---:|---:|---:|---:|---:|---|
 | Planet I | 0.39000 | 0.020 | 0.7 | 35 | 110 | 35 | Proposed |
 | Planet II | 0.70000 | 0.025 | 1.1 | 82 | 245 | 118 | Proposed |
-| Earth-2319 | 0.996295 | 0.0167 | 0.0 | — | ϖ = 102 | 76.1331 | Proposed reference orbit |
+| Earth-2319 | 0.996290 | 0.0167 | 0.0 | — | ϖ = 102 | 76.1331 | Revised 100-year N-body calibrated reference orbit |
 | Planet IV | 1.52000 | 0.035 | 1.6 | 140 | 35 | 250 | Proposed |
 | Planet V | 5.20000 | 0.045 | 1.0 | 210 | 160 | 75 | Proposed |
 | Planet VI | 9.60000 | 0.035 | 2.0 | 260 | 300 | 190 | Proposed |
@@ -140,4 +140,4 @@ These references support the calculation methods. They do not validate the ficti
 
 ## 7. LEAP-YEAR ORBITAL REVISION
 
-The Earth-2319 row has been updated to the provisional semi-major axis **0.996295 AU**. The matching mean orbital period is approximately **363.2220167 Earth-standard days**, corresponding to the proposed 396.2422-local-day mean astronomical year with a 22-hour mean solar day. The epoch phase and periapsis orientation remain design choices. Planetary and lunar ephemerides generated from the former 0.995889-AU / 363-day orbit must be regenerated before precision use.
+The Earth-2319 row has been updated to **0.996290 AU** following the 100-year full-system point-mass calibration. The two-body Keplerian period at this semi-major axis is approximately 363.21927 Earth-standard days; the 100-year numerical model measures a mean apparent solar-longitude cycle of 363.221996 Earth-standard days (396.242177 local days). This matches the calendar target of 396.2422 local days to within the present model's numerical resolution. The epoch phase and periapsis orientation remain design choices. Axial/equinox precession is not yet included, so this is not the final tropical-year solution.
