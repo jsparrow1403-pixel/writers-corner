@@ -29,6 +29,7 @@
 | Earth-2319 Celestial Atlas and Constellations | PROPOSAL — Creator review pending |
 | Earth-2319 Nearby Stars, Nebulae and Galactic Landmarks | PROPOSAL — Creator review pending |
 | Earth-2319 Orbital Stability and Tidal Mechanics Audit | RECORDED — Technical proposal; creator review pending |
+| Earth-2319 Civil Calendar and Astronomical Seasons | PROPOSAL — Creator review pending |
 
 ---
 
@@ -117,6 +118,7 @@ Every assignment must receive a unique Task ID.
 | WC-008 | Design proposed home galaxy, star system, planetary architecture, orbital calendar and celestial navigation foundation | ChatGPT (creator-authorised proposal) | PROPOSAL — CREATOR REVIEW PENDING |
 | WC-009 | Expand cosmology with satellites, rings, dwarf planets, celestial atlas, nearby stars and nebulae | ChatGPT (creator-authorised proposal) | PROPOSAL — CREATOR REVIEW PENDING |
 | WC-010 | Audit planetary and satellite orbital periods, Hill/Roche limits, lunar calendar match and tidal mechanics | ChatGPT (creator-authorised technical review) | RECORDED — FIRST-PASS AUDIT; FULL SIMULATION PENDING |
+| WC-011 | Establish proposed 12-month civil calendar, astronomical season framework, polar daylight and longitude timing | ChatGPT (creator-authorised technical proposal) | PROPOSAL — CREATOR REVIEW PENDING |
 
 New tasks must be added as the project develops.
 
