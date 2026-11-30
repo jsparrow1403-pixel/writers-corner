@@ -200,3 +200,12 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - Planet VII/VIII mean period ratio ≈1.9761, close to 2:1; tested resonant angles circulate steadily, so no stable 2:1 libration is observed.
 - No planetary close encounter appears in the sampled trajectory; the tightest pair remains V/VI at ≈7.90 mutual Hill radii.
 - Repeat at finer timestep and across perturbed initial phases before classifying resonance behaviour definitively.
+
+
+## Tidal evolution and sector reference frame
+
+- Tidal dissipation is not known for Earth-2319; use scenario ranges until ocean basins and interior structure are developed.
+- Track spin angular momentum and lunar orbital angular momentum together in a coupled model.
+- Keep tropical longitude (seasonal equinox reference) distinct from sidereal longitude (fixed stellar reference).
+- Current 27-sector geometry: 27 equal divisions of 13°20′ each; labels remain numerical and unnamed.
+- Treat the special rare 28th as a separate event proposal, not as a 28th equal sector. Its trigger and recurrence remain unselected.
