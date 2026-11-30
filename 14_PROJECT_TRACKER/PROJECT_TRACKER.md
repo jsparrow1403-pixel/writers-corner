@@ -250,3 +250,6 @@ Progress is measured by completed and documented work, not by the number of idea
 
 | Earth-2319 Oblateness and Tidal Sensitivity | REPORT COMPLETE — illustrative J₂ ≈0.00122; J₂-only nodal/apsidal terms estimated; tidal k₂/Q remains unresolved |
 | WC-039 | Estimate Earth-2319's oblateness contribution and bound tidal evolution before extending the lunar integrator | ChatGPT (orbital dynamics) | RECORDED — FIRST-PASS J₂/TIDAL SENSITIVITY REPORT; FULL J₂ + TIDAL INTEGRATION PENDING |
+
+| Earth-2319 100-Year J₂ Lunar Integration | NUMERICAL TEST COMPLETE — J₂=0.00122 provisional; spin-axis pole orientation is a working convention; Moon ≈376,706.18 km; 33-local-day mean phase retained; tides pending |
+| WC-040 | Integrate Earth-2319 J₂ into the revised 100-year lunar model and compare precession/phase effects | ChatGPT (orbital dynamics) | RECORDED — 9-MINUTE J₂ RUN COMPLETE; TIDAL FORCE MODEL PENDING |
