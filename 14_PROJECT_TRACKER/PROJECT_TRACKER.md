@@ -38,15 +38,15 @@
 | Earth-2319 396-Day Geometric Ephemeris | HISTORICAL DATASET — generated for pre-leap 363-day orbit; rebuild for revised common/leap year required |
 | Earth-2319 27-Sector Boundary Crossings | HISTORICAL DATASET — 463 events from pre-leap ephemeris; first-order revised solar and lunar sector-crossing tables recorded separately; full apparent crossings pending |
 | Earth-2319 Resonance Candidate Analysis | UPDATED — 100,000-year test: Planet V/VI remains near 5:2 but stable libration is unconfirmed; Planet VII/VIII near-2:1 angles circulate |
-| Earth-2319 Lunar Perturbation and Calendar Alignment | HISTORICAL FULL POINT-MASS MODEL — 376,681 km Moon calibration belongs to pre-leap orbit; revised analytical target is 27.92439-day sidereal / 30.25-day synodic; N-body recalibration required |
+| Earth-2319 Lunar Perturbation and Calendar Alignment | UPDATED — 100-year full-system point-mass recalibration: Moon ≈376,706 km; mean synodic 30.2499996 Earth days; updated nodal/apsidal periods; oblateness/tides and long-term re-test pending |
 | Earth-2319 Variable Month and Intercalation Model | UPDATED — creator-approved 2×32 + 8×33 + 2×34 distribution; provisional month order tested; civil months separated from observed lunar phases pending mapping |
 | Earth-2319 Special 28th Celestial Division Model | PROPOSAL — historical narrow interval separated from rare auspicious event concept |
-| Earth-2319 Year 1 Lunar Phase Events | HISTORICAL DATASET — 49 phase events from pre-leap full-system model; regenerate after revised N-body calibration |
-| Earth-2319 Year 1 Planetary Stations and Solar Aspects | HISTORICAL DATASET — 32 events from pre-leap orbital model; regenerate against revised orbital period |
+| Earth-2319 Year 1 Lunar Phase Events | HISTORICAL CSV — 49 events from pre-leap model; new 100-year model includes first-orbit lunar sector crossings; full phase CSV regeneration pending |
+| Earth-2319 Year 1 Planetary Stations and Solar Aspects | UPDATED REPORT — new 100-year leap-model geometric stations and solar aspects recorded; CSV regeneration and apparent corrections pending |
 | Earth-2319 Eclipse-Season Cycles | FIRST-PASS DERIVATION — draconic, anomalistic and eclipse-year periods estimated from lunar precession |
 | Earth-2319 Eclipse Geometry and Season Windows | DATASET/REPORT — approximate solar, umbral and penumbral node windows calculated; actual eclipse contacts and long-term catalogue pending |
 | Earth-2319 Global Climate and Monsoon Framework | PROPOSAL — climate drivers and regional questions recorded; pressure, terrain, ocean currents and circulation simulation pending |
-| Earth-2319 Leap-Year and Solar-Day Calibration | PROPOSAL — 396.2422-day mean year, 128-year/31-leap-day rule, revised orbit; first-order recalculations recorded, N-body and apparent ephemeris pending |
+| Earth-2319 Leap-Year and Solar-Day Calibration | UPDATED PROPOSAL — 128-year/31-leap-day rule; 0.996290-AU orbit tuned to 100-year mean solar-longitude cycle 363.221996 Earth days; tropical precession refinement pending |
 | Earth-2319 10,000-Year Full-System Lunar Stability | TEST COMPLETE — 0.0625-day timestep; energy deviation 1.54 × 10⁻⁹; no sampled planet close encounter |
 | Project-Wide Suggestions Archive | CREATED — master register and domain suggestion documents recorded |
 
@@ -156,7 +156,7 @@ Every assignment must receive a unique Task ID.
 | WC-027 | Calculate eclipse geometry, eclipse-season windows and candidate recurrence ingredients for the special 28th event | ChatGPT (technical astronomy) | RECORDED — FIRST-PASS SHADOW GEOMETRY AND NODE WINDOWS; HIGH-RESOLUTION ECLIPSE CATALOGUE PENDING |
 | WC-028 | Establish Earth-2319's physical climate framework and investigate five-season/monsoon timing across the continents | ChatGPT (climate research and worldbuilding proposal) | RECORDED — GLOBAL CLIMATE FRAMEWORK CREATED; GEOGRAPHIC COORDINATES, PRESSURE, OCEAN CURRENTS AND REGIONAL CIRCULATION MODEL PENDING |
 | WC-029 | Design a leap-day system and recalibrate Earth-2319's orbital period while retaining the 22-hour solar day and 396-day common year | ChatGPT (calendar and orbital mechanics) | PROPOSAL RECORDED — 128-YEAR CYCLE WITH 31 LEAP DAYS; FIRST-ORDER ORBITAL AND CALENDAR RECALCULATIONS RECORDED |
-| WC-030 | Rebuild lunar perturbation, phase events, eclipse windows, seasonal boundaries and planetary ephemerides using the revised 363.2220167-day orbital year | ChatGPT (numerical astronomy) | IN PROGRESS — FIRST-ORDER LUNAR, SECTOR, ECLIPSE, SEASON AND SYNODIC RECALCULATIONS RECORDED; FULL N-BODY AND APPARENT EPHEMERIS REQUIRED |
+| WC-030 | Rebuild lunar perturbation, phase events, eclipse windows, seasonal boundaries and planetary ephemerides using the revised leap-year orbital model | ChatGPT (numerical astronomy) | PARTLY COMPLETE — 100-YEAR LUNAR N-BODY RECALIBRATION AND YEAR 1 PLANETARY EVENT TABLE COMPLETE; ECLIPSE CATALOGUE, DAILY CSV EPHEMERIS, APPARENT CORRECTIONS AND LONG-TERM TESTS PENDING |
 
 New tasks must be added as the project develops.
 
@@ -228,3 +228,11 @@ Progress is measured by completed and documented work, not by the number of idea
 
 | WC-031 | Recalculate the twelve-month sequence and four seasonal blocks against the revised 396.2422-local-day mean year | ChatGPT (calendar analysis) | RECORDED — CANDIDATE MONTH ORDER 33/33/34, 33/33/34, 32/33/33, 32/33/33; final tropical-year orientation pending |
 | WC-032 | Calculate first-order Moon passage through the unnamed 27 equal-longitude sectors and distinguish sidereal from synodic timing | ChatGPT (astronomical geometry) | RECORDED — UNIFORM-MOTION CROSSING TABLE CREATED; true perturbed apparent crossings pending |
+
+
+| Earth-2319 100-Year Full-System Lunar Recalibration | NUMERICAL TEST COMPLETE — 9-minute fine-step run; Moon ≈376,706 km; 1,207 lunations; 33-local-day mean target matched; oblateness/tides excluded |
+| Earth-2319 Leap-Model Year 1 Planetary Events | REPORT COMPLETE — stations, conjunctions and oppositions calculated from revised 100-year model; geometric only |
+| Earth-2319 Updated Solar and Lunar 27-Sector Crossings | REPORT COMPLETE — first-year crossing tables generated; all sector labels remain unnamed |
+
+| WC-033 | Recalibrate the Moon and seasonal-year reference using the revised Earth-2319 orbit in a full star + eight planets + Moon numerical model | ChatGPT (numerical astronomy) | RECORDED — 100-YEAR POINT-MASS MODEL COMPLETE; 376,706 km lunar calibration and 363.221996-day mean apparent solar-longitude cycle |
+| WC-034 | Generate Year 1 planetary stations, conjunctions, oppositions and updated solar/lunar sector crossings under the leap-year model | ChatGPT (numerical astronomy) | RECORDED — GEOMETRIC REPORTS COMPLETE; APPARENT-POSITION CORRECTIONS AND CSV ALMANAC PENDING |
