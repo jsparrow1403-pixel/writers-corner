@@ -84,11 +84,16 @@ Under the same lunar model, the Moon would spend an average of 1.0879 local days
 
 This is mathematically possible, but it is not identical to the historical 28-member Hindu arrangement. Historical sources describe more than one arrangement; some systems included an additional, shorter segment rather than dividing the full circle into 28 equal parts.
 
-### 4.3 Recommendation
+### 4.3 Updated recommendation — 27 regular divisions plus a special 28th concept
 
-Use **27 equal divisions** as the primary working grid.
+Retain 27 equal divisions as the baseline mathematical reference grid for calculations already underway, but do not treat this as the final cultural or observational design.
 
-Keep the historical 28-member arrangement as a separate research option. Do not add a 28th equal sector merely because the Moon's sidereal period is between 27 and 28 days. The number of angular divisions is a coordinate convention, not a requirement that each division equal exactly one local day.
+The creator has proposed a special, auspicious 28th that occurs rarely and creates a non-linear rhythm without forcing extra civil days into the months. A separate design study now compares:
+- 27 equal sectors plus a rare event-based 28th occurrence.
+- 27 regular divisions plus a narrow unequal 28th interval, potentially activated by a rare alignment.
+- 28 equal sectors (not recommended for the current direction).
+
+The 28th concept must not be conflated with a 28th equal division. If it is a fixed longitude interval, the Moon will cross it every sidereal orbit; rarity must come from an additional measurable condition. If it is an event-window, it can be genuinely rare without changing the civil calendar.
 
 No names are assigned at this stage.
 
@@ -362,3 +367,15 @@ These sources describe real astronomical coordinate and timing methods. They do 
 **CREATOR REVIEW NOTE**
 
 This is a technical proposal only. The number 27 is the recommended working model, not approved canon. The 28-member historical alternative remains open for review. No division has been named, and no names, deities, meanings, or story associations should be introduced until the creator requests that stage.
+
+
+## 16. CREATOR UPDATE — SPECIAL 28TH CELESTIAL OCCURRENCE
+
+The creator proposes retaining the 28th as an auspicious occurrence that is rare, with non-linear timing, rather than distributing additional civil days into the months. The design must preserve the 396-local-day year unless the creator explicitly changes it.
+
+A separate technical design study has been added:
+- [27 Plus Special 28th Celestial Division Model](EARTH-2319_27_PLUS_SPECIAL_28TH_CELESTIAL_DIVISION_MODEL.md)
+
+The current recommendation is to keep the 27 equal sectors as the working coordinate grid while testing a second layer for the special 28th. A narrow unequal interval has historical precedents, but such an interval is crossed by the Moon every sidereal orbit; it is not rare by itself. A rare auspicious event therefore needs an additional condition, such as a specific lunar/planetary geometry. No condition, name or cultural meaning is selected yet.
+
+The civil calendar remains 12 × 33 = 396 local days. A 34-day month is not required by the existence of a celestial sector. Two 34-day months with the other ten months at 33 days would produce 398 days; a compensating adjustment would be required if 396 days were retained. We should not introduce such a change without a separate calendar design decision.
