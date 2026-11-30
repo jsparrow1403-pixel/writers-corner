@@ -242,3 +242,8 @@ No sector names, Nakshatra names, deity associations, meanings or weather claims
 ---
 
 **End of report.**
+
+
+## 11. SUPERSEDED / UPDATED BY THE 100-YEAR FULL-SYSTEM MODEL
+
+The first-order semi-major axis of 0.996295 AU, 376,693 km indicative lunar distance, carried-forward nodal rate and analytic sector-crossing estimates in this report have been superseded where a corresponding 100-year result exists. The current provisional Earth-2319 semi-major axis is 0.996290 AU; the 100-year model measures a mean apparent solar-longitude cycle of 363.221996 Earth-standard days. The lunar semi-major axis is recalibrated to approximately 376,706 km, with mean synodic period 30.2499996 Earth-standard days. Updated nodal/apsidal rates and actual first-orbit lunar/solar sector crossings are recorded in [EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md). This report remains the first-order derivation and audit trail.
