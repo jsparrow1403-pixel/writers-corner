@@ -54,17 +54,17 @@ A sky division is an angular interval, not an additional calendar day.
 
 **Limitation:** this 28th is an event-based ceremonial/observational designation, not a conventional 28th fixed lunar mansion. The creator would need to approve this interpretation.
 
-### OPTION B — 27 regular divisions plus one narrow unequal 28th interval
+### OPTION B — Historical-style unequal 28-member arrangement
 
-- Use 28 unequal intervals around the full 360° path.
-- Keep 27 regular intervals and reserve a narrow interval for the special 28th.
-- A historical Indian astronomical precedent exists for unequal 28-member schemes in which the extra interval is much narrower than the ordinary ones.
-- The Moon crosses this narrow interval once per sidereal revolution. It is therefore a recurring interval, not a rare event by itself.
-- A separate rare alignment could make its passage especially auspicious.
+- Use 28 unequal intervals around the 360° path.
+- In the Brahma-Siddhanta arrangement described in the IGNCA historical survey, the 28th interval is narrow: 4°14′15″.
+- The other 27 intervals are not all equal. The average width is 13°10′35″, but the historical unequal scheme distributes different widths among the regular intervals.
+- The Moon crosses the narrow interval once per sidereal revolution. It is therefore a recurring interval, not a rare event by itself.
+- A separate rare alignment or calendar condition could make a particular passage especially auspicious.
 
-**Strength:** closest to a literal 28th sky division and has historical precedent.
+**Strength:** a genuine historical precedent for a narrow additional 28th interval.
 
-**Limitation:** if the Moon traverses the interval every sidereal month, it cannot honestly be described as a rare occurrence without an additional activation condition.
+**Limitation:** the 28th interval itself recurs every sidereal lunar orbit. It does not create an extra civil day and cannot be called rare unless a separate activation condition is defined.
 
 ### OPTION C — 28 equal sectors
 
@@ -80,23 +80,23 @@ A sky division is an angular interval, not an additional calendar day.
 
 ## 4. NUMERICAL SCREENING FOR OPTION B
 
-For a concrete unequal model, use the historical residual-width example as a reference, not as a final decision:
+The historical survey gives the narrow additional interval as:
 
 - Special 28th interval: 4°14′15″ = 4.2375°.
-- Remaining angular distance for the 27 regular intervals: 355°45′45″ = 355.7625°.
-- If the 27 regular intervals are kept equal in this experimental simplification, each is 13.1763889° = 13°10′35″.
+- Total angular span allocated to the other 27 intervals in that example: 355°45′45″ = 355.7625°.
+- Average width across those 27 intervals: 13°10′35″ = 13.1763889°.
 
-This simplified equal-27-plus-narrow-28 model is not identical to every historical unequal Nakshatra scheme. Historical descriptions include systems with several different interval widths.
+The average does not mean all 27 intervals are equal. The cited historical descriptions include unequal distributions; one account describes 15 average-width intervals, six intervals of 20°, and six intervals of 6°40′, while the Brahma-Siddhanta arrangement adds the narrow 28th interval.
 
 Using Earth-2319's proposed sidereal lunar period:
 - Sidereal lunar period: 30.4615385 local days.
 - Mean angular motion: approximately 11.818° per local day.
-- Mean traversal of one 13.1763889° regular interval: approximately 1.115 local days.
-- Mean traversal of the 4.2375° special interval: approximately 0.359 local days, or 7.9 hours.
+- Mean traversal time for the 4.2375° narrow interval: approximately 0.359 local days, or 7.9 hours.
+- Mean traversal time for an average-width 13°10′35″ interval: approximately 1.115 local days.
 
 These are mean estimates. Actual traversal time varies because the Moon's orbital angular speed is not constant and because perturbations have not yet been modelled.
 
-**Critical conclusion:** the narrow interval would recur every sidereal lunar orbit (about every 30.46 local days). The interval itself is not rare. A rare alignment during its passage could be.
+**Critical conclusion:** the narrow interval recurs every sidereal lunar orbit (about every 30.46 local days). The interval itself is not rare. A rare alignment or a separate calendar condition during its passage could be.
 
 ---
 
@@ -144,7 +144,7 @@ This preserves the existing 396-day year while allowing a non-linear, rare celes
 
 ## 7. RESEARCH BASIS AND LIMITATIONS
 
-Historical references describe coexistence of 27 equal divisions and 28-member or unequal schemes. In some historical systems, an additional interval is narrow and inserted between two ordinary intervals; the 28 intervals are not all equal.
+Historical references describe coexistence of 27 equal divisions and 28-member or unequal schemes. In the historical Brahma-Siddhanta arrangement surveyed by IGNCA, an additional narrow interval is inserted between two ordinary intervals, and the other 27 divisions are also unequal. Do not describe the 27 remaining intervals as equal in that historical system.
 
 Useful references:
 - IGNCA, *The Hindu Calendar*: https://ignca.gov.in/Asi_data/34958.pdf
@@ -164,3 +164,18 @@ No sector names, traditional names, deities, meanings or final cultural interpre
 3. Should the special event be strictly astronomical, or may the creator later establish an additional fictional influence?
 
 These questions remain open. No proposal becomes canon without creator approval.
+
+
+## 9. CREATOR'S CALENDAR DIRECTION — VARIABLE MONTHS
+
+The creator has also raised the possibility that a rare 28th occurrence could support a non-linear month pattern. The 396-local-day year must remain balanced.
+
+- Two 34-day months plus ten 33-day months total 398 days, not 396.
+- A balanced 396-day pattern could contain two 34-day months, two 32-day months and eight 33-day months.
+- A lunar-observation calendar can produce 32-, 33- and 34-day date-to-date months because the actual conjunction time moves relative to the 22-hour civil-day boundary.
+
+A 40-year star–Earth-2319–Moon numerical experiment found that the 12-lunation blocks sometimes totalled 395, 396 or 397 local dates. A separate correction rule would be needed to keep every civil year exactly 396 days.
+
+See [Variable Month and Intercalation Model](EARTH-2319_VARIABLE_MONTH_AND_INTERCALATION_MODEL.md) and [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md).
+
+No calendar correction is yet tied to the 28th occurrence. That relationship remains a proposal for creator review.
