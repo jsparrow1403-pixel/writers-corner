@@ -295,3 +295,19 @@ The common year remains 396 days with two 32-day months, eight 33-day months and
 A candidate month order now places the lengths as 33, 33, 34 / 33, 33, 34 / 32, 33, 33 / 32, 33, 33. The four blocks are 100, 100, 98 and 98 days. With the current provisional periapsis orientation, the updated astronomical intervals are approximately 100.672, 101.572, 97.430 and 96.569 local days. The block fit is close but not exact; final placement requires the tropical-year and precession model.
 
 The Moon's target 33-local-day mean synodic period is tracked independently. Twelve ideal lunations total 396 days, while the seasonal year is longer by 0.2422 day. Observed conjunctions vary and must not be forced to occur at civil month boundaries.
+
+
+## 10. UPDATED FIRST-YEAR SOLAR TURNING-POINTS
+
+The 100-year full-system point-mass model now provides first-year apparent solar-longitude crossings in the fixed reference plane:
+
+| Longitude | Approximate timestamp | Elapsed local days |
+|---:|---|---:|
+| 90° | Y1-D101 14:44 | 100.6698 |
+| 180° | Y1-D203 05:16 | 202.2394 |
+| 270° | Y1-D300 14:41 | 299.6673 |
+| 360° | Y2-D001 05:17 | 396.2398 |
+
+The resulting quarter-intervals are approximately 100.6698, 101.5697, 97.4279 and 96.5726 local days. The candidate civil blocks of 100, 100, 98 and 98 days remain a close approximation, but their cumulative boundaries differ from the first-year solar markers by about −0.670, −2.239, −1.667 and −0.240 days.
+
+These are fixed-ecliptic solar-longitude markers, not yet final equinox/solstice dates. The axial-precession and true tropical-year model remains open. See [100-Year Full-System Lunar Recalibration](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md).
