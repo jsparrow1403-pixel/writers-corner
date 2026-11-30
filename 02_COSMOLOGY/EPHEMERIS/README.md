@@ -29,3 +29,8 @@ No celestial configuration is asserted to cause rainfall. Weather correlations, 
 
 
 The planetary station/aspect table is derived from the first-year full-system integration, sampled every 0.5 Earth day. Stationary times are estimated by interpolating sign changes in apparent geocentric longitude rate. Solar aspects are longitude conjunctions/oppositions; inner-planet conjunctions are not classified as inferior or superior. Times are preliminary and should be refined with a higher-resolution apparent ephemeris.
+
+
+## Calendar-model revision notice
+
+The existing 396-row daily geometric ephemeris and the Year 1 event datasets were generated using the earlier 363.000-Earth-day / 396-exact-local-day orbital-year model. They remain archived as historical test outputs. The revised proposal uses a mean orbital year of 363.2220167 Earth-standard days (396.2422 local solar days), a 396-day common civil year and a 128-year leap cycle. All event dates, sector crossings, lunar phases, stations, eclipse timings and season boundaries must be regenerated against the revised orbital elements before these CSVs are used as a current almanac. A 397-day leap-year ephemeris will also be required for leap years.
