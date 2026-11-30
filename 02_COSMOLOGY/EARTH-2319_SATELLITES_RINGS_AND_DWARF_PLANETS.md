@@ -19,7 +19,7 @@
 | Mean diameter | 3,474 km |
 | Mean radius | 1,737 km |
 | Mass | 0.0123 Earth masses |
-| Mean orbital distance | 374,295 km |
+| Calibrated semi-major axis | 376,697 km |
 | Orbital eccentricity | 0.055 |
 | Sidereal orbital period | 27.923 Earth days |
 | Synodic phase cycle | 33 local solar days |
@@ -29,7 +29,7 @@
 
 The Moon is large relative to its planet and should be visually prominent in the sky. Its synchronous rotation means approximately the same hemisphere faces Earth-2319 over long periods.
 
-The 33-local-day synodic month is intentionally matched to the proposed calendar month. This is a design target, not an automatic consequence of choosing a Moon.
+The 33-local-day mean synodic month is intentionally matched to the proposed calendar month using a first-pass star–Earth-2319–Moon perturbation model. Individual lunations vary; this is a calibrated mean target, not an exact fixed interval.
 
 ### 1.1 Possible lunar surface features
 - Ancient impact basins.
