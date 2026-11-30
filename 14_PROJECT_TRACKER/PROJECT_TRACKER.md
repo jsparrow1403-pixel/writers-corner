@@ -36,7 +36,7 @@
 | Earth-2319 Moon Orbit and Lunar Calendar Model | HISTORICAL TWO-BODY BASELINE — superseded by full planetary lunar model |
 | Earth-2319 Celestial Observation Calendar | PROPOSAL — first geometric annual event framework recorded |
 | Earth-2319 396-Day Geometric Ephemeris | DATASET — 396 daily samples recorded; geometric approximations only |
-| Earth-2319 27-Sector Boundary Crossings | DATASET — 464 interpolated boundary events recorded; provisional |
+| Earth-2319 27-Sector Boundary Crossings | DATASET — 463 interpolated boundary events recorded; provisional |
 | Earth-2319 Resonance Candidate Analysis | UPDATED — 100,000-year test: Planet V/VI remains near 5:2 but stable libration is unconfirmed; Planet VII/VIII near-2:1 angles circulate |
 | Earth-2319 Lunar Perturbation and Calendar Alignment | FULL PLANETARY MODEL — Moon calibrated to 376,681 km; 1,000-year precision and 10,000-year stability integrations completed; oblateness/tides pending |
 | Earth-2319 Variable Month and Intercalation Model | PROPOSAL — 32/33/34-day observational month model and 396-day correction options |
