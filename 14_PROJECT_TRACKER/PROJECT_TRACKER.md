@@ -256,3 +256,7 @@ Progress is measured by completed and documented work, not by the number of idea
 
 | Earth-2319 Year 1 Lunar Phase Events — J₂ Model | REPORT COMPLETE — 49 first-year phase events from 100-year J₂ integration; tidal evolution and precision apparent corrections pending |
 | WC-041 | Recalculate Year 1 lunar phase events with the provisional J₂ model and updated Moon semi-major axis | ChatGPT (orbital dynamics) | RECORDED — 49 J₂ PHASE EVENTS; TIDAL MODEL AND APPARENT CORRECTIONS PENDING |
+
+| Earth-2319 10,000-Year Leap + J₂ Stability Screen | NUMERICAL SCREEN COMPLETE — 10,000-year runs at 3-hour and 90-minute timesteps; energy drift ≈3.3×10⁻⁹ and 3.4×10⁻¹⁰; no close encounters sampled; tides excluded |
+| WC-038 | Repeat planetary long-term stability, resonance and lunar stability tests with revised leap-model initial conditions | ChatGPT (numerical astronomy) | PARTLY COMPLETE — UPDATED 10,000-YEAR LEAP + J₂ STABILITY SCREEN COMPLETE; 100,000-YEAR RESONANCE AND TIDAL SENSITIVITY TESTS PENDING |
+| WC-042 | Run 10,000-year planetary and lunar stability screens with timestep convergence under the revised leap + J₂ model | ChatGPT (numerical integration) | RECORDED — 3-HOUR AND 90-MINUTE RUNS COMPLETE; NO CLOSE ENCOUNTERS SAMPLED; TIDES EXCLUDED |
