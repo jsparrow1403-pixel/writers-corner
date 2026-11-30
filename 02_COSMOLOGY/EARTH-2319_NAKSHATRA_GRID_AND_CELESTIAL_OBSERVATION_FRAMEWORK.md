@@ -202,7 +202,7 @@ Before names are assigned, the following work remains:
 
 The current planetary proposal uses approximately 0.88 Earth masses for Earth-2319 and 0.0123 Earth masses for its Moon.
 
-The isolated two-body estimate of 374,296 km has been superseded. A star–Earth-2319–Moon numerical model recalibrated the lunar semi-major axis to approximately **376,697 km** to match the target mean synodic period of 30.25 Earth days (33 local days). The model also calculates first-pass nodal regression, apsidal precession and phase-interval variation. See [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md).
+The isolated two-body estimate of 374,296 km and the intermediate star–Earth-2319–Moon-only calibration of 376,697 km have both been superseded. The full-system numerical model recalibrated the lunar semi-major axis to approximately **376,681 km** to match a mean synodic period of 30.24996 Earth days (32.99996 local days). It also calculates nodal regression, apsidal precession and phase-interval variation. See [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md).
 
 This calibrated distance is specific to the current simplified three-body model. Perturbations from other planets, Earth-2319's oblateness and tidal evolution remain to be added.
 
