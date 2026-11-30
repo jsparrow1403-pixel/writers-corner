@@ -79,7 +79,7 @@ P^2 = a^3
 Therefore:
 
 [
-a = P^{2/3} approx 0.99588	ext{ AU}
+a = P^{2/3} approx 0.995889	ext{ AU}
 ]
 
 Using 1 AU ≈ 149.598 million km:
