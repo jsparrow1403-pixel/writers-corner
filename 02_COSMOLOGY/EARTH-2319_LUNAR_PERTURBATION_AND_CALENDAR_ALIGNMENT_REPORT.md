@@ -1,7 +1,7 @@
 # EARTH-2319 — LUNAR PERTURBATION AND CALENDAR ALIGNMENT REPORT
 
 **Department:** 02 — Cosmology  
-**Status:** HISTORICAL FIRST-PASS NUMERICAL MODEL — REVALIDATION REQUIRED AFTER LEAP-YEAR ORBIT REVISION  
+**Status:** HISTORICAL MODEL — SUPERSEDED BY THE 100-YEAR LEAP-MODEL RECALIBRATION  
 **Canon status:** NOT APPROVED — Creator review pending  
 **Model:** Star + eight planets + Earth-2319's Moon, Newtonian point masses  
 **Purpose:** Record the earlier lunar calibration; recalibrate under the revised 396.2422-local-day mean orbital year before using its results as current.
@@ -230,3 +230,8 @@ These long-term ranges are sampled every 100 days, so the listed minimum distanc
 ## 10. STATUS AFTER THE LEAP-YEAR REVISION
 
 This report's 376,681 km lunar semi-major axis, phase-event timing, nodal and apsidal periods, and long-term integrations were calibrated against the earlier Earth-2319 orbit of 363.000 Earth-standard days (396 exactly 22-hour solar days). The new leap-year proposal changes the mean orbital period to approximately 363.2220167 Earth-standard days and the semi-major axis to approximately 0.996295 AU. The former lunar results are retained as a documented historical numerical run, but must be recalibrated and re-integrated against the revised orbit before being treated as current. The target of a mean 33-local-day synodic phase cycle remains a design objective, not a result yet re-certified under the new year.
+
+
+## 14. SUPERSEDED BY THE 100-YEAR LEAP-MODEL RECALIBRATION
+
+This report's 376,681 km lunar semi-major axis, 30.24996-day calibration, nodal/apsidal rates and 10,000-year lunar stability screen belong to the former 363-day Earth-2319 orbit. They are retained as a historical model run. The revised 0.996290-AU orbit has a new 100-year point-mass calibration: lunar semi-major axis approximately 376,706 km, mean synodic interval 30.2499996 Earth-standard days (32.9999996 local days), nodal regression period approximately 17.9319 Earth-standard years and apsidal precession period approximately 8.4000 Earth-standard years. See [EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md). The old 10,000-year stability result does not transfer automatically to the revised orbit; a new long-term integration remains required.
