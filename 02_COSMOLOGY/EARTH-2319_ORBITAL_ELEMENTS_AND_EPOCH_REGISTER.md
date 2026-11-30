@@ -5,7 +5,7 @@
 **Canon status:** NOT APPROVED — Creator review pending  
 **Purpose:** Supply the missing orbital orientation and epoch data needed to calculate the apparent planetary sky from Earth-2319 and place bodies on the unnamed 27-sector grid.
 
-> This is a deliberately explicit starting configuration. Orbital periods and semi-major axes come from the existing planetary-system proposal. Eccentricities, inclinations, angular orientations and starting phases below are design choices for a first-pass model, not values discovered by calculation. They must be tested with numerical integration before any claim of long-term stability.
+> This is a deliberately explicit starting configuration. Orbital periods and semi-major axes come from the current planetary-system proposal, including the revised leap-year calibration. Eccentricities, inclinations, angular orientations and starting phases below are design choices for a first-pass model, not values discovered by calculation. They must be tested with numerical integration before any claim of long-term stability.
 
 ---
 
@@ -53,7 +53,7 @@ The Earth-2319 orbit defines the reference plane. Its inclination is therefore 0
 |---|---:|---:|---:|---:|---:|---:|---|
 | Planet I | 0.39000 | 0.020 | 0.7 | 35 | 110 | 35 | Proposed |
 | Planet II | 0.70000 | 0.025 | 1.1 | 82 | 245 | 118 | Proposed |
-| Earth-2319 | 0.995889 | 0.0167 | 0.0 | — | ϖ = 102 | 76.1331 | Proposed reference orbit |
+| Earth-2319 | 0.996295 | 0.0167 | 0.0 | — | ϖ = 102 | 76.1331 | Proposed reference orbit |
 | Planet IV | 1.52000 | 0.035 | 1.6 | 140 | 35 | 250 | Proposed |
 | Planet V | 5.20000 | 0.045 | 1.0 | 210 | 160 | 75 | Proposed |
 | Planet VI | 9.60000 | 0.035 | 2.0 | 260 | 300 | 190 | Proposed |
@@ -64,7 +64,7 @@ The Earth-2319 orbit defines the reference plane. Its inclination is therefore 0
 
 At the northern vernal equinox, the star's apparent geocentric ecliptic longitude is 0°. The planet's heliocentric true longitude is therefore 180°.
 
-With the proposed Earth-2319 longitude of periapsis ϖ = 102°, the true anomaly at the epoch is 78°. For e = 0.0167, solving Kepler's equation gives M₀ ≈ 76.1331°.
+With the proposed Earth-2319 longitude of periapsis ϖ = 102°, the true anomaly at the epoch is 78°. For e = 0.0167, solving Kepler's equation gives M₀ ≈ 76.1331°. The leap-year calibration changes the semi-major axis and mean motion but does not by itself change this chosen epoch geometry.
 
 This is a calculated phase consistent with the selected epoch and the chosen periapsis direction. The periapsis direction itself is a design choice.
 
@@ -136,3 +136,8 @@ These references support the calculation methods. They do not validate the ficti
 ---
 
 **Creator review note:** All values in this register are proposals. The creator may approve, revise or reject any of them. Sector names remain intentionally deferred.
+
+
+## 7. LEAP-YEAR ORBITAL REVISION
+
+The Earth-2319 row has been updated to the provisional semi-major axis **0.996295 AU**. The matching mean orbital period is approximately **363.2220167 Earth-standard days**, corresponding to the proposed 396.2422-local-day mean astronomical year with a 22-hour mean solar day. The epoch phase and periapsis orientation remain design choices. Planetary and lunar ephemerides generated from the former 0.995889-AU / 363-day orbit must be regenerated before precision use.
