@@ -44,7 +44,7 @@
 | Earth-2319 Year 1 Lunar Phase Events | HISTORICAL CSV — 49 events from pre-leap model; new 100-year model includes first-orbit lunar sector crossings; full phase CSV regeneration pending |
 | Earth-2319 Year 1 Planetary Stations and Solar Aspects | UPDATED REPORT — new 100-year leap-model geometric stations and solar aspects recorded; CSV regeneration and apparent corrections pending |
 | Earth-2319 Eclipse-Season Cycles | FIRST-PASS DERIVATION — draconic, anomalistic and eclipse-year periods estimated from lunar precession |
-| Earth-2319 Eclipse Geometry and Season Windows | DATASET/REPORT — approximate solar, umbral and penumbral node windows calculated; actual eclipse contacts and long-term catalogue pending |
+| Earth-2319 Eclipse Geometry and Season Windows | UPDATED — 100-year leap-model eclipse year ≈344.1372 Earth days; Year 1 candidate events screened; exact contacts/visibility and long-term catalogue pending |
 | Earth-2319 Global Climate and Monsoon Framework | PROPOSAL — climate drivers and regional questions recorded; pressure, terrain, ocean currents and circulation simulation pending |
 | Earth-2319 Leap-Year and Solar-Day Calibration | UPDATED PROPOSAL — 128-year/31-leap-day rule; 0.996290-AU orbit tuned to 100-year mean solar-longitude cycle 363.221996 Earth days; tropical precession refinement pending |
 | Earth-2319 10,000-Year Full-System Lunar Stability | TEST COMPLETE — 0.0625-day timestep; energy deviation 1.54 × 10⁻⁹; no sampled planet close encounter |
@@ -236,3 +236,6 @@ Progress is measured by completed and documented work, not by the number of idea
 
 | WC-033 | Recalibrate the Moon and seasonal-year reference using the revised Earth-2319 orbit in a full star + eight planets + Moon numerical model | ChatGPT (numerical astronomy) | RECORDED — 100-YEAR POINT-MASS MODEL COMPLETE; 376,706 km lunar calibration and 363.221996-day mean apparent solar-longitude cycle |
 | WC-034 | Generate Year 1 planetary stations, conjunctions, oppositions and updated solar/lunar sector crossings under the leap-year model | ChatGPT (numerical astronomy) | RECORDED — GEOMETRIC REPORTS COMPLETE; APPARENT-POSITION CORRECTIONS AND CSV ALMANAC PENDING |
+
+| Earth-2319 Year 1 Eclipse Opportunities | REPORT COMPLETE — three solar and three lunar candidate alignments screened from the revised 100-year point-mass model; exact contact and visibility calculations pending |
+| WC-035 | Calculate first-year solar and lunar eclipse opportunities using the revised lunar nodal cycle and shadow geometry | ChatGPT (numerical astronomy) | RECORDED — SCREENING CANDIDATES IDENTIFIED; EXACT CONTACTS, MAGNITUDES AND VISIBILITY PENDING |
