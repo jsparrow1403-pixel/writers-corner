@@ -260,3 +260,25 @@ The reported lunar phase statistics are based on geocentric projected ecliptic l
 The model does not include oblateness, tides, relativity, solar radiation pressure, light-time or aberration. The results are reproducible within this simplified model and should be labelled accordingly.
 
 **End of report.**
+
+
+## 11. FIRST-YEAR ASTRONOMICAL TURNING-POINTS AND SEASON INTERVALS
+
+Using the same 100-year numerical model and the fixed reference ecliptic plane, the first-year apparent solar longitude crosses 90°, 180°, 270° and 360° at approximately:
+
+| Solar longitude | Approximate civil timestamp | Elapsed local days |
+|---:|---|---:|
+| 90° | Y1-D101 14:44 | 100.6698 |
+| 180° | Y1-D203 05:16 | 202.2394 |
+| 270° | Y1-D300 14:41 | 299.6673 |
+| 360° / return to reference direction | Y2-D001 05:17 | 396.2398 |
+
+The corresponding first-year interval durations are approximately:
+- 0° to 90°: 100.6698 local days.
+- 90° to 180°: 101.5697 local days.
+- 180° to 270°: 97.4279 local days.
+- 270° to 360°: 96.5726 local days.
+
+These are solar-longitude quarter points in the fixed reference plane. They correspond to equinox/solstice-like markers only after the axial orientation and equinox reference are fully defined. The current model does not include axial/equinox precession.
+
+The candidate 100/100/98/98-day civil blocks remain a close but imperfect fit. Their cumulative boundaries (100, 200, 298, 396) differ from the first-year solar-longitude markers (100.670, 202.239, 299.667, 396.240) by approximately −0.670, −2.239, −1.667 and −0.240 local days respectively. This is acceptable as a provisional civil calendar but should not be mistaken for exact astronomical season boundaries.
