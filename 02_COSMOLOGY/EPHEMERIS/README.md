@@ -34,3 +34,12 @@ The planetary station/aspect table is derived from the first-year full-system in
 ## Calendar-model revision notice
 
 The existing 396-row daily geometric ephemeris and the Year 1 event datasets were generated using the earlier 363.000-Earth-day / 396-exact-local-day orbital-year model. They remain archived as historical test outputs. The revised proposal uses a mean orbital year of 363.2220167 Earth-standard days (396.2422 local solar days), a 396-day common civil year and a 128-year leap cycle. All event dates, sector crossings, lunar phases, stations, eclipse timings and season boundaries must be regenerated against the revised orbital elements before these CSVs are used as a current almanac. A 397-day leap-year ephemeris will also be required for leap years.
+
+
+## Revised leap-model numerical reports
+
+- [EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md](../EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md) — New 100-year full-system point-mass integration for the 0.996290-AU orbit; Moon calibrated near 376,706 km to a 33-local-day mean synodic period; updated node/apsis cycles and first-year lunar/solar sector crossings.
+- [EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_ASPECTS_LEAP_MODEL.md](../EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_ASPECTS_LEAP_MODEL.md) — Updated Year 1 geometric planetary stations and conjunction/opposition events.
+- [EARTH-2319_LEAP_YEAR_RECALCULATION_AND_SECTOR_CROSSINGS.md](../EARTH-2319_LEAP_YEAR_RECALCULATION_AND_SECTOR_CROSSINGS.md) — First-order derivation and audit history; corresponding values superseded by the 100-year model where available.
+
+The original CSV files listed above remain historical outputs generated under the earlier 363-day orbital model. The new reports are updated calculation records, but the full daily common-year and 397-day leap-year CSV datasets have not yet been regenerated. Do not use the old CSV event dates as the current leap-model almanac.
