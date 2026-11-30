@@ -46,6 +46,7 @@
 | Earth-2319 Eclipse-Season Cycles | FIRST-PASS DERIVATION — draconic, anomalistic and eclipse-year periods estimated from lunar precession |
 | Earth-2319 Eclipse Geometry and Season Windows | DATASET/REPORT — approximate solar, umbral and penumbral node windows calculated; actual eclipse contacts and long-term catalogue pending |
 | Earth-2319 Global Climate and Monsoon Framework | PROPOSAL — climate drivers and regional questions recorded; pressure, terrain, ocean currents and circulation simulation pending |
+| Earth-2319 Leap-Year and Solar-Day Calibration | PROPOSAL — 396.2422-day mean orbital year, 128-year/31-leap-day rule, revised orbit; lunar and ephemeris recalculation pending |
 | Earth-2319 10,000-Year Full-System Lunar Stability | TEST COMPLETE — 0.0625-day timestep; energy deviation 1.54 × 10⁻⁹; no sampled planet close encounter |
 | Project-Wide Suggestions Archive | CREATED — master register and domain suggestion documents recorded |
 
@@ -154,6 +155,7 @@ Every assignment must receive a unique Task ID.
 | WC-026 | Place the creator-approved 32/33/34-day months against the full-system lunar phase sequence and calculated solar season boundaries | ChatGPT (calendar and ephemeris analysis) | IN PROGRESS — SEASON-LENGTH SENSITIVITY AND 100/100/98/98-DAY MONTH BLOCK CANDIDATE RECORDED; FINAL PERIAPSIS ORIENTATION AND LUNAR/CIVIL MAPPING PENDING |
 | WC-027 | Calculate eclipse geometry, eclipse-season windows and candidate recurrence ingredients for the special 28th event | ChatGPT (technical astronomy) | RECORDED — FIRST-PASS SHADOW GEOMETRY AND NODE WINDOWS; HIGH-RESOLUTION ECLIPSE CATALOGUE PENDING |
 | WC-028 | Establish Earth-2319's physical climate framework and investigate five-season/monsoon timing across the continents | ChatGPT (climate research and worldbuilding proposal) | RECORDED — GLOBAL CLIMATE FRAMEWORK CREATED; GEOGRAPHIC COORDINATES, PRESSURE, OCEAN CURRENTS AND REGIONAL CIRCULATION MODEL PENDING |
+| WC-029 | Design a leap-day system and recalibrate Earth-2319's orbital period while retaining the 22-hour solar day and 396-day common year | ChatGPT (calendar and orbital mechanics) | PROPOSAL RECORDED — 128-YEAR CYCLE WITH 31 LEAP DAYS; FULL EPHEMERIS AND LUNAR RECALIBRATION PENDING |
 
 New tasks must be added as the project develops.
 
