@@ -148,6 +148,7 @@ Every assignment must receive a unique Task ID.
 | WC-022 | Compare 27 equal divisions, historical unequal 28-member schemes and a rare auspicious 28th calendar event | ChatGPT (research and design proposal) | RECORDED — NAMES DEFERRED; EVENT TRIGGER AND RECURRENCE TEST PENDING |
 | WC-023 | Derive the draconic month, anomalistic month and eclipse-season recurrence from lunar nodal/apsidal precession | ChatGPT (technical calculation) | RECORDED — FIRST-ORDER CYCLES CALCULATED; FULL ECLIPSE CATALOGUE PENDING |
 | WC-024 | Extract Year 1 planetary stationary points, solar conjunctions and oppositions from the full-system ephemeris | ChatGPT (technical calculation) | RECORDED — 32 APPROXIMATE EVENTS; HIGH-RESOLUTION APPARENT EPHEMERIS PENDING |
+| WC-025 | Extend the full star + eight planets + Moon integration to 10,000 years and assess lunar orbital stability | ChatGPT (technical numerical test) | RECORDED — 10,000-YEAR POINT-MASS SCREEN; OBLATENESS AND TIDAL EVOLUTION PENDING |
 
 New tasks must be added as the project develops.
 
