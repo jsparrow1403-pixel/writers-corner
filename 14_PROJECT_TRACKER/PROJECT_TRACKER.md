@@ -32,7 +32,12 @@
 | Earth-2319 Civil Calendar and Astronomical Seasons | PROPOSAL — Creator review pending |
 | Earth-2319 Nakshatra Grid and Celestial Observation Framework | PROPOSAL — 27-sector mathematics and unnamed index recorded; creator review pending |
 | Earth-2319 Orbital Elements and Epoch Register | PROPOSAL — first-pass orbital configuration and geometric sky snapshot recorded; creator review pending |
-| Earth-2319 10,000-Year Planetary N-Body Screening | TECHNICAL SCREENING — no obvious short-term instability detected; long-term and satellite tests pending |
+| Earth-2319 10,000-Year Planetary N-Body Screening | CORRECTED TWO-TIMESTEP TEST — 1-day and 0.5-day integrations compared; long-term and satellite tests pending |
+| Earth-2319 Moon Orbit and Lunar Calendar Model | PROPOSAL — first-pass two-body lunar orbit recorded; perturbation model pending |
+| Earth-2319 Celestial Observation Calendar | PROPOSAL — first geometric annual event framework recorded |
+| Earth-2319 396-Day Geometric Ephemeris | DATASET — 396 daily samples recorded; geometric approximations only |
+| Earth-2319 27-Sector Boundary Crossings | DATASET — 464 interpolated boundary events recorded; provisional |
+| Project-Wide Suggestions Archive | CREATED — master register and domain suggestion documents recorded |
 
 ---
 
@@ -124,9 +129,15 @@ Every assignment must receive a unique Task ID.
 | WC-011 | Establish proposed 12-month civil calendar, astronomical season framework, polar daylight and longitude timing | ChatGPT (creator-authorised technical proposal) | PROPOSAL — CREATOR REVIEW PENDING |
 | WC-012 | Determine the number and geometry of the celestial divisions, compare 27- and 28-member models, and establish the planetary observation framework without naming divisions | ChatGPT (creator-authorised proposal) | RECORDED — PROPOSAL; CREATOR REVIEW PENDING |
 | WC-013 | Establish a provisional reference epoch and orbital-element register, then calculate a first geometric sky snapshot for the unnamed 27-sector grid | ChatGPT (creator-authorised proposal) | RECORDED — FIRST-PASS CONFIGURATION; CREATOR REVIEW PENDING |
-| WC-014 | Run a first 10,000-year Newtonian screening of the star and eight planets using the proposed orbital elements; record limitations and next tests | ChatGPT (creator-authorised technical review) | RECORDED — NO OBVIOUS SHORT-TERM INSTABILITY; LONG-TERM AND SATELLITE TESTS PENDING |
+| WC-014 | Run and compare 10,000-year Newtonian integrations at 1.0-day and 0.5-day timesteps | ChatGPT (creator-authorised technical review) | RECORDED — ENERGY ERROR REDUCED BY ABOUT 4.04× AT HALF TIMESTEP; LONG-TERM AND SATELLITE TESTS PENDING |
+| WC-015 | Establish a provisional lunar orbit matching the 33-local-day mean phase cycle and record its assumptions | ChatGPT (creator-authorised proposal) | RECORDED — TWO-BODY MODEL; FULL PERTURBED INTEGRATION PENDING |
+| WC-016 | Generate the first 396-day geometric ephemeris and 27-sector crossing event table | ChatGPT (creator-authorised technical work) | RECORDED — DATASETS CREATED; PRECISION APPARENT EPHEMERIS PENDING |
+| WC-017 | Create a celestial observation calendar from solar turning points, lunar phases and planetary motion | ChatGPT (creator-authorised proposal) | RECORDED — FIRST GEOMETRIC FRAMEWORK; REFINEMENT PENDING |
+| WC-018 | Establish a project-wide Suggestions archive containing past, active, planned and future suggestions | ChatGPT | CREATED — MASTER REGISTER AND DOMAIN FILES RECORDED; CONTINUOUS UPDATES REQUIRED |
 
 New tasks must be added as the project develops.
+
+The complete project-wide suggestion archive is maintained in [15_SUGGESTIONS](../15_SUGGESTIONS/README.md). Suggestion IDs and statuses are maintained there; this tracker records task execution.
 
 ---
 
