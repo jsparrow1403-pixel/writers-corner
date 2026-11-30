@@ -122,3 +122,13 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - Proposed 128-year leap cycle: add one intercalary day every fourth year except the 128th year; 31 leap days per 128 years. Mean civil year = 396.2421875 days, about 2 minutes 18 seconds short of the target over the full 128-year cycle.
 - Revised one-solar-mass-star semi-major axis: about 0.996295 AU. Recalculate all ephemerides and lunar phase alignment.
 - The leap day should provisionally sit outside the twelve months, preserving their normal 2/8/2 length distribution.
+
+
+## Revised leap-year, lunar and sector calculations
+
+- The revised mean year target is 396.2422 local days. For a 33-local-day synodic target, the first-order lunar sidereal period is 27.9243899 Earth-standard days (30.4629708 local-day units).
+- Scaling the historical 376,681 km lunar calibration by the Kepler period ratio gives an indicative 376,693 km only; it is not a replacement N-body calibration.
+- The Moon's ideal uniform-motion crossing interval through each 13°20′ sector is about 1.128258 local days. Actual crossings require a perturbed apparent ephemeris.
+- Revised first-order astronomical intervals under the current periapsis proposal: 100.672, 101.572, 97.430 and 96.569 local days.
+- Candidate month sequence: 33/33/34, 33/33/34, 32/33/33, 32/33/33. This preserves the 2/8/2 month-length count and gives 100/100/98/98-day blocks.
+- The 396-day geometric ephemeris and earlier event CSVs remain historical until regenerated against the leap-year orbital model.
