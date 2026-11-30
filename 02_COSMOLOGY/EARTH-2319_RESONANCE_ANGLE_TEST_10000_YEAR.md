@@ -1,7 +1,7 @@
 # EARTH-2319 — 10,000-YEAR RESONANT-ANGLE TEST
 
 **Department:** 02 — Cosmology  
-**Status:** FIRST-PASS NUMERICAL TEST — PROPOSAL  
+**Status:** EXTENDED NUMERICAL TEST — PROPOSAL  
 **Canon status:** NOT APPROVED — Creator review pending  
 **Bodies:** Star + eight planets; Moon and other satellites excluded.
 
@@ -97,20 +97,49 @@ Limitations:
 
 ---
 
-## 6. CONCLUSION
+## 6. EXTENDED 100,000-YEAR CHECK
 
-Current classification:
+The integration was extended to 100,000 years to test whether the 10,000-year behaviour persisted.
 
-| Pair | Result |
-|---|---|
-| Planet V / Planet VI | Strong 5:2 resonance candidate; tested critical angles show bounded libration-like behaviour |
-| Planet VII / Planet VIII | Near 2:1 commensurability; tested critical angles circulate, so resonance not supported in this run |
+Two additional runs were compared:
+- 0.5 Earth-day timestep, sampled every 100 Earth days.
+- 1.0 Earth-day timestep, sampled every 100 Earth days.
 
-The 5:2 result is promising and may be retained as a deliberate feature of the proposed planetary architecture, subject to the longer validation tests. No orbital parameters are changed by this report.
+The 1.0-day run's maximum sampled relative energy deviation was approximately 4.13 × 10⁻⁷. Its smallest sampled planet–planet separation was about 0.261 AU (Planet II–Earth-2319). No close encounter or orbit crossing appeared in the saved samples. The 100-day output cadence is a screening cadence, not an exact continuous minimum-distance search.
+
+### Updated 5:2 result
+
+Over 100,000 years, the Planet V/VI critical angles no longer all remained within a fixed bounded range:
+
+| Critical angle | 100,000-year peak-to-peak range (0.5-day run) | Interpretation |
+|---|---:|---|
+| Inner-eccentricity term | 454.2° | At least one full circulation over the full interval |
+| Mixed term 1 | 304.1° | Less than one full turn, but its centre drifts across successive 10,000-year windows; not enough to confirm stable libration |
+| Mixed term 2 | 407.5° | At least one full circulation |
+| Outer-eccentricity term | 559.7° | At least one full circulation |
+
+The 1.0-day run produced closely similar ranges (452.1°, 302.4°, 405.5° and 557.9° respectively). This agreement suggests the long-baseline qualitative result is not simply a timestep artefact.
+
+**Updated interpretation:** Planet V/VI remains close to the 5:2 commensurability. One mixed critical angle is bounded over the tested interval but exhibits substantial slow centre drift; the other tested angles circulate. A robust 5:2 resonance is therefore **not confirmed**. It may be a weak, high-amplitude or transient resonance, or a near-resonant configuration with slow circulation. Longer integrations and initial-condition sensitivity tests are needed.
+
+### Updated 2:1 result
+
+The Planet VII/VIII critical angles completed approximately 14.2 and 14.4 full turns over 100,000 years in both timestep runs. They clearly circulate. The pair is near the 2:1 period ratio but is not trapped in the tested 2:1 resonance.
 
 ---
 
-## 7. NEXT TESTS
+## 7. UPDATED CONCLUSION
+
+| Pair | Current classification |
+|---|---|
+| Planet V / Planet VI | Near 5:2 commensurability; possible weak or transient resonance, but stable libration not confirmed over 100,000 years |
+| Planet VII / Planet VIII | Near 2:1 commensurability; critical angles circulate, so resonance not supported |
+
+The original 10,000-year screen was insufficient to classify the 5:2 pair. The extended test shows why longer integrations matter. No orbital parameters are changed by this report.
+
+---
+
+## 8. NEXT TESTS
 
 1. Extend the 5:2 test to 100,000 years or longer.
 2. Repeat with small changes to initial orbital phases and eccentricities.
@@ -121,7 +150,7 @@ The 5:2 result is promising and may be retained as a deliberate feature of the p
 
 ---
 
-## 8. METHOD REFERENCE
+## 9. METHOD REFERENCE
 
 - MNRAS, *Dynamic portrait of the planetary 2/1 mean-motion resonance*: https://academic.oup.com/mnras/article/387/2/747/1023758
 - MNRAS, *A fast method to identify mean motion resonances*: https://academic.oup.com/mnras/article/477/3/3383/4931779
