@@ -46,7 +46,7 @@ No lunar civilisation, ruins, artificial structures or supernatural properties a
 
 The following are provisional major satellites. Orbital periods are recalculated using each parent planet's proposed mass and the listed orbital distance. Small captured rocks and temporary moons may also exist, but are not counted here.
 
-| Parent | Catalogue label | Mean diameter | Orbital distance | Orbital period | Proposed character |
+| Parent | Catalogue label | Mean diameter | Orbital distance | Orbital period (approx.) | Proposed character |
 |---|---|---:|---:|---:|---|
 | Planet I | I-a | 420 km | 18,000 km | 1.19 days | Small irregular captured body |
 | Planet II | II-a | 1,050 km | 145,000 km | 7.89 days | Rounded rocky moon |
@@ -84,7 +84,7 @@ Planet VI is the system's principal ringed world.
 
 ### 4.1 Major moons
 
-| Catalogue label | Mean diameter | Mean orbital distance | Proposed type |
+| Catalogue label | Mean diameter | Mean orbital distance | Orbital period (approx.) | Proposed type |
 |---|---:|---:|---|
 | VI-a | 4,100 km | 280,000 km | 1.85 days | Large icy moon |
 | VI-b | 1,900 km | 510,000 km | 4.55 days | Icy-rocky moon |
@@ -105,7 +105,7 @@ The ring plane should be close to the planet's equatorial plane. Whether rings a
 
 ## 5. PLANET VII — ICE GIANT SATELLITES
 
-| Catalogue label | Mean diameter | Mean orbital distance | Proposed type |
+| Catalogue label | Mean diameter | Mean orbital distance | Orbital period (approx.) | Proposed type |
 |---|---:|---:|---|
 | VII-a | 1,700 km | 95,000 km | 0.87 days | Icy moon |
 | VII-b | 1,050 km | 175,000 km | 2.18 days | Icy moon |
@@ -118,7 +118,7 @@ A faint ring system is possible but not yet required. Small moons and debris may
 
 ## 6. PLANET VIII — OUTER ICE GIANT SATELLITES
 
-| Catalogue label | Mean diameter | Mean orbital distance | Proposed type |
+| Catalogue label | Mean diameter | Mean orbital distance | Orbital period (approx.) | Proposed type |
 |---|---:|---:|---|
 | VIII-a | 1,450 km | 110,000 km | 1.02 days | Icy moon |
 | VIII-b | 800 km | 220,000 km | 2.88 days | Icy moon |
