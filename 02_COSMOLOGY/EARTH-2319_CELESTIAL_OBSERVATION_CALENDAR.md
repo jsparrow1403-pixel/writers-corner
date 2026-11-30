@@ -14,10 +14,10 @@ This document translates the current geometric ephemeris into a usable observati
 The current system uses:
 - 22-hour local solar day.
 - 396 local days per proposed year.
-- 12 proposed months of 33 local days.
+- 12 civil months: two 32-day, eight 33-day and two 34-day months (month order pending).
 - 27 unnamed equal ecliptic divisions, each 13°20′.
 - A proposed northern vernal-equinox epoch at Year 1 Day 1.
-- A provisional Moon with a mean 33-local-day synodic cycle.
+- A provisional Moon with a mean 33-local-day synodic cycle; individual observed lunations vary.
 
 No division names are assigned.
 
