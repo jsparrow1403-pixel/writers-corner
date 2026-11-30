@@ -243,3 +243,10 @@ This register consolidates suggestions that are recoverable from the existing Wr
 |---|---|---|---|
 | SG-COS-054 | Regenerate the Year 1 lunar phase event table using the revised 100-year full-system integration. | IMPLEMENTED GEOMETRIC REPORT | 49 phase events recorded; observed civil-month assignment and CSV export pending. |
 | SG-COS-055 | Keep lunar phase events separate from the solar leap-day rule until the calendar's month-start rule is chosen. | IMPLEMENTED / GOVERNANCE | The leap day corrects seasonal drift; it does not force conjunctions onto civil month boundaries. |
+
+
+## S. YEAR 1 PLANETARY SECTOR CROSSINGS
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-056 | Calculate geocentric crossings of the shared 27 equal-longitude sectors for each planet, including retrograde recrossings. | IMPLEMENTED FIRST-YEAR REPORT | 86 crossings recorded for seven planets; Planet VI has no boundary crossing during the first common year; daily apparent ephemeris pending. |
