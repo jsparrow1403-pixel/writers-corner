@@ -205,3 +205,14 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | SG-COS-039 | Preserve the 22-hour solar day and 396-day common civil year, but make the orbital year slightly longer so its fractional remainder accumulates into leap days. | IMPLEMENTED AS PROPOSAL | Target mean year 396.2422 local days; 128-year rule inserts 31 leap days. Creator review pending. |
 | SG-COS-040 | Keep the leap day outside the twelve named months so the common 2×32 + 8×33 + 2×34 month structure remains unchanged. | PROVISIONAL RECOMMENDATION | Leap day is intercalary; placement and cultural role open. |
 | SG-COS-041 | Regenerate all lunar, planetary, eclipse and season ephemerides after changing the orbital period. | REQUIRED NEXT | Existing 363-day datasets are historical test outputs until recalculated. |
+
+
+## O. REVISED LEAP-YEAR RECALCULATIONS AND LUNAR SECTOR OBSERVATIONS
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-042 | Recalculate the Moon's sidereal period for the revised mean year while preserving a 33-local-day synodic target. | IMPLEMENTED ANALYTICALLY / NEXT | Required sidereal period 27.9243899 Earth days (30.4629708 local-day units); N-body distance calibration still required. |
+| SG-COS-043 | Keep the Sun and Moon on one shared 27-sector coordinate grid, but calculate their crossing times separately. | IMPLEMENTED FIRST-ORDER | Solar longitude crossings and uniform-motion lunar crossing table recorded; apparent perturbed event times pending. |
+| SG-COS-044 | Recalculate seasonal block durations after extending the mean year to 396.2422 local days. | IMPLEMENTED FIRST-ORDER | Updated astronomical intervals 100.672, 101.572, 97.430 and 96.569 local days; final tropical-year model pending. |
+| SG-COS-045 | Mark all pre-leap ephemeris datasets as historical rather than silently reusing them. | IMPLEMENTED / GOVERNANCE | EPHEMERIS README and tracker updated; regenerate common-year and leap-year datasets. |
+| SG-COS-046 | Test a twelve-month sequence that preserves 2×32 + 8×33 + 2×34 and approximates the unequal seasonal blocks. | IMPLEMENTED AS CANDIDATE | Proposed sequence 33/33/34, 33/33/34, 32/33/33, 32/33/33; creator review pending. |
