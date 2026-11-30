@@ -53,9 +53,9 @@ The southern hemisphere experiences the opposite seasonal interpretation. Local 
 
 ## 4. LUNAR PHASES
 
-The mean phase cycle is designed to be 30.25 Earth-standard days, equivalent to 33 local days. Because the Moon's orbit is eccentric, the exact apparent phase intervals are not equal quarter-month blocks.
+The mean phase cycle is calibrated to 30.25 Earth-standard days, equivalent to 33 local days, using a first-pass star–Earth-2319–Moon three-body model. Because the Moon's orbit is eccentric and perturbed by the star, the exact apparent phase intervals are not equal quarter-month blocks. The calibrated semi-major axis is approximately 376,697 km; the earlier 374,296 km value was an isolated two-body estimate and is superseded.
 
-The first-pass ephemeris supports approximate phase tracking through the difference between lunar and solar apparent longitude. A later phase table should solve the elongation geometry at finer time resolution and include perturbations.
+The first-pass ephemeris supports phase tracking through the difference between lunar and solar apparent longitude. A 40-year three-body test calibrated the mean synodic period to 30.25 Earth days, while individual lunations varied. A Year 1 phase-event table is now recorded in [EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv](EPHEMERIS/EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv). In that first-year sample, the 12th lunation completes with the next new Moon about 3 hours 43 minutes before the 396-local-day year boundary. This is a first-pass result and demonstrates that a fixed 33-day month will not always place the new Moon at the same local clock time.
 
 Do not use fixed assumptions such as first quarter always on Day 8 or full Moon always on Day 16. Those are only rough teaching/calendar approximations.
 
@@ -102,3 +102,26 @@ Next:
 8. Build a regional weather-observation framework only after the climate model exists.
 
 All dates are proposal outputs, not approved canon.
+
+
+## 8. VARIABLE MONTHS AND THE SPECIAL 28TH
+
+The creator has proposed a rare auspicious 28th occurrence and a non-linear calendar rhythm. The calendar work now distinguishes a fixed angular division from a rare calendar event.
+
+A first-pass 40-year lunar integration shows that conjunction-based date-to-date months can fall on 32, 33 or 34 local days. Twelve-lunation blocks can total 395, 396 or 397 local dates. If every civil year must remain exactly 396 local days, a correction rule is required.
+
+Examples of balanced 396-day patterns include:
+- 12 × 33 days.
+- 1 × 32 + 10 × 33 + 1 × 34 days.
+- 2 × 32 + 8 × 33 + 2 × 34 days.
+
+Two 34-day months without shorter months would produce 398 days and therefore cannot be inserted into a 396-day year without a balancing adjustment.
+
+The narrow historical 28th angular interval is crossed once per sidereal lunar orbit; it is not rare by itself. A separate rare event or calendar-correction condition could be associated with it, but its trigger and recurrence rate remain undecided.
+
+See:
+- [27 Plus Special 28th Celestial Division Model](EARTH-2319_27_PLUS_SPECIAL_28TH_CELESTIAL_DIVISION_MODEL.md)
+- [Variable Month and Intercalation Model](EARTH-2319_VARIABLE_MONTH_AND_INTERCALATION_MODEL.md)
+- [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md)
+
+All remain proposals pending creator review.
