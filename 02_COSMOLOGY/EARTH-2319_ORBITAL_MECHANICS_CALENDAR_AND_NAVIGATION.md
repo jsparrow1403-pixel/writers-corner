@@ -149,11 +149,11 @@ The creator established that the polar regions have distinctive seasonal pattern
 ## 6. THE MOON AND THE 33-DAY MONTH
 
 The proposed Moon has:
-- Mean orbital distance: approximately 374,295 km.
+- Calibrated semi-major axis: approximately 376,697 km in the first-pass star–Earth-2319–Moon model.
 - Sidereal orbital period: approximately 30.4615 local day-length units, or 27.923 Earth days.
 - Synodic phase cycle: exactly 33 local solar days in the design model.
 
-The synodic cycle is the time from one matching lunar phase to the next (for example, full Moon to full Moon). It differs from the sidereal orbital period because Earth-2319 moves around the star while the Moon orbits the planet.
+The synodic cycle is the time from one matching lunar phase to the next (for example, new Moon to new Moon). It differs from the sidereal orbital period because Earth-2319 moves around the star while the Moon orbits the planet. The 376,697 km semi-major axis is calibrated using a three-body model including stellar perturbations; it supersedes the earlier isolated two-body estimate.
 
 This gives a natural alignment:
 
