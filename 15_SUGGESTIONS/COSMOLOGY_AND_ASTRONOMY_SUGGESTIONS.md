@@ -7,7 +7,7 @@ This file expands the cosmology entries in the [Master Suggestion Register](SUGG
 - Maintain a parameter ledger for star mass/luminosity, planet masses, radii, semi-major axes, eccentricities, inclinations, rotations, axial tilts, satellites and epoch.
 - Treat orbital periods as derived from masses and semi-major axes, not as independent numbers where avoidable.
 - Preserve the creator-established 22-hour solar day; distinguish it from sidereal rotation.
-- Keep the 396-day / 12 × 33-day calendar as a working proposal pending creator review.
+- Use the creator-approved 396-day / 12-month distribution: 2 × 32 days, 8 × 33 days and 2 × 34 days. Month order remains open.
 
 ## Celestial divisions and Hindu reference
 - Keep the 27 equal-sector model as the current mathematical working grid.
@@ -56,7 +56,7 @@ This file expands the cosmology entries in the [Master Suggestion Register](SUGG
 - Keep the 27 equal divisions as the working coordinate grid while exploring a rare, auspicious 28th occurrence. Do not assign names yet.
 - Compare the historical unequal 28-member system, including the narrow additional interval, with a separate event-based 28th occurrence. A narrow fixed interval is crossed every sidereal lunar orbit and is not rare by itself.
 - Investigate whether the 28th occurrence can be associated with a rare planetary/lunar configuration or an intercalary calendar correction. Do not choose the trigger before calculating its recurrence rate.
-- Explore variable 32-, 33- and 34-local-day months while preserving a 396-local-day year. Two 34-day months alone make 398 days; balancing examples include 2×34 + 2×32 + 8×33 = 396.
+- Creator-approved distribution: 2×32 + 8×33 + 2×34 = 396 local days. Month order remains open until the lunar phase and solar-season boundary tests are complete.
 - Use the calibrated lunar semi-major axis of about 376,681 km from the first-pass full planetary model (star + eight planets + Moon); earlier isolated two-body and star–planet-only values are superseded.
 - Track actual new-Moon intervals, which vary around the 33-local-day mean; do not assign every phase to fixed day numbers.
 - Keep the first-pass nodal regression (about 17.91 years) and apsidal precession (about 8.39 years) labelled as three-body model results pending full planetary, oblateness and tidal corrections.
@@ -78,3 +78,13 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - A 10,000-year full-system point-mass integration at 0.0625-day timestep completed. The maximum sampled relative energy deviation was about 1.54 × 10⁻⁹; no planet close encounter was detected in the saved samples.
 - Nodal regression is approximately 17.913 Earth-standard years and apsidal precession approximately 8.438 years in the 10,000-year run.
 - Add Earth-2319's oblateness and tidal evolution before treating the Moon's long-term orbit as final.
+
+
+## Creator-approved calendar direction — 2026-11-30
+
+- The annual total is 396 local solar days.
+- Month lengths: two 32-day months, eight 33-day months, two 34-day months.
+- Arithmetic: 64 + 264 + 68 = 396.
+- Month order is not fixed; it will be chosen after the lunar phase sequence and solar turning points are compared.
+- A possible four-block grouping uses two 99-day blocks (32+33+34) and two 99-day blocks (33+33+33). This is a civil-calendar grouping only, not a claim that astronomical seasons are equal in length.
+- Seasonal variation is driven by orbital geometry and axial tilt; monsoon is a regional climatic circulation/rainfall regime. The calendar records seasonal transitions but does not cause weather.
