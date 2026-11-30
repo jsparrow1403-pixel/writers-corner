@@ -99,3 +99,20 @@ No trigger is selected. No rarity claim is made until recurrence is measured ove
 ---
 
 **End of report.**
+
+
+## 7. J₂-MODEL CROSS-CHECK
+
+The first-year candidate screen was repeated using the 100-year J₂ integration with the retuned Moon (approximately 376,706.18 km). The same candidate pattern remains:
+
+### Solar candidates in the J₂ run
+- Y1-D001 00:00 — near-central alignment.
+- Y1-D197 13:44 — strong alignment.
+- Y1-D363 10:55 — marginal partial-eclipse candidate.
+
+### Lunar candidates in the J₂ run
+- Y1-D016 08:09 — penumbral candidate only.
+- Y1-D181 21:42 — grazing umbral candidate.
+- Y1-D379 15:54 — umbral candidate.
+
+The candidate dates and approximate geometry are very close to the point-mass baseline. Exact contacts, magnitude and local visibility still require full shadow-cone and topocentric calculations. Tidal dissipation is not included in the J₂ run.
