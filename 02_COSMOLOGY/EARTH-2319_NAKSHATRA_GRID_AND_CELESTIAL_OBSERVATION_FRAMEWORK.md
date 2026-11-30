@@ -197,9 +197,9 @@ Before names are assigned, the following work remains:
 
 The current planetary proposal uses approximately 0.88 Earth masses for Earth-2319, 0.0123 Earth masses for its Moon, and a mean lunar separation near 374,295 km.
 
-A simple two-body Kepler check using those provisional masses and separation gives a sidereal orbital period of approximately 27.96 Earth days. The calendar-derived target is approximately 27.923 Earth days.
+**Recalculation correction:** using the two-body Kepler relation with the combined planet-plus-Moon mass gives a sidereal period of approximately **27.9230 Earth days** at 374,295 km. This matches the calendar-derived target of approximately 27.9231 Earth days to within rounding. The earlier statement in this document that the period was about 27.96 days, and the suggested replacement distance of 373,957 km, were incorrect and are withdrawn.
 
-The difference is small (about 0.04 Earth day, or roughly 55 minutes), but it should be reconciled in the orbital mechanics files before the lunar model is treated as internally consistent. A first-pass estimate for the mean separation matching the target is about 373,957 km under the same simplified assumptions. This is not a final orbital solution; eccentricity, perturbations and the full mass model still need to be considered.
+The calculation uses the proposed masses and treats the listed mean separation as the semi-major axis. The eccentricity affects the varying instantaneous distance and speed, but not the Keplerian period for a fixed semi-major axis. Perturbations and long-term tidal evolution remain separate checks.
 
 ## 12. RESEARCH REFERENCES
 
@@ -209,6 +209,104 @@ The difference is small (about 0.04 Earth day, or roughly 55 minutes), but it sh
 - Durham University, Lunar Sidereal and Synodic Periods — explanation of the difference between the two lunar periods: https://astro.dur.ac.uk/~ams/users/lunar_sid_syn.html
 
 These references support the astronomical and historical framework. They do not establish celestial divisions as physical causes of weather.
+
+
+## 13. COORDINATE SYSTEM — REQUIRED BEFORE EPHEMERIS CALCULATION
+
+The 27 divisions are angular sectors. To assign any real celestial body to one of them, the system needs a defined reference plane, longitude zero point and reference epoch.
+
+### 13.1 Proposed reference convention
+
+Use an **Earth-2319 orbital-plane reference frame frozen at a chosen reference epoch** as the base plane for the division grid.
+
+- The reference plane is the plane of Earth-2319's orbit around its star at the chosen epoch.
+- Longitude is measured eastward along that plane from a fixed zero direction.
+- The zero direction must be tied to a selected distant reference direction or suitable star after the home-galaxy sky map is complete.
+- The plane and zero direction are held fixed in an inertial reference frame for the base catalogue.
+- The selected epoch and exact zero direction remain open; no star or division is named here.
+
+This creates a sidereal-style grid: the sectors remain fixed relative to the selected stellar reference frame rather than resetting to the moving equinox each year.
+
+### 13.2 Sidereal grid versus seasonal calendar
+
+Two coordinate readings must be kept separate:
+
+1. **Fixed-reference (sidereal) longitude:** used for the 27 celestial divisions and long-term star-based records.
+2. **Seasonal (tropical) longitude:** measured from the current vernal equinox and useful for tracking the annual seasonal cycle.
+
+Axial precession changes the direction of the rotational equator and therefore moves the equinox relative to the distant star background. If the divisions were reset to the equinox every year, they would not remain fixed against the stars. The fixed-reference grid avoids that confusion.
+
+The exact precession rate and long-term changes to the orbital plane must be calculated from Earth-2319's spin and gravitational environment. Earth's numerical precession rate must not simply be copied.
+
+### 13.3 Sector assignment rule
+
+Once the zero point is established, wrap the apparent ecliptic longitude into the interval 0° to less than 360°.
+
+For a 27-sector grid:
+
+- Sector width = 360° / 27 = 13°20′.
+- Sector number = floor(longitude / 13°20′) + 1.
+- A longitude exactly on a boundary is assigned to the sector beginning at that boundary, using a consistent half-open interval convention.
+- The longitude is always recorded with its numerical value; the sector number is a compact label, not a substitute for the measurement.
+
+No sector names are assigned.
+
+### 13.4 What position is being recorded?
+
+For the Moon, star and visible planets, the observational register should record **apparent geocentric ecliptic longitude and latitude as seen from Earth-2319**, with the selected reference frame and epoch stated.
+
+The Moon and planets have non-zero ecliptic latitude, so longitude alone does not fully describe their positions. The latitude must be retained in the record even though sector membership is determined by longitude.
+
+For high-precision work, the calculation method must specify light-time, aberration, gravitational deflection and the adopted precession/nutation transformations. For a simple traditional almanac, rounded apparent positions may be sufficient, but the underlying reference convention must remain consistent.
+
+## 14. WHAT WE CAN AND CANNOT CALCULATE YET
+
+### Already calculable from the current model
+
+| Quantity | Result |
+|---|---:|
+| Number of proposed sectors | 27 |
+| Full circle | 360° |
+| Sector width | 13°20′ |
+| Mean lunar sidereal period | 27.9231 Earth days |
+| Mean lunar sidereal period | 30.4615 local days |
+| Mean lunar time per sector | 1.1282 local days |
+| Mean lunar angular motion | 11.8182° per local day |
+| Mean solar motion | 0.9091° per local day |
+| Mean solar time per sector | 14.6667 local days |
+| Mean lunar synodic cycle | 33 local days |
+| Mean new-Moon shift against fixed stars per phase cycle | 30° |
+
+These are mean values in the idealised current model. Actual apparent rates vary with orbital eccentricity, inclination and perturbations.
+
+### Not yet calculable as a reliable calendar
+
+The existing planetary table supplies semi-major axes and orbital periods, but not a complete set of orbital elements and a common reference epoch. To calculate actual apparent planetary positions and sector-crossing dates, each planet needs:
+
+- Orbital eccentricity.
+- Orbital inclination relative to the Earth-2319 reference plane.
+- Longitude of ascending node.
+- Argument of periapsis.
+- Mean anomaly or an equivalent position-at-epoch value.
+- A common reference epoch.
+- The adopted mass model and perturbation treatment.
+
+The Moon additionally needs its orbital node, argument of periapsis, phase at epoch and a more complete perturbation/tidal model.
+
+**Therefore:** we can finalise the grid mathematics now, but we cannot honestly publish a date-by-date planetary sector almanac yet. Those missing orbital elements must be designed and checked first. Orbital periods alone do not reveal where a planet is on a particular date.
+
+## 15. TECHNICAL METHOD AND REFERENCES
+
+The coordinate and ephemeris method is based on established positional-astronomy practice:
+
+- NASA/JPL Horizons distinguishes astrometric and apparent coordinates and documents observer-centred ecliptic longitude and latitude: https://ssd.jpl.nasa.gov/horizons/manual.html
+- NASA/JPL Horizons API documents observer, vector and orbital-element ephemerides: https://ssd-api.jpl.nasa.gov/doc/horizons.html
+- U.S. Naval Observatory explains the ICRS as a space-fixed celestial reference system: https://aa.usno.navy.mil/faq/ICRS_doc
+- U.S. Naval Observatory defines sidereal and synodic months: https://aa.usno.navy.mil/faq/asa_glossary
+
+These sources describe real astronomical coordinate and timing methods. They do not establish a physical influence of celestial divisions on weather.
+
+---
 
 ---
 
