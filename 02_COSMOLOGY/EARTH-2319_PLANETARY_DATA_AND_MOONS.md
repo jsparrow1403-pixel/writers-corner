@@ -71,7 +71,7 @@ The labels are temporary. Names will be developed after the project's language a
 |---:|---|---:|---:|---:|---:|---:|---:|---|
 | I | Rocky | 0.39 AU | 58.34 million km | 88.96 Earth days | 0.055 M⊕ | 0.38 R⊕ | 0.38 g | 58.6 Earth days, prograde |
 | II | Rocky | 0.70 AU | 104.72 million km | 213.92 Earth days | 0.65 M⊕ | 0.88 R⊕ | 0.84 g | 34 Earth hours, prograde |
-| III — Earth-2319 | Terrestrial | 0.995889 AU | 148.98 million km | 363.00 Earth days | 0.88 M⊕ | 0.94 R⊕ | 0.996 g | 22-hour solar day |
+| III — Earth-2319 | Terrestrial | 0.996295 AU | 149.044 million km | 363.2220167 Earth days | 0.88 M⊕ | 0.94 R⊕ | 0.996 g | 22-hour solar day |
 | IV | Rocky | 1.52 AU | 227.39 million km | 684.48 Earth days | 0.18 M⊕ | 0.56 R⊕ | 0.57 g | 25 Earth hours, prograde |
 | V | Gas giant | 5.20 AU | 777.91 million km | 4,331.15 Earth days | 220 M⊕ | 10.8 R⊕ | 1.89 g* | 10.5 Earth hours, prograde |
 | VI | Gas giant | 9.60 AU | 1,436.14 million km | 10,864.37 Earth days | 85 M⊕ | 9.4 R⊕ | 0.96 g* | 11.2 Earth hours, prograde |
@@ -107,13 +107,13 @@ A single large natural satellite is proposed for Earth-2319.
 | Number of major moons | 1 |
 | Mean diameter | Approximately 3,474 km |
 | Mass | Approximately 0.0123 Earth masses |
-| Calibrated semi-major axis | Approximately 376,697 km |
+| Previous calibrated semi-major axis | Approximately 376,681 km (historical; revalidation required) |
 | Orbital eccentricity | 0.055 |
 | Approximate closest distance | 353,709 km |
 | Approximate farthest distance | 394,881 km |
-| Sidereal orbital period | 30.4615 Earth-2319 day-length units |
+| Previous sidereal orbital period | 30.4615 local-day units (historical; revalidation required) |
 | Sidereal period in Earth days | 27.923 days |
-| Synodic phase cycle | 33 Earth-2319 local days |
+| Target synodic phase cycle | 33 local days (not yet revalidated after leap-year revision) |
 | Rotation | Synchronous / tidally locked (same face generally toward planet) |
 
 ### Why the lunar cycle matches the calendar
