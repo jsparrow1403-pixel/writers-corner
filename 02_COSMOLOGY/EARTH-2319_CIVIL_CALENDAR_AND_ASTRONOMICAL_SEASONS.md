@@ -25,7 +25,7 @@
 |---|---:|
 | Local solar day | 22 hours |
 | Calendar months | 12 |
-| Days per month | 33 |
+| Month distribution | 2 × 32, 8 × 33, 2 × 34 days |
 | Days per year | 396 local solar days |
 | Hours per year | 8,712 |
 | Equivalent Earth-standard duration | 363 days |
@@ -34,10 +34,10 @@
 | Orbital eccentricity | 0.0167 |
 | Calendar reference | Northern vernal equinox (proposed) |
 
-The calendar arithmetic is exact by construction:
+The creator-selected calendar arithmetic is exact by construction:
 
 \[
-12\times33=396\text{ local days}
+2(32)+8(33)+2(34)=396\text{ local days}
 \]
 
 \[
@@ -49,6 +49,8 @@ The calendar year and orbital year therefore match in the baseline model without
 ---
 
 ## 2. THE TWELVE-MONTH STRUCTURE
+
+The creator has selected the following annual distribution: two 32-day months, eight 33-day months and two 34-day months. The order is not fixed yet. This preserves the 396-day year while allowing the calendar to reflect non-uniform lunar and seasonal timing. The month numbers receiving each length will be selected after the lunar phase and solar-season calculations are compared.
 
 Until the language system creates final names, use neutral catalogue labels.
 
@@ -73,7 +75,7 @@ For an astronomical reference calendar, Year Day 1 may begin at the northern hem
 The exact instant of an equinox is not necessarily midnight at every location. A central reference meridian and a defined time standard will be needed for a civil calendar.
 
 ### Lunar month alignment
-The Moon's proposed synodic cycle is 33 local days. The calendar month therefore corresponds to one complete phase cycle in the present-day design model.
+The Moon's proposed mean synodic cycle is 33 local days. Most months will be 33 days, while two shorter and two longer months provide a non-uniform civil rhythm. Individual conjunction-to-conjunction intervals vary, so the calendar must use a correction rule rather than assume every month boundary exactly matches a new Moon.
 
 This creates a convenient lunar calendar:
 - Month begins near the new Moon.
@@ -115,7 +117,7 @@ This allows:
 - Mountain regions to experience orographic rainfall and local variations.
 - Northern and southern regions to have different seasonal transitions.
 
-No exact month-to-season assignment is made here. That requires the climate and circulation model.
+No exact month-to-season assignment is made here. The 32/33/34-day pattern is a calendar structure, not a physical cause of weather. It will help record and organise the timing of seasonal transitions; actual weather is governed by atmospheric circulation, ocean conditions, geography and solar heating. Month-to-season assignments require the orbital orientation and climate model.
 
 ---
 
@@ -212,3 +214,22 @@ These sources support the astronomical and atmospheric principles. They do not v
 
 **End of document.**  
 **Status reminder:** Calendar arithmetic is internally consistent with the proposed orbit and lunar phase cycle. Seasonal dates and climate details remain open proposals pending further modelling and creator review.
+
+
+## 9. SEASON-LENGTH SENSITIVITY TEST — PROVISIONAL ORBIT ORIENTATION
+
+The current orbital model specifies eccentricity 0.0167, but the orientation of periapsis relative to the vernal equinox is not yet formally fixed. Therefore exact season durations cannot yet be treated as final.
+
+For a useful sensitivity case only, place the star's apparent longitude at periapsis near 282° (an Earth-like arrangement in which periapsis occurs near northern winter). With a 363-Earth-day orbit and eccentricity 0.0167, Kepler's equation gives approximate northern-hemisphere astronomical season intervals:
+
+| Interval | Earth-standard days | 22-hour local days |
+|---|---:|---:|
+| Vernal equinox → summer solstice | 92.23 | 100.61 |
+| Summer solstice → autumnal equinox | 93.05 | 101.51 |
+| Autumnal equinox → winter solstice | 89.25 | 97.37 |
+| Winter solstice → next vernal equinox | 88.47 | 96.51 |
+| **Total** | **363.00** | **396.00** |
+
+This demonstrates that the four astronomical seasons need not have equal durations. The orbital orientation changes these values. The table is a test case, not an approved final configuration. Before locking it, integrate the chosen spin-axis orientation and longitude of periapsis into the full ephemeris.
+
+The five-season climate system remains: Spring, Summer, Monsoon, Autumn and Winter. Monsoon should be treated as a climatic circulation/rainfall regime that can overlap or transition between astronomical seasons differently by region, rather than forcing it into a fifth equal quarter. The variable month pattern can help mark and record these transitions, but does not cause them.
