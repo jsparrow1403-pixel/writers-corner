@@ -165,3 +165,8 @@ These sources support the equations and known dependencies. They do not determin
 ## 8. FOLLOW-UP J₂ INTEGRATION RESULT
 
 The provisional J₂=0.00122 case has now been integrated for 100 years with an explicit spin-axis convention (north pole tilted 23.5° toward +90° solar longitude at the reference epoch). The Moon retunes to approximately 376,706.18 km and retains a 30.2499999-Earth-day mean synodic interval. Matched 9-minute point-mass and J₂ runs show ecliptic-reference nodal regression changing from −20.07597°/year to −20.07758°/year, and apsidal advance from +42.86472°/year to +42.86603°/year. See [J₂ Integration and Lunar Recalibration](EARTH-2319_J2_INTEGRATION_AND_LUNAR_RECALIBRATION.md). The spin-axis convention remains a proposal and tides are still excluded.
+
+
+## 8. CORRECTION AND SUPERSEDING SCENARIO TEST
+
+The earlier illustrative estimate in Section 4 of approximately 3.3 cm/year was quoted using a simplified scaling that did not consistently specify the spin-to-orbit frequency factor and a physically defined k₂/Q normalisation. It must not be read as a derived Earth-2319 recession prediction or as a uniquely specified k₂/Q value. The later [Tidal Evolution Scenarios and Long-Term Calendar Sensitivity](EARTH-2319_TIDAL_EVOLUTION_SCENARIOS_AND_LONG_TERM_CALENDAR_SENSITIVITY.md) deliberately defines weak, moderate and strong cases by their assumed present-epoch recession rates and documents the angular-momentum bookkeeping assumptions. Use that later scenario report for current sensitivity comparisons. A physical k₂/Q and coupled tidal law remain unresolved until ocean basins, seafloor geometry and interior structure are specified.
