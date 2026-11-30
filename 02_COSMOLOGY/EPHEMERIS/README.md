@@ -5,6 +5,7 @@ This folder contains provisional numerical outputs derived from the current Eart
 ## Files
 
 - [EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv](EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv) — 396 daily samples of geometric geocentric ecliptic longitude, latitude and unnamed 27-sector assignments for the star, Moon and seven other planets. Also includes a first-pass solar declination and daylight-duration estimates at selected latitudes.
+- [EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv](EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv) — approximate interpolated sector-boundary crossing events for the star, Moon and planets.
 
 ## Data interpretation
 
