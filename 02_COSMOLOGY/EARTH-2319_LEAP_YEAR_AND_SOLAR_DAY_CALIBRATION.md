@@ -1,7 +1,7 @@
 # EARTH-2319 — LEAP-YEAR AND SOLAR-DAY CALIBRATION
 
 **Department:** 02 — Cosmology  
-**Status:** PROPOSAL — numerical calendar test  
+**Status:** UPDATED PROPOSAL — initial analytic calibration superseded by 100-year point-mass model in Section 11  
 **Canon status:** NOT APPROVED — creator review pending  
 **Purpose:** Test a leap-year mechanism while preserving the creator-established 22-hour local solar day and the 12-month 2/8/2 month distribution.
 
@@ -40,7 +40,7 @@ At 22 hours per local solar day:
 - Common civil year = 396 days.
 - Fraction to accumulate annually = **0.2422 local day**.
 
-The extra fraction is approximately 5 hours, 19 minutes and 30 seconds per year. It is not a separate daily clock correction; it is the difference between the orbital year and 396 complete 22-hour solar days.
+The extra fraction is approximately 5 hours, 19 minutes and 42.2 seconds per year. It is not a separate daily clock correction; it is the difference between the orbital year and 396 complete 22-hour solar days.
 
 ---
 
@@ -64,7 +64,7 @@ This produces 31 leap days in 128 years.
 | Total civil days in 128 years | 50,719 |
 | Mean civil year | 396.2421875 local days |
 | Target astronomical year | 396.2422 local days |
-| Difference after 128 years | 0.0016 local day (about 2 min 18 sec) |
+| Difference after 128 years | 0.0016 local day (about 2 min 6.7 sec) |
 
 The calendar's accumulated error is therefore only about 2 minutes 6.7 seconds after 128 years in this idealised fixed-year model. This is much closer than inserting one day every four years without an exception.
 
