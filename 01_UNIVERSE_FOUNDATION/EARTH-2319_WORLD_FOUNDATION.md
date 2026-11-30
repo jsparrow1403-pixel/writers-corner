@@ -58,7 +58,7 @@ People with such abilities remain human; they are not automatically a separate i
 
 ## 4. CELESTIAL CYCLE, DAYS AND SEASONS
 
-The world has the same Sun and Moon as the reference Earth.
+Earth-2319 has its own host star and natural satellite system within its own galaxy. A near-solar star and one major Moon are proposed in the cosmology documents as working analogues; they are not literally the Sun and Moon of our real Solar System.
 
 ### Day length
 - One complete day-night cycle is two hours shorter than an Earth day.
