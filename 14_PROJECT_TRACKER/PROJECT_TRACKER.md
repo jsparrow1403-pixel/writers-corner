@@ -242,3 +242,6 @@ Progress is measured by completed and documented work, not by the number of idea
 
 | Earth-2319 Year 1 Lunar Phase Events — Leap Model | REPORT COMPLETE — 49 phase events recorded; observed month-boundary rule and common/leap-year CSV regeneration pending |
 | WC-036 | Generate revised Year 1 lunar phase events from the 100-year leap-model integration | ChatGPT (numerical astronomy) | RECORDED — 49 GEOMETRIC PHASE EVENTS; APPARENT CORRECTIONS AND CIVIL MONTH MAPPING PENDING |
+
+| Earth-2319 Year 1 Planetary 27-Sector Crossings | REPORT COMPLETE — 86 planetary sector-boundary crossings recorded for seven planets; apparent corrections and daily ephemeris pending |
+| WC-037 | Calculate Year 1 geocentric sector-boundary crossings for all visible planets in the shared unnamed 27-sector grid | ChatGPT (numerical astronomy) | RECORDED — 86 PLANETARY CROSSINGS; DAILY APPARENT EPHEMERIS PENDING |
