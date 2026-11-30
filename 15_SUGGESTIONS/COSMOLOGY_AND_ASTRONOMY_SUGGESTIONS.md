@@ -159,3 +159,11 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - Planet VI remains within one longitude sector throughout the first common civil year and has no boundary crossing in that interval.
 - The crossings use the same unnamed 27-sector grid as the Sun and Moon; all names and cultural interpretations remain deferred.
 - Apparent-position corrections and a daily common/leap-year ephemeris remain next.
+
+
+## Oblateness and tidal sensitivity
+
+- Using Earth-like internal response as a temporary assumption gives a first-pass Earth-2319 J₂ ≈0.00122. This is not a measured or approved parameter.
+- J₂-only lunar precession contribution at a≈376,706 km: node ≈−0.00219°/year; periapsis ≈+0.00435°/year. This is tiny compared with third-body precession but should be included for precision.
+- Tidal recession depends on k₂/Q, ocean resonance, interior structure and lunar orbit. An illustrative Earth-like effective-dissipation scenario gives roughly 3.3 cm/year, not a canon value.
+- Next: integrate J₂ explicitly, then test weak/Earth-like/strong tidal dissipation scenarios with spin and orbital angular momentum tracked together.
