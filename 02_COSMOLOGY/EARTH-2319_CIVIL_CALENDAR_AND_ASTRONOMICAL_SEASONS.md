@@ -26,10 +26,11 @@
 | Local solar day | 22 hours |
 | Calendar months | 12 |
 | Month distribution | 2 × 32, 8 × 33, 2 × 34 days |
-| Days per year | 396 local solar days |
-| Hours per year | 8,712 |
-| Equivalent Earth-standard duration | 363 days |
-| Orbital period | 363 Earth-standard days |
+| Common civil year | 396 local solar days |
+| Leap civil year | 397 local solar days |
+| Mean astronomical year target | 396.2422 local solar days |
+| Mean year duration | 8,717.3284 hours / 363.2220167 Earth-standard days |
+| Proposed leap rule | 31 intercalary days per 128 years |
 | Axial tilt | 23.5° |
 | Orbital eccentricity | 0.0167 |
 | Calendar reference | Northern vernal equinox (proposed) |
@@ -44,7 +45,7 @@ The creator-selected calendar arithmetic is exact by construction:
 396\times22=8,712\text{ hours}=363\text{ Earth days}
 \]
 
-The calendar year and orbital year therefore match in the baseline model without a leap day.
+The common civil year is shorter than the mean astronomical year by 0.2422 local day. A proposed 128-year leap cycle compensates for this accumulated seasonal drift.
 
 ---
 
@@ -54,20 +55,20 @@ The creator has selected the following annual distribution: two 32-day months, e
 
 Until the language system creates final names, use neutral catalogue labels.
 
-| Month label | Local days | Cumulative year days |
-|---|---:|---:|
-| Month 01 | 1–33 | 1–33 |
-| Month 02 | 34–66 | 34–66 |
-| Month 03 | 67–99 | 67–99 |
-| Month 04 | 100–132 | 100–132 |
-| Month 05 | 133–165 | 133–165 |
-| Month 06 | 166–198 | 166–198 |
-| Month 07 | 199–231 | 199–231 |
-| Month 08 | 232–264 | 232–264 |
-| Month 09 | 265–297 | 265–297 |
-| Month 10 | 298–330 | 298–330 |
-| Month 11 | 331–363 | 331–363 |
-| Month 12 | 364–396 | 364–396 |
+| Month label | Length | Calendar days | Cumulative year days |
+|---|---:|---:|---:|
+| Month 01 | 33 | 1–33 | 33 |
+| Month 02 | 33 | 34–66 | 66 |
+| Month 03 | 34 | 67–100 | 100 |
+| Month 04 | 33 | 101–133 | 133 |
+| Month 05 | 33 | 134–166 | 166 |
+| Month 06 | 34 | 167–200 | 200 |
+| Month 07 | 32 | 201–232 | 232 |
+| Month 08 | 33 | 233–265 | 265 |
+| Month 09 | 33 | 266–298 | 298 |
+| Month 10 | 32 | 299–330 | 330 |
+| Month 11 | 33 | 331–363 | 363 |
+| Month 12 | 33 | 364–396 | 396 |
 
 ### Proposed year boundary
 For an astronomical reference calendar, Year Day 1 may begin at the northern hemisphere's vernal equinox. This is a convenient proposed epoch, not a creator-established cultural tradition.
@@ -285,3 +286,12 @@ See [EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md](EARTH-2319_LEAP_YEAR_AND
 ## 13. PREVIOUS SEASON TABLE STATUS
 
 The season-duration table and month-order comparison earlier in this document were calculated for the previous 363.000-Earth-day orbit. The leap-year proposal now targets a 363.2220167-Earth-day mean orbital year. The four unequal astronomical-season intervals and the candidate 100/100/98/98-day civil blocks must be recalculated against the revised orbital period and selected periapsis orientation. The old table is retained for audit history, not as the current seasonal calendar.
+
+
+## 9. LEAP-YEAR AND MONTH-SEQUENCE UPDATE
+
+The common year remains 396 days with two 32-day months, eight 33-day months and two 34-day months. The proposed mean astronomical year is 396.2422 local days. The proposed 128-year correction inserts a day every fourth year except the 128th year, yielding 31 leap days per cycle. The leap day is outside the twelve months and is provisionally inserted after the last month of a leap year.
+
+A candidate month order now places the lengths as 33, 33, 34 / 33, 33, 34 / 32, 33, 33 / 32, 33, 33. The four blocks are 100, 100, 98 and 98 days. With the current provisional periapsis orientation, the updated astronomical intervals are approximately 100.672, 101.572, 97.430 and 96.569 local days. The block fit is close but not exact; final placement requires the tropical-year and precession model.
+
+The Moon's target 33-local-day mean synodic period is tracked independently. Twelve ideal lunations total 396 days, while the seasonal year is longer by 0.2422 day. Observed conjunctions vary and must not be forced to occur at civil month boundaries.
