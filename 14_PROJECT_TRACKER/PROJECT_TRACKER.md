@@ -38,7 +38,7 @@
 | Earth-2319 396-Day Geometric Ephemeris | DATASET — 396 daily samples recorded; geometric approximations only |
 | Earth-2319 27-Sector Boundary Crossings | DATASET — 463 interpolated boundary events recorded; provisional |
 | Earth-2319 Resonance Candidate Analysis | UPDATED — 100,000-year test: Planet V/VI remains near 5:2 but stable libration is unconfirmed; Planet VII/VIII near-2:1 angles circulate |
-| Earth-2319 Lunar Perturbation and Calendar Alignment | FULL PLANETARY MODEL — Moon calibrated to 376,681 km; 1,000-year precision and 10,000-year stability integrations completed; oblateness/tides pending |
+| Earth-2319 Lunar Perturbation and Calendar Alignment | HISTORICAL FULL POINT-MASS MODEL — 376,681 km Moon calibration belongs to pre-leap 363-day orbit; recalibration and re-integration required |
 | Earth-2319 Variable Month and Intercalation Model | UPDATED — creator-approved 2×32 + 8×33 + 2×34 distribution; provisional month order tested; civil months separated from observed lunar phases pending mapping |
 | Earth-2319 Special 28th Celestial Division Model | PROPOSAL — historical narrow interval separated from rare auspicious event concept |
 | Earth-2319 Year 1 Lunar Phase Events | DATASET — 49 phase events from calibrated full planetary model |
@@ -156,6 +156,7 @@ Every assignment must receive a unique Task ID.
 | WC-027 | Calculate eclipse geometry, eclipse-season windows and candidate recurrence ingredients for the special 28th event | ChatGPT (technical astronomy) | RECORDED — FIRST-PASS SHADOW GEOMETRY AND NODE WINDOWS; HIGH-RESOLUTION ECLIPSE CATALOGUE PENDING |
 | WC-028 | Establish Earth-2319's physical climate framework and investigate five-season/monsoon timing across the continents | ChatGPT (climate research and worldbuilding proposal) | RECORDED — GLOBAL CLIMATE FRAMEWORK CREATED; GEOGRAPHIC COORDINATES, PRESSURE, OCEAN CURRENTS AND REGIONAL CIRCULATION MODEL PENDING |
 | WC-029 | Design a leap-day system and recalibrate Earth-2319's orbital period while retaining the 22-hour solar day and 396-day common year | ChatGPT (calendar and orbital mechanics) | PROPOSAL RECORDED — 128-YEAR CYCLE WITH 31 LEAP DAYS; FULL EPHEMERIS AND LUNAR RECALIBRATION PENDING |
+| WC-030 | Rebuild lunar perturbation, phase events, eclipse windows, seasonal boundaries and planetary ephemerides using the revised 363.2220167-day orbital year | ChatGPT (numerical astronomy) | NEXT — OLD 363-DAY DATASETS MARKED HISTORICAL; NEW INTEGRATION REQUIRED |
 
 New tasks must be added as the project develops.
 
