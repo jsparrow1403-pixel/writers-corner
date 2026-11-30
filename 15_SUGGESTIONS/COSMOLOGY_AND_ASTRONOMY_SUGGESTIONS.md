@@ -143,3 +143,11 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - Updated first-year solar and lunar crossings through the shared unnamed 27-sector grid are recorded; sector names remain deferred.
 - Updated Year 1 geocentric planetary stations and conjunction/opposition events are recorded. They remain geometric, not precision apparent positions.
 - The old 10,000-year lunar stability result belongs to the previous orbit and must be repeated for the new model before making long-term stability claims.
+
+
+## Eclipse candidates under the revised leap model
+
+- 100-year point-mass model: nodal regression period ≈17.9319 Earth-standard years; eclipse year ≈344.1372 Earth-standard days; eclipse-season centres about 187.711 local days apart.
+- Year 1 screening identifies solar eclipse candidates near Y1-D001, Y1-D197 and a marginal candidate near Y1-D363; lunar eclipse candidates near Y1-D016 (penumbral), Y1-D181 (grazing umbral) and Y1-D379 (umbral candidate).
+- These are geometric screening opportunities only; exact shadow cones, contact times, path, magnitude and local visibility remain pending.
+- Ordinary eclipses are not rare enough by themselves to define the special 28th event.
