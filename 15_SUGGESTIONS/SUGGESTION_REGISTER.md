@@ -178,3 +178,11 @@ This register consolidates suggestions that are recoverable from the existing Wr
 |---|---|---|---|
 | SG-COS-035 | Keep the creator-selected 2/8/2 civil month distribution distinct from the Moon's observed lunation intervals until the phase-to-calendar mapping is tested. | ACTIVE TECHNICAL CHECK | 40-year phase sample has many more 33-day date intervals than 32/34-day intervals; test civil-season calendar versus lunation-led calendar. |
 | SG-COS-036 | Test a 33,33,34 / 33,33,34 / 32,33,33 / 32,33,33 month sequence against unequal astronomical seasons. | PROVISIONAL CANDIDATE | Civil blocks 100,100,98,98 days; in current periapsis case cumulative boundaries are within about 2.2 local days of season boundaries. |
+
+
+## L. ECLIPSE AND SPECIAL-28TH RESEARCH
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-037 | Calculate eclipse-season recurrence and solar/lunar eclipse windows from the Moon's nodal cycle and shadow geometry. | IMPLEMENTED / NEXT | First-pass eclipse-year 343.92 Earth days; seasons about 171.96 Earth days apart; solar and lunar node windows estimated. Build apparent eclipse catalogue. |
+| SG-COS-038 | Test whether a rare special 28th occurrence could be associated with an eclipse plus another celestial condition. | FUTURE / RESEARCH | Eclipse seasons alone occur about twice per 396-day year and are not rare enough; test rare combinations only after high-resolution ephemeris exists. |
