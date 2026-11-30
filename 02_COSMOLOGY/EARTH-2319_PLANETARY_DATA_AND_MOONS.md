@@ -16,7 +16,8 @@ The initial planetary architecture uses:
 - Central star luminosity: **1.00 solar luminosity**.
 - Eight major planets.
 - Low-eccentricity, broadly coplanar orbits for long-term stability.
-- Earth-2319 mean orbital period: **363.2220167 Earth-standard days** (provisional leap-year calibration).
+- Earth-2319 common civil year: 396 local solar days; proposed leap year: 397 local solar days.
+- 100-year mean apparent solar-longitude cycle: approximately 363.221996 Earth-standard days (396.242177 local days).
 - Earth-2319 solar day: **22 hours**.
 - Earth-2319 common civil year: **396 local solar days**, divided into two 32-day, eight 33-day and two 34-day months; a 397th intercalary day is inserted under the proposed 128-year rule.
 
@@ -52,7 +53,8 @@ The orbital periods below are calculated from the proposed semi-major axes using
 | Apoapsis distance | Approximately 151.532 million km |
 | Keplerian two-body orbital period | Approximately 363.21927 Earth-standard days |
 | 100-year mean apparent solar-longitude cycle | Approximately 363.221996 Earth-standard days |
-| Calendar year | 396 local solar days |
+| Common civil year | 396 local solar days |
+| Leap civil year | 397 local solar days |
 
 ### Why these dimensions?
 The creator established that Earth-2319 has a smaller diameter than Earth, but had not selected its mass or gravity. The proposed radius is 94% of Earth's radius and its mass is 88% of Earth's mass. This combination gives surface gravity close to Earth's while producing a slightly higher mean density.
@@ -72,7 +74,7 @@ The labels are temporary. Names will be developed after the project's language a
 |---:|---|---:|---:|---:|---:|---:|---:|---|
 | I | Rocky | 0.39 AU | 58.34 million km | 88.96 Earth days | 0.055 M⊕ | 0.38 R⊕ | 0.38 g | 58.6 Earth days, prograde |
 | II | Rocky | 0.70 AU | 104.72 million km | 213.92 Earth days | 0.65 M⊕ | 0.88 R⊕ | 0.84 g | 34 Earth hours, prograde |
-| III — Earth-2319 | Terrestrial | 0.996295 AU | 149.044 million km | 363.2220167 Earth days | 0.88 M⊕ | 0.94 R⊕ | 0.996 g | 22-hour solar day |
+| III — Earth-2319 | Terrestrial | 0.996290 AU | 149.043 million km | 363.21927 Earth days (Keplerian); 363.221996-day mean apparent solar-longitude cycle | 0.88 M⊕ | 0.94 R⊕ | 0.996 g | 22-hour solar day |
 | IV | Rocky | 1.52 AU | 227.39 million km | 684.48 Earth days | 0.18 M⊕ | 0.56 R⊕ | 0.57 g | 25 Earth hours, prograde |
 | V | Gas giant | 5.20 AU | 777.91 million km | 4,331.15 Earth days | 220 M⊕ | 10.8 R⊕ | 1.89 g* | 10.5 Earth hours, prograde |
 | VI | Gas giant | 9.60 AU | 1,436.14 million km | 10,864.37 Earth days | 85 M⊕ | 9.4 R⊕ | 0.96 g* | 11.2 Earth hours, prograde |
@@ -205,7 +207,7 @@ The Oort-like cloud is a theoretical outer-system feature, not a directly observ
 
 ## 10. LEAP-YEAR RECALCULATION STATUS
 
-The common civil year remains 396 local days, with a 397th intercalary day under the proposed 128-year rule (31 leap days per cycle). The mean astronomical-year target is 396.2422 local days. The revised semi-major axis of 0.996295 AU and mean period of 363.2220167 Earth-standard days are first-order Keplerian proposals. The old lunar N-body calibration must be rerun; do not treat the former 376,681 km value or its derived precession rates as current.
+The common civil year remains 396 local days, with a 397th intercalary day under the proposed 128-year rule (31 leap days per cycle). The mean astronomical-year target is 396.2422 local days. The initial 0.996295-AU / 363.2220167-day first-order estimate is historical and superseded by the 100-year model below. Do not treat the former 376,681 km lunar value or its derived precession rates as current.
 
 
 ## 11. 100-YEAR LEAP-MODEL RECALIBRATION
