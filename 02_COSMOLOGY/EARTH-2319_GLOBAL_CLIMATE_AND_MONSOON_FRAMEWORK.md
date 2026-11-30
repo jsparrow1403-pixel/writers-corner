@@ -28,7 +28,7 @@ The climate framework must respect these established facts while testing how the
 
 ## 2. STELLAR ENERGY INPUT
 
-At a mean orbital distance of 0.995889 AU from a one-solar-luminosity star, Earth-2319 receives approximately 1.00745 times Earth's present solar irradiance at the top of the atmosphere.
+At a mean orbital distance of 0.996290 AU from a one-solar-luminosity star, Earth-2319 receives approximately 1.00746 times Earth's present solar irradiance at the top of the atmosphere.
 
 With eccentricity 0.0167, the approximate star–planet distances are:
 - Periapsis: approximately 0.9796 AU.
@@ -192,3 +192,8 @@ These sources support the physical principles and model sensitivities. They do n
 
 **End of framework.**  
 **Status reminder:** This document is a scientific planning framework, not a completed climate simulation and not approved canon.
+
+
+## 11. UPDATED ORBITAL INPUT FROM THE 100-YEAR MODEL
+
+The current provisional semi-major axis is 0.996290 AU. A 100-year full-system point-mass integration measures a mean apparent solar-longitude cycle of 363.221996 Earth-standard days, equivalent to 396.242177 local days. This is close to the selected 396.2422-local-day calendar target. The orbital update changes the mean stellar irradiance only slightly, to approximately 1.00746 Earth solar constants. The climate framework remains a first-pass physical plan; this is not a global circulation simulation.
