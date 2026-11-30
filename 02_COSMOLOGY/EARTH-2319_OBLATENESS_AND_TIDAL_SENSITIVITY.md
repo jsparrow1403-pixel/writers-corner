@@ -160,3 +160,8 @@ These sources support the equations and known dependencies. They do not determin
 ---
 
 **End of report.**
+
+
+## 8. FOLLOW-UP J₂ INTEGRATION RESULT
+
+The provisional J₂=0.00122 case has now been integrated for 100 years with an explicit spin-axis convention (north pole tilted 23.5° toward +90° solar longitude at the reference epoch). The Moon retunes to approximately 376,706.18 km and retains a 30.2499999-Earth-day mean synodic interval. Matched 9-minute point-mass and J₂ runs show ecliptic-reference nodal regression changing from −20.07597°/year to −20.07758°/year, and apsidal advance from +42.86472°/year to +42.86603°/year. See [J₂ Integration and Lunar Recalibration](EARTH-2319_J2_INTEGRATION_AND_LUNAR_RECALIBRATION.md). The spin-axis convention remains a proposal and tides are still excluded.
