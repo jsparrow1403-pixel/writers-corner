@@ -21,7 +21,7 @@
 | Universe Foundation | IN PROGRESS |
 | Earth-2319 Initial World Brief | RECORDED — DRAFT |
 | Earth-2319 Continents and Oceans Register | RECORDED — DRAFT |
-| Earth-2319 Creator Clarifications 01 | RECORDED — DRAFT |
+| Earth-2319 Creator Clarifications 01 | RECORDED — DRAFT |\n| Earth-2319 Home Galaxy and Stellar System | PROPOSAL — Creator review pending |\n| Earth-2319 Planetary Data and Moons | PROPOSAL — Creator review pending |\n| Earth-2319 Orbital Mechanics, Calendar and Navigation | PROPOSAL — Creator review pending |
 
 ---
 
@@ -106,7 +106,7 @@ Every assignment must receive a unique Task ID.
 | WC-004 | Establish universe concept | Creator + ChatGPT | IN PROGRESS |
 | WC-005 | Record initial Earth-2319 world foundation and prepare clarifications | Creator + ChatGPT | IN PROGRESS |
 | WC-006 | Record Earth-2319 continents, oceans, ocean connections and navigable routes | Creator + ChatGPT | RECORDED — DRAFT |
-| WC-007 | Record first Earth-2319 continuity review and creator clarifications | Creator + ChatGPT | RECORDED — DRAFT |
+| WC-007 | Record first Earth-2319 continuity review and creator clarifications | Creator + ChatGPT | RECORDED — DRAFT |\n| WC-008 | Design proposed home galaxy, star system, planetary architecture, orbital calendar and celestial navigation foundation | ChatGPT (creator-authorised proposal) | PROPOSAL — CREATOR REVIEW PENDING |
 
 New tasks must be added as the project develops.
 
@@ -124,7 +124,7 @@ Record significant creator decisions here.
 | DEC-004 | Hermes installation | Postponed due to hardware and connectivity limitations; project continues without Hermes | 2026-11-23 |
 | DEC-005 | Development workflow | GitHub-first development with ChatGPT and manual AI collaboration | 2026-11-23 |
 | DEC-006 | World foundation | Begin original world development with Earth-2319; initial material is recorded as a draft pending further clarification | 2026-11-26 |
-| DEC-007 | Earth-2319 clarifications | First continuity review answers recorded; unresolved points remain open and no withheld story details are to be inferred | 2026-11-29 |
+| DEC-007 | Earth-2319 clarifications | First continuity review answers recorded; unresolved points remain open and no withheld story details are to be inferred | 2026-11-29 |\n| DEC-008 | Cosmology design authority | Creator authorised ChatGPT to propose the home galaxy, star, planets, moons, orbital parameters, physics and celestial navigation architecture; proposals remain subject to creator approval | 2026-11-30 |
 
 No AI-generated decision may be entered as a creator decision without confirmation.
 
