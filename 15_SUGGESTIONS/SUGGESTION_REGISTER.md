@@ -1,0 +1,149 @@
+# WRITER'S CORNER — MASTER SUGGESTION REGISTER
+
+**Archive status:** ACTIVE  
+**Scope:** All currently retrievable suggestions from Writer's Corner planning and Earth-2319 development.  
+**Important:** Status tracks work progress, not canon approval. All creator decisions remain with the creator.
+
+---
+
+## A. COSMOLOGY AND ASTRONOMY
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-001 | Use a coherent home-galaxy and stellar-system architecture, including the central star, planets, black hole, dwarf planets, asteroids, nebulae and galactic landmarks. | IMPLEMENTED / RECORDED | Existing home-galaxy and stellar-system proposal; creator review pending. |
+| SG-COS-002 | Keep all planetary masses, distances, rotations, orbital periods and gravitational parameters internally consistent. | IMPLEMENTED / NEXT | Planetary register and orbital audit exist; continue cross-checks and correct discrepancies. |
+| SG-COS-003 | Preserve the creator-established 22-hour local solar day and test its sidereal-rotation relationship. | IMPLEMENTED / RECORDED | Current proposal distinguishes solar day from sidereal rotation. |
+| SG-COS-004 | Test a 12-month calendar with 33 local days per month, giving a 396-day year. | IMPLEMENTED / CREATOR REVIEW | Calendar framework recorded; 33-day months and 396-day year remain proposals, not creator-approved canon. |
+| SG-COS-005 | Match the Moon's synodic phase cycle to the proposed 33-day civil month, while separately calculating the sidereal month. | IMPLEMENTED / RECORDED | Lunar period relationship calculated; full physical lunar integration remains next. |
+| SG-COS-006 | Use Hindu Nakshatra tradition as a structural and cultural reference, but determine the number and geometry before naming anything. | IMPLEMENTED / RECORDED | Unnamed 27-sector grid documented; historical 28-member alternatives retained for comparison. |
+| SG-COS-007 | Compare 27 equal divisions with historical 28-member arrangements; do not assume the traditional extra member means 28 equal sectors. | IMPLEMENTED / RESEARCH | 27-sector working grid chosen for investigation; historical variants still require source review. |
+| SG-COS-008 | Use one shared celestial division grid for the Moon, star and all visible planets rather than separate grids per body. | IMPLEMENTED / RECORDED | Defined in the celestial observation framework. |
+| SG-COS-009 | Establish a fixed reference plane, zero longitude and reference epoch before assigning bodies to sectors. | IMPLEMENTED / RECORDED | Provisional ecliptic frame and Year 1 equinox epoch documented; reference direction remains provisional. |
+| SG-COS-010 | Calculate orbital elements for all planets so actual sky positions can be calculated, rather than relying on orbital periods alone. | IMPLEMENTED / RECORDED | First-pass orbital element register created; parameters are design choices requiring review. |
+| SG-COS-011 | Run planetary N-body tests and compare integration timesteps to check numerical reliability. | IMPLEMENTED / RECORDED | 10,000-year two-timestep screening now documented; longer integrations remain next. |
+| SG-COS-012 | Investigate possible mean-motion resonances among outer planets, especially the near 5:2 and 2:1 period ratios. | NEXT / IN PROGRESS | Calculate resonant angles and determine libration versus circulation. |
+| SG-COS-013 | Add Earth-2319's Moon to a nested N-body model and investigate nodal/apsidal precession and tidal evolution. | NEXT | Moon orbital model documented; full perturbed integration pending. |
+| SG-COS-014 | Generate a complete daily geometric ephemeris for the 396-day calendar. | IMPLEMENTED / RECORDED | 396-row CSV created; model is first-pass geometric, not precision apparent ephemeris. |
+| SG-COS-015 | Calculate sector entry/exit times, retrograde loops and stationary points for the Moon and planets. | NEXT | Derive event tables from the daily ephemeris with interpolation and later refine with integrated apparent positions. |
+| SG-COS-016 | Add apparent-position corrections, light-time, aberration, precession/nutation and uncertainty estimates after the geometric model is stable. | FUTURE / RESEARCH | Required for precision almanacs and navigation. |
+| SG-COS-017 | Create a celestial observation calendar including lunar phases, equinoxes, solstices, conjunctions, oppositions and planetary stations. | NEXT | Build on the 396-day ephemeris; confirm epoch and time standard first. |
+| SG-COS-018 | Create a sky atlas based on the actual starfield visible from Earth-2319's different galaxy; do not copy Earth's constellations automatically. | FUTURE / RESEARCH | Coordinate with the home-galaxy and celestial-atlas proposals. |
+| SG-COS-019 | Develop a traditional celestial-navigation system using stars, planets, the Moon, local solar time and reference meridians. | FUTURE | Requires sky atlas, time standard, meridian and navigational methods. |
+| SG-COS-020 | Separate sidereal celestial divisions from equinox-based seasonal coordinates to avoid precession confusion. | IMPLEMENTED / RECORDED | Coordinate framework distinguishes fixed stellar reference from seasonal longitude. |
+| SG-COS-021 | Calculate polar daylight/night and solar declination for both polar continents. | IMPLEMENTED / NEXT | First-pass daylight estimates included in CSV; improve after geographic coordinates and atmospheric refraction are defined. |
+| SG-COS-022 | Investigate whether celestial observations can be compared with rainfall records in Wetland and Wasteland. | FUTURE / RESEARCH | Test statistical correlation; do not assume celestial positions cause rain. |
+| SG-COS-023 | Keep physical meteorology distinct from cultural or astrological interpretations of celestial events. | IMPLEMENTED / GOVERNANCE | Weather mechanisms remain atmospheric, oceanic and geographic unless creator later establishes a separate fictional phenomenon. |
+| SG-COS-024 | Defer all sector names, star anchors, mythology and cultural meanings until the mathematical and observational blueprint is complete. | CREATOR INSTRUCTION / ACTIVE | Naming explicitly deferred by creator. |
+
+---
+
+## B. GEOGRAPHY, CLIMATE AND OCEANS
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-WLD-001 | Maintain a structured geographical register for all eight historical continents and four oceans. | IMPLEMENTED / RECORDED | Continents and oceans document exists. |
+| SG-WLD-002 | Create a map and check continent positions, land connections, island chains and navigable passages against the written register. | FUTURE | Needed before detailed climate and trade-route work. |
+| SG-WLD-003 | Define the four visible ocean-meeting boundaries and investigate the physical mechanisms that could preserve visible colour differences. | FUTURE / RESEARCH | Examine water masses, sediments, salinity, temperature, plankton and currents; do not assume an impermeable boundary. |
+| SG-WLD-004 | Build bathymetric profiles for the oceans, especially the unexplored Kaal and Dakhkan oceans and the submerged Forgotten Kingdom. | FUTURE / RESEARCH | Preserve creator-established depth mysteries; research physical plausibility without inventing hidden lore. |
+| SG-WLD-005 | Develop regional climate profiles separately for each continent rather than applying one global climate pattern. | NEXT / FUTURE | Include latitude, elevation, prevailing winds, ocean currents, rain shadows and seasonal circulation. |
+| SG-WLD-006 | Explain Wetland's unpredictable rainfall through a coherent climate and circulation model. | NEXT / RESEARCH | Investigate moisture supply, monsoon variability, topography, convection and ocean influences. |
+| SG-WLD-007 | Explain Wasteland's rarity of rainfall through circulation, continentality, rain shadows and moisture transport. | NEXT / RESEARCH | Do not use Nakshatras as a substitute for physical meteorology. |
+| SG-WLD-008 | Develop the five-season system while distinguishing astronomical seasons from the climatic monsoon season. | IMPLEMENTED / NEXT | Calendar framework records this distinction; regional month-season assignments remain open. |
+| SG-WLD-009 | Map the Himalaya-like ranges, other mountain systems, river sources and drainage basins. | FUTURE | Required for village geography, climate and travel continuity. |
+| SG-WLD-010 | Preserve the Forgotten Kingdom's mystery while researching realistic submergence, continental geology and deep-sea archaeology. | FUTURE / RESEARCH | Do not invent its cause, history or secret explanation. |
+
+---
+
+## C. BIODIVERSITY, ECOSYSTEMS AND RESTORATION
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-ECO-001 | Research biomes and habitats before assigning species to continents. | NEXT | Perplexity ecological Assignment 01 is the first research task. |
+| SG-ECO-002 | Research mammals and birds individually, including size, behaviour, habitat and ecological role. | FUTURE / RESEARCH | Assignment 02. |
+| SG-ECO-003 | Research reptiles and amphibians individually, including extinct-like forms where evidence supports them. | FUTURE / RESEARCH | Assignment 03. |
+| SG-ECO-004 | Research aquatic biodiversity and deep-sea life, including the oceans' distinct conditions. | FUTURE / RESEARCH | Assignment 04. |
+| SG-ECO-005 | Research insects and invertebrates as essential ecosystem participants. | FUTURE / RESEARCH | Assignment 05. |
+| SG-ECO-006 | Research plant diversity, forest structure, grasslands and ecological succession. | FUTURE / RESEARCH | Assignment 06. |
+| SG-ECO-007 | Research extinct and prehistoric species as evidence-based inspiration rather than assuming every extinct animal survives. | FUTURE / RESEARCH | Assignment 07. |
+| SG-ECO-008 | Research food webs, co-evolution, pollination, seed dispersal, decomposition and ecological restoration. | FUTURE / RESEARCH | Assignment 08. |
+| SG-ECO-009 | Avoid a blanket size multiplier for all animals; assess unusual size species by species. | CREATOR DIRECTION / ACTIVE | Individual examples and ecological roles to be researched. |
+| SG-ECO-010 | Study how animals, insects, plants and humans contribute to ecosystem recovery after the historical calamity. | FUTURE / RESEARCH | Distinguish ecological processes from claims of conscious coordinated action. |
+| SG-ECO-011 | Preserve the creator's principle that nature and living beings are interdependent in the world design. | CREATOR DIRECTION / ACTIVE | Do not redefine the creator's unrevealed lore or explain withheld categories. |
+
+---
+
+## D. HISTORY, CIVILISATION AND SETTLEMENTS
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-HIS-001 | Maintain three connected timelines: Past, Present and Future. | IMPLEMENTED / RECORDED | Foundation and clarification documents record the structure. |
+| SG-HIS-002 | Build the calamity chronology carefully, including disaster, disease, survival and recovery. | NEXT | Preserve unknown phenomenon and creator-held mysteries; do not invent the explanation. |
+| SG-HIS-003 | Separate the 60–70-year ecological recovery period from the later peaceful generations. | IMPLEMENTED / RECORDED | Creator's timeline clarifications recorded. |
+| SG-HIS-004 | Develop the hidden village's geography, subsistence, trade and relationship with nearby settlements. | FUTURE | Use creator-established population, isolation, farming and social details. |
+| SG-HIS-005 | Build historical records through elders, stories, performances and age-appropriate teaching. | CREATOR DIRECTION / ACTIVE | Preserve the creator's teaching tradition; detail later. |
+| SG-HIS-006 | Research how kingdoms and communities rebuild after environmental catastrophe without turning the event into a war. | FUTURE / RESEARCH | Disaster and disease are creator-established, not a war. |
+
+---
+
+## E. CHARACTERS, LANGUAGE, CULTURE AND STORY
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-CHR-001 | Maintain a character register and relationship register before introducing characters into the narrative. | IMPLEMENTED / RECORDED | Character files exist; update only with creator permission. |
+| SG-CHR-002 | Preserve exact creator-approved family trees and distinguish confirmed relationships from speculation. | ACTIVE GOVERNANCE | No additional relationships should be invented. |
+| SG-CHR-003 | Develop the language before final names for months, celestial divisions, places and cultural institutions. | CREATOR ROADMAP / FUTURE | Language development is an earlier planned stage. |
+| SG-CHR-004 | Develop clothing and visual design after cultural, environmental and material context is established. | FUTURE | Keep designs consistent with geography, climate and social life. |
+| SG-CHR-005 | Develop main and side-character histories before writing the full connected story. | CREATOR ROADMAP / FUTURE | Follow the creator's chosen sequence. |
+| SG-CHR-006 | Explore possible events and consequences across the three timelines without prematurely revealing mysteries. | CREATOR DIRECTION / ACTIVE | Maintain a separate event and continuity log when that stage begins. |
+| SG-CHR-007 | Establish one consistent narrative rhythm after character development and timeline planning. | FUTURE | Avoid rushing the opening story. |
+
+---
+
+## F. PROJECT OPERATIONS AND AI COLLABORATION
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-OPS-001 | Use GitHub as the central record for project documents, decisions, research and proposals. | IMPLEMENTED | Private repository and directory structure exist. |
+| SG-OPS-002 | Keep Creator's Law and explicit creator approval as the authority for canon. | IMPLEMENTED / GOVERNANCE | Existing project rules. |
+| SG-OPS-003 | Keep research, proposals, rejected ideas and approved canon in clearly separated records. | IMPLEMENTED / GOVERNANCE | Existing status classifications; suggestions archive now adds project-wide traceability. |
+| SG-OPS-004 | Use separate research assignments and retain original Perplexity exports and sources. | IMPLEMENTED / NEXT | Research archive structure exists; Assignment 01 is first pending submission. |
+| SG-OPS-005 | Use different AI agents for research, independent review, storytelling and knowledge archiving. | FUTURE / OPTIONAL | Manual workflow; agent setup is not a blocker. |
+| SG-OPS-006 | Keep Hermes setup postponed until hardware and connectivity are suitable. | DEFERRED | Project continues without Hermes. |
+| SG-OPS-007 | Record each new suggestion and update its status when work begins or is completed. | IMPLEMENTED / ACTIVE | This folder is the central register. |
+| SG-OPS-008 | Keep a changelog of corrections to technical calculations and withdraw superseded figures explicitly. | IMPLEMENTED / ACTIVE | Applied to the lunar-distance correction and N-body report audit. |
+
+---
+
+## G. CURRENT PRIORITY QUEUE
+
+### Immediate / active
+1. Complete and review the second-timestep planetary stability test — recorded.
+2. Analyse the candidate outer-planet resonances using resonant angles.
+3. Integrate the Moon with Earth-2319 and the star.
+4. Refine sector crossings and planetary stationary/retrograde events.
+5. Expand the astronomical observation calendar.
+6. Review the 27-sector grid and its coordinate epoch.
+7. Start ecological Assignment 01: biomes and habitats.
+
+### After the above
+1. Add apparent-position corrections and uncertainty estimates.
+2. Extend the planetary stability test to longer intervals.
+3. Add major planetary satellites and test their stability.
+4. Develop a real sky atlas for the different galaxy.
+5. Connect regional climate models with the astronomical calendar.
+6. Build celestial navigation methods.
+
+### Later worldbuilding
+1. Detailed continent maps and mountain/rivers.
+2. Ecosystem and species assignments.
+3. Historical recovery and civilization details.
+4. Language, place names and cultural naming.
+5. Character and story expansion.
+
+---
+
+## H. RECORD KEEPING NOTE
+
+This register consolidates suggestions that are recoverable from the existing Writer's Corner planning context and project documents. It should be treated as a living archive, not a claim that every sentence ever suggested in every past chat has been recovered. When older notes or additional suggestions are surfaced, add them with a new ID and preserve their original status and context.
+
+**Creator authority remains final. A recorded suggestion is not an approved world fact.**
