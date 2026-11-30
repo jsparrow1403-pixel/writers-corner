@@ -16,9 +16,9 @@ The initial planetary architecture uses:
 - Central star luminosity: **1.00 solar luminosity**.
 - Eight major planets.
 - Low-eccentricity, broadly coplanar orbits for long-term stability.
-- Earth-2319 orbital period: **363 Earth-standard days**.
+- Earth-2319 mean orbital period: **363.2220167 Earth-standard days** (provisional leap-year calibration).
 - Earth-2319 solar day: **22 hours**.
-- Earth-2319 calendar: **396 local solar days**, divided into two 32-day, eight 33-day and two 34-day months.
+- Earth-2319 common civil year: **396 local solar days**, divided into two 32-day, eight 33-day and two 34-day months; a 397th intercalary day is inserted under the proposed 128-year rule.
 
 For a star with one solar mass, Kepler's third law in Solar System units is:
 
@@ -46,11 +46,11 @@ The orbital periods below are calculated from the proposed semi-major axes using
 | Sidereal rotation period | Approximately 21 h 56 min 40 s |
 | Axial tilt | 23.5° |
 | Orbital eccentricity | 0.0167 |
-| Semi-major axis | 0.995889 AU |
-| Mean distance from star | 148.98 million km |
-| Periapsis distance | Approximately 146.49 million km |
-| Apoapsis distance | Approximately 151.47 million km |
-| Orbital period | 363 Earth-standard days |
+| Semi-major axis | 0.996295 AU |
+| Mean distance from star | 149.044 million km |
+| Periapsis distance | Approximately 146.555 million km |
+| Apoapsis distance | Approximately 151.533 million km |
+| Mean orbital period | 363.2220167 Earth-standard days |
 | Calendar year | 396 local solar days |
 
 ### Why these dimensions?
@@ -59,7 +59,7 @@ The creator established that Earth-2319 has a smaller diameter than Earth, but h
 This is physically possible as a composition choice, though the planet's internal structure and iron/silicate ratio should be examined in a later geophysics pass.
 
 ### Stellar energy received
-At 0.995889 AU from a one-solar-luminosity star, Earth-2319 receives approximately **1.008 times Earth's present solar irradiance** at the top of the atmosphere, averaged for the same orbital geometry. This is close to Earth-like and does not by itself require a radically different atmosphere.
+At 0.996295 AU from a one-solar-luminosity star, Earth-2319 receives approximately **1.00745 times Earth's present solar irradiance** at the top of the atmosphere, averaged for the same orbital geometry. This is close to Earth-like and does not by itself require a radically different atmosphere.
 
 ---
 
@@ -117,7 +117,7 @@ A single large natural satellite is proposed for Earth-2319.
 | Rotation | Synchronous / tidally locked (same face generally toward planet) |
 
 ### Why the lunar cycle matches the calendar
-Earth-2319 completes one orbit around its star in 396 local solar days. The Moon is calibrated to a mean phase cycle of approximately 33 local solar days. Individual conjunction-to-conjunction intervals vary, and the civil calendar uses two 32-day, eight 33-day and two 34-day months with a correction rule still under development.
+Earth-2319 completes one orbit around its star in 396 local solar days. The Moon's mean phase cycle remains a provisional target of approximately 33 local solar days. Individual conjunction-to-conjunction intervals vary. The common civil year uses two 32-day, eight 33-day and two 34-day months, with a separate leap day under the proposed 128-year rule. Lunar phase alignment must be recalculated against the revised orbital year.
 
 This gives:
 
@@ -125,7 +125,7 @@ This gives:
 12 	imes 33 = 396	ext{ local days}
 ]
 
-The Moon's mean sidereal period is about 27.923 Earth days (30.46 local days), while the mean phase-to-phase (synodic) cycle is 30.25 Earth days (33 local days). The semi-major axis of about 376,681 km is calibrated in a full star + eight planets + Earth-2319 + Moon point-mass model; earlier two-body and star–planet–Moon estimates are superseded. See the Lunar Perturbation and Calendar Alignment Report for the numerical test and limitations.
+The Moon's mean sidereal period is about 27.923 Earth days (30.46 local days), while the mean phase-to-phase (synodic) cycle is 30.25 Earth days (33 local days). The previously calibrated semi-major axis of about 376,681 km belongs to the earlier 363-day orbital-year model. It must be revalidated against the leap-year orbital revision before being treated as current. See the Lunar Perturbation and Calendar Alignment Report for the numerical test and limitations.
 
 ### Tides
 A Moon with roughly lunar mass at this distance can create substantial tides, with the exact strength depending on the planet's oceans, coastlines, seafloor geometry and orbital inclination. The four ocean meeting points and unusual ocean colours are not explained by this lunar model; those remain separate worldbuilding and research topics.
