@@ -22,11 +22,11 @@
 | SG-COS-010 | Calculate orbital elements for all planets so actual sky positions can be calculated, rather than relying on orbital periods alone. | IMPLEMENTED / RECORDED | First-pass orbital element register created; parameters are design choices requiring review. |
 | SG-COS-011 | Run planetary N-body tests and compare integration timesteps to check numerical reliability. | IMPLEMENTED / RECORDED | Corrected 10,000-year 1.0-day and 0.5-day timestep comparison documented; energy error reduced by about 4.04× in the finer run. Longer integrations remain next. |
 | SG-COS-012 | Investigate possible mean-motion resonances among outer planets, especially the near 5:2 and 2:1 period ratios. | NEXT / IN PROGRESS | Calculate resonant angles and determine libration versus circulation. |
-| SG-COS-013 | Add Earth-2319's Moon to a nested N-body model and investigate nodal/apsidal precession and tidal evolution. | NEXT | First two-body lunar orbit and calendar model documented; full perturbed integration pending. |
+| SG-COS-013 | Add Earth-2319's Moon to a nested N-body model and investigate nodal/apsidal precession and tidal evolution. | PARTLY IMPLEMENTED / NEXT | Star–Earth-2319–Moon integration calibrated the lunar phase cycle and measured nodal/apsidal precession; add the other planets, oblateness and tides next. |
 | SG-COS-014 | Generate a complete daily geometric ephemeris for the 396-day calendar. | IMPLEMENTED / RECORDED | 396-row CSV created with star, Moon, planets, sector IDs and daylight estimates; model is first-pass geometric, not precision apparent ephemeris. |
-| SG-COS-015 | Calculate sector entry/exit times, retrograde loops and stationary points for the Moon and planets. | PARTLY IMPLEMENTED / NEXT | 464 approximate sector-boundary crossings recorded; refine event times and calculate stationary points from integrated apparent positions. |
+| SG-COS-015 | Calculate sector entry/exit times, retrograde loops and stationary points for the Moon and planets. | PARTLY IMPLEMENTED / NEXT | 464 approximate planetary boundary crossings and a Year 1 perturbed lunar phase table recorded; refine crossings and calculate stationary points from integrated apparent positions. |
 | SG-COS-016 | Add apparent-position corrections, light-time, aberration, precession/nutation and uncertainty estimates after the geometric model is stable. | FUTURE / RESEARCH | Required for precision almanacs and navigation. |
-| SG-COS-017 | Create a celestial observation calendar including lunar phases, equinoxes, solstices, conjunctions, oppositions and planetary stations. | PARTLY IMPLEMENTED / NEXT | First observation calendar and solar turning points documented; refine lunar phases, conjunctions, oppositions and stations. |
+| SG-COS-017 | Create a celestial observation calendar including lunar phases, equinoxes, solstices, conjunctions, oppositions and planetary stations. | PARTLY IMPLEMENTED / NEXT | First observation calendar, solar turning points and 49 Year 1 lunar phase events documented; refine apparent positions, conjunctions, oppositions and stations. |
 | SG-COS-018 | Create a sky atlas based on the actual starfield visible from Earth-2319's different galaxy; do not copy Earth's constellations automatically. | FUTURE / RESEARCH | Coordinate with the home-galaxy and celestial-atlas proposals. |
 | SG-COS-019 | Develop a traditional celestial-navigation system using stars, planets, the Moon, local solar time and reference meridians. | FUTURE | Requires sky atlas, time standard, meridian and navigational methods. |
 | SG-COS-020 | Separate sidereal celestial divisions from equinox-based seasonal coordinates to avoid precession confusion. | IMPLEMENTED / RECORDED | Coordinate framework distinguishes fixed stellar reference from seasonal longitude. |
@@ -147,3 +147,16 @@
 This register consolidates suggestions that are recoverable from the existing Writer's Corner planning context and project documents. It should be treated as a living archive, not a claim that every sentence ever suggested in every past chat has been recovered. When older notes or additional suggestions are surfaced, add them with a new ID and preserve their original status and context.
 
 **Creator authority remains final. A recorded suggestion is not an approved world fact.**
+
+
+## I. NEW SUGGESTIONS FROM THE 28TH-DIVISION AND CALENDAR REVIEW
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-025 | Treat the proposed 28th as a rare auspicious occurrence rather than automatically making it a 28th equal angular sector. | CREATOR REVIEW / RESEARCH | Compare a historical narrow 28th interval with a separate rare event-window; no names or trigger selected. |
+| SG-COS-026 | Explore a non-linear civil calendar with 32-, 33- and 34-day months while preserving a 396-local-day year. | IMPLEMENTED / CREATOR REVIEW | 40-year first-pass model shows 32/33/34 date-to-date months; balanced correction rules documented. |
+| SG-COS-027 | Recalibrate the Moon's semi-major axis using stellar perturbations rather than relying only on an isolated two-body calculation. | IMPLEMENTED / NEXT | Calibrated to about 376,697 km in a star–Earth-2319–Moon model; add all planets, oblateness and tides. |
+| SG-COS-028 | Calculate lunar nodal regression, apsidal precession and actual phase interval variation. | IMPLEMENTED / NEXT | First-pass values recorded in the lunar perturbation report; longer and fuller integration pending. |
+| SG-COS-029 | Test outer-planet resonance angles at multiple timesteps, not just period ratios. | IMPLEMENTED / NEXT | Planet V/VI shows bounded 5:2 critical-angle behaviour; Planet VII/VIII near-2:1 angles circulate over 10,000 years. Extend validation. |
+| SG-COS-030 | Keep the 28th celestial event and the calendar intercalation rule distinct until a measurable trigger and recurrence rate are chosen. | ACTIVE GOVERNANCE | The narrow angular interval recurs every sidereal lunar orbit; a genuinely rare event requires an additional condition. |
+
