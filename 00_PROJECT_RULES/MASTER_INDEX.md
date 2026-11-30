@@ -38,6 +38,9 @@ Purpose: Creation, existence, time, space, celestial bodies and planes of existe
 - [EARTH-2319_HOME_GALAXY_AND_STELLAR_SYSTEM.md](../02_COSMOLOGY/EARTH-2319_HOME_GALAXY_AND_STELLAR_SYSTEM.md) — Proposed home galaxy, galactic black hole, local stellar neighbourhood, star and system architecture. Status: PROPOSAL.
 - [EARTH-2319_PLANETARY_DATA_AND_MOONS.md](../02_COSMOLOGY/EARTH-2319_PLANETARY_DATA_AND_MOONS.md) — Calculated eight-planet register, Earth-2319 physical parameters, Moon proposal and small-body regions. Status: PROPOSAL.
 - [EARTH-2319_ORBITAL_MECHANICS_CALENDAR_AND_NAVIGATION.md](../02_COSMOLOGY/EARTH-2319_ORBITAL_MECHANICS_CALENDAR_AND_NAVIGATION.md) — Proposed orbital mechanics, 22-hour day, 396-day calendar, lunar cycle, seasons and celestial-navigation foundations. Status: PROPOSAL.
+- [EARTH-2319_SATELLITES_RINGS_AND_DWARF_PLANETS.md](../02_COSMOLOGY/EARTH-2319_SATELLITES_RINGS_AND_DWARF_PLANETS.md) — Proposed satellite catalogue, planetary rings, dwarf planets, asteroid populations and comets. Status: PROPOSAL.
+- [EARTH-2319_CELESTIAL_ATLAS_AND_CONSTELLATIONS.md](../02_COSMOLOGY/EARTH-2319_CELESTIAL_ATLAS_AND_CONSTELLATIONS.md) — Proposed celestial coordinate framework, pole markers, star references and principal constellations for navigation. Status: PROPOSAL.
+- [EARTH-2319_NEARBY_STARS_NEBULAE_AND_GALACTIC_LANDMARKS.md](../02_COSMOLOGY/EARTH-2319_NEARBY_STARS_NEBULAE_AND_GALACTIC_LANDMARKS.md) — Proposed nearby stellar neighbourhood, clusters, nebulae and galactic landmarks. Status: PROPOSAL.
 
 ### 03 — HISTORY
 Purpose: Historical eras, timelines, events, discoveries and the rise and fall of civilizations.
