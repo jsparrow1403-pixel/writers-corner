@@ -200,11 +200,11 @@ Before names are assigned, the following work remains:
 
 ## 11. TECHNICAL CHECK — LUNAR DISTANCE
 
-The current planetary proposal uses approximately 0.88 Earth masses for Earth-2319, 0.0123 Earth masses for its Moon, and a mean lunar separation near 374,295 km.
+The current planetary proposal uses approximately 0.88 Earth masses for Earth-2319 and 0.0123 Earth masses for its Moon.
 
-**Recalculation correction:** using the two-body Kepler relation with the combined planet-plus-Moon mass gives a sidereal period of approximately **27.9230 Earth days** at 374,295 km. This matches the calendar-derived target of approximately 27.9231 Earth days to within rounding. The earlier statement in this document that the period was about 27.96 days, and the suggested replacement distance of 373,957 km, were incorrect and are withdrawn.
+The isolated two-body estimate of 374,296 km has been superseded. A star–Earth-2319–Moon numerical model recalibrated the lunar semi-major axis to approximately **376,697 km** to match the target mean synodic period of 30.25 Earth days (33 local days). The model also calculates first-pass nodal regression, apsidal precession and phase-interval variation. See [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md).
 
-The calculation uses the proposed masses and treats the listed mean separation as the semi-major axis. The eccentricity affects the varying instantaneous distance and speed, but not the Keplerian period for a fixed semi-major axis. Perturbations and long-term tidal evolution remain separate checks.
+This calibrated distance is specific to the current simplified three-body model. Perturbations from other planets, Earth-2319's oblateness and tidal evolution remain to be added.
 
 ## 12. RESEARCH REFERENCES
 
@@ -379,3 +379,19 @@ A separate technical design study has been added:
 The current recommendation is to keep the 27 equal sectors as the working coordinate grid while testing a second layer for the special 28th. A narrow unequal interval has historical precedents, but such an interval is crossed by the Moon every sidereal orbit; it is not rare by itself. A rare auspicious event therefore needs an additional condition, such as a specific lunar/planetary geometry. No condition, name or cultural meaning is selected yet.
 
 The civil calendar remains 12 × 33 = 396 local days. A 34-day month is not required by the existence of a celestial sector. Two 34-day months with the other ten months at 33 days would produce 398 days; a compensating adjustment would be required if 396 days were retained. We should not introduce such a change without a separate calendar design decision.
+
+
+## 17. CREATOR'S SPECIAL 28TH AND VARIABLE-MONTH PROPOSAL
+
+The creator has suggested that the 28th should be auspicious and occur rarely, potentially creating a non-linear calendar rhythm. This is being explored without naming any divisions.
+
+Two concepts are being kept separate:
+1. A narrow unequal 28th angular interval, inspired by historical 28-member systems. This is crossed by the Moon once per sidereal lunar orbit and is not rare by itself.
+2. A rare 28th calendar occurrence or event, triggered by a defined astronomical configuration or calendar-correction condition. Its recurrence rate cannot be calculated until the trigger is specified.
+
+A first-pass lunar model shows that conjunction-based civil months can fall on 32-, 33- or 34-day date intervals. In a 40-year test, twelve-lunation blocks sometimes totalled 395, 396 or 397 local dates. A correction rule can preserve a 396-day year, for example by pairing a 34-day month with a 32-day month where necessary.
+
+Companion proposals:
+- [27 Plus Special 28th Celestial Division Model](EARTH-2319_27_PLUS_SPECIAL_28TH_CELESTIAL_DIVISION_MODEL.md)
+- [Variable Month and Intercalation Model](EARTH-2319_VARIABLE_MONTH_AND_INTERCALATION_MODEL.md)
+- [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md)
