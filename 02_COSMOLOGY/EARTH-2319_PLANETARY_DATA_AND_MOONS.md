@@ -107,7 +107,7 @@ A single large natural satellite is proposed for Earth-2319.
 | Number of major moons | 1 |
 | Mean diameter | Approximately 3,474 km |
 | Mass | Approximately 0.0123 Earth masses |
-| Mean orbital distance | Approximately 374,295 km |
+| Calibrated semi-major axis | Approximately 376,697 km |
 | Orbital eccentricity | 0.055 |
 | Approximate closest distance | 353,709 km |
 | Approximate farthest distance | 394,881 km |
@@ -125,7 +125,7 @@ This gives:
 12 	imes 33 = 396	ext{ local days}
 ]
 
-The Moon's orbital period relative to the distant stars is shorter than its phase cycle because Earth-2319 itself moves around its star. The proposed sidereal month is about 30.46 local day-length units, while the phase-to-phase (synodic) month is 33 local days.
+The Moon's mean sidereal period is about 27.923 Earth days (30.46 local days), while the mean phase-to-phase (synodic) cycle is 30.25 Earth days (33 local days). The semi-major axis of about 376,697 km is calibrated in a first-pass star–Earth-2319–Moon model to account for stellar perturbations; the older 374,295 km value was an isolated two-body estimate and is superseded. See the Lunar Perturbation and Calendar Alignment Report for the numerical test and limitations.
 
 ### Tides
 A Moon with roughly lunar mass at this distance can create substantial tides, with the exact strength depending on the planet's oceans, coastlines, seafloor geometry and orbital inclination. The four ocean meeting points and unusual ocean colours are not explained by this lunar model; those remain separate worldbuilding and research topics.
