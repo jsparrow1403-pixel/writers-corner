@@ -149,7 +149,7 @@ The creator established that the polar regions have distinctive seasonal pattern
 ## 6. THE MOON AND THE 33-DAY MONTH
 
 The proposed Moon has:
-- Mean orbital distance: approximately 373,957 km.
+- Mean orbital distance: approximately 374,295 km.
 - Sidereal orbital period: approximately 30.4615 local day-length units, or 27.923 Earth days.
 - Synodic phase cycle: exactly 33 local solar days in the design model.
 
