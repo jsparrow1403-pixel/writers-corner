@@ -88,3 +88,11 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - Month order is not fixed; it will be chosen after the lunar phase sequence and solar turning points are compared.
 - A possible four-block grouping uses two 99-day blocks (32+33+34) and two 99-day blocks (33+33+33). This is a civil-calendar grouping only, not a claim that astronomical seasons are equal in length.
 - Seasonal variation is driven by orbital geometry and axial tilt; monsoon is a regional climatic circulation/rainfall regime. The calendar records seasonal transitions but does not cause weather.
+
+
+## Variable calendar and lunar phase distinction
+
+- The creator-approved civil calendar distribution is 2×32 + 8×33 + 2×34 = 396 local days.
+- Do not assume every civil month begins at a new Moon. The 40-year conjunction-date sample is dominated by 33-day intervals, so it does not naturally yield exactly two 32-day and two 34-day months every year.
+- Current recommendation: treat 2/8/2 as the civil month structure and record lunar phases independently until a phase-to-civil-date rule is tested. Alternatively, a lunation-led calendar could allow the count of 32/33/34-day months to vary from year to year.
+- Provisional seasonal month order: 33,33,34 / 33,33,34 / 32,33,33 / 32,33,33, creating 100/100/98/98-day blocks. This is a candidate only and depends on the still-unselected orbital periapsis orientation.
