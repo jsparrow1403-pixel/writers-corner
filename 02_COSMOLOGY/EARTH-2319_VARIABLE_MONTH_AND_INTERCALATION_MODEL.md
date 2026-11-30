@@ -86,7 +86,7 @@ The creator has selected this distribution as the working annual structure:
 
 This is now the adopted design direction for further calculations. It is not yet a fixed sequence: which month numbers receive 32, 33 or 34 days will be determined after the lunar phase and seasonal-boundary tests. The distribution may be rearranged between years if the chosen lunar correction system requires it, while preserving the annual total.
 
-A useful mathematical observation is that the year can be grouped into four three-month calendar blocks. Two blocks can contain 32 + 33 + 34 days (99 days each), while the other two contain 33 + 33 + 33 days (also 99 days each). This is one possible grouping, not a claim that the astronomical seasons each last exactly 99 days. The actual equinox-to-solstice intervals depend on orbital eccentricity and periapsis orientation.
+A useful mathematical observation is that the year can be grouped into four three-month calendar blocks. One promising seasonal-alignment candidate is 33+33+34, 33+33+34, 32+33+33 and 32+33+33 days, giving civil blocks of 100, 100, 98 and 98 days. This approximates the provisional unequal astronomical seasons more closely than four equal 99-day blocks in the current periapsis test. It is only a candidate; the final orbital orientation and calendar epoch remain open.
 
 ---
 
@@ -166,9 +166,9 @@ The calendar should be retested after the Moon's full N-body and tidal model is 
 
 ## 8. RECOMMENDATION
 
-Do not hard-code two 34-day months into every year.
+The creator has now selected two 34-day and two 32-day months as part of the 396-day civil year; their month positions remain provisional.
 
-Retain 396 local days as the annual length and use the creator-selected distribution of 2 × 32, 8 × 33 and 2 × 34 days. Determine the month order using the full lunar phase sequence and the seasonal calendar. Use an explicit correction rule so the twelve-month civil year always totals 396 days.
+Retain 396 local days as the annual length and use the creator-selected distribution of 2 × 32, 8 × 33 and 2 × 34 days. Test the proposed month order against the solar season boundaries. Track actual lunar phases separately until a phase-to-civil-calendar rule is demonstrated.
 
 Develop the 28th as a rare auspicious calendar occurrence only after defining a measurable trigger and calculating how often it happens. The narrow 28th angular interval and the rare 28th calendar event may be related, but they are not the same thing.
 
