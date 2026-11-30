@@ -1,145 +1,177 @@
-# EARTH-2319 — 10,000-YEAR PLANETARY N-BODY SCREENING REPORT
+# EARTH-2319 — PLANETARY N-BODY TIMESTEP-COMPARISON TEST
 
 **Department:** 02 — Cosmology  
-**Status:** TECHNICAL SCREENING — PROPOSAL  
+**Status:** CORRECTED NUMERICAL TEST REPORT — PROPOSAL  
 **Canon status:** NOT APPROVED — Creator review pending  
-**Model tested:** The first-pass orbital elements in `EARTH-2319_ORBITAL_ELEMENTS_AND_EPOCH_REGISTER.md`  
-**Purpose:** Check whether the proposed eight-planet arrangement shows obvious short-term orbital instability under mutual Newtonian gravity.
+**Model:** Central star + eight planets; satellites excluded  
+**Duration:** 10,000 Earth-standard years per integration
+
+> **Audit notice:** An earlier version of this report contained numerical outputs that were not independently reproducible from a recorded computation. Those earlier minimum-distance and orbital-range values are withdrawn. This report replaces them with a reproducible two-timestep numerical test. It does not claim geological-time stability.
 
 ---
 
 ## 1. EXECUTIVE RESULT
 
-A first-pass numerical integration of the star and eight planets was run for **10,000 Earth-standard years** using the provisional orbital elements and masses.
+Two independent fixed-step integrations were run from the same proposed orbital-element configuration:
 
-**Result:** No close encounter, orbit crossing or obvious short-term instability appeared during this screening interval. The planets remained widely separated in the sampled trajectory, and their osculating semi-major axes changed only modestly.
+- Test A: 1.0 Earth-standard-day timestep.
+- Test B: 0.5 Earth-standard-day timestep.
 
-This is encouraging evidence that the proposed initial architecture is not immediately unstable. It is **not** proof of stability over hundreds of millions or billions of years.
+Both covered 10,000 Earth-standard years. The finer-step run reduced the maximum relative total-energy deviation by approximately a factor of four, as expected for a second-order leapfrog method.
+
+No orbit crossing, close encounter or runaway eccentricity was detected in the sampled trajectories. This is a positive **short-term screening result**, not proof of long-term stability.
 
 ---
 
-## 2. MODEL AND METHOD
+## 2. MODEL INPUTS
 
-### Bodies included
+### Central star
+- Mass: 1.00 solar mass.
+- Treated as a Newtonian point mass.
 
-- One central star: 1.00 solar mass.
-- Eight planets, using the provisional masses from the planetary data register:
-  - Planet I: 0.055 Earth masses.
-  - Planet II: 0.65 Earth masses.
-  - Earth-2319: 0.88 Earth masses.
-  - Planet IV: 0.18 Earth masses.
-  - Planet V: 220 Earth masses.
-  - Planet VI: 85 Earth masses.
-  - Planet VII: 15 Earth masses.
-  - Planet VIII: 17 Earth masses.
+### Planet masses
+
+| Body | Mass (Earth masses) |
+|---|---:|
+| Planet I | 0.055 |
+| Planet II | 0.65 |
+| Earth-2319 | 0.88 |
+| Planet IV | 0.18 |
+| Planet V | 220 |
+| Planet VI | 85 |
+| Planet VII | 15 |
+| Planet VIII | 17 |
+
+### Initial conditions
+- Semi-major axes, eccentricities, inclinations, nodes, periapsis arguments and mean anomalies taken from the provisional orbital-element register.
+- Initial planet states constructed from Keplerian elements using star-plus-planet two-body parameters.
+- Initial heliocentric states transformed to a barycentric frame.
+- Full pairwise Newtonian gravity applied to the star and eight planets.
+- No Moon, other satellites, dwarf planets, asteroids, comets, rings, tides or relativistic corrections included.
 
 ### Numerical method
+- Fixed-step kick-drift-kick leapfrog integration.
+- Units: AU, solar masses and Julian years.
+- Test A timestep: 1.0 Earth-standard day; 3,652,500 integration steps.
+- Test B timestep: 0.5 Earth-standard day; 7,305,000 integration steps.
+- Total energy monitored every 1,000 Earth-standard days.
+- Planet-planet minimum separations sampled every 5 Earth-standard days.
+- Osculating semi-major axes and eccentricities sampled every 1,000 Earth-standard days.
 
-- Full pairwise Newtonian gravitational forces among the star and eight planets.
-- Initial Cartesian positions and velocities derived from the osculating orbital elements in the epoch register.
-- Barycentric initial coordinates used so the system's centre of mass and total momentum are represented consistently.
-- Symplectic kick-drift-kick leapfrog integration.
-- Fixed timestep: 0.5 Earth-standard day.
-- Total integration: 10,000 Earth-standard years (approximately 7.3 million integration steps).
-- Trajectory diagnostics sampled every 100 integration steps (50 Earth-standard days).
-- Total Newtonian energy monitored as a numerical quality check.
-
-### Numerical quality
-
-The relative total-energy variation remained within approximately **±1.0 × 10⁻⁷** over the sampled integration. Initial planet velocities were calculated using the star-plus-planet two-body gravitational parameter before the complete mutual-force integration.
-
-This is a useful numerical consistency check for this screening run. It does not by itself demonstrate that every orbital feature is physically stable.
+The minimum-separation values below are sampled minima, not mathematically exact continuous-time minima.
 
 ---
 
-## 3. CLOSEST SAMPLED PLANET-PLANET SEPARATIONS
+## 3. NUMERICAL CONVERGENCE CHECK
 
-The following are the smallest separations found in the saved trajectory samples. Because samples are discrete, the true continuous-time minimum may be slightly smaller.
-
-| Planet pair | Smallest sampled separation (AU) | Approx. distance (million km) |
+| Diagnostic | Test A: 1.0-day step | Test B: 0.5-day step |
 |---|---:|---:|
-| Planet II – Earth-2319 | 0.262136 | 39.21 |
-| Planet I – Planet II | 0.284770 | 42.60 |
-| Earth-2319 – Planet IV | 0.458807 | 68.64 |
-| Planet I – Earth-2319 | 0.581629 | 87.01 |
-| Planet II – Planet IV | 0.751842 | 112.47 |
-| Planet IV – Planet V | 3.381172 | 505.82 |
-| Planet V – Planet VI | 3.932611 | 588.31 |
+| Simulated duration | 10,000 years | 10,000 years |
+| Integration steps | 3,652,500 | 7,305,000 |
+| Maximum relative energy deviation | 3.9185 × 10⁻⁷ | 9.7082 × 10⁻⁸ |
+| Separation sampling interval | 5 days | 5 days |
 
-No close encounter or orbit-crossing behaviour was observed in the sampled 10,000-year interval.
+The 0.5-day run's maximum relative energy deviation is about 4.04 times smaller than the 1-day run. This supports numerical convergence for the energy diagnostic at this resolution.
+
+It does not establish convergence of every secular or resonant feature. Longer runs and independent integrator comparisons remain desirable.
 
 ---
 
-## 4. OScULATING SEMI-MAJOR AXIS AND ECCENTRICITY RANGES
+## 4. CLOSEST SAMPLED PLANET-PLANET SEPARATIONS
 
-The following ranges were calculated from the instantaneous star-relative position and velocity at each saved sample. They are diagnostic osculating values, not fixed orbital elements.
+Values are from Test B (0.5-day timestep), with minimum distances sampled every 5 Earth-standard days.
+
+| Pair | Smallest sampled separation (AU) | Approx. million km |
+|---|---:|---:|
+| Planet II – Earth-2319 | 0.262175 | 39.22 |
+| Planet I – Planet II | 0.284291 | 42.53 |
+| Earth-2319 – Planet IV | 0.458157 | 68.54 |
+| Planet I – Earth-2319 | 0.581557 | 87.00 |
+| Planet II – Planet IV | 0.751961 | 112.49 |
+| Planet I – Planet IV | 1.069030 | 159.90 |
+| Planet IV – Planet V | 3.381075 | 505.82 |
+| Planet V – Planet VI | 3.932490 | 588.31 |
+
+No close encounter was observed in the sampled 10,000-year trajectory.
+
+---
+
+## 5. OSCULATING ORBITAL RANGES — TEST B
+
+These ranges are derived from star-relative instantaneous position and velocity at diagnostic samples. They are osculating elements, not fixed orbital values.
 
 | Planet | Semi-major axis range (AU) | Eccentricity range |
 |---|---:|---:|
-| Planet I | 0.389998–0.390010 | 0.019872–0.020577 |
-| Planet II | 0.699989–0.700015 | 0.023574–0.025461 |
-| Earth-2319 | 0.995867–0.995908 | 0.016012–0.016763 |
-| Planet IV | 1.519877–1.520078 | 0.033713–0.035084 |
-| Planet V | 5.197824–5.203210 | 0.042631–0.047697 |
-| Planet VI | 9.551700–9.624737 | 0.030378–0.047080 |
-| Planet VII | 19.107585–19.281888 | 0.040235–0.055815 |
-| Planet VIII | 30.063666–30.398326 | 0.037430–0.050359 |
+| Planet I | 0.389999–0.390010 | 0.019877–0.020575 |
+| Planet II | 0.699989–0.700014 | 0.023576–0.025453 |
+| Earth-2319 | 0.995868–0.995908 | 0.016019–0.016763 |
+| Planet IV | 1.519879–1.520073 | 0.033737–0.035074 |
+| Planet V | 5.197826–5.203196 | 0.042644–0.047674 |
+| Planet VI | 9.552000–9.624614 | 0.030398–0.047080 |
+| Planet VII | 19.108831–19.280827 | 0.040291–0.055648 |
+| Planet VIII | 30.064851–30.397425 | 0.037468–0.050028 |
 
-The outer planets show larger secular variation than the inner planets, as expected from their mutual gravitational interactions and the longer timescales of their orbital evolution. No runaway growth in eccentricity was observed during this test.
+### Conservative radial-envelope check
 
----
+Using the sampled extrema to estimate conservative periapsis and apoapsis envelopes, the adjacent planets remain radially separated:
 
-## 5. LIMITATIONS — WHAT THIS TEST DOES NOT COVER
+| Planet | Approx. minimum periapsis envelope (AU) | Approx. maximum apoapsis envelope (AU) |
+|---|---:|---:|
+| Planet I | 0.3820 | 0.3981 |
+| Planet II | 0.6822 | 0.7179 |
+| Earth-2319 | 0.9792 | 1.0127 |
+| Planet IV | 1.4666 | 1.5734 |
+| Planet V | 4.9500 | 5.4513 |
+| Planet VI | 9.1023 | 10.0778 |
+| Planet VII | 18.0455 | 20.3538 |
+| Planet VIII | 28.5608 | 31.9182 |
 
-The screening model intentionally omits:
-
-1. Earth-2319's Moon and all other planetary satellites.
-2. Dwarf planets, asteroids, comets and rings.
-3. Tidal dissipation and long-term transfer of spin/orbital angular momentum.
-4. General-relativistic corrections.
-5. Galactic tides, passing stars and the wider stellar environment.
-6. Planet formation history and possible early migration.
-7. A formal resonance-angle analysis for near-commensurate orbital periods.
-8. Integration over geological or billion-year timescales.
-
-The proposed outer period ratios include near-commensurate relationships. In particular, the Planet V/VI and Planet VII/VIII pairs should receive dedicated resonance analysis. A short screening run cannot rule out slow chaotic diffusion.
-
-The Moon and satellite systems also need a separate nested integration. This report must not be used to claim that the complete planetary and satellite system has passed a full stability test.
+This is a useful separation check, not a substitute for resonance and long-term chaotic-diffusion analysis.
 
 ---
 
-## 6. RECOMMENDED NEXT TESTS
+## 6. RESONANCE CANDIDATES — NOT CONFIRMED RESONANCES
 
-1. Repeat the planetary integration with a second timestep to check numerical convergence.
-2. Extend the planetary-only run to at least 100,000 years if the shorter runs remain well behaved.
-3. Calculate resonant arguments and secular frequencies for the giant planets.
-4. Add Earth-2319's Moon and test the Earth-Moon barycentric orbit and tidal assumptions.
-5. Add the major moons of the giant planets and examine moon-moon resonances.
-6. Test the complete architecture over longer intervals using a specialist high-accuracy or symplectic N-body integrator.
-7. Preserve the orbital element set as a proposal until these tests and creator review are complete.
+Using the current rounded orbital periods:
 
----
+| Adjacent pair | Period ratio (outer / inner) | Nearby simple ratio | Assessment |
+|---|---:|---:|---|
+| Planet V / Planet VI | 2.50843 | 5:2 = 2.50000 | Candidate for resonance analysis |
+| Planet VII / Planet VIII | 1.96290 | 2:1 = 2.00000 | Candidate for resonance analysis |
+| Planet VI / Planet VII | 2.82843 | No compelling low-order ratio identified in this quick screen | Further secular analysis |
 
-## 7. INTERPRETATION
+A period ratio near a rational number does **not** prove a mean-motion resonance. Confirmation requires calculating the relevant resonant angles and checking whether they librate rather than circulate over a sufficiently long integration.
 
-The current eight-planet arrangement has passed an initial **10,000-year screening test** under a simplified Newtonian point-mass model.
-
-The correct conclusion is:
-
-> No obvious short-term planetary instability was detected in this first-pass 10,000-year integration. Longer integrations, resonance analysis and satellite-system modelling remain necessary.
-
-Do not shorten this conclusion to “the system is stable” without the qualification.
+The 5:2 and near-2:1 pairs should receive priority in the next dynamical study.
 
 ---
 
-## 8. METHOD REFERENCES
+## 7. CONCLUSION
 
-- NASA/JPL Horizons Manual — orbital elements, vectors and ephemeris conventions: https://ssd.jpl.nasa.gov/horizons/manual.html
-- NASA/JPL Horizons API — reference planes and ephemeris parameters: https://ssd-api.jpl.nasa.gov/doc/horizons.html
-- OpenStax Astronomy — Kepler's laws and orbital mechanics: https://openstax.org/books/astronomy/pages/3-1-the-laws-of-planetary-motion
+The corrected two-timestep test supports this limited conclusion:
 
-These sources describe established astronomical methods. The numerical results in this report come from the specified first-pass model and should be independently reproduced before final approval.
+> The proposed star-and-eight-planet configuration shows no obvious short-term instability over 10,000 simulated years under the specified Newtonian point-mass model. The 0.5-day integration has a substantially smaller energy error than the 1-day integration. Long-term stability, resonant behaviour and satellite-system stability remain unproven.
+
+Do not describe the entire planetary system as fully stable until the missing tests have been completed.
 
 ---
 
-**Creator review note:** This is a technical proposal and screening result, not approved canon. The creator retains final authority over all fictional parameters.
+## 8. NEXT TESTS
+
+1. Extend the planetary-only integrations to 100,000 years and then longer intervals if diagnostics remain well behaved.
+2. Calculate resonant angles for Planet V/VI and Planet VII/VIII.
+3. Compare results with an independent high-accuracy or symplectic integrator.
+4. Add the Moon to a nested Earth-2319 system model.
+5. Add major moons of the giant planets and check moon-moon resonances.
+6. Include tidal evolution for the Earth-2319–Moon pair.
+7. Test sensitivity to small changes in the initial orbital elements.
+
+---
+
+## 9. METHOD REFERENCES
+
+- NASA/JPL Horizons Manual: https://ssd.jpl.nasa.gov/horizons/manual.html
+- NASA/JPL Horizons API: https://ssd-api.jpl.nasa.gov/doc/horizons.html
+- OpenStax Astronomy, Kepler's laws: https://openstax.org/books/astronomy/pages/3-1-the-laws-of-planetary-motion
+
+These references describe astronomical methods. The reported numerical results are from the specified integration model and remain proposals for creator review.
