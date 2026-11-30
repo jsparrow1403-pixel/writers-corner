@@ -247,3 +247,6 @@ Progress is measured by completed and documented work, not by the number of idea
 | WC-037 | Calculate Year 1 geocentric sector-boundary crossings for all visible planets in the shared unnamed 27-sector grid | ChatGPT (numerical astronomy) | RECORDED — 86 PLANETARY CROSSINGS; DAILY APPARENT EPHEMERIS PENDING |
 
 | WC-038 | Repeat planetary long-term stability, resonance and lunar stability tests with the revised leap-model initial conditions | ChatGPT (numerical astronomy) | NEXT — previous 10,000/100,000-year runs marked historical; 100-year lunar recalibration completed |
+
+| Earth-2319 Oblateness and Tidal Sensitivity | REPORT COMPLETE — illustrative J₂ ≈0.00122; J₂-only nodal/apsidal terms estimated; tidal k₂/Q remains unresolved |
+| WC-039 | Estimate Earth-2319's oblateness contribution and bound tidal evolution before extending the lunar integrator | ChatGPT (orbital dynamics) | RECORDED — FIRST-PASS J₂/TIDAL SENSITIVITY REPORT; FULL J₂ + TIDAL INTEGRATION PENDING |
