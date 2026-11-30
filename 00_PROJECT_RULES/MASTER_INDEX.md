@@ -34,6 +34,11 @@ Purpose: Original concept, universe identity, fundamental principles and rules.
 ### 02 — COSMOLOGY
 Purpose: Creation, existence, time, space, celestial bodies and planes of existence.
 
+**Earth-2319 cosmology proposals:**
+- [EARTH-2319_HOME_GALAXY_AND_STELLAR_SYSTEM.md](../02_COSMOLOGY/EARTH-2319_HOME_GALAXY_AND_STELLAR_SYSTEM.md) — Proposed home galaxy, galactic black hole, local stellar neighbourhood, star and system architecture. Status: PROPOSAL.
+- [EARTH-2319_PLANETARY_DATA_AND_MOONS.md](../02_COSMOLOGY/EARTH-2319_PLANETARY_DATA_AND_MOONS.md) — Calculated eight-planet register, Earth-2319 physical parameters, Moon proposal and small-body regions. Status: PROPOSAL.
+- [EARTH-2319_ORBITAL_MECHANICS_CALENDAR_AND_NAVIGATION.md](../02_COSMOLOGY/EARTH-2319_ORBITAL_MECHANICS_CALENDAR_AND_NAVIGATION.md) — Proposed orbital mechanics, 22-hour day, 396-day calendar, lunar cycle, seasons and celestial-navigation foundations. Status: PROPOSAL.
+
 ### 03 — HISTORY
 Purpose: Historical eras, timelines, events, discoveries and the rise and fall of civilizations.
 
