@@ -32,7 +32,7 @@ No division names are assigned.
 5. [Lunar perturbation report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) — full-system 1,000-year lunar calibration, precession and phase-cycle variation.
 6. [Ephemeris archive README](EPHEMERIS/README.md) — data dictionary and limitations.
 
-The crossing file uses a 0.05-Earth-day sampling grid and linear interpolation between samples. Times are approximate and should be regenerated from a converged integrated ephemeris later.
+The updated crossing file contains 463 events from the full-system Year 1 integration, sampled every 0.5 Earth day and linearly interpolated between samples. Times are approximate and should be refined with a higher-resolution apparent ephemeris later.
 
 ---
 
