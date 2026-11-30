@@ -160,3 +160,4 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | SG-COS-029 | Test outer-planet resonance angles at multiple timesteps, not just period ratios. | IMPLEMENTED / NEXT | Planet V/VI shows bounded 5:2 critical-angle behaviour; Planet VII/VIII near-2:1 angles circulate over 10,000 years. Extend validation. |
 | SG-COS-030 | Keep the 28th celestial event and the calendar intercalation rule distinct until a measurable trigger and recurrence rate are chosen. | ACTIVE GOVERNANCE | The narrow angular interval recurs every sidereal lunar orbit; a genuinely rare event requires an additional condition. |
 
+| SG-COS-031 | Calculate eclipse seasons, draconic month and anomalistic month from the Moon's nodal and apsidal precession. | IMPLEMENTED / NEXT | First-order cycles calculated in the lunar perturbation report; create an eclipse/occultation catalogue after the full ephemeris is refined. |
