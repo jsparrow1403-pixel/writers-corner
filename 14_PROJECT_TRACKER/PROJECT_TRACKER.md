@@ -41,7 +41,7 @@
 | Earth-2319 Lunar Perturbation and Calendar Alignment | UPDATED — 100-year full-system point-mass recalibration: Moon ≈376,706 km; mean synodic 30.2499996 Earth days; updated nodal/apsidal periods; oblateness/tides and long-term re-test pending |
 | Earth-2319 Variable Month and Intercalation Model | UPDATED — creator-approved 2×32 + 8×33 + 2×34 distribution; provisional month order tested; civil months separated from observed lunar phases pending mapping |
 | Earth-2319 Special 28th Celestial Division Model | PROPOSAL — historical narrow interval separated from rare auspicious event concept |
-| Earth-2319 Year 1 Lunar Phase Events | HISTORICAL CSV — 49 events from pre-leap model; new 100-year model includes first-orbit lunar sector crossings; full phase CSV regeneration pending |
+| Earth-2319 Year 1 Lunar Phase Events | UPDATED REPORT — 49 first-year New Moon, quarter and Full Moon events from revised 100-year model; CSV regeneration and apparent corrections pending |
 | Earth-2319 Year 1 Planetary Stations and Solar Aspects | UPDATED REPORT — new 100-year leap-model geometric stations and solar aspects recorded; CSV regeneration and apparent corrections pending |
 | Earth-2319 Eclipse-Season Cycles | FIRST-PASS DERIVATION — draconic, anomalistic and eclipse-year periods estimated from lunar precession |
 | Earth-2319 Eclipse Geometry and Season Windows | UPDATED — 100-year leap-model eclipse year ≈344.1372 Earth days; Year 1 candidate events screened; exact contacts/visibility and long-term catalogue pending |
@@ -239,3 +239,6 @@ Progress is measured by completed and documented work, not by the number of idea
 
 | Earth-2319 Year 1 Eclipse Opportunities | REPORT COMPLETE — three solar and three lunar candidate alignments screened from the revised 100-year point-mass model; exact contact and visibility calculations pending |
 | WC-035 | Calculate first-year solar and lunar eclipse opportunities using the revised lunar nodal cycle and shadow geometry | ChatGPT (numerical astronomy) | RECORDED — SCREENING CANDIDATES IDENTIFIED; EXACT CONTACTS, MAGNITUDES AND VISIBILITY PENDING |
+
+| Earth-2319 Year 1 Lunar Phase Events — Leap Model | REPORT COMPLETE — 49 phase events recorded; observed month-boundary rule and common/leap-year CSV regeneration pending |
+| WC-036 | Generate revised Year 1 lunar phase events from the 100-year leap-model integration | ChatGPT (numerical astronomy) | RECORDED — 49 GEOMETRIC PHASE EVENTS; APPARENT CORRECTIONS AND CIVIL MONTH MAPPING PENDING |
