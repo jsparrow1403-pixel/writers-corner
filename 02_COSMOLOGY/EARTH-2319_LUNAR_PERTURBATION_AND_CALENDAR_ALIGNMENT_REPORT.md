@@ -1,10 +1,10 @@
 # EARTH-2319 — LUNAR PERTURBATION AND CALENDAR ALIGNMENT REPORT
 
 **Department:** 02 — Cosmology  
-**Status:** FIRST-PASS NUMERICAL MODEL — PROPOSAL  
+**Status:** HISTORICAL FIRST-PASS NUMERICAL MODEL — REVALIDATION REQUIRED AFTER LEAP-YEAR ORBIT REVISION  
 **Canon status:** NOT APPROVED — Creator review pending  
 **Model:** Star + eight planets + Earth-2319's Moon, Newtonian point masses  
-**Purpose:** Recalibrate the Moon's orbit under stellar perturbations and test the 33-local-day phase-cycle target.
+**Purpose:** Record the earlier lunar calibration; recalibrate under the revised 396.2422-local-day mean orbital year before using its results as current.
 
 ---
 
@@ -225,3 +225,8 @@ The 10,000-year sampled lunar orbital-element ranges were:
 | Apsidal precession period | 8.438 Earth-standard years |
 
 These long-term ranges are sampled every 100 days, so the listed minimum distances are sampled minima, not exact continuous-time extrema. The 10,000-year run is a strong point-mass stability screen, not a geological-time proof. Earth-2319's oblateness, tidal dissipation and relativistic corrections remain absent.
+
+
+## 10. STATUS AFTER THE LEAP-YEAR REVISION
+
+This report's 376,681 km lunar semi-major axis, phase-event timing, nodal and apsidal periods, and long-term integrations were calibrated against the earlier Earth-2319 orbit of 363.000 Earth-standard days (396 exactly 22-hour solar days). The new leap-year proposal changes the mean orbital period to approximately 363.2220167 Earth-standard days and the semi-major axis to approximately 0.996295 AU. The former lunar results are retained as a documented historical numerical run, but must be recalibrated and re-integrated against the revised orbit before being treated as current. The target of a mean 33-local-day synodic phase cycle remains a design objective, not a result yet re-certified under the new year.
