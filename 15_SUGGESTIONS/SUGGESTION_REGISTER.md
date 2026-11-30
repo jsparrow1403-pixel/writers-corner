@@ -235,3 +235,11 @@ This register consolidates suggestions that are recoverable from the existing Wr
 |---|---|---|---|
 | SG-COS-052 | Recalculate the eclipse year from the revised Moon's nodal regression and identify first-year solar/lunar eclipse candidates. | IMPLEMENTED SCREENING / NEXT | Eclipse year ≈344.1372 Earth days; Year 1 has three solar and three lunar candidate alignments; exact shadow contacts and local visibility pending. |
 | SG-COS-053 | Do not use an ordinary eclipse alone as the rare special-28th trigger. | IMPLEMENTED / GOVERNANCE | Candidate combinations may include eclipse + lunar distance + season/planetary aspect; recurrence and creator approval required. |
+
+
+## R. REVISED YEAR 1 LUNAR PHASE ALMANAC
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-054 | Regenerate the Year 1 lunar phase event table using the revised 100-year full-system integration. | IMPLEMENTED GEOMETRIC REPORT | 49 phase events recorded; observed civil-month assignment and CSV export pending. |
+| SG-COS-055 | Keep lunar phase events separate from the solar leap-day rule until the calendar's month-start rule is chosen. | IMPLEMENTED / GOVERNANCE | The leap day corrects seasonal drift; it does not force conjunctions onto civil month boundaries. |
