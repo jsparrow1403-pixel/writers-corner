@@ -45,7 +45,10 @@ Purpose: Creation, existence, time, space, celestial bodies and planes of existe
 - [EARTH-2319_CIVIL_CALENDAR_AND_ASTRONOMICAL_SEASONS.md](../02_COSMOLOGY/EARTH-2319_CIVIL_CALENDAR_AND_ASTRONOMICAL_SEASONS.md) — Proposed 12-month civil calendar, lunar phase alignment, solstice/equinox framework, polar daylight and longitude timing. Status: PROPOSAL.
 - [EARTH-2319_NAKSHATRA_GRID_AND_CELESTIAL_OBSERVATION_FRAMEWORK.md](../02_COSMOLOGY/EARTH-2319_NAKSHATRA_GRID_AND_CELESTIAL_OBSERVATION_FRAMEWORK.md) — Proposed 27-sector working grid, 28-member historical alternative, complete unnamed sector index, lunar/solar timing calculations and planetary observation framework. Names intentionally deferred. Status: PROPOSAL.
 - [EARTH-2319_ORBITAL_ELEMENTS_AND_EPOCH_REGISTER.md](../02_COSMOLOGY/EARTH-2319_ORBITAL_ELEMENTS_AND_EPOCH_REGISTER.md) — First-pass proposed orbital elements, reference epoch and geometric planetary sky snapshot to support future ephemeris calculations. Status: PROPOSAL — creator review pending.
-- [EARTH-2319_NBODY_SCREENING_REPORT_10000_YEAR.md](../02_COSMOLOGY/EARTH-2319_NBODY_SCREENING_REPORT_10000_YEAR.md) — First 10,000-year Newtonian screening of the star and eight planets; no obvious short-term instability detected, but long-term and satellite tests remain pending. Status: TECHNICAL SCREENING — proposal.
+- [EARTH-2319_NBODY_SCREENING_REPORT_10000_YEAR.md](../02_COSMOLOGY/EARTH-2319_NBODY_SCREENING_REPORT_10000_YEAR.md) — Corrected two-timestep 10,000-year Newtonian screening; 1-day and 0.5-day runs compared for energy error and orbital behaviour. Status: TECHNICAL SCREENING — proposal.
+- [EARTH-2319_MOON_ORBIT_AND_LUNAR_CALENDAR_MODEL.md](../02_COSMOLOGY/EARTH-2319_MOON_ORBIT_AND_LUNAR_CALENDAR_MODEL.md) — Provisional Moon orbit, epoch phase, synodic/sidereal periods and limitations. Status: PROPOSAL.
+- [EARTH-2319_CELESTIAL_OBSERVATION_CALENDAR.md](../02_COSMOLOGY/EARTH-2319_CELESTIAL_OBSERVATION_CALENDAR.md) — First geometric annual observation calendar, solar turning points, lunar/planetary event framework and next precision steps. Status: PROPOSAL.
+- [EPHEMERIS archive](../02_COSMOLOGY/EPHEMERIS/README.md) — Daily 396-day geometric ephemeris and 27-sector crossing event datasets. Status: PROVISIONAL DATA.
 
 ### 03 — HISTORY
 Purpose: Historical eras, timelines, events, discoveries and the rise and fall of civilizations.
@@ -89,6 +92,12 @@ Purpose: Approved universe material, historical versions and documented canon ch
 
 ### 14 — PROJECT TRACKER
 Purpose: Tasks, milestones, decisions, progress and development records.
+
+### 15 — SUGGESTIONS ARCHIVE
+Purpose: Project-wide assistant suggestions, recommendations, research directions and future work, tracked separately from creator decisions and canon.
+
+- [Suggestions Archive](../15_SUGGESTIONS/README.md) — Entry point for the project-wide suggestion folder.
+- [Master Suggestion Register](../15_SUGGESTIONS/SUGGESTION_REGISTER.md) — Suggestions grouped by cosmology, worldbuilding, ecology, history, characters, story and operations, with status labels.
 
 ---
 
