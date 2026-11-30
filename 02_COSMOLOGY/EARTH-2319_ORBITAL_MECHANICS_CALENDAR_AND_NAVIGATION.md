@@ -30,9 +30,9 @@ The exact year length and month length were not previously approved.
 | Hours in one local solar day | 22 |
 | Month distribution | 2 × 32, 8 × 33, 2 × 34 local days |
 | Months in one year | 12 |
-| Local solar days in one year | 396 |
-| Hours in one calendar year | 8,712 |
-| Equivalent Earth-standard days | 363 |
+| Common-year local solar days | 396 |
+| Hours in one common civil year | 8,712 |
+| Common civil-year duration in Earth hours | 363 |
 
 Calculations:
 
@@ -48,7 +48,7 @@ Calculations:
 8,712 div 24 = 363	ext{ Earth-standard days}
 ]
 
-This gives twelve equal months without a leap-day adjustment in the initial calendar model.
+This gives a common civil year of 396 days. A fractional orbital remainder is handled by a separate leap-day cycle; see the Leap-Year and Solar-Day Calibration report.
 
 ### 2.2 Why choose 33 days per month?
 - It divides the year evenly into twelve months.
@@ -64,7 +64,7 @@ The 396-day year and 2/8/2 month-count distribution are the creator-approved des
 
 The proposed star has one solar mass and one solar luminosity.
 
-Earth-2319's proposed orbital period is 363 Earth-standard days. In years:
+The revised provisional mean orbital period is 363.2220167 Earth-standard days, corresponding to a common civil year of 396 local solar days plus an accumulated fractional remainder. In years:
 
 [
 P = rac{363}{365.256} approx 0.99382	ext{ Earth years}
@@ -79,7 +79,7 @@ P^2 = a^3
 Therefore:
 
 [
-a = P^{2/3} approx 0.995889	ext{ AU}
+a = P^{2/3} approx 0.996295	ext{ AU}
 ]
 
 Using 1 AU ≈ 149.598 million km:
@@ -287,3 +287,8 @@ Before final approval, review:
 ### 7.1 Variable-month and seasonal timing direction
 
 The working civil year contains 396 local solar days divided into 12 months: two 32-day months, eight 33-day months and two 34-day months. The month order remains open. The calendar will record solar turning points and observed lunar phases; it does not physically cause seasonal or weather changes. Spring, Summer, Autumn and Winter follow solar geometry and the planet's climate response. Monsoon is a climatic circulation/rainfall regime with regional timing and duration.
+
+
+## 10. LEAP-YEAR REVISION — CURRENT PROPOSAL
+
+The calendar now uses a 396-day common year and a fractional orbital year of approximately 396.2422 local solar days. A proposed 128-year cycle inserts 31 leap days (every fourth year except the 128th year of the cycle). The leap day is provisionally outside the twelve months, preserving the month pattern. The corresponding mean orbital period is approximately 363.2220167 Earth-standard days and the revised semi-major axis is approximately 0.996295 AU. Full detail and limitations are in [EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md](EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md).
