@@ -28,16 +28,16 @@
 | Earth-2319 Satellites, Rings and Dwarf Planets | PROPOSAL — Creator review pending |
 | Earth-2319 Celestial Atlas and Constellations | PROPOSAL — Creator review pending |
 | Earth-2319 Nearby Stars, Nebulae and Galactic Landmarks | PROPOSAL — Creator review pending |
-| Earth-2319 Orbital Stability and Tidal Mechanics Audit | RECORDED — Technical proposal; creator review pending |
+| Earth-2319 Orbital Stability and Tidal Mechanics Audit | HISTORICAL FIRST-PASS SCREEN — prior 363-day orbit; repeat Hill/satellite and long-term tests under leap-model initial conditions |
 | Earth-2319 Civil Calendar and Astronomical Seasons | UPDATED PROPOSAL — 396-day common year, 397-day leap year; candidate 33/33/34, 33/33/34, 32/33/33, 32/33/33 month blocks; tropical-year refinement pending |
 | Earth-2319 Nakshatra Grid and Celestial Observation Framework | PROPOSAL — 27-sector mathematics and unnamed index recorded; creator review pending |
 | Earth-2319 Orbital Elements and Epoch Register | PROPOSAL — first-pass orbital configuration and geometric sky snapshot recorded; creator review pending |
-| Earth-2319 10,000-Year Planetary N-Body Screening | CORRECTED TWO-TIMESTEP TEST — 1-day and 0.5-day integrations compared; long-term and satellite tests pending |
+| Earth-2319 10,000-Year Planetary N-Body Screening | HISTORICAL PRE-LEAP TEST — repeat with revised 0.996290-AU Earth-2319 orbit and updated Moon before relying on long-term result |
 | Earth-2319 Moon Orbit and Lunar Calendar Model | HISTORICAL TWO-BODY BASELINE — superseded by full planetary lunar model |
 | Earth-2319 Celestial Observation Calendar | PROPOSAL — first geometric annual event framework recorded |
 | Earth-2319 396-Day Geometric Ephemeris | HISTORICAL DATASET — generated for pre-leap 363-day orbit; rebuild for revised common/leap year required |
 | Earth-2319 27-Sector Boundary Crossings | HISTORICAL DATASET — 463 events from pre-leap ephemeris; first-order revised solar and lunar sector-crossing tables recorded separately; full apparent crossings pending |
-| Earth-2319 Resonance Candidate Analysis | UPDATED — 100,000-year test: Planet V/VI remains near 5:2 but stable libration is unconfirmed; Planet VII/VIII near-2:1 angles circulate |
+| Earth-2319 Resonance Candidate Analysis | HISTORICAL PRE-LEAP TEST — 100,000-year resonance results must be repeated with revised initial conditions |
 | Earth-2319 Lunar Perturbation and Calendar Alignment | UPDATED — 100-year full-system point-mass recalibration: Moon ≈376,706 km; mean synodic 30.2499996 Earth days; updated nodal/apsidal periods; oblateness/tides and long-term re-test pending |
 | Earth-2319 Variable Month and Intercalation Model | UPDATED — creator-approved 2×32 + 8×33 + 2×34 distribution; provisional month order tested; civil months separated from observed lunar phases pending mapping |
 | Earth-2319 Special 28th Celestial Division Model | PROPOSAL — historical narrow interval separated from rare auspicious event concept |
@@ -245,3 +245,5 @@ Progress is measured by completed and documented work, not by the number of idea
 
 | Earth-2319 Year 1 Planetary 27-Sector Crossings | REPORT COMPLETE — 86 planetary sector-boundary crossings recorded for seven planets; apparent corrections and daily ephemeris pending |
 | WC-037 | Calculate Year 1 geocentric sector-boundary crossings for all visible planets in the shared unnamed 27-sector grid | ChatGPT (numerical astronomy) | RECORDED — 86 PLANETARY CROSSINGS; DAILY APPARENT EPHEMERIS PENDING |
+
+| WC-038 | Repeat planetary long-term stability, resonance and lunar stability tests with the revised leap-model initial conditions | ChatGPT (numerical astronomy) | NEXT — previous 10,000/100,000-year runs marked historical; 100-year lunar recalibration completed |
