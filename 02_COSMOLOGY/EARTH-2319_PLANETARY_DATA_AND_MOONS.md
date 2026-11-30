@@ -107,10 +107,10 @@ A single large natural satellite is proposed for Earth-2319.
 | Number of major moons | 1 |
 | Mean diameter | Approximately 3,474 km |
 | Mass | Approximately 0.0123 Earth masses |
-| Mean orbital distance | Approximately 373,957 km |
+| Mean orbital distance | Approximately 374,295 km |
 | Orbital eccentricity | 0.055 |
-| Approximate closest distance | 353,389 km |
-| Approximate farthest distance | 394,524 km |
+| Approximate closest distance | 353,709 km |
+| Approximate farthest distance | 394,881 km |
 | Sidereal orbital period | 30.4615 Earth-2319 day-length units |
 | Sidereal period in Earth days | 27.923 days |
 | Synodic phase cycle | 33 Earth-2319 local days |
