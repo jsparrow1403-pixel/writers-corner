@@ -257,3 +257,11 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | ID | Suggestion | Status | Record / next action |
 |---|---|---|---|
 | SG-COS-057 | Repeat planetary Hill-spacing, resonance, long-term N-body and lunar stability tests after the Earth-2319 orbit and Moon calibration change. | REQUIRED NEXT | Prior 10,000/100,000-year tests are marked historical; new 100-year lunar calibration is complete, but long-term tests need new initial conditions. |
+
+
+## U. OBLATENESS AND TIDAL MODEL EXTENSION
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-058 | Estimate Earth-2319's J₂ from rotation and test its effect on lunar nodal/apsidal precession. | IMPLEMENTED FIRST-PASS | Illustrative J₂ ≈0.00122; contribution ≈−0.00219°/yr nodal and +0.00435°/yr apsidal; interior structure still unknown. |
+| SG-COS-059 | Treat tidal recession as a parameter-sensitive process rather than copying Earth's present rate into Earth-2319 canon. | IMPLEMENTED / GOVERNANCE | k₂/Q and ocean response remain unknown; illustrative Earth-like dissipation scenario only. Add explicit tidal force model after parameter ranges are selected. |
