@@ -41,6 +41,7 @@ Purpose: Creation, existence, time, space, celestial bodies and planes of existe
 - [EARTH-2319_SATELLITES_RINGS_AND_DWARF_PLANETS.md](../02_COSMOLOGY/EARTH-2319_SATELLITES_RINGS_AND_DWARF_PLANETS.md) — Proposed satellite catalogue, planetary rings, dwarf planets, asteroid populations and comets. Status: PROPOSAL.
 - [EARTH-2319_CELESTIAL_ATLAS_AND_CONSTELLATIONS.md](../02_COSMOLOGY/EARTH-2319_CELESTIAL_ATLAS_AND_CONSTELLATIONS.md) — Proposed celestial coordinate framework, pole markers, star references and principal constellations for navigation. Status: PROPOSAL.
 - [EARTH-2319_NEARBY_STARS_NEBULAE_AND_GALACTIC_LANDMARKS.md](../02_COSMOLOGY/EARTH-2319_NEARBY_STARS_NEBULAE_AND_GALACTIC_LANDMARKS.md) — Proposed nearby stellar neighbourhood, clusters, nebulae and galactic landmarks. Status: PROPOSAL.
+- [EARTH-2319_ORBITAL_STABILITY_AND_TIDAL_MECHANICS_AUDIT.md](../02_COSMOLOGY/EARTH-2319_ORBITAL_STABILITY_AND_TIDAL_MECHANICS_AUDIT.md) — First-pass checks of planetary spacing, Hill spheres, satellite periods, lunar calendar matching and tidal mechanics. Status: PROPOSAL.
 
 ### 03 — HISTORY
 Purpose: Historical eras, timelines, events, discoveries and the rise and fall of civilizations.
