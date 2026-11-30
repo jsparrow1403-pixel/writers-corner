@@ -150,4 +150,11 @@ All figures are provisional model outputs, not approved canon or precision predi
 
 ## 9. REVALIDATION AFTER THE LEAP-YEAR ORBIT REVISION
 
-The eclipse estimates above used the former 363.000-Earth-day orbital period and 148.98-million-km mean star distance. The leap-year proposal revises these to approximately 363.2220167 Earth-standard days and 149.044 million km. The eclipse-year, node-window durations and all event dates must be recomputed from the revised lunar and planetary integrations. The geometric explanations remain applicable, but the numerical table in this report is a historical first pass until that recalculation is complete.
+The eclipse estimates above used the former 363.000-Earth-day orbital period and 148.98-million-km mean star distance. The leap-year proposal revises these to approximately 363.2220167 Earth-standard days and 149.044 million km. The eclipse-year, node-window durations and all event dates were recalculated in the 100-year leap-model integration; exact contacts, shadow paths and local visibility remain pending. The geometric explanations remain applicable, but the numerical table in this report is a historical first pass until that recalculation is complete.
+
+
+## 10. UPDATED 100-YEAR LEAP-MODEL ECLIPSE RESULTS
+
+The 100-year full-system point-mass integration measures a mean nodal regression period of approximately 17.9319 Earth-standard years and derives an eclipse year of approximately 344.1372 Earth-standard days. Eclipse-season centres are separated by approximately 172.0686 Earth-standard days (187.711 local-day units). The earlier 343.92-day eclipse-year estimate is superseded.
+
+The companion [Year 1 Eclipse Opportunities Report](EARTH-2319_YEAR1_ECLIPSE_OPPORTUNITIES_LEAP_MODEL.md) records first-year solar and lunar eclipse candidates from the revised Moon orbit. These are screening flags from ecliptic latitude and approximate shadow thresholds, not exact eclipse predictions. Contact times, magnitude, path and local visibility remain to be calculated.
