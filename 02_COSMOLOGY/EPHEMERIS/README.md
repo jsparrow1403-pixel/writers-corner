@@ -6,6 +6,7 @@ This folder contains provisional numerical outputs derived from the current Eart
 
 - [EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv](EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv) — 396 daily samples of geometric geocentric ecliptic longitude, latitude and unnamed 27-sector assignments for the star, Moon and seven other planets. Also includes a first-pass solar declination and daylight-duration estimates at selected latitudes.
 - [EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv](EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv) — approximate interpolated sector-boundary crossing events for the star, Moon and planets.
+- [EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv](EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv) — 49 first-pass Year 1 lunar phase events calculated from the calibrated star–Earth-2319–Moon three-body model.
 
 ## Data interpretation
 
@@ -14,7 +15,7 @@ This folder contains provisional numerical outputs derived from the current Eart
 - Earth-standard elapsed time is shown separately.
 - Sector IDs are purely numerical labels; no division names are assigned.
 - Planetary positions are geometric, not precision apparent positions.
-- The Moon uses a fixed Keplerian two-body orbit with no solar/planetary perturbations.
+- The original 396-day geometric ephemeris uses a fixed Keplerian two-body Moon model with no solar/planetary perturbations. It is superseded for lunar phase timing by the Year 1 lunar phase event file, which includes the star's perturbation in a star–Earth-2319–Moon three-body model.
 - Daylight values use a simplified spherical-planet sunrise geometry with 23.5° axial tilt; terrain, refraction, atmospheric twilight and local horizon are omitted.
 - The data are suitable for structural exploration and rough calendar planning, not precision navigation or weather prediction.
 
