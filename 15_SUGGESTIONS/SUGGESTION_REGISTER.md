@@ -286,3 +286,10 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | ID | Suggestion | Status | Record / next action |
 |---|---|---|---|
 | SG-COS-062 | Repeat the 10,000-year planetary and lunar stability test with the revised leap-model orbit, J₂ and timestep convergence. | IMPLEMENTED FIRST-PASS | 3-hour and 90-minute runs completed; energy drift ≈3.3×10⁻⁹ and 3.4×10⁻¹⁰; no close encounters sampled. Tides and 100,000-year resonance tests pending. |
+
+
+## Y. 100,000-YEAR LEAP + J₂ RESONANCE SCREEN
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-063 | Repeat outer-planet resonance analysis under the revised leap + J₂ initial conditions. | IMPLEMENTED FIRST-PASS | 100,000-year run: V/VI period ratio ≈2.5042 near 5:2 with stable libration unconfirmed; VII/VIII ratio ≈1.9761 near 2:1 with tested angles circulating. Finer-step and phase ensemble pending. |
