@@ -63,3 +63,10 @@ This file expands the cosmology entries in the [Master Suggestion Register](SUGG
 - Extend the outer-planet resonance-angle test: Planet V/VI shows bounded 5:2 behaviour over 10,000 years at two timesteps; Planet VII/VIII near-2:1 angles circulate in the same test.
 
 See the new technical records in `02_COSMOLOGY` and the master register for status.
+
+
+## Extended resonance test update
+
+- The outer-planet critical-angle model has now been tested for 100,000 years at 0.5-day and 1-day timesteps.
+- Planet VII/VIII near 2:1 critical angles circulate through about 14 full turns; the pair is not trapped in the tested 2:1 resonance.
+- Planet V/VI remains near 5:2, but the longer run shows slow angle-centre drift and circulation in some critical terms. Stable 5:2 libration is not confirmed; test initial-condition sensitivity before making any architectural decision.
