@@ -49,3 +49,17 @@ This file expands the cosmology entries in the [Master Suggestion Register](SUGG
 - Separate traditional/cultural interpretation from physical weather mechanisms.
 - Do not present Nakshatra positions as scientifically established causes of rain.
 - If the creator later chooses a genuine supernatural cosmic effect, model it as a separate fictional rule with explicit boundaries and evidence inside the story.
+
+
+## Creator's latest 28th-division and calendar direction
+
+- Keep the 27 equal divisions as the working coordinate grid while exploring a rare, auspicious 28th occurrence. Do not assign names yet.
+- Compare the historical unequal 28-member system, including the narrow additional interval, with a separate event-based 28th occurrence. A narrow fixed interval is crossed every sidereal lunar orbit and is not rare by itself.
+- Investigate whether the 28th occurrence can be associated with a rare planetary/lunar configuration or an intercalary calendar correction. Do not choose the trigger before calculating its recurrence rate.
+- Explore variable 32-, 33- and 34-local-day months while preserving a 396-local-day year. Two 34-day months alone make 398 days; balancing examples include 2×34 + 2×32 + 8×33 = 396.
+- Use the calibrated lunar semi-major axis of about 376,697 km from the first-pass star–Earth-2319–Moon model, not the superseded isolated two-body value of 374,296 km.
+- Track actual new-Moon intervals, which vary around the 33-local-day mean; do not assign every phase to fixed day numbers.
+- Keep the first-pass nodal regression (about 17.91 years) and apsidal precession (about 8.39 years) labelled as three-body model results pending full planetary, oblateness and tidal corrections.
+- Extend the outer-planet resonance-angle test: Planet V/VI shows bounded 5:2 behaviour over 10,000 years at two timesteps; Planet VII/VIII near-2:1 angles circulate in the same test.
+
+See the new technical records in `02_COSMOLOGY` and the master register for status.
