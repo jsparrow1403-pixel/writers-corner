@@ -70,3 +70,11 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - The outer-planet critical-angle model has now been tested for 100,000 years at 0.5-day and 1-day timesteps.
 - Planet VII/VIII near 2:1 critical angles circulate through about 14 full turns; the pair is not trapped in the tested 2:1 resonance.
 - Planet V/VI remains near 5:2, but the longer run shows slow angle-centre drift and circulation in some critical terms. Stable 5:2 libration is not confirmed; test initial-condition sensitivity before making any architectural decision.
+
+
+## Extended lunar integration update
+
+- The current full-system Moon semi-major axis is approximately 376,681 km, calibrated in a 1,000-year star + eight planets + Moon model to a mean synodic period of about 30.24996 Earth days.
+- A 10,000-year full-system point-mass integration at 0.0625-day timestep completed. The maximum sampled relative energy deviation was about 1.54 × 10⁻⁹; no planet close encounter was detected in the saved samples.
+- Nodal regression is approximately 17.913 Earth-standard years and apsidal precession approximately 8.438 years in the 10,000-year run.
+- Add Earth-2319's oblateness and tidal evolution before treating the Moon's long-term orbit as final.
