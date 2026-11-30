@@ -1,7 +1,7 @@
 # EARTH-2319 — MOON ORBIT AND LUNAR CALENDAR MODEL
 
 **Department:** 02 — Cosmology  
-**Status:** PROPOSAL — First-pass two-body lunar model  
+**Status:** HISTORICAL FIRST-PASS — SUPERSEDED FOR CALENDAR WORK  
 **Canon status:** NOT APPROVED — Creator review pending  
 **Purpose:** Define a reproducible provisional lunar orbit consistent with the 33-local-day phase cycle.
 
@@ -33,7 +33,7 @@ The relation is exact by design in the idealised two-body calendar model.
 |---|---:|
 | Moon mass | 0.0123 Earth masses |
 | Earth-2319 mass | 0.88 Earth masses |
-| Mean separation / semi-major axis | 374,295.9 km |
+| Original isolated two-body semi-major axis | 374,295.9 km (superseded) |
 | Eccentricity | 0.055 |
 | Inclination to Earth-2319 orbital plane | 5.145° |
 | Longitude of ascending node at epoch | 0° |
@@ -46,7 +46,7 @@ The relation is exact by design in the idealised two-body calendar model.
 
 The original 374,296 km semi-major axis is the isolated two-body Kepler solution. A later star–Earth-2319–Moon integration showed that stellar perturbations shift the mean phase cycle away from the 33-local-day target. The original value is therefore superseded as the calibrated orbit.
 
-An intermediate star–Earth-2319–Moon-only calibration gave approximately 376,697 km. The current full-system calibration, including all eight planets, is approximately **376,681 km**. See the updated Lunar Perturbation and Calendar Alignment Report. See [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) for the timestep comparison, phase-cycle calibration, nodal regression and apsidal precession.
+An intermediate star–Earth-2319–Moon-only calibration gave approximately 376,697 km. The current full-system calibration, including all eight planets, is approximately **376,681 km**. This document is retained to show the original two-body method; use [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) for current orbital parameters, phase-cycle calibration, nodal regression and apsidal precession.
 
 The Keplerian periapsis/apoapsis estimates at e = 0.055 are approximately 355,979 km and 397,415 km. The perturbed three-body simulation produces a wider time-varying instantaneous distance range; these simple ellipse endpoints are not the final ephemeris limits.
 
@@ -74,7 +74,7 @@ Within a fixed Keplerian two-body approximation, this model can calculate:
 - Approximate lunar distance variation.
 - A first-pass calendar alignment.
 
-The accompanying 396-day ephemeris CSV uses this model to give one daily sample per local calendar day.
+The original 396-day geometric ephemeris CSV uses this simplified two-body model. The newer Year 1 lunar phase event table uses the calibrated full planetary model.
 
 ---
 
@@ -100,7 +100,7 @@ The 33-local-day month is a civil design choice that has been matched to the Moo
 
 The lunar phase landmarks will not occur at perfectly equal intervals of 8.25 days because orbital speed and apparent geometry vary. A star–Earth-2319–Moon integration calibrated the mean synodic interval to 30.25 Earth days (33 local days), while individual intervals vary. The actual phase times must be calculated from Moon-star elongation in the ephemeris, not simply assigned to fixed month days.
 
-The 396-day civil year contains twelve 33-day phase cycles in the idealised model. Long-term tidal evolution would gradually change this relationship unless the calendar is periodically adjusted or the lunar orbit is maintained by fictional/physical design constraints.
+The 396-day civil year contains twelve 33-day mean phase cycles in the idealised design. The full-system model shows that individual lunations vary and that twelve observed lunations do not always land on exactly 396 civil dates. Long-term tidal evolution would gradually change this relationship unless the calendar is periodically adjusted or the lunar orbit is maintained by fictional/physical design constraints.
 
 ---
 
@@ -108,9 +108,9 @@ The 396-day civil year contains twelve 33-day phase cycles in the idealised mode
 
 1. Choose the intended initial eclipse condition: exact alignment, near miss or no eclipse.
 2. Define the planet's equatorial plane and spin-axis orientation relative to the orbital plane.
-3. Integrate the Moon with the star and Earth-2319 using a converged numerical method.
-4. Calculate nodal regression, apsidal precession and tidal evolution.
-5. Determine whether the 33-day civil month remains sufficiently aligned over historical timescales.
+3. Add Earth-2319's oblateness and tidal evolution to the full planetary integration.
+4. Extend the lunar stability and phase-cycle tests to longer historical timescales.
+5. Determine the final civil-month correction rule.
 6. Calculate eclipses, occultations, tides and moonrise/moonset after the geography and reference meridian are defined.
 
 ---
