@@ -46,7 +46,7 @@ The relation is exact by design in the idealised two-body calendar model.
 
 The original 374,296 km semi-major axis is the isolated two-body Kepler solution. A later star–Earth-2319–Moon integration showed that stellar perturbations shift the mean phase cycle away from the 33-local-day target. The original value is therefore superseded as the calibrated orbit.
 
-The updated calibrated semi-major axis is approximately **376,697 km** in the simplified three-body model. See [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) for the timestep comparison, phase-cycle calibration, nodal regression and apsidal precession.
+An intermediate star–Earth-2319–Moon-only calibration gave approximately 376,697 km. The current full-system calibration, including all eight planets, is approximately **376,681 km**. See the updated Lunar Perturbation and Calendar Alignment Report. See [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) for the timestep comparison, phase-cycle calibration, nodal regression and apsidal precession.
 
 The Keplerian periapsis/apoapsis estimates at e = 0.055 are approximately 355,979 km and 397,415 km. The perturbed three-body simulation produces a wider time-varying instantaneous distance range; these simple ellipse endpoints are not the final ephemeris limits.
 
@@ -128,4 +128,4 @@ All parameters are proposals. Creator review is required.
 
 The isolated two-body values above are superseded for calendar work by the more complete first-pass calibration in [EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md).
 
-The working semi-major axis is now approximately 376,697 km. The mean synodic period was calibrated to 30.25 Earth days (33 local days) in a 40-year star–Earth-2319–Moon integration. Nodal regression and apsidal precession were also measured. The full system still requires perturbations from the other planets, planetary oblateness, tides and longer integrations.
+The current working semi-major axis is approximately 376,681 km. A 1,000-year integration including the star and all eight planets gives a mean synodic period of 30.24996 Earth days (32.99996 local days). Nodal regression and apsidal precession were also measured. Earth-2319's oblateness and tidal evolution remain to be added.
