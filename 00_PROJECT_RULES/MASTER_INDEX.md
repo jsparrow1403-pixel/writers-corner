@@ -45,6 +45,7 @@ Purpose: Creation, existence, time, space, celestial bodies and planes of existe
 - [EARTH-2319_CIVIL_CALENDAR_AND_ASTRONOMICAL_SEASONS.md](../02_COSMOLOGY/EARTH-2319_CIVIL_CALENDAR_AND_ASTRONOMICAL_SEASONS.md) — Proposed 12-month civil calendar, lunar phase alignment, solstice/equinox framework, polar daylight and longitude timing. Status: PROPOSAL.
 - [EARTH-2319_NAKSHATRA_GRID_AND_CELESTIAL_OBSERVATION_FRAMEWORK.md](../02_COSMOLOGY/EARTH-2319_NAKSHATRA_GRID_AND_CELESTIAL_OBSERVATION_FRAMEWORK.md) — Proposed 27-sector working grid, 28-member historical alternative, complete unnamed sector index, lunar/solar timing calculations and planetary observation framework. Names intentionally deferred. Status: PROPOSAL.
 - [EARTH-2319_ORBITAL_ELEMENTS_AND_EPOCH_REGISTER.md](../02_COSMOLOGY/EARTH-2319_ORBITAL_ELEMENTS_AND_EPOCH_REGISTER.md) — First-pass proposed orbital elements, reference epoch and geometric planetary sky snapshot to support future ephemeris calculations. Status: PROPOSAL — creator review pending.
+- [EARTH-2319_NBODY_SCREENING_REPORT_10000_YEAR.md](../02_COSMOLOGY/EARTH-2319_NBODY_SCREENING_REPORT_10000_YEAR.md) — First 10,000-year Newtonian screening of the star and eight planets; no obvious short-term instability detected, but long-term and satellite tests remain pending. Status: TECHNICAL SCREENING — proposal.
 
 ### 03 — HISTORY
 Purpose: Historical eras, timelines, events, discoveries and the rise and fall of civilizations.
