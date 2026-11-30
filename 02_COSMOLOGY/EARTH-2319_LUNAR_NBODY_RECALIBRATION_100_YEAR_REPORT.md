@@ -287,3 +287,8 @@ The candidate 100/100/98/98-day civil blocks remain a close but imperfect fit. T
 ## 12. OBLATENESS AND TIDAL FOLLOW-UP
 
 A companion [Oblateness and Tidal Sensitivity Report](EARTH-2319_OBLATENESS_AND_TIDAL_SENSITIVITY.md) estimates an illustrative J₂ ≈0.00122 under an Earth-like internal-structure assumption. Since the Moon's 5.145° inclination is measured to the orbital plane while the planet's equator is tilted 23.5°, the J₂-only secular rates must be evaluated in the equatorial frame (approximate nodal range −0.00208 to −0.00193°/year; apsidal +0.00385 to +0.00313°/year). These cannot be directly added to the ecliptic-reference point-mass rates without transforming the spin-axis orientation. Tidal dissipation remains parameter-sensitive; no Q or k₂ value is selected. The current 100-year point-mass calibration is the baseline for the next J₂ and tidal integrations.
+
+
+## 13. J₂ FOLLOW-UP
+
+The companion [J₂ Integration and Lunar Recalibration](EARTH-2319_J2_INTEGRATION_AND_LUNAR_RECALIBRATION.md) adds a provisional J₂=0.00122 and a stated spin-axis pole orientation. The Moon retunes from approximately 376,706.05 km in the point-mass model to approximately 376,706.18 km in the J₂ model, with the mean synodic interval still matching 33 local days. Tides remain excluded.
