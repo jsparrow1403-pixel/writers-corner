@@ -24,7 +24,7 @@ Therefore, two 34-day months are not automatically a problem. They become a prob
 
 ## 2. UPDATED LUNAR MODEL INPUT
 
-The companion [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) recalibrates the Moon in a star–Earth-2319–Moon model.
+The companion [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) recalibrates the Moon in a full star + eight planets + Earth-2319 + Moon model.
 
 Working values:
 - Mean synodic period: 30.25 Earth days.
@@ -43,7 +43,7 @@ A 40-Earth-standard-year integration including the star, all eight planets, Eart
 
 ### Individual month lengths
 
-Across 482 observed conjunction boundaries, the date-to-date civil month lengths were:
+Across 483 date-to-date lunar month intervals, the civil month lengths were:
 
 | Month length | Count |
 |---:|---:|
