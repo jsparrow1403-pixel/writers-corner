@@ -7,6 +7,7 @@ This folder contains provisional numerical outputs derived from the current Eart
 - [EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv](EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv) — 396 daily samples of geometric geocentric ecliptic longitude, latitude and unnamed 27-sector assignments for the star, Moon and seven other planets. Also includes a first-pass solar declination and daylight-duration estimates at selected latitudes.
 - [EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv](EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv) — approximate interpolated sector-boundary crossing events for the star, Moon and planets.
 - [EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv](EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv) — 49 first-pass Year 1 lunar phase events calculated from the calibrated full star + eight planets + Earth-2319 + Moon model.
+- [EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_SOLAR_ASPECTS.csv](EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_SOLAR_ASPECTS.csv) — 32 approximate Year 1 planetary stationary points and geocentric solar conjunction/opposition events.
 
 ## Data interpretation
 
@@ -24,3 +25,6 @@ This folder contains provisional numerical outputs derived from the current Eart
 All orbital parameters remain PROPOSAL — creator review pending. The dataset must be regenerated if the orbital elements, reference epoch, planet masses, Moon model, axial tilt or calendar design changes.
 
 No celestial configuration is asserted to cause rainfall. Weather correlations, if explored later, must be tested against meteorological mechanisms and records.
+
+
+The planetary station/aspect table is derived from the first-year full-system integration, sampled every 0.5 Earth day. Stationary times are estimated by interpolating sign changes in apparent geocentric longitude rate. Solar aspects are longitude conjunctions/oppositions; inner-planet conjunctions are not classified as inferior or superior. Times are preliminary and should be refined with a higher-resolution apparent ephemeris.
