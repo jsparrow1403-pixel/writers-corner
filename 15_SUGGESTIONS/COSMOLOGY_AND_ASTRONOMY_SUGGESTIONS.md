@@ -182,3 +182,12 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - A 49-event Year 1 New Moon/quarter/Full Moon table has been recalculated with the provisional J₂ term and Moon semi-major axis ≈376,706.18 km.
 - The 33-local-day mean synodic target remains matched over the 100-year fine-step model.
 - The point-mass-only phase table is retained as a baseline; the J₂ table is the current working phase record. Tides and apparent corrections remain next.
+
+
+## 10,000-year leap + J₂ stability screen
+
+- A revised 10,000-year model including the star, all eight planets, Moon and provisional Earth-2319 J₂ has been integrated at 3-hour and 90-minute timesteps.
+- Both runs remain free of sampled planetary close encounters. Planet V–VI is the closest pair at about 7.89 mutual Hill radii.
+- The Moon remains bound; sampled geocentric distance is about 340,012–402,109 km and osculating eccentricity about 0.036–0.095.
+- Relative energy drift is approximately 3.3×10⁻⁹ (3-hour) and 3.4×10⁻¹⁰ (90-minute).
+- Tides are excluded; repeat resonance analysis over 100,000 years and add tidal scenarios before any longer-term stability claims.
