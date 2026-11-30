@@ -45,3 +45,5 @@ The existing 396-row daily geometric ephemeris and the Year 1 event datasets wer
 The original CSV files listed above remain historical outputs generated under the earlier 363-day orbital model. The new reports are updated calculation records, but the full daily common-year and 397-day leap-year CSV datasets have not yet been regenerated. Do not use the old CSV event dates as the current leap-model almanac.
 
 - [EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS_LEAP_MODEL.md](../EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS_LEAP_MODEL.md) — 49 revised Year 1 New Moon, first-quarter, Full Moon and last-quarter events from the 100-year leap-model integration. This report supersedes the old Year 1 lunar-phase CSV for current design work; a refreshed CSV remains pending.
+
+- [EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS_J2_MODEL.md](../EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS_J2_MODEL.md) — Current first-year 49-event lunar phase table from the 100-year J₂ integration. This supersedes the point-mass-only phase table for current design work; tides and apparent corrections remain pending.
