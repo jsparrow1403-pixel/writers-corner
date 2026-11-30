@@ -64,42 +64,25 @@ The 396-day year and 2/8/2 month-count distribution are the creator-approved des
 
 The proposed star has one solar mass and one solar luminosity.
 
-The revised provisional mean orbital period is 363.2220167 Earth-standard days, corresponding to a common civil year of 396 local solar days plus an accumulated fractional remainder. In years:
+The revised 100-year model uses a semi-major axis of 0.996290 AU. The two-body Keplerian period at this distance is approximately 363.21927 Earth-standard days; the interacting star + eight-planet + Moon model measures a mean apparent solar-longitude cycle of approximately 363.221996 Earth-standard days. In years:
 
-[
-P = rac{363}{365.256} approx 0.99382	ext{ Earth years}
-]
+\[
+P_{\rm Kep} = 363.21927/365.256 \approx 0.99442\text{ Earth years}
+\]
 
 For a one-solar-mass star, Kepler's third law gives:
 
-[
-P^2 = a^3
-]
+\[
+P_{\rm Kep}^2 = a^3
+\]
 
 Therefore:
 
-[
-a = P^{2/3} approx 0.996295	ext{ AU}
-]
+\[
+a \approx P_{\rm Kep}^{2/3} \approx 0.996290\text{ AU}
+\]
 
-Using 1 AU ≈ 149.598 million km:
-
-[
-a approx 148.98	ext{ million km}
-]
-
-**Proposed Earth-2319 mean orbital distance: 148.98 million km.**
-
-This is slightly closer to its star than Earth is to our Sun, producing approximately 1.008 times Earth's present solar irradiance if the star has exactly solar luminosity.
-
-### Elliptical orbit
-The orbit is proposed to have eccentricity 0.0167, close to Earth's current orbital eccentricity.
-
-- Closest approach to star (periapsis): approximately 146.49 million km.
-- Farthest distance from star (apoapsis): approximately 151.47 million km.
-
-The planet moves slightly faster at its closest approach and slightly slower at its farthest point. This is a consequence of Kepler's second law.
-
+Using 1 AU ≈ 149.598 million km, the mean orbital scale is approximately 149.043 million km. The mean apparent solar-longitude cycle is the calendar-relevant first-pass measurement in the interacting model; it is not yet a fully precessing tropical-year calculation.
 ---
 
 ## 4. ROTATION: WHY THE DAY IS 22 HOURS
