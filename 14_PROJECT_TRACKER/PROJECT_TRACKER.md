@@ -41,7 +41,7 @@
 | Earth-2319 Lunar Perturbation and Calendar Alignment | UPDATED — 100-year full-system point-mass recalibration: Moon ≈376,706 km; mean synodic 30.2499996 Earth days; updated nodal/apsidal periods; oblateness/tides and long-term re-test pending |
 | Earth-2319 Variable Month and Intercalation Model | UPDATED — creator-approved 2×32 + 8×33 + 2×34 distribution; provisional month order tested; civil months separated from observed lunar phases pending mapping |
 | Earth-2319 Special 28th Celestial Division Model | PROPOSAL — historical narrow interval separated from rare auspicious event concept |
-| Earth-2319 Year 1 Lunar Phase Events | UPDATED REPORT — 49 first-year New Moon, quarter and Full Moon events from revised 100-year model; CSV regeneration and apparent corrections pending |
+| Earth-2319 Year 1 Lunar Phase Events | UPDATED J₂ REPORT — 49 first-year New Moon, quarter and Full Moon events; tides, apparent corrections and CSV export pending |
 | Earth-2319 Year 1 Planetary Stations and Solar Aspects | UPDATED REPORT — new 100-year leap-model geometric stations and solar aspects recorded; CSV regeneration and apparent corrections pending |
 | Earth-2319 Eclipse-Season Cycles | FIRST-PASS DERIVATION — draconic, anomalistic and eclipse-year periods estimated from lunar precession |
 | Earth-2319 Eclipse Geometry and Season Windows | UPDATED — 100-year leap-model eclipse year ≈344.1372 Earth days; Year 1 candidate events screened; exact contacts/visibility and long-term catalogue pending |
@@ -253,3 +253,6 @@ Progress is measured by completed and documented work, not by the number of idea
 
 | Earth-2319 100-Year J₂ Lunar Integration | NUMERICAL TEST COMPLETE — J₂=0.00122 provisional; spin-axis pole orientation is a working convention; Moon ≈376,706.18 km; 33-local-day mean phase retained; tides pending |
 | WC-040 | Integrate Earth-2319 J₂ into the revised 100-year lunar model and compare precession/phase effects | ChatGPT (orbital dynamics) | RECORDED — 9-MINUTE J₂ RUN COMPLETE; TIDAL FORCE MODEL PENDING |
+
+| Earth-2319 Year 1 Lunar Phase Events — J₂ Model | REPORT COMPLETE — 49 first-year phase events from 100-year J₂ integration; tidal evolution and precision apparent corrections pending |
+| WC-041 | Recalculate Year 1 lunar phase events with the provisional J₂ model and updated Moon semi-major axis | ChatGPT (orbital dynamics) | RECORDED — 49 J₂ PHASE EVENTS; TIDAL MODEL AND APPARENT CORRECTIONS PENDING |
