@@ -167,3 +167,11 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - J₂-only lunar precession contribution at a≈376,706 km: node ≈−0.00219°/year; periapsis ≈+0.00435°/year. This is tiny compared with third-body precession but should be included for precision.
 - Tidal recession depends on k₂/Q, ocean resonance, interior structure and lunar orbit. An illustrative Earth-like effective-dissipation scenario gives roughly 3.3 cm/year, not a canon value.
 - Next: integrate J₂ explicitly, then test weak/Earth-like/strong tidal dissipation scenarios with spin and orbital angular momentum tracked together.
+
+
+## J₂ integration update
+
+- A 100-year leapfrog point-mass + Earth-2319 J₂ integration has been completed using J₂=0.00122 and a provisional spin-axis pole aligned with the +90° solar-longitude direction at the reference epoch.
+- The Moon retunes to ≈376,706.18 km and retains a 30.2499999-Earth-day mean synodic period (32.9999999 local days) over 1,207 lunations.
+- Matched 9-minute point-mass vs J₂ runs show node rate change about −0.00161°/year and apsidal rate change about +0.00132°/year.
+- Tidal dissipation remains unmodelled; next add k₂/Q sensitivity scenarios and spin-orbit angular momentum tracking.
