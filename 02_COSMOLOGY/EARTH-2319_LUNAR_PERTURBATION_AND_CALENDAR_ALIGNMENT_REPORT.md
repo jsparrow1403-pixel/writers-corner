@@ -85,7 +85,7 @@ A 30-year star–Earth-2319–Moon integration was used to track the Moon's oscu
 | Apsidal longitude advance | +42.7793°/year | +42.9042°/year |
 | Apsidal precession period | 8.4153 years | 8.3908 years |
 
-The nodal line regresses (moves westward) while the longitude of periapsis advances (prograde). The finer-step integration gives very similar rates.
+The nodal line regresses (moves westward) while the longitude of periapsis advances (prograde). The finer-step integration gives very similar rates. The years in this table are Earth-standard years of 365.25 days; Earth-2319's proposed orbital year is 363 Earth days.
 
 The argument of periapsis measured from the moving node is not the same quantity as the inertial longitude of periapsis. The report uses the latter for the apsidal precession period.
 
@@ -168,3 +168,21 @@ See the companion [Variable Month and Intercalation Model](EARTH-2319_VARIABLE_M
 ## 10. METHOD NOTE
 
 The model uses direct numerical integration of Newtonian point-mass equations with a fixed-step leapfrog method. The reported calibration and precession values are results of this specified simplified model. They are proposals for the fictional system, not measurements of a real astronomical body.
+
+
+## 11. FIRST-PASS ECLIPSE CYCLES
+
+Using the measured nodal regression rate and the proposed 363-Earth-day orbital year gives these approximate derived cycles:
+
+| Cycle | Approximate period |
+|---|---:|
+| Mean sidereal lunar month | 27.923 Earth days |
+| Mean synodic lunar month | 30.25 Earth days |
+| Mean draconic month (node-to-node) | 27.804 Earth days |
+| Mean anomalistic month (perigee-to-perigee) | 28.180 Earth days |
+| Eclipse year (Sun returns to same node) | 343.92 Earth days |
+| Separation between eclipse seasons | 171.96 Earth days |
+
+The eclipse-year estimate uses the first-order relation for a retrograding node. It suggests two eclipse seasons per eclipse year, separated by about 171.96 Earth days (approximately 187.59 local days). Actual eclipse visibility and duration depend on the Moon's latitude, distance, apparent sizes and the detailed orbit; those must be calculated from a higher-resolution ephemeris.
+
+These are derived first-pass cycle estimates, not a completed eclipse catalogue.
