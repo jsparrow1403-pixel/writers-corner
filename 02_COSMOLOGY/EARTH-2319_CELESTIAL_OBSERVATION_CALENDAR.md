@@ -53,7 +53,7 @@ The southern hemisphere experiences the opposite seasonal interpretation. Local 
 
 ## 4. LUNAR PHASES
 
-The mean phase cycle is calibrated to 30.25 Earth-standard days, equivalent to 33 local days, using a first-pass star–Earth-2319–Moon three-body model. Because the Moon's orbit is eccentric and perturbed by the star, the exact apparent phase intervals are not equal quarter-month blocks. The calibrated semi-major axis is approximately 376,697 km; the earlier 374,296 km value was an isolated two-body estimate and is superseded.
+The mean phase cycle is calibrated to 30.24996 Earth-standard days, equivalent to 32.99996 local days, using a 1,000-year Newtonian model including the star and all eight planets. Because the Moon's orbit is eccentric and perturbed by the star and planets, the exact apparent phase intervals are not equal quarter-month blocks. The full-system calibrated semi-major axis is approximately 376,681 km; earlier two-body and star–planet-only estimates are superseded.
 
 The first-pass ephemeris supports phase tracking through the difference between lunar and solar apparent longitude. A 40-year three-body test calibrated the mean synodic period to 30.25 Earth days, while individual lunations varied. A Year 1 phase-event table is now recorded in [EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv](EPHEMERIS/EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv). In that first-year sample, the 12th lunation completes with the next new Moon about 3 hours 43 minutes before the 396-local-day year boundary. This is a first-pass result and demonstrates that a fixed 33-day month will not always place the new Moon at the same local clock time.
 
