@@ -196,3 +196,12 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | SG-WLD-012 | Treat Monsoon as a climatic circulation/rainfall season that can overlap astronomical seasons and vary regionally. | IMPLEMENTED / GOVERNANCE | Framework distinguishes astronomical seasons from monsoon circulation; regional onset and retreat remain to be modelled. |
 | SG-WLD-013 | Investigate the effect of Earth-2319's 22-hour rotation on Coriolis strength and atmospheric circulation. | RESEARCH / NEXT | First-order rotation rate is 9.1% faster than Earth's; exact circulation response requires a global circulation model. |
 | SG-WLD-014 | Resolve whether Earth-2319 has Earth-like surface pressure or Earth-like total atmospheric mass, given its smaller surface area. | OPEN PHYSICAL INPUT | Creator-established gas composition is Earth-like; total atmospheric mass and surface pressure are not yet specified. |
+
+
+## N. LEAP-YEAR AND SOLAR-DAY CALIBRATION
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-039 | Preserve the 22-hour solar day and 396-day common civil year, but make the orbital year slightly longer so its fractional remainder accumulates into leap days. | IMPLEMENTED AS PROPOSAL | Target mean year 396.2422 local days; 128-year rule inserts 31 leap days. Creator review pending. |
+| SG-COS-040 | Keep the leap day outside the twelve named months so the common 2×32 + 8×33 + 2×34 month structure remains unchanged. | PROVISIONAL RECOMMENDATION | Leap day is intercalary; placement and cultural role open. |
+| SG-COS-041 | Regenerate all lunar, planetary, eclipse and season ephemerides after changing the orbital period. | REQUIRED NEXT | Existing 363-day datasets are historical test outputs until recalculated. |
