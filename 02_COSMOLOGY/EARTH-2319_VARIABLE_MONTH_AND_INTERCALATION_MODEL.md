@@ -1,7 +1,7 @@
 # EARTH-2319 — VARIABLE MONTH AND INTERCALATION MODEL
 
 **Department:** 02 — Cosmology  
-**Status:** PROPOSAL — Creator-approved year-length and month-count pattern; month order and lunar correction rule remain under development  
+**Status:** UPDATED PROPOSAL — creator-selected month-count pattern retained; leap-year correction proposed; observed lunar alignment remains under development  
 **Canon status:** NOT APPROVED — Creator review pending  
 **Naming:** Intentionally deferred
 
@@ -30,8 +30,10 @@ Working values:
 - Mean synodic period: 30.25 Earth days.
 - Local solar day: 22 hours.
 - Mean synodic period: 33 local days.
-- Earth-2319 orbital year: 363 Earth days = 396 local days.
-- Recalibrated lunar semi-major axis: approximately 376,681 km in the full star + eight planets + Moon model.
+- Common civil year: 396 local days.
+- Mean astronomical-year target: 396.2422 local days = 363.2220167 Earth-standard days.
+- Previous lunar semi-major axis: 376,681 km, calibrated for the old 363-day orbit; historical pending new full-system integration.
+- Revised analytical target: 33-local-day synodic phase cycle, requiring a 27.9243899-Earth-day mean sidereal lunar period in the first-order model.
 
 The mean phase cycle is matched to 33 local days, but actual conjunction-to-conjunction intervals vary.
 
@@ -39,7 +41,7 @@ The mean phase cycle is matched to 33 local days, but actual conjunction-to-conj
 
 ## 3. 40-YEAR CALENDAR EXPERIMENT
 
-A 40-Earth-standard-year integration including the star, all eight planets, Earth-2319 and the Moon was used. The starting epoch was set at new Moon and the local civil-day boundary. Each conjunction time was converted into a local calendar date by counting 22-hour local days.
+A 40-Earth-standard-year integration including the star, all eight planets, Earth-2319 and the Moon was used for the former 363-day orbit. Its counts are historical and must be rerun for the revised leap-year orbit. The starting epoch was set at new Moon and the local civil-day boundary. Each conjunction time was converted into a local calendar date by counting 22-hour local days.
 
 ### Individual month lengths
 
@@ -181,3 +183,31 @@ Develop the 28th as a rare auspicious calendar occurrence only after defining a 
 - MNRAS, *Dynamic portrait of the planetary 2/1 mean-motion resonance*: https://academic.oup.com/mnras/article/387/2/747/1023758 — reference for critical-angle analysis; not a calendar source.
 
 These historical systems are references for design, not a claim that one calendar arrangement was universally used.
+
+
+## 9. REVISED LEAP-YEAR FRAMEWORK
+
+The 396-day common year is retained, but the mean astronomical year is now provisionally 396.2422 local solar days. The proposed 128-year correction inserts one intercalary day every fourth year except the 128th year of the cycle, giving 31 leap days per 128 years and a mean civil year of 396.2421875 days. The intercalary day sits outside the twelve ordinary months in this proposal. See [Leap-Year and Solar-Day Calibration](EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md).
+
+The lunar phase cycle remains an independent observed cycle. A target mean synodic interval of 33 local days gives twelve ideal lunations in 396 local days, but actual conjunction times vary. The solar leap day corrects seasonal drift; it does not by itself correct every observed lunar month. The 40-year conjunction counts and old 376,681 km lunar calibration belong to the earlier orbital model and require new integration.
+
+## 10. PROVISIONAL MONTH ORDER FOR SEASONAL FIT
+
+One candidate sequence that preserves the selected distribution and the four three-month blocks is:
+
+| Month | Length | Cumulative day |
+|---:|---:|---:|
+| 01 | 33 | 33 |
+| 02 | 33 | 66 |
+| 03 | 34 | 100 |
+| 04 | 33 | 133 |
+| 05 | 33 | 166 |
+| 06 | 34 | 200 |
+| 07 | 32 | 232 |
+| 08 | 33 | 265 |
+| 09 | 33 | 298 |
+| 10 | 32 | 330 |
+| 11 | 33 | 363 |
+| 12 | 33 | 396 |
+
+This gives blocks of 100, 100, 98 and 98 days. It is a mathematical candidate, not a creator-approved final month order. The leap day is outside the months and is provisionally inserted after the final day of every fourth year, except at the end of each 128-year cycle.
