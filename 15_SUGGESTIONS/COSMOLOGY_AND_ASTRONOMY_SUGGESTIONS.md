@@ -191,3 +191,12 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - The Moon remains bound; sampled geocentric distance is about 340,012–402,109 km and osculating eccentricity about 0.036–0.095.
 - Relative energy drift is approximately 3.3×10⁻⁹ (3-hour) and 3.4×10⁻¹⁰ (90-minute).
 - Tides are excluded; repeat resonance analysis over 100,000 years and add tidal scenarios before any longer-term stability claims.
+
+
+## 100,000-year leap + J₂ resonance screen
+
+- A 100,000-year integration at a 6-hour timestep has been completed under the revised leap + J₂ model; relative energy drift ≈1.8×10⁻⁸.
+- Planet V/VI mean period ratio ≈2.5042, close to 5:2; candidate resonant angles show complex modulation and stable libration is not confirmed.
+- Planet VII/VIII mean period ratio ≈1.9761, close to 2:1; tested resonant angles circulate steadily, so no stable 2:1 libration is observed.
+- No planetary close encounter appears in the sampled trajectory; the tightest pair remains V/VI at ≈7.90 mutual Hill radii.
+- Repeat at finer timestep and across perturbed initial phases before classifying resonance behaviour definitively.
