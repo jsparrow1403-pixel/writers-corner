@@ -1,0 +1,166 @@
+# EARTH-2319 — VARIABLE MONTH AND INTERCALATION MODEL
+
+**Department:** 02 — Cosmology  
+**Status:** PROPOSAL — First-pass calendar experiment  
+**Canon status:** NOT APPROVED — Creator review pending  
+**Naming:** Intentionally deferred
+
+---
+
+## 1. DESIGN QUESTION
+
+The creator wants to explore a non-linear calendar rhythm and a rare auspicious 28th occurrence, while avoiding an unbalanced year caused by adding two 34-day months.
+
+The arithmetic is straightforward:
+
+- 12 × 33 = 396 local days.
+- 2 × 34 + 10 × 33 = 398 local days, which adds two days.
+- A balanced alternative is 2 × 34 + 2 × 32 + 8 × 33 = 396 local days.
+- Another balanced alternative is 1 × 34 + 1 × 32 + 10 × 33 = 396 local days.
+
+Therefore, two 34-day months are not automatically a problem. They become a problem only if no shorter month or other correction balances them.
+
+---
+
+## 2. UPDATED LUNAR MODEL INPUT
+
+The companion [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) recalibrates the Moon in a star–Earth-2319–Moon model.
+
+Working values:
+- Mean synodic period: 30.25 Earth days.
+- Local solar day: 22 hours.
+- Mean synodic period: 33 local days.
+- Earth-2319 orbital year: 363 Earth days = 396 local days.
+- Recalibrated lunar semi-major axis: approximately 376,697 km.
+
+The mean phase cycle is matched to 33 local days, but actual conjunction-to-conjunction intervals vary.
+
+---
+
+## 3. 40-YEAR CALENDAR EXPERIMENT
+
+A 40-Earth-standard-year star–Earth-2319–Moon integration was used. The starting epoch was set at new Moon and the local civil-day boundary. Each conjunction time was converted into a local calendar date by counting 22-hour local days.
+
+### Individual month lengths
+
+Across 482 observed conjunction boundaries, the date-to-date civil month lengths were:
+
+| Month length | Count |
+|---:|---:|
+| 32 local days | 42 |
+| 33 local days | 399 |
+| 34 local days | 41 |
+
+Mean date-to-date month length: approximately 32.998 local days.
+
+This demonstrates that a lunar-observation calendar can naturally produce 32-, 33- and 34-day months even though the mean phase cycle is 33 local days.
+
+The exact counts depend on the reference epoch, civil-day boundary, lunar orbital elements and model fidelity. They are not a final fixed schedule.
+
+### Twelve-lunation blocks
+
+The first 40 consecutive blocks of 12 observed lunations gave:
+
+| Total local days in 12 lunations | Number of blocks |
+|---:|---:|
+| 395 | 6 |
+| 396 | 28 |
+| 397 | 6 |
+
+The mean across the 40 blocks was 396 local days.
+
+This is a promising first-pass result: the mean lunar rhythm and the proposed solar year are closely aligned, but individual twelve-lunation blocks can differ by one day in either direction.
+
+---
+
+## 4. A BALANCED 396-DAY YEAR
+
+If the creator wants every civil year to contain exactly 396 days, the observed lunar months can be adjusted by a transparent rule.
+
+Possible balanced patterns include:
+
+| Pattern | Total |
+|---|---:|
+| 12 × 33 | 396 |
+| 1 × 32 + 10 × 33 + 1 × 34 | 396 |
+| 2 × 32 + 8 × 33 + 2 × 34 | 396 |
+
+The numerical experiment shows that these patterns are possible, but it does not prove one pattern should repeat every year. Month lengths should be assigned from the actual conjunction sequence and the year-boundary rule.
+
+### Proposed correction rule — not yet approved
+
+1. Start each observational month at the new-Moon conjunction or at the civil date assigned to it.
+2. Let the actual conjunction timing determine whether the date-to-date month is 32, 33 or 34 local days.
+3. At the annual solar boundary, compare the sum of the twelve month lengths with the required 396-day year.
+4. If the lunar sequence totals 395 days, add one civil day to a designated month (making it 34 days).
+5. If the lunar sequence totals 397 days, remove one civil day from a designated month (making it 32 days).
+6. If it totals 396 days, no correction is needed.
+
+This makes the civil year exact while preserving the observed lunar rhythm as closely as possible. The rule for which month receives the correction remains open.
+
+---
+
+## 5. HOW THE SPECIAL 28TH COULD FIT
+
+There are two different concepts which must not be confused.
+
+### A. Narrow 28th angular interval
+
+Historical astronomical sources describe an unequal 28-member arrangement in which the additional interval is narrow. The Moon would cross such a fixed interval once per sidereal lunar orbit, approximately every 30.46 local days in the current model.
+
+Therefore, the narrow interval itself is not rare. It is a recurring part of the Moon's path.
+
+### B. Rare 28th calendar occurrence
+
+The creator's idea of a rare auspicious 28th can instead be developed as a special event associated with a calendar correction or a defined rare celestial configuration.
+
+Possible future design:
+- The 28th event is not counted as an ordinary month or a permanently recurring day.
+- It is declared only when a specified astronomical condition is met.
+- It may coincide with an annual calendar correction, a particular Moon position, a node crossing or a planetary alignment.
+- The event may designate the day or short period in which the calendar correction is observed.
+
+No trigger is selected. Its frequency must be calculated only after the creator approves the condition.
+
+### C. Combined model — current recommendation for investigation
+
+Keep the mathematical sky grid separate from the civil calendar:
+- Use the 27 regular divisions as the working coordinate framework.
+- Retain a narrow 28th interval as a historical-inspired alternative.
+- Investigate a separate rare 28th occurrence that can mark an intercalary adjustment or exceptional celestial configuration.
+- Do not add or subtract a civil day automatically just because the Moon crosses the narrow interval.
+
+This gives the creator a special 28th concept without making the calendar arithmetically inconsistent.
+
+---
+
+## 6. WHAT THE 40-YEAR TEST DOES NOT PROVE
+
+- It does not establish the final 28th event trigger.
+- It does not prove a stable recurrence interval for that event.
+- It does not include all planets, Earth-2319's oblateness or tidal evolution.
+- It does not calculate a final 1,000-year or 10,000-year calendar cycle.
+- It does not account for local visibility, time zones or the final civil meridian.
+- The 32/33/34-day counts depend on the chosen epoch and the rule for assigning conjunctions to civil dates.
+
+The calendar should be retested after the Moon's full N-body and tidal model is completed.
+
+---
+
+## 7. RECOMMENDATION
+
+Do not hard-code two 34-day months into every year.
+
+Retain 396 local days as the proposed annual length. Allow the month lengths to vary between 32, 33 and 34 days according to the observed lunar phase, then use an explicit correction rule to ensure the twelve-month civil year totals 396 days.
+
+Develop the 28th as a rare auspicious calendar occurrence only after defining a measurable trigger and calculating how often it happens. The narrow 28th angular interval and the rare 28th calendar event may be related, but they are not the same thing.
+
+---
+
+## 8. HISTORICAL RESEARCH REFERENCES
+
+- IGNCA, *The Hindu Calendar*: https://ignca.gov.in/Asi_data/34958.pdf — describes equal 27 divisions and historical unequal 28-member arrangements, including a narrow additional interval.
+- Pustakalaya, *The Nakṣatras: India's Lunar Asterisms*: https://pustakalaya-org.github.io/vol12-jyotisa/chapter04_nakshatra_system.html — explains the distinction between stellar asterisms and equal ecliptic divisions.
+- MNRAS, *Dynamic portrait of the planetary 2/1 mean-motion resonance*: https://academic.oup.com/mnras/article/387/2/747/1023758 — reference for critical-angle analysis; not a calendar source.
+
+These historical systems are references for design, not a claim that one calendar arrangement was universally used.
