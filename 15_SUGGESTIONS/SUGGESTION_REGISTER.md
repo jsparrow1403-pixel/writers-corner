@@ -272,3 +272,10 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | ID | Suggestion | Status | Record / next action |
 |---|---|---|---|
 | SG-COS-060 | Run a full 100-year J₂ integration with an explicit spin-axis orientation and retune the Moon to the 33-local-day mean synodic target. | IMPLEMENTED FIRST-PASS | J₂=0.00122 provisional; Moon ≈376,706.18 km; mean synodic 30.2499999 Earth days; nodal/apsidal rate changes measured. Spin-axis pole still a working convention. |
+
+
+## W. J₂-MODEL LUNAR PHASE TABLE
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-061 | Regenerate the first-year lunar phase table after adding the provisional J₂ term. | IMPLEMENTED GEOMETRIC REPORT | 49 phase events recorded from the J₂ model; tidal evolution and apparent corrections pending. |
