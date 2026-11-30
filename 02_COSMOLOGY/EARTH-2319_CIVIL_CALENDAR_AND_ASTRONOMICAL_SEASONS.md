@@ -273,3 +273,10 @@ To show why the season calendar cannot be finalised from eccentricity alone, the
 | 180° | 101.10 | 96.90 | 96.90 | 101.10 |
 
 The sequence and lengths shift as periapsis moves around the orbit, even though the year length and eccentricity remain unchanged. The 78° case is a provisional design example, not a selected fact. The final argument of periapsis should be chosen only after the creator reviews the intended climate and seasonal rhythm. This is also why a fixed month-to-season mapping should not be hard-coded prematurely.
+
+
+## 12. LEAP-DAY CALENDAR REVISION — PROVISIONAL
+
+The common year remains 396 local solar days with the 2×32 + 8×33 + 2×34 month distribution. The mean astronomical year is now provisionally targeted at 396.2422 local solar days. The proposed correction is a 128-year cycle with 31 leap days: insert a day every fourth year except the 128th year of the cycle. This produces a mean civil year of 396.2421875 days, differing from the target by about 0.0016 local day over 128 years. The leap day remains outside the twelve months in this proposal. The seasonal intervals and month-order candidate must be recalculated with the revised orbital period and selected orbital orientation.
+
+See [EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md](EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md) for derivation, orbital recalibration and limitations.
