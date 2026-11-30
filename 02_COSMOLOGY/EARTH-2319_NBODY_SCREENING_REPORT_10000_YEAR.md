@@ -46,7 +46,7 @@ This is encouraging evidence that the proposed initial architecture is not immed
 
 ### Numerical quality
 
-The relative total-energy variation remained within approximately **±1.0 × 10⁻⁷** over the sampled integration.
+The relative total-energy variation remained within approximately **±1.0 × 10⁻⁷** over the sampled integration. Initial planet velocities were calculated using the star-plus-planet two-body gravitational parameter before the complete mutual-force integration.
 
 This is a useful numerical consistency check for this screening run. It does not by itself demonstrate that every orbital feature is physically stable.
 
@@ -58,13 +58,13 @@ The following are the smallest separations found in the saved trajectory samples
 
 | Planet pair | Smallest sampled separation (AU) | Approx. distance (million km) |
 |---|---:|---:|
-| Planet II – Earth-2319 | 0.262291 | 39.24 |
-| Planet I – Planet II | 0.284550 | 42.57 |
-| Earth-2319 – Planet IV | 0.458328 | 68.56 |
+| Planet II – Earth-2319 | 0.262136 | 39.21 |
+| Planet I – Planet II | 0.284770 | 42.60 |
+| Earth-2319 – Planet IV | 0.458807 | 68.64 |
 | Planet I – Earth-2319 | 0.581629 | 87.01 |
 | Planet II – Planet IV | 0.751842 | 112.47 |
-| Planet IV – Planet V | 3.382716 | 506.04 |
-| Planet V – Planet VI | 3.951030 | 591.02 |
+| Planet IV – Planet V | 3.381172 | 505.82 |
+| Planet V – Planet VI | 3.932611 | 588.31 |
 
 No close encounter or orbit-crossing behaviour was observed in the sampled 10,000-year interval.
 
@@ -76,14 +76,14 @@ The following ranges were calculated from the instantaneous star-relative positi
 
 | Planet | Semi-major axis range (AU) | Eccentricity range |
 |---|---:|---:|
-| Planet I | 0.389998–0.390010 | 0.019872–0.020578 |
-| Planet II | 0.699988–0.700014 | 0.023575–0.025459 |
-| Earth-2319 | 0.995864–0.995906 | 0.016020–0.016763 |
-| Planet IV | 1.519876–1.520077 | 0.033808–0.035084 |
-| Planet V | 5.194800–5.199991 | 0.042050–0.046943 |
-| Planet VI | 9.546883–9.617735 | 0.029219–0.045095 |
-| Planet VII | 19.106072–19.281335 | 0.040106–0.055718 |
-| Planet VIII | 30.060626–30.396138 | 0.037395–0.050364 |
+| Planet I | 0.389998–0.390010 | 0.019872–0.020577 |
+| Planet II | 0.699989–0.700015 | 0.023574–0.025461 |
+| Earth-2319 | 0.995867–0.995908 | 0.016012–0.016763 |
+| Planet IV | 1.519877–1.520078 | 0.033713–0.035084 |
+| Planet V | 5.197824–5.203210 | 0.042631–0.047697 |
+| Planet VI | 9.551700–9.624737 | 0.030378–0.047080 |
+| Planet VII | 19.107585–19.281888 | 0.040235–0.055815 |
+| Planet VIII | 30.063666–30.398326 | 0.037430–0.050359 |
 
 The outer planets show larger secular variation than the inner planets, as expected from their mutual gravitational interactions and the longer timescales of their orbital evolution. No runaway growth in eccentricity was observed during this test.
 
