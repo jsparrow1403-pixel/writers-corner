@@ -1,0 +1,202 @@
+# EARTH-2319 — PLANETARY DATA AND MOONS
+
+**Project:** Writer's Corner  
+**Department:** 02 — Cosmology  
+**Document Status:** DRAFT — Calculated proposal  
+**Canon Status:** PROPOSAL — Awaiting creator review  
+**Central star:** Sun (working label; near-solar G2V star)  
+**Units:** Earth masses, Earth radii, Earth surface gravity, astronomical units (AU), kilometres and Earth-standard days unless stated otherwise.
+
+---
+
+## 1. CALCULATION BASIS
+
+The initial planetary architecture uses:
+- Central star mass: **1.00 solar mass**.
+- Central star luminosity: **1.00 solar luminosity**.
+- Eight major planets.
+- Low-eccentricity, broadly coplanar orbits for long-term stability.
+- Earth-2319 orbital period: **363 Earth-standard days**.
+- Earth-2319 solar day: **22 hours**.
+- Earth-2319 calendar: **396 local solar days**, divided into 12 months of 33 days.
+
+For a star with one solar mass, Kepler's third law in Solar System units is:
+
+[
+P^2 = a^3
+]
+
+where (P) is the orbital period in Earth years and (a) is the orbital semi-major axis in AU. The listed distances are orbital semi-major axes (average orbital scale), not fixed instantaneous distances. Real orbital distances vary slightly along each ellipse.
+
+The orbital periods below are calculated from the proposed semi-major axes using the near-solar stellar mass. Values are rounded; they are not observational measurements.
+
+---
+
+## 2. EARTH-2319 — PROPOSED PHYSICAL PARAMETERS
+
+| Property | Proposed value |
+|---|---:|
+| Mean diameter | 11,977 km |
+| Mean radius | 5,989 km |
+| Mass | 0.88 Earth masses |
+| Mass in kilograms | (5.26 	imes 10^{24}) kg |
+| Mean density | Approximately 5.84 g/cm³ |
+| Surface gravity | 0.996 g (approximately 9.77 m/s²) |
+| Solar day | 22 hours |
+| Sidereal rotation period | Approximately 21 h 56 min 40 s |
+| Axial tilt | 23.5° |
+| Orbital eccentricity | 0.0167 |
+| Semi-major axis | 0.99588 AU |
+| Mean distance from star | 148.98 million km |
+| Periapsis distance | Approximately 146.49 million km |
+| Apoapsis distance | Approximately 151.47 million km |
+| Orbital period | 363 Earth-standard days |
+| Calendar year | 396 local solar days |
+
+### Why these dimensions?
+The creator established that Earth-2319 has a smaller diameter than Earth, but had not selected its mass or gravity. The proposed radius is 94% of Earth's radius and its mass is 88% of Earth's mass. This combination gives surface gravity close to Earth's while producing a slightly higher mean density.
+
+This is physically possible as a composition choice, though the planet's internal structure and iron/silicate ratio should be examined in a later geophysics pass.
+
+### Stellar energy received
+At 0.99588 AU from a one-solar-luminosity star, Earth-2319 receives approximately **1.008 times Earth's present solar irradiance** at the top of the atmosphere, averaged for the same orbital geometry. This is close to Earth-like and does not by itself require a radically different atmosphere.
+
+---
+
+## 3. EIGHT-PLANET REGISTER
+
+The labels are temporary. Names will be developed after the project's language and naming rules are established.
+
+| Order | Type | Semi-major axis | Mean distance | Orbital period | Mass | Radius | Surface gravity | Rotation proposal |
+|---:|---|---:|---:|---:|---:|---:|---:|---|
+| I | Rocky | 0.39 AU | 58.34 million km | 88.96 Earth days | 0.055 M⊕ | 0.38 R⊕ | 0.38 g | 58.6 Earth days, prograde |
+| II | Rocky | 0.70 AU | 104.72 million km | 213.92 Earth days | 0.65 M⊕ | 0.88 R⊕ | 0.84 g | 34 Earth hours, prograde |
+| III — Earth-2319 | Terrestrial | 0.99588 AU | 148.98 million km | 363.00 Earth days | 0.88 M⊕ | 0.94 R⊕ | 0.996 g | 22-hour solar day |
+| IV | Rocky | 1.52 AU | 227.39 million km | 684.48 Earth days | 0.18 M⊕ | 0.56 R⊕ | 0.57 g | 25 Earth hours, prograde |
+| V | Gas giant | 5.20 AU | 777.91 million km | 4,331.15 Earth days | 220 M⊕ | 10.8 R⊕ | 1.89 g* | 10.5 Earth hours, prograde |
+| VI | Gas giant | 9.60 AU | 1,436.14 million km | 10,864.37 Earth days | 85 M⊕ | 9.4 R⊕ | 0.96 g* | 11.2 Earth hours, prograde |
+| VII | Ice giant | 19.20 AU | 2,872.28 million km | 30,729.09 Earth days | 15 M⊕ | 3.9 R⊕ | 0.99 g* | 17 Earth hours, retrograde |
+| VIII | Ice giant | 30.10 AU | 4,502.90 million km | 60,318.08 Earth days | 17 M⊕ | 4.0 R⊕ | 1.06 g* | 16 Earth hours, prograde |
+
+*For giant planets, the quoted gravity is an approximate reference-level gravity based on the adopted radius. It is not gravity at a solid surface; gas and ice giants do not have an ordinary solid surface like Earth.
+
+### Orbital periods in Earth-2319 calendar-day equivalents
+For comparison with Earth-2319's 22-hour day, the approximate orbital periods correspond to:
+- Planet I: 97.05 Earth-2319 day-length units.
+- Planet II: 233.36.
+- Earth-2319: 396.
+- Planet IV: 746.71.
+- Planet V: 4,724.89.
+- Planet VI: 11,852.04.
+- Planet VII: 33,522.64.
+- Planet VIII: 65,801.55.
+
+These are conversions into 22-hour units, not the number of local days experienced on each other planet.
+
+### Rotation caveat
+The rotation periods for planets other than Earth-2319 are first-pass design values. Their axial tilts, atmospheric circulation, seasons, moon interactions and possible spin-orbit resonances need a later consistency review. Planet VII's retrograde spin is intentional as a possible distinctive feature, but is not required by the orbital model.
+
+---
+
+## 4. EARTH-2319'S MOON — WORKING LABEL: MOON
+
+A single large natural satellite is proposed for Earth-2319.
+
+| Property | Proposed value |
+|---|---:|
+| Number of major moons | 1 |
+| Mean diameter | Approximately 3,474 km |
+| Mass | Approximately 0.0123 Earth masses |
+| Mean orbital distance | Approximately 373,957 km |
+| Orbital eccentricity | 0.055 |
+| Approximate closest distance | 353,389 km |
+| Approximate farthest distance | 394,524 km |
+| Sidereal orbital period | 30.4615 Earth-2319 day-length units |
+| Sidereal period in Earth days | 27.923 days |
+| Synodic phase cycle | 33 Earth-2319 local days |
+| Rotation | Synchronous / tidally locked (same face generally toward planet) |
+
+### Why the lunar cycle matches the calendar
+Earth-2319 completes one orbit around its star in 396 local solar days. The Moon is designed to complete one phase cycle relative to the star in exactly 33 local solar days.
+
+This gives:
+
+[
+12 	imes 33 = 396	ext{ local days}
+]
+
+The Moon's orbital period relative to the distant stars is shorter than its phase cycle because Earth-2319 itself moves around its star. The proposed sidereal month is about 30.46 local day-length units, while the phase-to-phase (synodic) month is 33 local days.
+
+### Tides
+A Moon with roughly lunar mass at this distance can create substantial tides, with the exact strength depending on the planet's oceans, coastlines, seafloor geometry and orbital inclination. The four ocean meeting points and unusual ocean colours are not explained by this lunar model; those remain separate worldbuilding and research topics.
+
+---
+
+## 5. MOONS OF THE OTHER PLANETS
+
+The first system architecture reserves natural satellites for the giant planets and smaller moons for selected rocky planets.
+
+Provisional satellite plan:
+- Planet I: no major moon.
+- Planet II: one small moon.
+- Earth-2319: one major moon.
+- Planet IV: two small moons.
+- Planet V: a large satellite family and a ring system.
+- Planet VI: a large satellite family and a prominent ring system.
+- Planet VII: several medium and small moons; faint rings are possible.
+- Planet VIII: several small moons.
+
+Exact counts, names, masses, orbital distances and moon compositions are deliberately left for a dedicated satellite catalogue. These details should be selected after checking Hill spheres, tidal evolution and long-term orbital stability.
+
+---
+
+## 6. DWARF PLANETS
+
+The system should contain multiple dwarf planets, not just the eight major planets.
+
+Proposed distribution:
+- One large dwarf-planet candidate in the main asteroid belt.
+- At least three major trans-Neptunian dwarf-planet candidates in the Kuiper belt.
+- Additional smaller icy bodies in the scattered disk.
+
+A dwarf planet must be treated as a distinct category from a major planet and a small asteroid. Final classification, masses, dimensions, orbital inclinations and names remain to be set in the small-body catalogue.
+
+---
+
+## 7. ASTEROID, COMET AND METEOR REGIONS
+
+| Region | Proposed range | Main contents |
+|---|---:|---|
+| Main asteroid belt | 2.2–3.4 AU | Rocky and metallic asteroids; dwarf-planet candidate |
+| Kuiper belt | 35–55 AU | Icy bodies, dwarf planets and comet reservoirs |
+| Scattered outer disk | 55–2,000 AU (working) | Distant icy bodies on elongated orbits |
+| Oort-like cloud | 2,000–100,000 AU (working) | Distant, roughly spherical comet reservoir |
+
+The Oort-like cloud is a theoretical outer-system feature, not a directly observed shell. Its exact boundaries are uncertain even in the real Solar System.
+
+---
+
+## 8. IMPORTANT SCIENTIFIC LIMITATIONS
+
+1. The orbital table uses a one-solar-mass star and Kepler's third law. Full numerical integration would be needed to test long-term stability over billions of years.
+2. Low eccentricities and broadly aligned orbital planes are assumed, but exact eccentricities, inclinations and long-term resonances are not yet specified.
+3. Planetary masses and radii for the seven non-home planets are design choices, not outputs forced by the calendar.
+4. Giant-planet gravity values refer to adopted reference radii, not solid surfaces.
+5. Planetary rotation rates are proposed independently and need further spin-history checks.
+6. The Moon's orbit is selected to align its synodic phase cycle with the 33-day calendar month. Tidal evolution over geological time should be checked later.
+7. The system's detailed climate, seasons and atmospheric circulation require separate modelling.
+
+---
+
+## 9. SCIENTIFIC REFERENCES
+
+- NASA — Orbits and Kepler's Laws: https://science.nasa.gov/solar-system/orbits-and-keplers-laws/
+- NASA JPL — Exploring Exoplanets with Kepler: https://www.jpl.nasa.gov/edu/resources/lesson-plan/exploring-exoplanets-with-kepler/
+- NASA — Gravity and Mechanics: https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/
+- ESA — Small Objects in the Solar System: https://www.esa.int/media/Small_objects_in_the_solar_system
+- NASA — Solar System Facts: https://science.nasa.gov/solar-system/solar-system-facts/
+
+---
+
+**End of document.**  
+**Status reminder:** This is a calculated proposal. Creator review is required before it becomes approved canon.
