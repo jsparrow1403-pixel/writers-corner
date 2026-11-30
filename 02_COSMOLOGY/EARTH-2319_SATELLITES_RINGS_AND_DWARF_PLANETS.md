@@ -19,7 +19,7 @@
 | Mean diameter | 3,474 km |
 | Mean radius | 1,737 km |
 | Mass | 0.0123 Earth masses |
-| Mean orbital distance | 373,957 km |
+| Mean orbital distance | 374,295 km |
 | Orbital eccentricity | 0.055 |
 | Sidereal orbital period | 27.923 Earth days |
 | Synodic phase cycle | 33 local solar days |
@@ -44,16 +44,16 @@ No lunar civilisation, ruins, artificial structures or supernatural properties a
 
 ## 2. SATELLITES OF THE INNER ROCKY PLANETS
 
-The following are provisional major satellites. Small captured rocks and temporary moons may also exist, but are not counted here.
+The following are provisional major satellites. Orbital periods are recalculated using each parent planet's proposed mass and the listed orbital distance. Small captured rocks and temporary moons may also exist, but are not counted here.
 
 | Parent | Catalogue label | Mean diameter | Orbital distance | Orbital period | Proposed character |
 |---|---|---:|---:|---:|---|
-| Planet I | I-a | 420 km | 18,000 km | 0.62 days | Small irregular captured body |
-| Planet II | II-a | 1,050 km | 145,000 km | 4.1 days | Rounded rocky moon |
-| Planet IV | IV-a | 760 km | 12,000 km | 0.42 days | Inner irregular moon |
-| Planet IV | IV-b | 1,180 km | 34,000 km | 1.95 days | Outer rocky moon |
+| Planet I | I-a | 420 km | 18,000 km | 1.19 days | Small irregular captured body |
+| Planet II | II-a | 1,050 km | 145,000 km | 7.89 days | Rounded rocky moon |
+| Planet IV | IV-a | 760 km | 12,000 km | 0.357 days | Inner irregular moon |
+| Planet IV | IV-b | 1,180 km | 34,000 km | 1.70 days | Outer rocky moon |
 
-**Important:** These are placeholder satellites, not final orbital solutions. Their orbital directions, inclinations, densities, tidal heating and long-term stability require a dedicated numerical check. Planet I's very close satellite may be tidally stressed and could ultimately become a ring or debris source; that possibility is not yet canon.
+**Important:** These are placeholder satellites, not final orbital solutions. Listed periods are approximate Keplerian values; they neglect each moon's mass and the perturbations from sibling moons and the star. Their orbital directions, inclinations, densities, tidal heating and long-term stability require a dedicated numerical check. Planet I's very close satellite may be tidally stressed and could ultimately become a ring or debris source; that possibility is not yet canon.
 
 ---
 
@@ -63,13 +63,13 @@ Planet V is proposed to have a large satellite family and a faint, dusty ring sy
 
 ### 3.1 Major moons
 
-| Catalogue label | Mean diameter | Mean orbital distance | Proposed type |
+| Catalogue label | Mean diameter | Mean orbital distance | Orbital period (approx.) | Proposed type |
 |---|---:|---:|---|
-| V-a | 3,200 km | 420,000 km | Large icy-rocky moon |
-| V-b | 4,900 km | 690,000 km | Large differentiated moon |
-| V-c | 2,100 km | 1,100,000 km | Icy moon |
-| V-d | 1,450 km | 1,850,000 km | Volcanically active rocky moon (candidate) |
-| V-e | 850 km | 3,200,000 km | Outer irregular moon |
+| V-a | 3,200 km | 420,000 km | 2.11 days | Large icy-rocky moon |
+| V-b | 4,900 km | 690,000 km | 4.45 days | Large differentiated moon |
+| V-c | 2,100 km | 1,100,000 km | 8.96 days | Icy moon |
+| V-d | 1,450 km | 1,850,000 km | 19.54 days | Volcanically active rocky moon (candidate) |
+| V-e | 850 km | 3,200,000 km | 44.45 days | Outer irregular moon |
 
 The volcanic activity of V-d is a speculative creative choice. It would require a plausible internal heat source, such as tidal heating, radiogenic heat or a combination.
 
@@ -86,11 +86,11 @@ Planet VI is the system's principal ringed world.
 
 | Catalogue label | Mean diameter | Mean orbital distance | Proposed type |
 |---|---:|---:|---|
-| VI-a | 4,100 km | 280,000 km | Large icy moon |
-| VI-b | 1,900 km | 510,000 km | Icy-rocky moon |
-| VI-c | 5,100 km | 920,000 km | Large differentiated moon |
-| VI-d | 1,300 km | 1,650,000 km | Icy moon |
-| VI-e | 700 km | 2,900,000 km | Irregular outer moon |
+| VI-a | 4,100 km | 280,000 km | 1.85 days | Large icy moon |
+| VI-b | 1,900 km | 510,000 km | 4.55 days | Icy-rocky moon |
+| VI-c | 5,100 km | 920,000 km | 11.02 days | Large differentiated moon |
+| VI-d | 1,300 km | 1,650,000 km | 26.48 days | Icy moon |
+| VI-e | 700 km | 2,900,000 km | 61.70 days | Irregular outer moon |
 
 ### 4.2 Ring system
 Proposed ring system:
@@ -107,10 +107,10 @@ The ring plane should be close to the planet's equatorial plane. Whether rings a
 
 | Catalogue label | Mean diameter | Mean orbital distance | Proposed type |
 |---|---:|---:|---|
-| VII-a | 1,700 km | 95,000 km | Icy moon |
-| VII-b | 1,050 km | 175,000 km | Icy moon |
-| VII-c | 520 km | 310,000 km | Irregular moon |
-| VII-d | 260 km | 720,000 km | Captured outer moon |
+| VII-a | 1,700 km | 95,000 km | 0.87 days | Icy moon |
+| VII-b | 1,050 km | 175,000 km | 2.18 days | Icy moon |
+| VII-c | 520 km | 310,000 km | 5.13 days | Irregular moon |
+| VII-d | 260 km | 720,000 km | 18.17 days | Captured outer moon |
 
 A faint ring system is possible but not yet required. Small moons and debris may be present.
 
@@ -120,12 +120,12 @@ A faint ring system is possible but not yet required. Small moons and debris may
 
 | Catalogue label | Mean diameter | Mean orbital distance | Proposed type |
 |---|---:|---:|---|
-| VIII-a | 1,450 km | 110,000 km | Icy moon |
-| VIII-b | 800 km | 220,000 km | Icy moon |
-| VIII-c | 430 km | 480,000 km | Irregular moon |
-| VIII-d | 190 km | 1,100,000 km | Captured outer moon |
+| VIII-a | 1,450 km | 110,000 km | 1.02 days | Icy moon |
+| VIII-b | 800 km | 220,000 km | 2.88 days | Icy moon |
+| VIII-c | 430 km | 480,000 km | 9.29 days | Irregular moon |
+| VIII-d | 190 km | 1,100,000 km | 32.23 days | Captured outer moon |
 
-These are provisional satellite candidates. Their orbital periods and inclinations should be calculated once the parent planet's final mass and radius are reviewed.
+These are provisional satellite candidates. Their orbital periods shown above are first-pass two-body estimates using the proposed parent-planet masses. Inclinations, eccentricities and mutual perturbations still need numerical review.
 
 ---
 
