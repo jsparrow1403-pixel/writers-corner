@@ -33,15 +33,15 @@
 | Earth-2319 Nakshatra Grid and Celestial Observation Framework | PROPOSAL — 27-sector mathematics and unnamed index recorded; creator review pending |
 | Earth-2319 Orbital Elements and Epoch Register | PROPOSAL — first-pass orbital configuration and geometric sky snapshot recorded; creator review pending |
 | Earth-2319 10,000-Year Planetary N-Body Screening | CORRECTED TWO-TIMESTEP TEST — 1-day and 0.5-day integrations compared; long-term and satellite tests pending |
-| Earth-2319 Moon Orbit and Lunar Calendar Model | PROPOSAL — first-pass two-body lunar orbit recorded; perturbation model pending |
+| Earth-2319 Moon Orbit and Lunar Calendar Model | HISTORICAL TWO-BODY BASELINE — superseded by full planetary lunar model |
 | Earth-2319 Celestial Observation Calendar | PROPOSAL — first geometric annual event framework recorded |
 | Earth-2319 396-Day Geometric Ephemeris | DATASET — 396 daily samples recorded; geometric approximations only |
 | Earth-2319 27-Sector Boundary Crossings | DATASET — 464 interpolated boundary events recorded; provisional |
 | Earth-2319 Resonance Candidate Analysis | UPDATED — 100,000-year test: Planet V/VI remains near 5:2 but stable libration is unconfirmed; Planet VII/VIII near-2:1 angles circulate |
-| Earth-2319 Lunar Perturbation and Calendar Alignment | FIRST-PASS THREE-BODY MODEL — Moon calibrated to 376,681 km in a 1,000-year full planetary model; nodal and apsidal precession measured |
+| Earth-2319 Lunar Perturbation and Calendar Alignment | FIRST-PASS FULL PLANETARY MODEL — Moon calibrated to 376,681 km in a 1,000-year integration; nodal and apsidal precession measured |
 | Earth-2319 Variable Month and Intercalation Model | PROPOSAL — 32/33/34-day observational month model and 396-day correction options |
 | Earth-2319 Special 28th Celestial Division Model | PROPOSAL — historical narrow interval separated from rare auspicious event concept |
-| Earth-2319 Year 1 Lunar Phase Events | DATASET — 49 phase events from calibrated three-body model |
+| Earth-2319 Year 1 Lunar Phase Events | DATASET — 49 phase events from calibrated full planetary model |
 | Earth-2319 Eclipse-Season Cycles | FIRST-PASS DERIVATION — draconic, anomalistic and eclipse-year periods estimated from lunar precession |
 | Project-Wide Suggestions Archive | CREATED — master register and domain suggestion documents recorded |
 
