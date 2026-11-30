@@ -104,3 +104,12 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - Approximate partial solar-eclipse node window: ±5.9°; partial umbral lunar-eclipse window: ±10.2°; penumbral lunar-eclipse window: ±16.3°.
 - These are spherical-body, mean-distance estimates. Exact contacts, paths and visibility require an apparent ephemeris.
 - Ordinary eclipse seasons occur roughly twice per 396-local-day year; therefore they are not rare enough by themselves to define the auspicious 28th event. Investigate combinations with perigee, solstice/equinox or planetary aspects only after a recurrence calculation.
+
+
+## Climate and monsoon modelling
+
+- Earth-2319 receives about 1.008 times Earth's mean top-of-atmosphere solar irradiance at its proposed semi-major axis; eccentricity produces a few-percent periapsis/apoapsis modulation.
+- The 22-hour solar day corresponds to a rotation rate about 9.1% faster than Earth's 24-hour reference; the same-latitude Coriolis parameter is correspondingly about 9.1% larger, but this does not directly determine wind speed or storm intensity.
+- The five-season model should distinguish four astronomical seasons from Monsoon as a climatic circulation/rainfall regime.
+- Detailed climate needs latitude/longitude, elevation, ocean currents, sea-surface temperatures, surface pressure, total atmospheric mass and the selected periapsis orientation.
+- Atmospheric gas composition is specified as Earth-like; pressure and total mass remain open physical inputs.
