@@ -154,10 +154,19 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | ID | Suggestion | Status | Record / next action |
 |---|---|---|---|
 | SG-COS-025 | Treat the proposed 28th as a rare auspicious occurrence rather than automatically making it a 28th equal angular sector. | CREATOR REVIEW / RESEARCH | Compare a historical narrow 28th interval with a separate rare event-window; no names or trigger selected. |
-| SG-COS-026 | Explore a non-linear civil calendar with 32-, 33- and 34-day months while preserving a 396-local-day year. | IMPLEMENTED / CREATOR REVIEW | 40-year first-pass model shows 32/33/34 date-to-date months; balanced correction rules documented. |
+| SG-COS-026 | Use two 32-day months, eight 33-day months and two 34-day months in a 396-day year. | CREATOR-APPROVED DESIGN DIRECTION / IMPLEMENTATION | Arithmetic verified: 64 + 264 + 68 = 396. Month order and lunar correction rule remain under development. |
 | SG-COS-027 | Recalibrate the Moon's semi-major axis using stellar perturbations rather than relying only on an isolated two-body calculation. | IMPLEMENTED / NEXT | Calibrated to about 376,681 km in a 1,000-year star + eight planets + Moon model; add oblateness and tides. |
 | SG-COS-028 | Calculate lunar nodal regression, apsidal precession and actual phase interval variation. | IMPLEMENTED / NEXT | 1,000-year full-system precession/phase values and 10,000-year stability ranges recorded; add oblateness, tides and initial-condition sensitivity tests. |
 | SG-COS-029 | Test outer-planet resonance angles at multiple timesteps, not just period ratios. | PARTLY IMPLEMENTED / NEXT | 100,000-year runs at 0.5- and 1-day timesteps agree: 5:2 stable libration unconfirmed; near-2:1 angles circulate. Continue initial-condition sensitivity tests. |
 | SG-COS-030 | Keep the 28th celestial event and the calendar intercalation rule distinct until a measurable trigger and recurrence rate are chosen. | ACTIVE GOVERNANCE | The narrow angular interval recurs every sidereal lunar orbit; a genuinely rare event requires an additional condition. |
 
 | SG-COS-031 | Calculate eclipse seasons, draconic month and anomalistic month from the Moon's nodal and apsidal precession. | IMPLEMENTED / NEXT | First-order cycles calculated in the lunar perturbation report; create an eclipse/occultation catalogue after the full ephemeris is refined. |
+
+
+## J. CREATOR-APPROVED CALENDAR DIRECTION — 2026-11-30
+
+| ID | Decision / direction | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-032 | Adopt a 396-local-day year with 2 × 32-day, 8 × 33-day and 2 × 34-day months. | CREATOR-APPROVED DESIGN DIRECTION | Record in the civil calendar; determine month order from the lunar and seasonal ephemerides. |
+| SG-COS-033 | Use the variable month structure to help organise and record seasonal transitions, while keeping physical weather causes separate. | ACTIVE DESIGN PRINCIPLE | Calculate solar season boundaries first; model monsoon and regional weather through atmospheric/oceanic circulation. |
+| SG-COS-034 | Compare four three-month calendar blocks as a possible structure: two blocks of 32+33+34 days and two blocks of 33+33+33 days. | PROPOSAL / TEST | Each block totals 99 days, but astronomical seasons are not equal 99-day quarters; test month boundaries against actual solstice/equinox times. |
