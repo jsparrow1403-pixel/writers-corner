@@ -3,7 +3,7 @@
 **Department:** 02 — Cosmology  
 **Status:** PROPOSAL — First geometric calendar  
 **Canon status:** NOT APPROVED — Creator review pending  
-**Data sources:** 396-day geometric ephemeris and 27-sector crossing event table.
+**Data sources:** 396-day geometric ephemeris, 27-sector crossing event table, Year 1 lunar phase events and full-system lunar perturbation report.
 
 ---
 
@@ -27,7 +27,9 @@ No division names are assigned.
 
 1. [396-day geometric ephemeris](EPHEMERIS/EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv) — 396 daily samples of geocentric ecliptic longitude, latitude, sector IDs and simplified daylight estimates.
 2. [27-sector boundary crossings](EPHEMERIS/EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv) — interpolated times when the star, Moon and planets cross sector boundaries.
-3. [Ephemeris archive README](EPHEMERIS/README.md) — data dictionary and limitations.
+3. [Year 1 lunar phase events](EPHEMERIS/EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv) — 49 phase events from the full star + eight planets + Earth-2319 + Moon model.
+4. [Lunar perturbation report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) — full-system 1,000-year lunar calibration, precession and phase-cycle variation.
+5. [Ephemeris archive README](EPHEMERIS/README.md) — data dictionary and limitations.
 
 The crossing file uses a 0.05-Earth-day sampling grid and linear interpolation between samples. Times are approximate and should be regenerated from a converged integrated ephemeris later.
 
@@ -93,13 +95,14 @@ Current outputs are geometric and simplified. They omit light-time, aberration, 
 
 Next:
 1. Verify orbital element consistency and reference epoch.
-2. Complete resonant-angle analysis for outer planets.
-3. Integrate the Moon with Earth-2319 and the star.
-4. Refine sector crossing times and stationary points.
+2. Complete initial-condition sensitivity tests for the outer-planet resonance candidates.
+3. Add Earth-2319's oblateness and tidal evolution to the full planetary lunar model.
+4. Refine sector crossing times and planetary stationary points from integrated apparent positions.
 5. Add apparent-position corrections.
 6. Define the reference meridian and time standard.
-7. Add eclipse, occultation and visibility calculations.
-8. Build a regional weather-observation framework only after the climate model exists.
+7. Build an eclipse, occultation and visibility catalogue.
+8. Finalise the variable-month correction rule and special 28th event trigger.
+9. Build a regional weather-observation framework only after the climate model exists.
 
 All dates are proposal outputs, not approved canon.
 
@@ -108,7 +111,7 @@ All dates are proposal outputs, not approved canon.
 
 The creator has proposed a rare auspicious 28th occurrence and a non-linear calendar rhythm. The calendar work now distinguishes a fixed angular division from a rare calendar event.
 
-A first-pass 40-year lunar integration shows that conjunction-based date-to-date months can fall on 32, 33 or 34 local days. Twelve-lunation blocks can total 395, 396 or 397 local dates. If every civil year must remain exactly 396 local days, a correction rule is required.
+A first-pass 40-year full planetary lunar integration shows that conjunction-based date-to-date months can fall on 32, 33 or 34 local days. Twelve-lunation blocks can total 395, 396 or 397 local dates. If every civil year must remain exactly 396 local days, a correction rule is required.
 
 Examples of balanced 396-day patterns include:
 - 12 × 33 days.
