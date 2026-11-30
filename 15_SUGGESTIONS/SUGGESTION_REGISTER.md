@@ -279,3 +279,10 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | ID | Suggestion | Status | Record / next action |
 |---|---|---|---|
 | SG-COS-061 | Regenerate the first-year lunar phase table after adding the provisional J₂ term. | IMPLEMENTED GEOMETRIC REPORT | 49 phase events recorded from the J₂ model; tidal evolution and apparent corrections pending. |
+
+
+## X. 10,000-YEAR LEAP + J₂ STABILITY SCREEN
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-062 | Repeat the 10,000-year planetary and lunar stability test with the revised leap-model orbit, J₂ and timestep convergence. | IMPLEMENTED FIRST-PASS | 3-hour and 90-minute runs completed; energy drift ≈3.3×10⁻⁹ and 3.4×10⁻¹⁰; no close encounters sampled. Tides and 100,000-year resonance tests pending. |
