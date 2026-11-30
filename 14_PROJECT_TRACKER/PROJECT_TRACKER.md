@@ -29,7 +29,7 @@
 | Earth-2319 Celestial Atlas and Constellations | PROPOSAL — Creator review pending |
 | Earth-2319 Nearby Stars, Nebulae and Galactic Landmarks | PROPOSAL — Creator review pending |
 | Earth-2319 Orbital Stability and Tidal Mechanics Audit | RECORDED — Technical proposal; creator review pending |
-| Earth-2319 Civil Calendar and Astronomical Seasons | UPDATED — creator-approved 396-day / 2×32 + 8×33 + 2×34 month distribution; seasonal placement under development |
+| Earth-2319 Civil Calendar and Astronomical Seasons | UPDATED — creator-approved 396-day / 2×32 + 8×33 + 2×34 distribution; provisional 100/100/98/98-day seasonal month blocks tested; final orbital orientation pending |
 | Earth-2319 Nakshatra Grid and Celestial Observation Framework | PROPOSAL — 27-sector mathematics and unnamed index recorded; creator review pending |
 | Earth-2319 Orbital Elements and Epoch Register | PROPOSAL — first-pass orbital configuration and geometric sky snapshot recorded; creator review pending |
 | Earth-2319 10,000-Year Planetary N-Body Screening | CORRECTED TWO-TIMESTEP TEST — 1-day and 0.5-day integrations compared; long-term and satellite tests pending |
@@ -39,7 +39,7 @@
 | Earth-2319 27-Sector Boundary Crossings | DATASET — 463 interpolated boundary events recorded; provisional |
 | Earth-2319 Resonance Candidate Analysis | UPDATED — 100,000-year test: Planet V/VI remains near 5:2 but stable libration is unconfirmed; Planet VII/VIII near-2:1 angles circulate |
 | Earth-2319 Lunar Perturbation and Calendar Alignment | FULL PLANETARY MODEL — Moon calibrated to 376,681 km; 1,000-year precision and 10,000-year stability integrations completed; oblateness/tides pending |
-| Earth-2319 Variable Month and Intercalation Model | UPDATED — creator-approved 2×32 + 8×33 + 2×34 distribution; month order and lunar correction rule under development |
+| Earth-2319 Variable Month and Intercalation Model | UPDATED — creator-approved 2×32 + 8×33 + 2×34 distribution; provisional month order tested; civil months separated from observed lunar phases pending mapping |
 | Earth-2319 Special 28th Celestial Division Model | PROPOSAL — historical narrow interval separated from rare auspicious event concept |
 | Earth-2319 Year 1 Lunar Phase Events | DATASET — 49 phase events from calibrated full planetary model |
 | Earth-2319 Year 1 Planetary Stations and Solar Aspects | DATASET — 32 approximate stationary, conjunction and opposition events |
@@ -149,7 +149,7 @@ Every assignment must receive a unique Task ID.
 | WC-023 | Derive the draconic month, anomalistic month and eclipse-season recurrence from lunar nodal/apsidal precession | ChatGPT (technical calculation) | RECORDED — FIRST-ORDER CYCLES CALCULATED; FULL ECLIPSE CATALOGUE PENDING |
 | WC-024 | Extract Year 1 planetary stationary points, solar conjunctions and oppositions from the full-system ephemeris | ChatGPT (technical calculation) | RECORDED — 32 APPROXIMATE EVENTS; HIGH-RESOLUTION APPARENT EPHEMERIS PENDING |
 | WC-025 | Extend the full star + eight planets + Moon integration to 10,000 years and assess lunar orbital stability | ChatGPT (technical numerical test) | RECORDED — 10,000-YEAR POINT-MASS SCREEN; OBLATENESS AND TIDAL EVOLUTION PENDING |
-| WC-026 | Place the creator-approved 32/33/34-day months against the full-system lunar phase sequence and calculated solar season boundaries | ChatGPT (calendar and ephemeris analysis) | IN PROGRESS — PROVISIONAL ORBIT-ORIENTATION TEST COMPLETE; FINAL MONTH ORDER AND SEASONAL EPOCH PENDING |
+| WC-026 | Place the creator-approved 32/33/34-day months against the full-system lunar phase sequence and calculated solar season boundaries | ChatGPT (calendar and ephemeris analysis) | IN PROGRESS — SEASON-LENGTH SENSITIVITY AND 100/100/98/98-DAY MONTH BLOCK CANDIDATE RECORDED; FINAL PERIAPSIS ORIENTATION AND LUNAR/CIVIL MAPPING PENDING |
 
 New tasks must be added as the project develops.
 
