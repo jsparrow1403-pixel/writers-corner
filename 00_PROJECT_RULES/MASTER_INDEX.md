@@ -48,8 +48,12 @@ Purpose: Creation, existence, time, space, celestial bodies and planes of existe
 - [EARTH-2319_NBODY_SCREENING_REPORT_10000_YEAR.md](../02_COSMOLOGY/EARTH-2319_NBODY_SCREENING_REPORT_10000_YEAR.md) — Corrected two-timestep 10,000-year Newtonian screening; 1-day and 0.5-day runs compared for energy error and orbital behaviour. Status: TECHNICAL SCREENING — proposal.
 - [EARTH-2319_MOON_ORBIT_AND_LUNAR_CALENDAR_MODEL.md](../02_COSMOLOGY/EARTH-2319_MOON_ORBIT_AND_LUNAR_CALENDAR_MODEL.md) — Provisional Moon orbit, epoch phase, synodic/sidereal periods and limitations. Status: PROPOSAL.
 - [EARTH-2319_CELESTIAL_OBSERVATION_CALENDAR.md](../02_COSMOLOGY/EARTH-2319_CELESTIAL_OBSERVATION_CALENDAR.md) — First geometric annual observation calendar, solar turning points, lunar/planetary event framework and next precision steps. Status: PROPOSAL.
-- [EARTH-2319_RESONANCE_CANDIDATE_ANALYSIS.md](../02_COSMOLOGY/EARTH-2319_RESONANCE_CANDIDATE_ANALYSIS.md) — First-pass period-ratio screening for outer-planet resonance candidates and critical-angle test criteria. Status: PROPOSAL — resonances unconfirmed.
-- [EPHEMERIS archive](../02_COSMOLOGY/EPHEMERIS/README.md) — Daily 396-day geometric ephemeris and 27-sector crossing event datasets. Status: PROVISIONAL DATA.
+- [EARTH-2319_RESONANCE_CANDIDATE_ANALYSIS.md](../02_COSMOLOGY/EARTH-2319_RESONANCE_CANDIDATE_ANALYSIS.md) — First-pass period-ratio screening for outer-planet resonance candidates and critical-angle test criteria. Status: PROPOSAL.
+- [EARTH-2319_RESONANCE_ANGLE_TEST_10000_YEAR.md](../02_COSMOLOGY/EARTH-2319_RESONANCE_ANGLE_TEST_10000_YEAR.md) — Two-timestep 10,000-year resonant-angle test; Planet V/VI shows bounded 5:2 behaviour, Planet VII/VIII circulates near 2:1. Status: FIRST-PASS TEST — longer validation pending.
+- [EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md](../02_COSMOLOGY/EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) — Calibrated Moon semi-major axis, stellar perturbations, phase interval variation, nodal regression and apsidal precession. Status: FIRST-PASS THREE-BODY MODEL.
+- [EARTH-2319_VARIABLE_MONTH_AND_INTERCALATION_MODEL.md](../02_COSMOLOGY/EARTH-2319_VARIABLE_MONTH_AND_INTERCALATION_MODEL.md) — 32/33/34-day observational month experiment and balanced 396-day correction options. Status: PROPOSAL.
+- [EARTH-2319_27_PLUS_SPECIAL_28TH_CELESTIAL_DIVISION_MODEL.md](../02_COSMOLOGY/EARTH-2319_27_PLUS_SPECIAL_28TH_CELESTIAL_DIVISION_MODEL.md) — Comparison of 27 equal sectors, historical unequal 28-member scheme and rare special 28th event concept. Status: PROPOSAL — names deferred.
+- [EPHEMERIS archive](../02_COSMOLOGY/EPHEMERIS/README.md) — Daily 396-day geometric ephemeris, 27-sector crossing events and Year 1 lunar phase events. Status: PROVISIONAL DATA.
 
 ### 03 — HISTORY
 Purpose: Historical eras, timelines, events, discoveries and the rise and fall of civilizations.
