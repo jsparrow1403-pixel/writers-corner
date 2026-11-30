@@ -154,7 +154,7 @@ See the companion [Variable Month and Intercalation Model](EARTH-2319_VARIABLE_M
 ## 9. NEXT TESTS
 
 1. Add Earth-2319's oblateness and tidal evolution.
-2. Extend the Moon's integration to 10,000 years and longer, checking numerical convergence and sensitivity to initial conditions.
+2. Extend the full-system lunar integration to 100,000 years and test sensitivity to initial conditions.
 3. Calculate eclipses and eclipse visibility from the refined nodal cycle.
 4. Generate a full apparent lunar ephemeris with phase, latitude, distance and rise/set data.
 5. Test the calendar correction rule against the full 396-local-day solar year.
@@ -196,3 +196,32 @@ A separate 40-Earth-standard-year integration including the star, all eight plan
 The mean across the 40 blocks was 395.975 local days. The 1,000-year mean phase period remains the better calibration measure; the 40-year block results demonstrate why a correction rule is required if every civil year must be exactly 396 days.
 
 The Year 1 lunar phase event table has also been refreshed using the full planetary model. Its thirteenth new-Moon marker occurs on Calendar Day 396 at approximately 17:42 local time, about 4 hours 18 minutes before the next 396-day year boundary. This is a first-year phase offset in the current epoch configuration, not a permanent annual rule.
+
+
+## 13. EXTENDED 10,000-YEAR FULL-SYSTEM LUNAR STABILITY TEST
+
+The full star + eight planets + Earth-2319 + Moon model was extended to 10,000 Earth-standard years using a 0.0625-day fixed-step leapfrog integration. State vectors were saved every 100 Earth days for long-term diagnostics.
+
+| Diagnostic | Result |
+|---|---:|
+| Integration timestep | 0.0625 Earth day (90 minutes) |
+| Duration | 10,000 Earth-standard years |
+| Integration steps | 58.44 million |
+| Maximum sampled relative total-energy deviation | 1.54 × 10⁻⁹ |
+| Smallest sampled planet–planet separation | 0.2647 AU (Planet II–Earth-2319) |
+| Smallest sampled separation including the Moon | 0.002273 AU (Earth-2319–Moon; about 340,052 km) |
+
+No planet ejection, planet crossing or close planet–planet encounter was detected in the saved trajectory samples. The Moon remained bound to Earth-2319 throughout the sampled integration.
+
+The 10,000-year sampled lunar orbital-element ranges were:
+
+| Quantity | Approximate range |
+|---|---:|
+| Osculating eccentricity | 0.03615–0.09483 |
+| Osculating semi-major axis | 368,876–377,528 km |
+| Instantaneous Earth–Moon distance | 340,052–402,046 km |
+| Inclination to reference plane | 4.740°–5.287° |
+| Nodal regression period | 17.913 Earth-standard years |
+| Apsidal precession period | 8.438 Earth-standard years |
+
+These long-term ranges are sampled every 100 days, so the listed minimum distances are sampled minima, not exact continuous-time extrema. The 10,000-year run is a strong point-mass stability screen, not a geological-time proof. Earth-2319's oblateness, tidal dissipation and relativistic corrections remain absent.
