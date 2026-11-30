@@ -114,10 +114,12 @@ The creator has proposed a rare auspicious 28th occurrence and a non-linear cale
 
 A first-pass 40-year full planetary lunar integration shows that conjunction-based date-to-date months can fall on 32, 33 or 34 local days. Twelve-lunation blocks can total 395, 396 or 397 local dates. If every civil year must remain exactly 396 local days, a correction rule is required.
 
-Examples of balanced 396-day patterns include:
-- 12 × 33 days.
-- 1 × 32 + 10 × 33 + 1 × 34 days.
-- 2 × 32 + 8 × 33 + 2 × 34 days.
+The creator has selected the working annual distribution:
+- 2 × 32-day months.
+- 8 × 33-day months.
+- 2 × 34-day months.
+
+This totals exactly 396 local days. The order of the short, standard and long months remains open pending the lunar phase and seasonal-boundary tests.
 
 Two 34-day months without shorter months would produce 398 days and therefore cannot be inserted into a 396-day year without a balancing adjustment.
 
@@ -128,7 +130,7 @@ See:
 - [Variable Month and Intercalation Model](EARTH-2319_VARIABLE_MONTH_AND_INTERCALATION_MODEL.md)
 - [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md)
 
-All remain proposals pending creator review.
+The selected 2/8/2 month-count distribution is a creator-approved design direction; the detailed month order, correction rule and seasonal placement remain proposals.
 
 
 ## 9. YEAR 1 PLANETARY EVENT TEST
@@ -142,3 +144,10 @@ A full-system Year 1 integration (star + eight planets + Earth-2319 + Moon) was 
 The event table is [EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_SOLAR_ASPECTS.csv](EPHEMERIS/EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_SOLAR_ASPECTS.csv).
 
 These times are approximate. Stationary points were estimated from changes in the sign of apparent geocentric longitude rate. The table does not yet distinguish inferior from superior conjunction for inner planets, and it is not a precision navigation almanac.
+
+
+## 10. SEASONAL TIMING AND VARIABLE MONTH PLACEMENT
+
+The 396-day civil year is not automatically divided into four equal astronomical seasons. With eccentricity 0.0167, the time between equinoxes and solstices depends on the direction of periapsis relative to the equinoxes. A provisional Earth-like orientation test gives northern astronomical season lengths of approximately 100.61, 101.51, 97.37 and 96.51 local days. These are sensitivity-test values only; the orbital orientation has not yet been approved or locked.
+
+The creator-selected 2 × 32, 8 × 33, 2 × 34 distribution can be arranged around the year to place month boundaries near observed solar turning points, but the month order should not be fixed until the orbital orientation and full apparent ephemeris are established. Monsoon remains a climatic season with regional onset and duration, not a fifth equal astronomical quarter.
