@@ -10,7 +10,7 @@
 ## 1. CREATOR-ESTABLISHED WORLD INPUTS
 
 - Earth-2319 has a 22-hour local solar day.
-- The proposed year is 396 local solar days / 363 Earth-standard days.
+- The common civil year is 396 local solar days; the proposed mean astronomical year is 396.2422 local solar days / 363.2220167 Earth-standard days.
 - The proposed axial tilt is 23.5°.
 - The proposed orbital eccentricity is 0.0167.
 - The central star is a near-solar star with proposed luminosity of one solar luminosity.
@@ -28,11 +28,11 @@ The climate framework must respect these established facts while testing how the
 
 ## 2. STELLAR ENERGY INPUT
 
-At a mean orbital distance of 0.995889 AU from a one-solar-luminosity star, Earth-2319 receives approximately 1.008 times Earth's present solar irradiance at the top of the atmosphere.
+At a mean orbital distance of 0.995889 AU from a one-solar-luminosity star, Earth-2319 receives approximately 1.00745 times Earth's present solar irradiance at the top of the atmosphere.
 
 With eccentricity 0.0167, the approximate star–planet distances are:
-- Periapsis: 0.979 AU.
-- Apoapsis: 1.0125 AU.
+- Periapsis: approximately 0.9796 AU.
+- Apoapsis: approximately 1.0129 AU.
 
 The corresponding instantaneous irradiance relative to Earth's present solar constant is approximately:
 - Near periapsis: 1.043.
