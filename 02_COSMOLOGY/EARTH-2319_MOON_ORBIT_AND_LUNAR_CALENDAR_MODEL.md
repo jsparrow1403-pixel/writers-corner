@@ -44,13 +44,11 @@ The relation is exact by design in the idealised two-body calendar model.
 | Synodic phase cycle | 30.25 Earth days |
 | Rotation | Synchronous rotation proposed |
 
-The mean separation is calculated from Kepler's third law using the combined Earth-2319-plus-Moon mass and the target sidereal period. The listed distance is the semi-major axis, not the instantaneous distance at every point in the orbit.
+The original 374,296 km semi-major axis is the isolated two-body Kepler solution. A later star–Earth-2319–Moon integration showed that stellar perturbations shift the mean phase cycle away from the 33-local-day target. The original value is therefore superseded as the calibrated orbit.
 
-Approximate distance limits for e = 0.055:
-- Periapsis: 353,709 km.
-- Apoapsis: 394,883 km.
+The updated calibrated semi-major axis is approximately **376,697 km** in the simplified three-body model. See [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) for the timestep comparison, phase-cycle calibration, nodal regression and apsidal precession.
 
-The exact values should be recalculated if either mass or target period changes.
+The Keplerian periapsis/apoapsis estimates at e = 0.055 are approximately 355,979 km and 397,415 km. The perturbed three-body simulation produces a wider time-varying instantaneous distance range; these simple ellipse endpoints are not the final ephemeris limits.
 
 ---
 
@@ -100,7 +98,7 @@ The Moon's real apparent motion will therefore differ from this idealised table.
 
 The 33-local-day month is a civil design choice that has been matched to the Moon's mean synodic cycle. It is not a universal law of lunar motion.
 
-The lunar phase landmarks will not occur at perfectly equal intervals of 8.25 days because orbital speed and apparent geometry vary. The actual phase times must be calculated from the Moon-star elongation in the ephemeris, not simply assigned to fixed month days.
+The lunar phase landmarks will not occur at perfectly equal intervals of 8.25 days because orbital speed and apparent geometry vary. A star–Earth-2319–Moon integration calibrated the mean synodic interval to 30.25 Earth days (33 local days), while individual intervals vary. The actual phase times must be calculated from Moon-star elongation in the ephemeris, not simply assigned to fixed month days.
 
 The 396-day civil year contains twelve 33-day phase cycles in the idealised model. Long-term tidal evolution would gradually change this relationship unless the calendar is periodically adjusted or the lunar orbit is maintained by fictional/physical design constraints.
 
@@ -124,3 +122,10 @@ The 396-day civil year contains twelve 33-day phase cycles in the idealised mode
 - NASA — Orbits and Kepler's Laws: https://science.nasa.gov/solar-system/orbits-and-keplers-laws/
 
 All parameters are proposals. Creator review is required.
+
+
+## 9. UPDATED THREE-BODY CALIBRATION
+
+The isolated two-body values above are superseded for calendar work by the more complete first-pass calibration in [EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md).
+
+The working semi-major axis is now approximately 376,697 km. The mean synodic period was calibrated to 30.25 Earth days (33 local days) in a 40-year star–Earth-2319–Moon integration. Nodal regression and apsidal precession were also measured. The full system still requires perturbations from the other planets, planetary oblateness, tides and longer integrations.
