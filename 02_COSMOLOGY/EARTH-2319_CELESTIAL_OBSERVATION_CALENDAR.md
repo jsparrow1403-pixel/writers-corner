@@ -28,8 +28,9 @@ No division names are assigned.
 1. [396-day geometric ephemeris](EPHEMERIS/EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv) — 396 daily samples of geocentric ecliptic longitude, latitude, sector IDs and simplified daylight estimates.
 2. [27-sector boundary crossings](EPHEMERIS/EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv) — interpolated times when the star, Moon and planets cross sector boundaries.
 3. [Year 1 lunar phase events](EPHEMERIS/EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv) — 49 phase events from the full star + eight planets + Earth-2319 + Moon model.
-4. [Lunar perturbation report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) — full-system 1,000-year lunar calibration, precession and phase-cycle variation.
-5. [Ephemeris archive README](EPHEMERIS/README.md) — data dictionary and limitations.
+4. [Year 1 planetary stations and solar aspects](EPHEMERIS/EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_SOLAR_ASPECTS.csv) — 32 approximate planetary stationary points and solar longitude conjunction/opposition events.
+5. [Lunar perturbation report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md) — full-system 1,000-year lunar calibration, precession and phase-cycle variation.
+6. [Ephemeris archive README](EPHEMERIS/README.md) — data dictionary and limitations.
 
 The crossing file uses a 0.05-Earth-day sampling grid and linear interpolation between samples. Times are approximate and should be regenerated from a converged integrated ephemeris later.
 
@@ -97,7 +98,7 @@ Next:
 1. Verify orbital element consistency and reference epoch.
 2. Complete initial-condition sensitivity tests for the outer-planet resonance candidates.
 3. Add Earth-2319's oblateness and tidal evolution to the full planetary lunar model.
-4. Refine sector crossing times and planetary stationary points from integrated apparent positions.
+4. Refine the 32 first-pass planetary station/aspect events from a higher-resolution apparent ephemeris and distinguish inferior/superior conjunctions for inner planets.
 5. Add apparent-position corrections.
 6. Define the reference meridian and time standard.
 7. Build an eclipse, occultation and visibility catalogue.
@@ -128,3 +129,16 @@ See:
 - [Lunar Perturbation and Calendar Alignment Report](EARTH-2319_LUNAR_PERTURBATION_AND_CALENDAR_ALIGNMENT_REPORT.md)
 
 All remain proposals pending creator review.
+
+
+## 9. YEAR 1 PLANETARY EVENT TEST
+
+A full-system Year 1 integration (star + eight planets + Earth-2319 + Moon) was sampled every 0.5 Earth day. A first-pass event extraction identified 32 planetary events:
+- Geocentric longitude conjunctions with the star.
+- Solar oppositions for outer planets.
+- Direct-to-retrograde stationary points.
+- Retrograde-to-direct stationary points.
+
+The event table is [EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_SOLAR_ASPECTS.csv](EPHEMERIS/EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_SOLAR_ASPECTS.csv).
+
+These times are approximate. Stationary points were estimated from changes in the sign of apparent geocentric longitude rate. The table does not yet distinguish inferior from superior conjunction for inner planets, and it is not a precision navigation almanac.
