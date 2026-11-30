@@ -3,7 +3,7 @@
 **Department:** 02 — Cosmology  
 **Status:** FIRST-PASS NUMERICAL MODEL — PROPOSAL  
 **Canon status:** NOT APPROVED — Creator review pending  
-**Model:** Star + Earth-2319 + Moon, Newtonian point masses  
+**Model:** Star + eight planets + Earth-2319's Moon, Newtonian point masses  
 **Purpose:** Recalibrate the Moon's orbit under stellar perturbations and test the 33-local-day phase-cycle target.
 
 ---
@@ -22,13 +22,13 @@ The old distance is therefore withdrawn as the calibrated value. It remains a va
 
 ## 2. RECALIBRATED LUNAR ORBIT
 
-The lunar semi-major axis was varied and recalibrated against the actual mean synodic period in a star–Earth-2319–Moon integration.
+The lunar semi-major axis was varied and recalibrated against the actual mean synodic period in a full star + eight planets + Earth-2319 + Moon integration.
 
 | Parameter | Current proposal |
 |---|---:|
 | Earth-2319 mass | 0.88 Earth masses |
 | Moon mass | 0.0123 Earth masses |
-| Lunar semi-major axis | **376,697 km** |
+| Lunar semi-major axis | **376,681 km** |
 | Initial eccentricity | 0.055 |
 | Initial inclination to planetary orbital plane | 5.145° |
 | Initial longitude of ascending node | 0° |
@@ -38,18 +38,18 @@ The lunar semi-major axis was varied and recalibrated against the actual mean sy
 | Target local-day equivalent | 33.00 local days |
 | Target mean sidereal period | 27.9231 Earth days |
 
-The 376,697 km value is a calibrated semi-major axis for this particular simplified three-body model, not a universal exact value. It must be recalculated if the star, planetary mass, Earth-2319 orbit, Moon mass or lunar orbital elements change.
+The 376,681 km value is calibrated for the current proposed full planetary system and this specific Newtonian point-mass model. It must be recalculated if the star, planetary masses, Earth-2319 orbit, Moon mass or lunar orbital elements change.
 
 ### Calibration and timestep comparison
 
-The 40-Earth-standard-year integrations produced:
+The 1,000-Earth-standard-year full-system integrations produced:
 
 | Integration timestep | Mean synodic period |
 |---|---:|
-| 0.05 Earth day | 30.2510 days |
-| 0.025 Earth day | 30.2500 days |
+| 0.0625 Earth day | 30.2520 days (initial distance trial) |
+| 0.03125 Earth day | 30.2500 days (recalibrated distance) |
 
-The finer-step result is within approximately 0.001 Earth day (about 1.4 minutes) of the coarser run. The target is therefore met to the precision of this first-pass model.
+At 376,681 km, the finer 0.03125-day run gave a mean synodic period of 30.24996 Earth days, equivalent to 32.99996 local days. The mean sidereal period was 27.92307 Earth days and the measured apparent solar year was 363.00475 Earth days. This is a close match to the 30.25-day / 33-local-day design target.
 
 ---
 
@@ -57,18 +57,17 @@ The finer-step result is within approximately 0.001 Earth day (about 1.4 minutes
 
 Although the mean synodic period is calibrated to 30.25 Earth days, individual new-Moon intervals vary because of the Moon's eccentric orbit and stellar perturbations.
 
-In the 40-year test at 0.025-day timestep:
+In the 40-Earth-standard-year full-system test at 0.025-day timestep:
 
 | Quantity | Result |
 |---|---:|
-| Mean synodic interval | 30.2500 Earth days |
-| Shortest sampled interval | 29.9442 Earth days |
-| Longest sampled interval | 30.6116 Earth days |
-| Standard deviation | 0.1798 Earth days |
-| Local-day equivalent of mean | 33.000 days |
-| Local-day equivalent of sampled range | 32.666–33.394 days |
+| Mean sampled synodic interval | 30.2475 Earth days |
+| Shortest sampled interval | 29.9417 Earth days |
+| Longest sampled interval | 30.6102 Earth days |
+| Standard deviation | 0.1796 Earth days |
+| Mean local-day equivalent | 32.997 local days |
 
-The event times were interpolated from a 0.5-day output grid. The min/max values are therefore approximate, not precision eclipse/almanac predictions.
+The 40-year sample covers about 40.25 Earth-2319 orbital years and has finite-window phase effects. The longer 1,000-year mean is the better calibration reference. Event times were interpolated from a 0.5-day output grid; min/max values are approximate.
 
 **Important calendar implication:** a mean 33-local-day lunar month does not mean every actual lunation lasts exactly 33 local days. A calendar that follows observed conjunction dates can naturally have 32-, 33- and 34-day civil months depending on the time of conjunction relative to the local day boundary.
 
@@ -76,14 +75,14 @@ The event times were interpolated from a 0.5-day output grid. The min/max values
 
 ## 4. LUNAR NODAL AND APSIDAL PRECESSION
 
-A 30-year star–Earth-2319–Moon integration was used to track the Moon's osculating orbital plane and apsidal line.
+A 1,000-year full-system integration including the star, all eight planets, Earth-2319 and the Moon was used to track the Moon's osculating orbital plane and apsidal line.
 
-| Quantity | 0.05-day timestep | 0.025-day timestep |
+| Quantity | 0.0625-day timestep | 0.03125-day timestep |
 |---|---:|---:|
-| Nodal regression rate | −20.1000°/year | −20.0998°/year |
-| Nodal regression period | 17.9104 years | 17.9106 years |
-| Apsidal longitude advance | +42.7793°/year | +42.9042°/year |
-| Apsidal precession period | 8.4153 years | 8.3908 years |
+| Nodal regression rate | −20.0990°/year | −20.0990°/year |
+| Nodal regression period | 17.9113 years | 17.9114 years |
+| Apsidal longitude advance | +42.6762°/year | +42.8711°/year |
+| Apsidal precession period | 8.4356 years | 8.3973 years |
 
 The nodal line regresses (moves westward) while the longitude of periapsis advances (prograde). The finer-step integration gives very similar rates. The years in this table are Earth-standard years of 365.25 days; Earth-2319's proposed orbital year is 363 Earth days.
 
@@ -93,14 +92,14 @@ The argument of periapsis measured from the moving node is not the same quantity
 
 ## 5. ORBITAL VARIATION IN THE PERTURBED MODEL
 
-Across the 30-year, 0.025-day run:
+Across the 1,000-year, 0.03125-day full-system run:
 
 | Quantity | Approximate range |
 |---|---:|
-| Osculating eccentricity | 0.0361–0.0949 |
-| Osculating semi-major axis | 368,879–377,543 km |
-| Instantaneous Earth–Moon distance | 340,103–402,098 km |
-| Orbital inclination to reference plane | 4.843°–5.175° |
+| Osculating eccentricity | 0.0360–0.0951 |
+| Osculating semi-major axis | 368,876–377,553 km |
+| Instantaneous Earth–Moon distance | 340,007–402,090 km |
+| Orbital inclination to reference plane | 4.828°–5.193° |
 
 These are time-varying osculating values in the simplified model. They show why a fixed ellipse is not sufficient for the final lunar almanac.
 
@@ -119,7 +118,7 @@ This is within a commonly used first-pass prograde satellite stability region, b
 ## 7. WHAT THE MODEL INCLUDES AND EXCLUDES
 
 Included:
-- Newtonian gravity of the star, Earth-2319 and Moon.
+- Newtonian gravity of the star, all eight planets, Earth-2319 and Moon.
 - The proposed eccentric Earth-2319 orbit.
 - Lunar eccentricity and inclination.
 - Two timestep comparisons.
@@ -127,14 +126,14 @@ Included:
 - First-pass nodal and apsidal precession.
 
 Not included:
-- Perturbations from the other seven planets.
+- Earth-2319's oblateness and equatorial bulge.
 - Earth-2319's oblateness and equatorial bulge.
 - Tidal dissipation and long-term lunar recession.
 - Solar radiation pressure.
 - Relativistic corrections.
 - High-precision apparent-position corrections.
 
-This is a physically meaningful next-step model, but not a complete long-term lunar ephemeris.
+This is a much more complete first-pass lunar model, but not a complete long-term lunar ephemeris.
 
 ---
 
@@ -176,7 +175,7 @@ Using the measured nodal regression rate and the proposed 363-Earth-day orbital 
 
 | Cycle | Approximate period |
 |---|---:|
-| Mean sidereal lunar month | 27.923 Earth days |
+| Mean sidereal lunar month | 27.9231 Earth days |
 | Mean synodic lunar month | 30.25 Earth days |
 | Mean draconic month (node-to-node) | 27.804 Earth days |
 | Mean anomalistic month (perigee-to-perigee) | 28.180 Earth days |
@@ -186,3 +185,16 @@ Using the measured nodal regression rate and the proposed 363-Earth-day orbital 
 The eclipse-year estimate uses the first-order relation for a retrograding node. It suggests two eclipse seasons per eclipse year, separated by about 171.96 Earth days (approximately 187.59 local days). Actual eclipse visibility and duration depend on the Moon's latitude, distance, apparent sizes and the detailed orbit; those must be calculated from a higher-resolution ephemeris.
 
 These are derived first-pass cycle estimates, not a completed eclipse catalogue.
+
+
+## 12. FULL-SYSTEM 40-YEAR MONTH-LENGTH TEST
+
+A separate 40-Earth-standard-year integration including the star, all eight planets, Earth-2319 and the Moon was used to test the civil date assigned to each new-Moon conjunction.
+
+- Mean sampled conjunction interval: 30.2475 Earth days over this finite 40-year window.
+- Date-to-date month lengths: 32 local days (37 occurrences), 33 local days (411 occurrences), 34 local days (35 occurrences).
+- Forty consecutive twelve-lunation blocks: 29 blocks totalled 396 local dates, six totalled 395, and five totalled 397.
+
+The mean across the 40 blocks was 395.975 local days. The 1,000-year mean phase period remains the better calibration measure; the 40-year block results demonstrate why a correction rule is required if every civil year must be exactly 396 days.
+
+The Year 1 lunar phase event table has also been refreshed using the full planetary model. Its thirteenth new-Moon marker occurs on Calendar Day 396 at approximately 17:42 local time, about 4 hours 18 minutes before the next 396-day year boundary. This is a first-year phase offset in the current epoch configuration, not a permanent annual rule.
