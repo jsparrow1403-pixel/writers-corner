@@ -43,6 +43,7 @@ Purpose: Creation, existence, time, space, celestial bodies and planes of existe
 - [EARTH-2319_NEARBY_STARS_NEBULAE_AND_GALACTIC_LANDMARKS.md](../02_COSMOLOGY/EARTH-2319_NEARBY_STARS_NEBULAE_AND_GALACTIC_LANDMARKS.md) — Proposed nearby stellar neighbourhood, clusters, nebulae and galactic landmarks. Status: PROPOSAL.
 - [EARTH-2319_ORBITAL_STABILITY_AND_TIDAL_MECHANICS_AUDIT.md](../02_COSMOLOGY/EARTH-2319_ORBITAL_STABILITY_AND_TIDAL_MECHANICS_AUDIT.md) — First-pass checks of planetary spacing, Hill spheres, satellite periods, lunar calendar matching and tidal mechanics. Status: PROPOSAL.
 - [EARTH-2319_CIVIL_CALENDAR_AND_ASTRONOMICAL_SEASONS.md](../02_COSMOLOGY/EARTH-2319_CIVIL_CALENDAR_AND_ASTRONOMICAL_SEASONS.md) — Proposed 12-month civil calendar, lunar phase alignment, solstice/equinox framework, polar daylight and longitude timing. Status: PROPOSAL.
+- [EARTH-2319_NAKSHATRA_GRID_AND_CELESTIAL_OBSERVATION_FRAMEWORK.md](../02_COSMOLOGY/EARTH-2319_NAKSHATRA_GRID_AND_CELESTIAL_OBSERVATION_FRAMEWORK.md) — Proposed 27-sector working grid, 28-member historical alternative, lunar/solar timing calculations and planetary observation framework. Names intentionally deferred. Status: PROPOSAL.
 
 ### 03 — HISTORY
 Purpose: Historical eras, timelines, events, discoveries and the rise and fall of civilizations.
