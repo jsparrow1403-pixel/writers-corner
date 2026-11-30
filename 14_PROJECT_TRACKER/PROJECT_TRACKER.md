@@ -38,7 +38,7 @@
 | Earth-2319 396-Day Geometric Ephemeris | DATASET — 396 daily samples recorded; geometric approximations only |
 | Earth-2319 27-Sector Boundary Crossings | DATASET — 464 interpolated boundary events recorded; provisional |
 | Earth-2319 Resonance Candidate Analysis | UPDATED — 100,000-year test: Planet V/VI remains near 5:2 but stable libration is unconfirmed; Planet VII/VIII near-2:1 angles circulate |
-| Earth-2319 Lunar Perturbation and Calendar Alignment | FIRST-PASS THREE-BODY MODEL — Moon calibrated to 376,697 km; nodal and apsidal precession measured |
+| Earth-2319 Lunar Perturbation and Calendar Alignment | FIRST-PASS THREE-BODY MODEL — Moon calibrated to 376,681 km in a 1,000-year full planetary model; nodal and apsidal precession measured |
 | Earth-2319 Variable Month and Intercalation Model | PROPOSAL — 32/33/34-day observational month model and 396-day correction options |
 | Earth-2319 Special 28th Celestial Division Model | PROPOSAL — historical narrow interval separated from rare auspicious event concept |
 | Earth-2319 Year 1 Lunar Phase Events | DATASET — 49 phase events from calibrated three-body model |
@@ -141,7 +141,7 @@ Every assignment must receive a unique Task ID.
 | WC-017 | Create a celestial observation calendar from solar turning points, lunar phases and planetary motion | ChatGPT (creator-authorised proposal) | RECORDED — FIRST GEOMETRIC FRAMEWORK; REFINEMENT PENDING |
 | WC-018 | Establish a project-wide Suggestions archive containing past, active, planned and future suggestions | ChatGPT | CREATED — MASTER REGISTER AND DOMAIN FILES RECORDED; CONTINUOUS UPDATES REQUIRED |
 | WC-019 | Screen outer-planet period ratios and test critical resonant angles at two timesteps | ChatGPT (technical numerical test) | RECORDED — 100,000-YEAR TEST: 5:2 STABLE LIBRATION UNCONFIRMED; NEAR-2:1 ANGLES CIRCULATE; INITIAL-CONDITION TESTS PENDING |
-| WC-020 | Recalibrate the Moon under stellar perturbations and calculate nodal regression, apsidal precession and synodic-month variation | ChatGPT (technical numerical test) | RECORDED — 40-YEAR PHASE CALIBRATION AND 30-YEAR PRECESSION TEST; FULL PLANETARY/TIDAL MODEL PENDING |
+| WC-020 | Recalibrate the Moon under stellar perturbations and calculate nodal regression, apsidal precession and synodic-month variation | ChatGPT (technical numerical test) | RECORDED — 1,000-YEAR FULL PLANETARY PHASE CALIBRATION AND PRECESSION TEST; OBLATENESS/TIDAL MODEL PENDING |
 | WC-021 | Test variable 32/33/34-day lunar months and design a balanced 396-day intercalation rule | ChatGPT (calendar proposal) | RECORDED — 40-YEAR FIRST-PASS TEST; CREATOR REVIEW PENDING |
 | WC-022 | Compare 27 equal divisions, historical unequal 28-member schemes and a rare auspicious 28th calendar event | ChatGPT (research and design proposal) | RECORDED — NAMES DEFERRED; EVENT TRIGGER AND RECURRENCE TEST PENDING |
 | WC-023 | Derive the draconic month, anomalistic month and eclipse-season recurrence from lunar nodal/apsidal precession | ChatGPT (technical calculation) | RECORDED — FIRST-ORDER CYCLES CALCULATED; FULL ECLIPSE CATALOGUE PENDING |
