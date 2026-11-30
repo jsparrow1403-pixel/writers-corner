@@ -1,7 +1,7 @@
 # EARTH-2319 — VARIABLE MONTH AND INTERCALATION MODEL
 
 **Department:** 02 — Cosmology  
-**Status:** PROPOSAL — First-pass calendar experiment  
+**Status:** PROPOSAL — Creator-approved year-length and month-count pattern; month order and lunar correction rule remain under development  
 **Canon status:** NOT APPROVED — Creator review pending  
 **Naming:** Intentionally deferred
 
@@ -9,14 +9,14 @@
 
 ## 1. DESIGN QUESTION
 
-The creator wants to explore a non-linear calendar rhythm and a rare auspicious 28th occurrence, while avoiding an unbalanced year caused by adding two 34-day months.
+The creator has accepted the 396-day year and the following month-count pattern as the working calendar design: two 32-day months, eight 33-day months and two 34-day months. The order of these months, their placement relative to seasons and the lunar correction rule remain open. The rare auspicious 28th occurrence is a separate design question.
 
 The arithmetic is straightforward:
 
 - 12 × 33 = 396 local days.
 - 2 × 34 + 10 × 33 = 398 local days, which adds two days.
 - A balanced alternative is 2 × 34 + 2 × 32 + 8 × 33 = 396 local days.
-- Another balanced alternative is 1 × 34 + 1 × 32 + 10 × 33 = 396 local days.
+- The selected working pattern is 2 × 32 + 8 × 33 + 2 × 34 = 396 local days.
 
 Therefore, two 34-day months are not automatically a problem. They become a problem only if no shorter month or other correction balances them.
 
@@ -73,7 +73,24 @@ This is a promising first-pass result: the mean lunar rhythm and the proposed so
 
 ---
 
-## 4. A BALANCED 396-DAY YEAR
+## 4. CREATOR-SELECTED 396-DAY MONTH DISTRIBUTION
+
+The creator has selected this distribution as the working annual structure:
+
+| Month length | Number of months | Total days contributed |
+|---:|---:|---:|
+| 32 days | 2 | 64 |
+| 33 days | 8 | 264 |
+| 34 days | 2 | 68 |
+| **Total** | **12** | **396** |
+
+This is now the adopted design direction for further calculations. It is not yet a fixed sequence: which month numbers receive 32, 33 or 34 days will be determined after the lunar phase and seasonal-boundary tests. The distribution may be rearranged between years if the chosen lunar correction system requires it, while preserving the annual total.
+
+A useful mathematical observation is that the year can be grouped into four three-month calendar blocks. Two blocks can contain 32 + 33 + 34 days (99 days each), while the other two contain 33 + 33 + 33 days (also 99 days each). This is one possible grouping, not a claim that the astronomical seasons each last exactly 99 days. The actual equinox-to-solstice intervals depend on orbital eccentricity and periapsis orientation.
+
+---
+
+## 5. A BALANCED 396-DAY YEAR
 
 If the creator wants every civil year to contain exactly 396 days, the observed lunar months can be adjusted by a transparent rule.
 
@@ -100,7 +117,7 @@ This makes the civil year exact while preserving the observed lunar rhythm as cl
 
 ---
 
-## 5. HOW THE SPECIAL 28TH COULD FIT
+## 6. HOW THE SPECIAL 28TH COULD FIT
 
 There are two different concepts which must not be confused.
 
@@ -134,7 +151,7 @@ This gives the creator a special 28th concept without making the calendar arithm
 
 ---
 
-## 6. WHAT THE 40-YEAR TEST DOES NOT PROVE
+## 7. WHAT THE 40-YEAR TEST DOES NOT PROVE
 
 - It does not establish the final 28th event trigger.
 - It does not prove a stable recurrence interval for that event.
@@ -147,17 +164,17 @@ The calendar should be retested after the Moon's full N-body and tidal model is 
 
 ---
 
-## 7. RECOMMENDATION
+## 8. RECOMMENDATION
 
 Do not hard-code two 34-day months into every year.
 
-Retain 396 local days as the proposed annual length. Allow the month lengths to vary between 32, 33 and 34 days according to the observed lunar phase, then use an explicit correction rule to ensure the twelve-month civil year totals 396 days.
+Retain 396 local days as the annual length and use the creator-selected distribution of 2 × 32, 8 × 33 and 2 × 34 days. Determine the month order using the full lunar phase sequence and the seasonal calendar. Use an explicit correction rule so the twelve-month civil year always totals 396 days.
 
 Develop the 28th as a rare auspicious calendar occurrence only after defining a measurable trigger and calculating how often it happens. The narrow 28th angular interval and the rare 28th calendar event may be related, but they are not the same thing.
 
 ---
 
-## 8. HISTORICAL RESEARCH REFERENCES
+## 9. HISTORICAL RESEARCH REFERENCES
 
 - IGNCA, *The Hindu Calendar*: https://ignca.gov.in/Asi_data/34958.pdf — describes equal 27 divisions and historical unequal 28-member arrangements, including a narrow additional interval.
 - Pustakalaya, *The Nakṣatras: India's Lunar Asterisms*: https://pustakalaya-org.github.io/vol12-jyotisa/chapter04_nakshatra_system.html — explains the distinction between stellar asterisms and equal ecliptic divisions.
