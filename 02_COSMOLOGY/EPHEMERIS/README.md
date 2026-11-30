@@ -1,0 +1,24 @@
+# EARTH-2319 — EPHEMERIS DATA ARCHIVE
+
+This folder contains provisional numerical outputs derived from the current Earth-2319 cosmology proposal.
+
+## Files
+
+- [EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv](EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv) — 396 daily samples of geometric geocentric ecliptic longitude, latitude and unnamed 27-sector assignments for the star, Moon and seven other planets. Also includes a first-pass solar declination and daylight-duration estimates at selected latitudes.
+
+## Data interpretation
+
+- Day 1 sample is at elapsed local day 0, the proposed reference epoch.
+- Each subsequent row is one local solar day later (22 hours).
+- Earth-standard elapsed time is shown separately.
+- Sector IDs are purely numerical labels; no division names are assigned.
+- Planetary positions are geometric, not precision apparent positions.
+- The Moon uses a fixed Keplerian two-body orbit with no solar/planetary perturbations.
+- Daylight values use a simplified spherical-planet sunrise geometry with 23.5° axial tilt; terrain, refraction, atmospheric twilight and local horizon are omitted.
+- The data are suitable for structural exploration and rough calendar planning, not precision navigation or weather prediction.
+
+## Model and status
+
+All orbital parameters remain PROPOSAL — creator review pending. The dataset must be regenerated if the orbital elements, reference epoch, planet masses, Moon model, axial tilt or calendar design changes.
+
+No celestial configuration is asserted to cause rainfall. Weather correlations, if explored later, must be tested against meteorological mechanisms and records.
