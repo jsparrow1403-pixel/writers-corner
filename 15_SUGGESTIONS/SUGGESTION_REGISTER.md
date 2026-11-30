@@ -250,3 +250,10 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | ID | Suggestion | Status | Record / next action |
 |---|---|---|---|
 | SG-COS-056 | Calculate geocentric crossings of the shared 27 equal-longitude sectors for each planet, including retrograde recrossings. | IMPLEMENTED FIRST-YEAR REPORT | 86 crossings recorded for seven planets; Planet VI has no boundary crossing during the first common year; daily apparent ephemeris pending. |
+
+
+## T. LONG-TERM STABILITY AFTER LEAP-MODEL CHANGE
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-057 | Repeat planetary Hill-spacing, resonance, long-term N-body and lunar stability tests after the Earth-2319 orbit and Moon calibration change. | REQUIRED NEXT | Prior 10,000/100,000-year tests are marked historical; new 100-year lunar calibration is complete, but long-term tests need new initial conditions. |
