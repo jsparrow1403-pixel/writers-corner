@@ -280,3 +280,8 @@ The sequence and lengths shift as periapsis moves around the orbit, even though 
 The common year remains 396 local solar days with the 2×32 + 8×33 + 2×34 month distribution. The mean astronomical year is now provisionally targeted at 396.2422 local solar days. The proposed correction is a 128-year cycle with 31 leap days: insert a day every fourth year except the 128th year of the cycle. This produces a mean civil year of 396.2421875 days, differing from the target by about 0.0016 local day over 128 years. The leap day remains outside the twelve months in this proposal. The seasonal intervals and month-order candidate must be recalculated with the revised orbital period and selected orbital orientation.
 
 See [EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md](EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md) for derivation, orbital recalibration and limitations.
+
+
+## 13. PREVIOUS SEASON TABLE STATUS
+
+The season-duration table and month-order comparison earlier in this document were calculated for the previous 363.000-Earth-day orbit. The leap-year proposal now targets a 363.2220167-Earth-day mean orbital year. The four unequal astronomical-season intervals and the candidate 100/100/98/98-day civil blocks must be recalculated against the revised orbital period and selected periapsis orientation. The old table is retained for audit history, not as the current seasonal calendar.
