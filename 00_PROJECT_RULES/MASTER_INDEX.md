@@ -48,6 +48,7 @@ Purpose: Creation, existence, time, space, celestial bodies and planes of existe
 - [EARTH-2319_NBODY_SCREENING_REPORT_10000_YEAR.md](../02_COSMOLOGY/EARTH-2319_NBODY_SCREENING_REPORT_10000_YEAR.md) — Corrected two-timestep 10,000-year Newtonian screening; 1-day and 0.5-day runs compared for energy error and orbital behaviour. Status: TECHNICAL SCREENING — proposal.
 - [EARTH-2319_MOON_ORBIT_AND_LUNAR_CALENDAR_MODEL.md](../02_COSMOLOGY/EARTH-2319_MOON_ORBIT_AND_LUNAR_CALENDAR_MODEL.md) — Provisional Moon orbit, epoch phase, synodic/sidereal periods and limitations. Status: PROPOSAL.
 - [EARTH-2319_CELESTIAL_OBSERVATION_CALENDAR.md](../02_COSMOLOGY/EARTH-2319_CELESTIAL_OBSERVATION_CALENDAR.md) — First geometric annual observation calendar, solar turning points, lunar/planetary event framework and next precision steps. Status: PROPOSAL.
+- [EARTH-2319_RESONANCE_CANDIDATE_ANALYSIS.md](../02_COSMOLOGY/EARTH-2319_RESONANCE_CANDIDATE_ANALYSIS.md) — First-pass period-ratio screening for outer-planet resonance candidates and critical-angle test criteria. Status: PROPOSAL — resonances unconfirmed.
 - [EPHEMERIS archive](../02_COSMOLOGY/EPHEMERIS/README.md) — Daily 396-day geometric ephemeris and 27-sector crossing event datasets. Status: PROVISIONAL DATA.
 
 ### 03 — HISTORY
