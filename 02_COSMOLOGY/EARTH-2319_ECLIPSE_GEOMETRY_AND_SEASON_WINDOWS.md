@@ -15,7 +15,7 @@
 | Earth-2319 mean radius | 5,989 km |
 | Moon mean radius | 1,737 km |
 | Star radius (solar-like proposal) | 696,340 km |
-| Mean star–planet distance | 148.98 million km |
+| Mean star–planet distance | 149.044 million km (revised leap-year proposal) |
 | Lunar semi-major axis | 376,681 km |
 | Lunar orbital inclination to reference plane | 5.145° |
 | Lunar nodal regression period | approximately 17.91 Earth-standard years |
@@ -146,3 +146,8 @@ The angular radii and shadow sizes are calculated using spherical-body geometry 
 All figures are provisional model outputs, not approved canon or precision predictions.
 
 **End of report.**
+
+
+## 9. REVALIDATION AFTER THE LEAP-YEAR ORBIT REVISION
+
+The eclipse estimates above used the former 363.000-Earth-day orbital period and 148.98-million-km mean star distance. The leap-year proposal revises these to approximately 363.2220167 Earth-standard days and 149.044 million km. The eclipse-year, node-window durations and all event dates must be recomputed from the revised lunar and planetary integrations. The geometric explanations remain applicable, but the numerical table in this report is a historical first pass until that recalculation is complete.
