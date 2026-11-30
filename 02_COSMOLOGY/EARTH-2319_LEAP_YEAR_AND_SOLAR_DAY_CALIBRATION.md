@@ -66,7 +66,7 @@ This produces 31 leap days in 128 years.
 | Target astronomical year | 396.2422 local days |
 | Difference after 128 years | 0.0016 local day (about 2 min 18 sec) |
 
-The calendar's accumulated error is therefore only about 2 minutes 7 seconds after 128 years in this idealised fixed-year model. This is much closer than inserting one day every four years without an exception.
+The calendar's accumulated error is therefore only about 2 minutes 6.7 seconds after 128 years in this idealised fixed-year model. This is much closer than inserting one day every four years without an exception.
 
 The leap day should provisionally be an **intercalary day outside the twelve months**. This preserves the normal 2 × 32 + 8 × 33 + 2 × 34 month structure. Its cultural name and placement in the year are intentionally undecided.
 
