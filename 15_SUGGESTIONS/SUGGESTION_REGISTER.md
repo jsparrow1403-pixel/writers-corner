@@ -227,3 +227,11 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | SG-COS-049 | Recalculate lunar nodal/apsidal cycles and eclipse-year estimates under the revised model. | IMPLEMENTED FIRST-PASS | Nodal period ≈17.9319 years; apsidal period ≈8.4000 years; eclipse year ≈344.1372 Earth days; eclipse contacts/visibility pending. |
 | SG-COS-050 | Generate new Year 1 planetary station and solar aspect events under the leap-model orbit. | IMPLEMENTED GEOMETRIC REPORT | Updated station/conjunction/opposition table recorded; apparent corrections and CSV export pending. |
 | SG-COS-051 | Generate non-uniform Moon and Sun crossings through the shared unnamed 27-sector grid. | IMPLEMENTED FIRST-PASS | First-year Moon and solar crossing tables recorded from the revised 100-year model; no naming or cultural interpretation introduced. |
+
+
+## Q. ECLIPSE CANDIDATES UNDER THE REVISED LEAP MODEL
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-052 | Recalculate the eclipse year from the revised Moon's nodal regression and identify first-year solar/lunar eclipse candidates. | IMPLEMENTED SCREENING / NEXT | Eclipse year ≈344.1372 Earth days; Year 1 has three solar and three lunar candidate alignments; exact shadow contacts and local visibility pending. |
+| SG-COS-053 | Do not use an ordinary eclipse alone as the rare special-28th trigger. | IMPLEMENTED / GOVERNANCE | Candidate combinations may include eclipse + lunar distance + season/planetary aspect; recurrence and creator approval required. |
