@@ -293,3 +293,13 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | ID | Suggestion | Status | Record / next action |
 |---|---|---|---|
 | SG-COS-063 | Repeat outer-planet resonance analysis under the revised leap + J₂ initial conditions. | IMPLEMENTED FIRST-PASS | 100,000-year run: V/VI period ratio ≈2.5042 near 5:2 with stable libration unconfirmed; VII/VIII ratio ≈1.9761 near 2:1 with tested angles circulating. Finer-step and phase ensemble pending. |
+
+
+## O. TIDAL EVOLUTION AND 27-SECTOR REFERENCE FRAME
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-042 | Do not select a single Earth-2319 tidal dissipation value before ocean basins, depths and interior structure are developed; compare weak/moderate/strong scenarios. | IMPLEMENTED AS SENSITIVITY PROPOSAL | Three recession scenarios documented; full coupled tidal force model remains pending. |
+| SG-COS-043 | Track planetary spin and lunar orbital angular momentum together when modelling tidal evolution. | NEXT MODEL REQUIREMENT | First-order spin/orbit bookkeeping recorded; implement equal-and-opposite tidal torques in the N-body integrator. |
+| SG-COS-044 | Separate the tropical seasonal longitude from the sidereal stellar reference used for the 27-sector grid. | IMPLEMENTED AS FRAMEWORK | Technical document establishes two-coordinate recommendation; fixed stellar zero point and precession conversion pending. |
+| SG-COS-045 | Keep the rare auspicious 28th occurrence distinct from 28 equal angular divisions and from a narrow historical 28th interval. | IMPLEMENTED AS GOVERNANCE | 27-sector geometry remains working proposal; rare-event trigger and recurrence remain unresolved. |
