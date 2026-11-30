@@ -1,0 +1,214 @@
+# EARTH-2319 — CIVIL CALENDAR AND ASTRONOMICAL SEASON FRAMEWORK
+
+**Department:** 02 — Cosmology  
+**Status:** DRAFT — Proposed technical framework  
+**Canon status:** PROPOSAL — Creator review pending  
+**Parent documents:** Planetary Data; Orbital Mechanics; Orbital Stability Audit  
+**Naming:** Month labels are temporary. Final month names belong to the language and culture stages.
+
+> This document separates the astronomical year from the lived climate seasons. It preserves the creator-established five seasons while avoiding the assumption that all five are caused by axial tilt.
+
+---
+
+## 1. FIXED DESIGN INPUTS AND PROPOSED VALUES
+
+### Creator-established
+- One local solar day is 22 hours.
+- The calendar has 12 months.
+- Five named seasons: Spring, Summer, Monsoon, Autumn and Winter.
+- Seasonal timing differs by hemisphere and region.
+- Monsoon is a global season, but rainfall patterns differ.
+- Wetland has unpredictable rainfall; Wasteland rarely receives rain.
+
+### Proposed astronomical framework
+| Property | Working value |
+|---|---:|
+| Local solar day | 22 hours |
+| Calendar months | 12 |
+| Days per month | 33 |
+| Days per year | 396 local solar days |
+| Hours per year | 8,712 |
+| Equivalent Earth-standard duration | 363 days |
+| Orbital period | 363 Earth-standard days |
+| Axial tilt | 23.5° |
+| Orbital eccentricity | 0.0167 |
+| Calendar reference | Northern vernal equinox (proposed) |
+
+The calendar arithmetic is exact by construction:
+
+\[
+12\times33=396\text{ local days}
+\]
+
+\[
+396\times22=8,712\text{ hours}=363\text{ Earth days}
+\]
+
+The calendar year and orbital year therefore match in the baseline model without a leap day.
+
+---
+
+## 2. THE TWELVE-MONTH STRUCTURE
+
+Until the language system creates final names, use neutral catalogue labels.
+
+| Month label | Local days | Cumulative year days |
+|---|---:|---:|
+| Month 01 | 1–33 | 1–33 |
+| Month 02 | 34–66 | 34–66 |
+| Month 03 | 67–99 | 67–99 |
+| Month 04 | 100–132 | 100–132 |
+| Month 05 | 133–165 | 133–165 |
+| Month 06 | 166–198 | 166–198 |
+| Month 07 | 199–231 | 199–231 |
+| Month 08 | 232–264 | 232–264 |
+| Month 09 | 265–297 | 265–297 |
+| Month 10 | 298–330 | 298–330 |
+| Month 11 | 331–363 | 331–363 |
+| Month 12 | 364–396 | 364–396 |
+
+### Proposed year boundary
+For an astronomical reference calendar, Year Day 1 may begin at the northern hemisphere's vernal equinox. This is a convenient proposed epoch, not a creator-established cultural tradition.
+
+The exact instant of an equinox is not necessarily midnight at every location. A central reference meridian and a defined time standard will be needed for a civil calendar.
+
+### Lunar month alignment
+The Moon's proposed synodic cycle is 33 local days. The calendar month therefore corresponds to one complete phase cycle in the present-day design model.
+
+This creates a convenient lunar calendar:
+- Month begins near the new Moon.
+- First quarter near local day 8.
+- Full Moon near local day 16–17.
+- Last quarter near local day 25.
+- Next new Moon near the beginning of the following month.
+
+These are approximate phase landmarks. Exact phase times depend on the orbital model and are not evenly spaced by exact quarter-month intervals.
+
+---
+
+## 3. SOLSTICES, EQUINOXES AND THE FIVE SEASONS
+
+Earth-2319's proposed axial tilt of 23.5° creates the familiar astronomical framework of:
+- Two equinoxes, when the star is approximately above the equator.
+- A northern summer solstice, when the northern hemisphere is tilted most toward the star.
+- A northern winter solstice, when the northern hemisphere is tilted most away from the star.
+
+The southern hemisphere experiences opposite astronomical seasons.
+
+### Approximate annual markers
+In a nearly circular orbit, the four astronomical turning points would occur at roughly quarter-year intervals. For a 396-local-day year, a quarter is 99 local days.
+
+However, the exact dates depend on the orientation of the elliptical orbit (the direction of periapsis relative to the equinoxes). That orbital orientation has not yet been assigned.
+
+Therefore this document does **not** lock solstices and equinoxes to exact calendar dates. They will be calculated once the orbital orientation and reference epoch are defined.
+
+### How the five seasons fit the science
+Spring, Summer, Autumn and Winter are linked mainly to annual solar geometry, axial tilt, daylight and the response of land and oceans.
+
+Monsoon is different: it is a large-scale seasonal circulation and rainfall regime shaped by land-sea heating contrasts, atmospheric circulation, moisture supply, topography and ocean conditions. It is not simply a fifth equal astronomical quarter.
+
+The creator has established Monsoon as one of Earth-2319's five seasons and as a global seasonal phase. The proposed scientific interpretation is that it is a planet-wide climatic season whose rainfall expression and onset differ strongly by region.
+
+This allows:
+- Wetland to experience highly unpredictable rainfall timing.
+- Wasteland to remain unusually dry despite the global monsoon phase.
+- Mountain regions to experience orographic rainfall and local variations.
+- Northern and southern regions to have different seasonal transitions.
+
+No exact month-to-season assignment is made here. That requires the climate and circulation model.
+
+---
+
+## 4. DAYLIGHT AND POLAR CYCLES
+
+With an axial tilt of 23.5°, the approximate polar circles lie at:
+
+\[
+90^\circ-23.5^\circ=66.5^\circ
+\]
+
+Locations poleward of approximately 66.5° latitude can experience periods when the star does not set or does not rise, depending on season.
+
+The proposed geography includes:
+- Dakhkan Himdweep, an entirely ice-covered southern polar continent.
+- Uttar Himdweep, a northern polar continent with green regions, forests and wildlife.
+
+The same axial geometry applies to both poles, but local climate differs because of geography, ocean circulation, ice cover, elevation, atmosphere and heat transport.
+
+A 22-hour rotation changes the length of the day-night cycle, but does not change the basic geometric cause of polar day and polar night.
+
+Exact daylight duration tables require latitude, solar declination and date. They should be generated after the calendar epoch and geographical reference coordinates are fixed.
+
+---
+
+## 5. LOCAL TIME AND LONGITUDE — NAVIGATION VALUE
+
+Earth-2319 rotates 360 degrees in one 22-hour solar day.
+
+\[
+360^\circ/22=16.3636^\circ\text{ per local hour}
+\]
+
+Therefore:
+- 1 local hour corresponds to approximately 16.364° of rotation.
+- 1 degree of longitude corresponds to approximately 3 minutes 40 seconds of local solar time.
+- 15 degrees corresponds to 55 minutes of local solar time.
+
+This differs from Earth's familiar 15° per hour / 4 minutes per degree.
+
+### Why this matters
+A navigator who knows local solar noon and compares it with the time at a known reference meridian can estimate longitude, provided a sufficiently accurate clock or time-transfer method exists.
+
+The traditional navigation system will need:
+- A standard reference meridian.
+- A timekeeping method.
+- A method to determine local solar noon.
+- Tables that convert time differences into longitude.
+- Latitude observations using the altitude of the celestial pole or other known stars.
+
+---
+
+## 6. CALENDAR AND TIDE CAUTIONS
+
+A 33-day lunar phase cycle provides a convenient monthly rhythm, but it does not mean the ocean tides repeat in exactly the same way every month.
+
+Tides also depend on:
+- The Moon's orbital inclination and eccentricity.
+- The relative positions of the star, planet and Moon.
+- Ocean-basin shape and depth.
+- Coastline geometry and seafloor topography.
+- Local resonance and weather.
+
+The four ocean meeting points and their visible colour boundaries are creator-established worldbuilding features. Their physical explanation remains a separate research question and is not resolved by this calendar model.
+
+---
+
+## 7. OPEN ITEMS FOR THE NEXT CALCULATION PASS
+
+1. Choose the reference meridian and civil time standard.
+2. Define the calendar epoch and exact Year Day 1.
+3. Set the orbit's argument of periapsis relative to the equinox.
+4. Calculate exact solstice and equinox instants.
+5. Generate polar daylight tables for both hemispheres.
+6. Build regional seasonal calendars for all continents.
+7. Model the global monsoon circulation and regional rainfall differences.
+8. Calculate lunar phase times and tidal cycles.
+9. Build the planetary ephemeris for navigators.
+10. Develop the traditional calendar's cultural and linguistic names only after the language stage.
+
+---
+
+## 8. SCIENTIFIC REFERENCES
+
+- NASA — Seasons and Earth's orbit: https://science.nasa.gov/earth/seasons/
+- NASA — Orbits and Kepler's Laws: https://science.nasa.gov/solar-system/orbits-and-keplers-laws/
+- NOAA — What is a monsoon?: https://oceanservice.noaa.gov/facts/monsoon.html
+- NOAA — Tides and water levels: https://oceanservice.noaa.gov/education/tutorial_tides/
+- US Naval Observatory — Astronomical Applications: https://aa.usno.navy.mil/
+
+These sources support the astronomical and atmospheric principles. They do not validate the fictional calendar choices.
+
+---
+
+**End of document.**  
+**Status reminder:** Calendar arithmetic is internally consistent with the proposed orbit and lunar phase cycle. Seasonal dates and climate details remain open proposals pending further modelling and creator review.
