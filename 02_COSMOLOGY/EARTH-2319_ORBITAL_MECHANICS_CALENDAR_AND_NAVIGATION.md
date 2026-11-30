@@ -23,12 +23,12 @@ The exact year length and month length were not previously approved.
 
 ## 2. PROPOSED CALENDAR
 
-### 2.1 Clean calendar model
+### 2.1 Creator-selected variable-month model
 
 | Calendar property | Proposed value |
 |---|---:|
 | Hours in one local solar day | 22 |
-| Days in one month | 33 |
+| Month distribution | 2 × 32, 8 × 33, 2 × 34 local days |
 | Months in one year | 12 |
 | Local solar days in one year | 396 |
 | Hours in one calendar year | 8,712 |
@@ -52,11 +52,11 @@ This gives twelve equal months without a leap-day adjustment in the initial cale
 
 ### 2.2 Why choose 33 days per month?
 - It divides the year evenly into twelve months.
-- It creates a useful relationship with the proposed Moon's 33-local-day phase cycle.
+- Eight 33-day months align with the proposed mean lunar phase cycle; two shorter and two longer months allow a non-uniform civil rhythm.
 - It allows a straightforward calendar for agriculture, trade, festivals and navigation.
 - It makes the year length a direct design input for the star-orbit calculation.
 
-The number 33 is a proposal, not an inherited creator decision. The creator may approve, revise or reject it.
+The 396-day year and 2/8/2 month-count distribution are the creator-approved design direction. Month order and the rule that maps observed lunar phases to civil dates remain open.
 
 ---
 
@@ -149,11 +149,11 @@ The creator established that the polar regions have distinctive seasonal pattern
 ## 6. THE MOON AND THE 33-DAY MONTH
 
 The proposed Moon has:
-- Calibrated semi-major axis: approximately 376,697 km in the first-pass star–Earth-2319–Moon model.
+- Calibrated semi-major axis: approximately 376,681 km in the full star + eight planets + Earth-2319 + Moon point-mass model.
 - Sidereal orbital period: approximately 30.4615 local day-length units, or 27.923 Earth days.
 - Synodic phase cycle: exactly 33 local solar days in the design model.
 
-The synodic cycle is the time from one matching lunar phase to the next (for example, new Moon to new Moon). It differs from the sidereal orbital period because Earth-2319 moves around the star while the Moon orbits the planet. The 376,697 km semi-major axis is calibrated using a three-body model including stellar perturbations; it supersedes the earlier isolated two-body estimate.
+The synodic cycle is the time from one matching lunar phase to the next (for example, new Moon to new Moon). It differs from the sidereal orbital period because Earth-2319 moves around the star while the Moon orbits the planet. The 376,681 km semi-major axis is calibrated using the full planetary point-mass model; it supersedes earlier isolated two-body and star–planet–Moon estimates.
 
 This gives a natural alignment:
 
@@ -165,7 +165,7 @@ This gives a natural alignment:
 12	ext{ lunar phase cycles} = 1	ext{ calendar year} = 396	ext{ local days}
 ]
 
-The exactness is a deliberate calendar design feature. It is not an inevitable outcome of orbital mechanics; the Moon's orbit was selected to produce it.
+The mean alignment is a deliberate design feature, not a guarantee that every observed lunation or twelve-lunation block lands exactly on the civil calendar boundary.
 
 ---
 
@@ -185,7 +185,7 @@ The proposed axial tilt supports familiar seasonal cycles. The creator also esta
 - Wetland has unpredictable rainfall.
 - Wasteland rarely receives rain.
 
-**Not yet assigned:** which calendar months belong to each season, exact season lengths, solstice/equinox dates, monsoon onset dates and regional climate calendars. These should be mapped after the planetary system and continental climate model are reviewed.
+**Not yet assigned:** the order of 32/33/34-day months, exact season lengths, solstice/equinox dates, monsoon onset dates and regional climate calendars. These should be mapped after the planetary system and continental climate model are reviewed.
 
 ---
 
@@ -282,3 +282,8 @@ Before final approval, review:
 
 **End of document.**  
 **Status reminder:** The calendar, orbit, axial tilt, Moon and navigation architecture are proposed calculations. Creator approval is required before they become approved canon.
+
+
+### 7.1 Variable-month and seasonal timing direction
+
+The working civil year contains 396 local solar days divided into 12 months: two 32-day months, eight 33-day months and two 34-day months. The month order remains open. The calendar will record solar turning points and observed lunar phases; it does not physically cause seasonal or weather changes. Spring, Summer, Autumn and Winter follow solar geometry and the planet's climate response. Monsoon is a climatic circulation/rainfall regime with regional timing and duration.
