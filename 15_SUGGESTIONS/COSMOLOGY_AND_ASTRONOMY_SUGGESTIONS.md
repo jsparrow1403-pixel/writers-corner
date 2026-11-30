@@ -57,7 +57,7 @@ This file expands the cosmology entries in the [Master Suggestion Register](SUGG
 - Compare the historical unequal 28-member system, including the narrow additional interval, with a separate event-based 28th occurrence. A narrow fixed interval is crossed every sidereal lunar orbit and is not rare by itself.
 - Investigate whether the 28th occurrence can be associated with a rare planetary/lunar configuration or an intercalary calendar correction. Do not choose the trigger before calculating its recurrence rate.
 - Explore variable 32-, 33- and 34-local-day months while preserving a 396-local-day year. Two 34-day months alone make 398 days; balancing examples include 2×34 + 2×32 + 8×33 = 396.
-- Use the calibrated lunar semi-major axis of about 376,697 km from the first-pass star–Earth-2319–Moon model, not the superseded isolated two-body value of 374,296 km.
+- Use the calibrated lunar semi-major axis of about 376,681 km from the first-pass full planetary model (star + eight planets + Moon); earlier isolated two-body and star–planet-only values are superseded.
 - Track actual new-Moon intervals, which vary around the 33-local-day mean; do not assign every phase to fixed day numbers.
 - Keep the first-pass nodal regression (about 17.91 years) and apsidal precession (about 8.39 years) labelled as three-body model results pending full planetary, oblateness and tidal corrections.
 - Extend the outer-planet resonance-angle test: Planet V/VI shows bounded 5:2 behaviour over 10,000 years at two timesteps; Planet VII/VIII near-2:1 angles circulate in the same test.
