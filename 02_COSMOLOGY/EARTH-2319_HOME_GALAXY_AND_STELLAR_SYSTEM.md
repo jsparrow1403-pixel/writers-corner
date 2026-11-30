@@ -17,7 +17,7 @@ The system is designed to:
 1. Place Earth-2319 in a distinct galaxy, not the Milky Way.
 2. Give Earth-2319 a Sun-like star and a stable orbit receiving approximately Earth-like stellar energy.
 3. Preserve the creator-established 22-hour solar day, 12-month calendar and Earth-like atmospheric composition.
-4. Produce a clean 396-local-day year, divided into twelve 33-day months.
+4. Produce a 396-local-day common year with a fractional orbital remainder and a leap-day cycle; twelve months follow the 2×32 + 8×33 + 2×34 distribution.
 5. Provide a stable single-star planetary system suitable for long-term climate and life.
 6. Include rocky planets, gas giants, ice giants, moons, dwarf planets, asteroids, comets, nebulae, star clusters and a central supermassive black hole.
 7. Keep scientific calculations separate from fictional naming, mythology and story canon.
