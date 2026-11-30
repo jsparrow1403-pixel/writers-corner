@@ -282,3 +282,8 @@ The corresponding first-year interval durations are approximately:
 These are solar-longitude quarter points in the fixed reference plane. They correspond to equinox/solstice-like markers only after the axial orientation and equinox reference are fully defined. The current model does not include axial/equinox precession.
 
 The candidate 100/100/98/98-day civil blocks remain a close but imperfect fit. Their cumulative boundaries (100, 200, 298, 396) differ from the first-year solar-longitude markers (100.670, 202.239, 299.667, 396.240) by approximately −0.670, −2.239, −1.667 and −0.240 local days respectively. This is acceptable as a provisional civil calendar but should not be mistaken for exact astronomical season boundaries.
+
+
+## 12. OBLATENESS AND TIDAL FOLLOW-UP
+
+A companion [Oblateness and Tidal Sensitivity Report](EARTH-2319_OBLATENESS_AND_TIDAL_SENSITIVITY.md) estimates an illustrative J₂ ≈0.00122 under an Earth-like internal-structure assumption. The estimated J₂-only contributions are small relative to third-body precession (about −0.00219°/year nodal and +0.00435°/year apsidal). Tidal dissipation remains parameter-sensitive; no Q or k₂ value is selected. The current 100-year point-mass calibration should therefore be treated as the reference baseline for the next J₂ and tidal integrations.
