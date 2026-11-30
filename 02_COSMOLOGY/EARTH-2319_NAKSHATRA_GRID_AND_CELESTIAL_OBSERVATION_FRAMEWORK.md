@@ -90,7 +90,7 @@ Retain 27 equal divisions as the baseline mathematical reference grid for calcul
 
 The creator has proposed a special, auspicious 28th that occurs rarely and creates a non-linear rhythm without forcing extra civil days into the months. A separate design study now compares:
 - 27 equal sectors plus a rare event-based 28th occurrence.
-- 27 regular divisions plus a narrow unequal 28th interval, potentially activated by a rare alignment.
+- A historical-style unequal 28-member arrangement, in which the additional interval is narrow and the other 27 intervals are not necessarily equal.
 - 28 equal sectors (not recommended for the current direction).
 
 The 28th concept must not be conflated with a 28th equal division. If it is a fixed longitude interval, the Moon will cross it every sidereal orbit; rarity must come from an additional measurable condition. If it is an event-window, it can be genuinely rare without changing the civil calendar.
