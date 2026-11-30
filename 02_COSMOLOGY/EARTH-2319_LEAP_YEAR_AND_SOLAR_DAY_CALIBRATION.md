@@ -159,3 +159,10 @@ The previous calculations remain useful as historical test runs, but they must n
 ## 10. TROPICAL YEAR VERSUS SIDEREAL ORBITAL PERIOD — PRECISION NOTE
 
 The calendar must stay aligned with the seasons, so its target is properly a **tropical year** (for example, vernal equinox to vernal equinox). Kepler's third law gives the planet's **sidereal orbital period** relative to an inertial direction. These are not exactly identical because the equinox reference direction can precess. The 363.2220167-Earth-day value used above is therefore a first-order approximation in which the tropical and sidereal year are treated as equal. Before finalising the system, select the axial-precession and apsidal-precession model, calculate the resulting tropical year, and make a small final adjustment to the semi-major axis if necessary. This refinement does not change the leap-calendar arithmetic; it refines the orbital input that realises the chosen seasonal year.
+
+
+## 11. UPDATED 100-YEAR ORBITAL CALIBRATION
+
+The first-order 0.996295-AU estimate has been superseded by the 100-year full-system point-mass calibration. The revised provisional semi-major axis is **0.996290 AU**. The 100-year model measures a mean apparent solar-longitude cycle of **363.221996 Earth-standard days**, equivalent to **396.242177 local days**. The 128-year leap rule averages 396.2421875 local days, differing from this model mean by about 0.0000104 local day per year, or approximately 1 minute 45 seconds over 128 years. This comparison is within the simplified model and does not include axial/equinox precession; the final tropical-year calibration remains open.
+
+The two-body Keplerian orbital period at 0.996290 AU is approximately 363.21927 Earth-standard days. It must not be conflated with the mean apparent solar-longitude cycle measured in the interacting planetary system.
