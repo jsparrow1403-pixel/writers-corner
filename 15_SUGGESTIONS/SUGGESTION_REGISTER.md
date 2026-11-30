@@ -216,3 +216,14 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | SG-COS-044 | Recalculate seasonal block durations after extending the mean year to 396.2422 local days. | IMPLEMENTED FIRST-ORDER | Updated astronomical intervals 100.672, 101.572, 97.430 and 96.569 local days; final tropical-year model pending. |
 | SG-COS-045 | Mark all pre-leap ephemeris datasets as historical rather than silently reusing them. | IMPLEMENTED / GOVERNANCE | EPHEMERIS README and tracker updated; regenerate common-year and leap-year datasets. |
 | SG-COS-046 | Test a twelve-month sequence that preserves 2×32 + 8×33 + 2×34 and approximates the unequal seasonal blocks. | IMPLEMENTED AS CANDIDATE | Proposed sequence 33/33/34, 33/33/34, 32/33/33, 32/33/33; creator review pending. |
+
+
+## P. 100-YEAR LEAP-MODEL NUMERICAL RECALIBRATION
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-047 | Recalibrate the Earth-2319 orbit to the 396.2422-local-day mean seasonal-year target using the full proposed planetary system. | IMPLEMENTED FIRST-PASS | 100-year point-mass model uses 0.996290 AU and measures 363.221996 Earth-standard days (396.242177 local days); axial/equinox precession still pending. |
+| SG-COS-048 | Recalibrate the Moon's semi-major axis against the revised orbital year and test timestep convergence. | IMPLEMENTED FIRST-PASS | Moon ≈376,706 km; fine-step 100-year mean synodic period 30.2499996 Earth days (32.9999996 local days); tides/oblateness excluded. |
+| SG-COS-049 | Recalculate lunar nodal/apsidal cycles and eclipse-year estimates under the revised model. | IMPLEMENTED FIRST-PASS | Nodal period ≈17.9319 years; apsidal period ≈8.4000 years; eclipse year ≈344.1372 Earth days; eclipse contacts/visibility pending. |
+| SG-COS-050 | Generate new Year 1 planetary station and solar aspect events under the leap-model orbit. | IMPLEMENTED GEOMETRIC REPORT | Updated station/conjunction/opposition table recorded; apparent corrections and CSV export pending. |
+| SG-COS-051 | Generate non-uniform Moon and Sun crossings through the shared unnamed 27-sector grid. | IMPLEMENTED FIRST-PASS | First-year Moon and solar crossing tables recorded from the revised 100-year model; no naming or cultural interpretation introduced. |
