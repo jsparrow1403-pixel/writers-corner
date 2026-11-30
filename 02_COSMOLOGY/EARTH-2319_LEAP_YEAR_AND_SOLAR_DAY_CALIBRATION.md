@@ -154,3 +154,8 @@ The previous calculations remain useful as historical test runs, but they must n
 - A full precision model needs a defined reference epoch, orbital orientation, planetary masses/elements, planetary oblateness and a documented numerical integrator.
 
 **End of report.**
+
+
+## 10. TROPICAL YEAR VERSUS SIDEREAL ORBITAL PERIOD — PRECISION NOTE
+
+The calendar must stay aligned with the seasons, so its target is properly a **tropical year** (for example, vernal equinox to vernal equinox). Kepler's third law gives the planet's **sidereal orbital period** relative to an inertial direction. These are not exactly identical because the equinox reference direction can precess. The 363.2220167-Earth-day value used above is therefore a first-order approximation in which the tropical and sidereal year are treated as equal. Before finalising the system, select the axial-precession and apsidal-precession model, calculate the resulting tropical year, and make a small final adjustment to the semi-major axis if necessary. This refinement does not change the leap-calendar arithmetic; it refines the orbital input that realises the chosen seasonal year.
