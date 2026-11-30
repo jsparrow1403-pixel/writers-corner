@@ -31,7 +31,7 @@ Working values:
 - Local solar day: 22 hours.
 - Mean synodic period: 33 local days.
 - Earth-2319 orbital year: 363 Earth days = 396 local days.
-- Recalibrated lunar semi-major axis: approximately 376,697 km.
+- Recalibrated lunar semi-major axis: approximately 376,681 km in the full star + eight planets + Moon model.
 
 The mean phase cycle is matched to 33 local days, but actual conjunction-to-conjunction intervals vary.
 
@@ -39,7 +39,7 @@ The mean phase cycle is matched to 33 local days, but actual conjunction-to-conj
 
 ## 3. 40-YEAR CALENDAR EXPERIMENT
 
-A 40-Earth-standard-year star–Earth-2319–Moon integration was used. The starting epoch was set at new Moon and the local civil-day boundary. Each conjunction time was converted into a local calendar date by counting 22-hour local days.
+A 40-Earth-standard-year integration including the star, all eight planets, Earth-2319 and the Moon was used. The starting epoch was set at new Moon and the local civil-day boundary. Each conjunction time was converted into a local calendar date by counting 22-hour local days.
 
 ### Individual month lengths
 
@@ -47,15 +47,15 @@ Across 482 observed conjunction boundaries, the date-to-date civil month lengths
 
 | Month length | Count |
 |---:|---:|
-| 32 local days | 42 |
-| 33 local days | 399 |
-| 34 local days | 41 |
+| 32 local days | 37 |
+| 33 local days | 411 |
+| 34 local days | 35 |
 
-Mean date-to-date month length: approximately 32.998 local days.
+Mean date-to-date month length: approximately 32.998 local days over the finite 40-year sample.
 
 This demonstrates that a lunar-observation calendar can naturally produce 32-, 33- and 34-day months even though the mean phase cycle is 33 local days.
 
-The exact counts depend on the reference epoch, civil-day boundary, lunar orbital elements and model fidelity. They are not a final fixed schedule.
+The exact counts depend on the reference epoch, civil-day boundary, lunar orbital elements and model fidelity. They are not a final fixed schedule. This full-system result supersedes the earlier star–Earth-2319–Moon-only count.
 
 ### Twelve-lunation blocks
 
@@ -64,10 +64,10 @@ The first 40 consecutive blocks of 12 observed lunations gave:
 | Total local days in 12 lunations | Number of blocks |
 |---:|---:|
 | 395 | 6 |
-| 396 | 28 |
-| 397 | 6 |
+| 396 | 29 |
+| 397 | 5 |
 
-The mean across the 40 blocks was 396 local days.
+The mean across the 40 blocks was 395.975 local days. The longer 1,000-year full-system integration gives the better mean synodic calibration (30.24996 Earth days); the finite 40-year block sample demonstrates the real variation around the 396-day target.
 
 This is a promising first-pass result: the mean lunar rhythm and the proposed solar year are closely aligned, but individual twelve-lunation blocks can differ by one day in either direction.
 
