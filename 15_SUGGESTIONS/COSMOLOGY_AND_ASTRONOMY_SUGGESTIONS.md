@@ -151,3 +151,11 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - Year 1 screening identifies solar eclipse candidates near Y1-D001, Y1-D197 and a marginal candidate near Y1-D363; lunar eclipse candidates near Y1-D016 (penumbral), Y1-D181 (grazing umbral) and Y1-D379 (umbral candidate).
 - These are geometric screening opportunities only; exact shadow cones, contact times, path, magnitude and local visibility remain pending.
 - Ordinary eclipses are not rare enough by themselves to define the special 28th event.
+
+
+## Planetary sector-crossing analysis
+
+- The revised 100-year point-mass model has a first-year planetary sector-crossing report. It records 86 geocentric boundary crossings for seven planets, including direct and retrograde recrossings.
+- Planet VI remains within one longitude sector throughout the first common civil year and has no boundary crossing in that interval.
+- The crossings use the same unnamed 27-sector grid as the Sun and Moon; all names and cultural interpretations remain deferred.
+- Apparent-position corrections and a daily common/leap-year ephemeris remain next.
