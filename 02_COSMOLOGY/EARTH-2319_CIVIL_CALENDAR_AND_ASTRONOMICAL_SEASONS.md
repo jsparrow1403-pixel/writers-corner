@@ -257,3 +257,19 @@ A simple month sequence has been tested against the provisional northern astrono
 The four civil blocks are 100, 100, 98 and 98 days. Their cumulative boundaries fall on days 100, 200, 298 and 396. In the provisional orbital-orientation test, the corresponding northern astronomical boundaries occur at approximately 100.61, 202.12, 299.49 and 396 local days. The cumulative offsets are therefore approximately −0.61, −2.12 and −1.49 days before the second, third and fourth seasonal boundaries.
 
 This is a useful candidate because it preserves the exact creator-selected month counts and keeps each three-month block relatively close to the unequal astronomical seasons. It is not a final assignment: the month sequence must be recalculated if the argument of periapsis, calendar epoch or lunar intercalation rule changes. The months should not be permanently equated to seasons, and the Monsoon climate phase may overlap different astronomical seasons in different regions.
+
+
+## 11. ORBITAL-PERIAPSIS SENSITIVITY TEST
+
+To show why the season calendar cannot be finalised from eccentricity alone, the orbital position of periapsis was varied while holding the 363-Earth-day orbital period and eccentricity 0.0167 fixed. The values below are four successive 90-degree solar-longitude intervals, expressed in 22-hour local days. The first column is the planet's true anomaly at the northern vernal-equinox reference instant in the simplified two-body orbit.
+
+| True anomaly at vernal equinox | Interval 1 | Interval 2 | Interval 3 | Interval 4 |
+|---:|---:|---:|---:|---:|
+| 0° | 96.90 | 101.10 | 101.10 | 96.90 |
+| 45° | 98.97 | 102.00 | 98.97 | 96.05 |
+| 78° — current test case | 100.61 | 101.51 | 97.37 | 96.51 |
+| 90° | 101.10 | 101.10 | 96.90 | 96.90 |
+| 135° | 102.00 | 98.97 | 96.05 | 98.97 |
+| 180° | 101.10 | 96.90 | 96.90 | 101.10 |
+
+The sequence and lengths shift as periapsis moves around the orbit, even though the year length and eccentricity remain unchanged. The 78° case is a provisional design example, not a selected fact. The final argument of periapsis should be chosen only after the creator reviews the intended climate and seasonal rhythm. This is also why a fixed month-to-season mapping should not be hard-coded prematurely.
