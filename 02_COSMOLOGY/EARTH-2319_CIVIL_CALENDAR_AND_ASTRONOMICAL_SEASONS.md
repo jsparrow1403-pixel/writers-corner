@@ -233,3 +233,27 @@ For a useful sensitivity case only, place the star's apparent longitude at peria
 This demonstrates that the four astronomical seasons need not have equal durations. The orbital orientation changes these values. The table is a test case, not an approved final configuration. Before locking it, integrate the chosen spin-axis orientation and longitude of periapsis into the full ephemeris.
 
 The five-season climate system remains: Spring, Summer, Monsoon, Autumn and Winter. Monsoon should be treated as a climatic circulation/rainfall regime that can overlap or transition between astronomical seasons differently by region, rather than forcing it into a fifth equal quarter. The variable month pattern can help mark and record these transitions, but does not cause them.
+
+
+## 10. PROVISIONAL MONTH-ORDER CANDIDATE FOR SEASONAL ALIGNMENT
+
+A simple month sequence has been tested against the provisional northern astronomical-season intervals in Section 9. The candidate places the two 34-day months in the first half of the year and the two 32-day months in the second half:
+
+| Month | Length | Cumulative day range | Three-month block |
+|---|---:|---:|---|
+| Month 01 | 33 | 1–33 | Block A |
+| Month 02 | 33 | 34–66 | Block A |
+| Month 03 | 34 | 67–100 | Block A |
+| Month 04 | 33 | 101–133 | Block B |
+| Month 05 | 33 | 134–166 | Block B |
+| Month 06 | 34 | 167–200 | Block B |
+| Month 07 | 32 | 201–232 | Block C |
+| Month 08 | 33 | 233–265 | Block C |
+| Month 09 | 33 | 266–298 | Block C |
+| Month 10 | 32 | 299–330 | Block D |
+| Month 11 | 33 | 331–363 | Block D |
+| Month 12 | 33 | 364–396 | Block D |
+
+The four civil blocks are 100, 100, 98 and 98 days. Their cumulative boundaries fall on days 100, 200, 298 and 396. In the provisional orbital-orientation test, the corresponding northern astronomical boundaries occur at approximately 100.61, 202.12, 299.49 and 396 local days. The cumulative offsets are therefore approximately −0.61, −2.12 and −1.49 days before the second, third and fourth seasonal boundaries.
+
+This is a useful candidate because it preserves the exact creator-selected month counts and keeps each three-month block relatively close to the unequal astronomical seasons. It is not a final assignment: the month sequence must be recalculated if the argument of periapsis, calendar epoch or lunar intercalation rule changes. The months should not be permanently equated to seasons, and the Monsoon climate phase may overlap different astronomical seasons in different regions.
