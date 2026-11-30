@@ -5,7 +5,7 @@ This folder contains provisional numerical outputs derived from the current Eart
 ## Files
 
 - [EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv](EARTH-2319_396_DAY_GEOMETRIC_EPHEMERIS.csv) — 396 daily samples of geometric geocentric ecliptic longitude, latitude and unnamed 27-sector assignments for the star, Moon and seven other planets. Also includes a first-pass solar declination and daylight-duration estimates at selected latitudes.
-- [EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv](EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv) — approximate interpolated sector-boundary crossing events for the star, Moon and planets.
+- [EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv](EARTH-2319_27_SECTOR_BOUNDARY_CROSSINGS.csv) — 463 approximate interpolated sector-boundary crossing events for the star, Moon and planets from the full-system Year 1 integration.
 - [EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv](EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS.csv) — 49 first-pass Year 1 lunar phase events calculated from the calibrated full star + eight planets + Earth-2319 + Moon model.
 - [EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_SOLAR_ASPECTS.csv](EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_SOLAR_ASPECTS.csv) — 32 approximate Year 1 planetary stationary points and geocentric solar conjunction/opposition events.
 
@@ -16,7 +16,8 @@ This folder contains provisional numerical outputs derived from the current Eart
 - Earth-standard elapsed time is shown separately.
 - Sector IDs are purely numerical labels; no division names are assigned.
 - Planetary positions are geometric, not precision apparent positions.
-- The original 396-day geometric ephemeris uses a fixed Keplerian two-body Moon model with no solar/planetary perturbations. It is superseded for lunar phase timing by the Year 1 lunar phase event file, which includes the star's perturbation in a star–Earth-2319–Moon three-body model.
+- The original 396-day geometric ephemeris uses a fixed Keplerian two-body Moon model with no solar/planetary perturbations. It is superseded for lunar phase timing by the Year 1 lunar phase event file, which includes the star and all eight planets in the full-system model.
+- The sector-boundary crossing file is based on the full-system Year 1 integration sampled every 0.5 Earth day, with linear interpolation between samples. Times are approximate.
 - Daylight values use a simplified spherical-planet sunrise geometry with 23.5° axial tilt; terrain, refraction, atmospheric twilight and local horizon are omitted.
 - The data are suitable for structural exploration and rough calendar planning, not precision navigation or weather prediction.
 
