@@ -175,3 +175,10 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - The Moon retunes to ≈376,706.18 km and retains a 30.2499999-Earth-day mean synodic period (32.9999999 local days) over 1,207 lunations.
 - Matched 9-minute point-mass vs J₂ runs show node rate change about −0.00161°/year and apsidal rate change about +0.00132°/year.
 - Tidal dissipation remains unmodelled; next add k₂/Q sensitivity scenarios and spin-orbit angular momentum tracking.
+
+
+## J₂-model lunar phase calendar
+
+- A 49-event Year 1 New Moon/quarter/Full Moon table has been recalculated with the provisional J₂ term and Moon semi-major axis ≈376,706.18 km.
+- The 33-local-day mean synodic target remains matched over the 100-year fine-step model.
+- The point-mass-only phase table is retained as a baseline; the J₂ table is the current working phase record. Tides and apparent corrections remain next.
