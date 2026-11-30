@@ -31,7 +31,8 @@
 | Earth-2319 Orbital Stability and Tidal Mechanics Audit | RECORDED — Technical proposal; creator review pending |
 | Earth-2319 Civil Calendar and Astronomical Seasons | PROPOSAL — Creator review pending |
 | Earth-2319 Nakshatra Grid and Celestial Observation Framework | PROPOSAL — 27-sector mathematics and unnamed index recorded; creator review pending |
-| Earth-2319 Orbital Elements and Epoch Register | PROPOSAL — first-pass orbital configuration and geometric sky snapshot recorded; numerical stability testing pending |
+| Earth-2319 Orbital Elements and Epoch Register | PROPOSAL — first-pass orbital configuration and geometric sky snapshot recorded; creator review pending |
+| Earth-2319 10,000-Year Planetary N-Body Screening | TECHNICAL SCREENING — no obvious short-term instability detected; long-term and satellite tests pending |
 
 ---
 
@@ -122,7 +123,8 @@ Every assignment must receive a unique Task ID.
 | WC-010 | Audit planetary and satellite orbital periods, Hill/Roche limits, lunar calendar match and tidal mechanics | ChatGPT (creator-authorised technical review) | RECORDED — FIRST-PASS AUDIT; FULL SIMULATION PENDING |
 | WC-011 | Establish proposed 12-month civil calendar, astronomical season framework, polar daylight and longitude timing | ChatGPT (creator-authorised technical proposal) | PROPOSAL — CREATOR REVIEW PENDING |
 | WC-012 | Determine the number and geometry of the celestial divisions, compare 27- and 28-member models, and establish the planetary observation framework without naming divisions | ChatGPT (creator-authorised proposal) | RECORDED — PROPOSAL; CREATOR REVIEW PENDING |
-| WC-013 | Establish a provisional reference epoch and orbital-element register, then calculate a first geometric sky snapshot for the unnamed 27-sector grid | ChatGPT (creator-authorised proposal) | RECORDED — FIRST-PASS CONFIGURATION; N-BODY STABILITY TEST AND CREATOR REVIEW PENDING |
+| WC-013 | Establish a provisional reference epoch and orbital-element register, then calculate a first geometric sky snapshot for the unnamed 27-sector grid | ChatGPT (creator-authorised proposal) | RECORDED — FIRST-PASS CONFIGURATION; CREATOR REVIEW PENDING |
+| WC-014 | Run a first 10,000-year Newtonian screening of the star and eight planets using the proposed orbital elements; record limitations and next tests | ChatGPT (creator-authorised technical review) | RECORDED — NO OBVIOUS SHORT-TERM INSTABILITY; LONG-TERM AND SATELLITE TESTS PENDING |
 
 New tasks must be added as the project develops.
 
