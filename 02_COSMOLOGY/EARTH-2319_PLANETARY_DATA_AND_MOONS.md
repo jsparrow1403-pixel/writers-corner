@@ -125,7 +125,7 @@ This gives:
 12 	imes 33 = 396	ext{ local days}
 ]
 
-The Moon's mean sidereal period is about 27.923 Earth days (30.46 local days), while the mean phase-to-phase (synodic) cycle is 30.25 Earth days (33 local days). The previously calibrated semi-major axis of about 376,681 km belongs to the earlier 363-day orbital-year model. It must be revalidated against the leap-year orbital revision before being treated as current. See the Lunar Perturbation and Calendar Alignment Report for the numerical test and limitations.
+The first-order revised target gives a mean lunar sidereal period of approximately 27.92439 Earth-standard days (30.46297 local-day units) for a 30.25-Earth-day / 33-local-day synodic cycle. The former 376,681 km full-system calibration belongs to the earlier 363-day orbital-year model and is historical pending a new N-body calibration. A two-body Kepler scaling gives an indicative 376,693 km, not a verified new full-system result. See the Leap-Year Recalculation and Lunar Phase reports.
 
 ### Tides
 A Moon with roughly lunar mass at this distance can create substantial tides, with the exact strength depending on the planet's oceans, coastlines, seafloor geometry and orbital inclination. The four ocean meeting points and unusual ocean colours are not explained by this lunar model; those remain separate worldbuilding and research topics.
@@ -200,3 +200,8 @@ The Oort-like cloud is a theoretical outer-system feature, not a directly observ
 
 **End of document.**  
 **Status reminder:** This is a calculated proposal. Creator review is required before it becomes approved canon.
+
+
+## 10. LEAP-YEAR RECALCULATION STATUS
+
+The common civil year remains 396 local days, with a 397th intercalary day under the proposed 128-year rule (31 leap days per cycle). The mean astronomical-year target is 396.2422 local days. The revised semi-major axis of 0.996295 AU and mean period of 363.2220167 Earth-standard days are first-order Keplerian proposals. The old lunar N-body calibration must be rerun; do not treat the former 376,681 km value or its derived precession rates as current.
