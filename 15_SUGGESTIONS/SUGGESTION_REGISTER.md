@@ -265,3 +265,10 @@ This register consolidates suggestions that are recoverable from the existing Wr
 |---|---|---|---|
 | SG-COS-058 | Estimate Earth-2319's J₂ from rotation and test its effect on lunar nodal/apsidal precession. | IMPLEMENTED FIRST-PASS | Illustrative J₂ ≈0.00122; Moon's equatorial inclination varies about 18.355°–28.645°; J₂-only rates are estimated in the equatorial frame; spin-axis azimuth and vector transformation still required. |
 | SG-COS-059 | Treat tidal recession as a parameter-sensitive process rather than copying Earth's present rate into Earth-2319 canon. | IMPLEMENTED / GOVERNANCE | k₂/Q and ocean response remain unknown; illustrative Earth-like dissipation scenario only. Add explicit tidal force model after parameter ranges are selected. |
+
+
+## V. J₂ NUMERICAL INTEGRATION
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-060 | Run a full 100-year J₂ integration with an explicit spin-axis orientation and retune the Moon to the 33-local-day mean synodic target. | IMPLEMENTED FIRST-PASS | J₂=0.00122 provisional; Moon ≈376,706.18 km; mean synodic 30.2499999 Earth days; nodal/apsidal rate changes measured. Spin-axis pole still a working convention. |
