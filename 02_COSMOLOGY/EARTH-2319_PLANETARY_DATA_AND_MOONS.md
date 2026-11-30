@@ -18,7 +18,7 @@ The initial planetary architecture uses:
 - Low-eccentricity, broadly coplanar orbits for long-term stability.
 - Earth-2319 orbital period: **363 Earth-standard days**.
 - Earth-2319 solar day: **22 hours**.
-- Earth-2319 calendar: **396 local solar days**, divided into 12 months of 33 days.
+- Earth-2319 calendar: **396 local solar days**, divided into two 32-day, eight 33-day and two 34-day months.
 
 For a star with one solar mass, Kepler's third law in Solar System units is:
 
@@ -117,7 +117,7 @@ A single large natural satellite is proposed for Earth-2319.
 | Rotation | Synchronous / tidally locked (same face generally toward planet) |
 
 ### Why the lunar cycle matches the calendar
-Earth-2319 completes one orbit around its star in 396 local solar days. The Moon is designed to complete one phase cycle relative to the star in exactly 33 local solar days.
+Earth-2319 completes one orbit around its star in 396 local solar days. The Moon is calibrated to a mean phase cycle of approximately 33 local solar days. Individual conjunction-to-conjunction intervals vary, and the civil calendar uses two 32-day, eight 33-day and two 34-day months with a correction rule still under development.
 
 This gives:
 
@@ -125,7 +125,7 @@ This gives:
 12 	imes 33 = 396	ext{ local days}
 ]
 
-The Moon's mean sidereal period is about 27.923 Earth days (30.46 local days), while the mean phase-to-phase (synodic) cycle is 30.25 Earth days (33 local days). The semi-major axis of about 376,697 km is calibrated in a first-pass star–Earth-2319–Moon model to account for stellar perturbations; the older 374,295 km value was an isolated two-body estimate and is superseded. See the Lunar Perturbation and Calendar Alignment Report for the numerical test and limitations.
+The Moon's mean sidereal period is about 27.923 Earth days (30.46 local days), while the mean phase-to-phase (synodic) cycle is 30.25 Earth days (33 local days). The semi-major axis of about 376,681 km is calibrated in a full star + eight planets + Earth-2319 + Moon point-mass model; earlier two-body and star–planet–Moon estimates are superseded. See the Lunar Perturbation and Calendar Alignment Report for the numerical test and limitations.
 
 ### Tides
 A Moon with roughly lunar mass at this distance can create substantial tides, with the exact strength depending on the planet's oceans, coastlines, seafloor geometry and orbital inclination. The four ocean meeting points and unusual ocean colours are not explained by this lunar model; those remain separate worldbuilding and research topics.
