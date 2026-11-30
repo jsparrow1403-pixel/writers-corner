@@ -53,7 +53,7 @@ The Earth-2319 orbit defines the reference plane. Its inclination is therefore 0
 |---|---:|---:|---:|---:|---:|---:|---|
 | Planet I | 0.39000 | 0.020 | 0.7 | 35 | 110 | 35 | Proposed |
 | Planet II | 0.70000 | 0.025 | 1.1 | 82 | 245 | 118 | Proposed |
-| Earth-2319 | 0.99588 | 0.0167 | 0.0 | — | ϖ = 102 | 76.1331 | Proposed reference orbit |
+| Earth-2319 | 0.995889 | 0.0167 | 0.0 | — | ϖ = 102 | 76.1331 | Proposed reference orbit |
 | Planet IV | 1.52000 | 0.035 | 1.6 | 140 | 35 | 250 | Proposed |
 | Planet V | 5.20000 | 0.045 | 1.0 | 210 | 160 | 75 | Proposed |
 | Planet VI | 9.60000 | 0.035 | 2.0 | 260 | 300 | 190 | Proposed |
