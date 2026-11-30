@@ -1,7 +1,7 @@
 # EARTH-2319 — ORBITAL STABILITY AND TIDAL MECHANICS AUDIT
 
 **Department:** 02 — Cosmology  
-**Status:** DRAFT — Technical audit of proposed parameters  
+**Status:** HISTORICAL FIRST-PASS AUDIT — REVALIDATION REQUIRED AFTER LEAP-YEAR ORBIT REVISION  
 **Canon status:** PROPOSAL — Creator review pending  
 **Scope:** First-pass mathematical consistency check of the eight-planet architecture, major satellite orbits and the 33-day lunar calendar.
 
@@ -246,3 +246,12 @@ These references support the real physical principles. They do not validate the 
 
 **End of document.**  
 **Status reminder:** This is a first-pass technical audit, not a full dynamical simulation. All parameters remain proposals pending creator review.
+
+
+## 10. STATUS AFTER THE 100-YEAR LEAP-MODEL RECALIBRATION
+
+This audit's planetary spacing, Hill-radius, Roche and satellite screens were calculated for the earlier 0.995889-AU / 363-day Earth-2319 orbit and the earlier 376,681 km lunar calibration. The revised leap-model orbit is 0.996290 AU, and the Moon has been recalibrated near 376,706 km in a 100-year full-system point-mass integration.
+
+The small change in Earth-2319's semi-major axis does not suggest a dramatic change to the first-pass mutual Hill-spacing picture, but this document is now a historical screening report. The previous 10,000-year lunar stability result and earlier planetary N-body tests do not automatically validate the revised initial conditions. They must be repeated using the new orbital elements and lunar state before any long-term stability claim is made.
+
+Current numerical results are recorded in [EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md). Required next work: repeat the planetary and lunar integrations with timestep convergence, then add oblateness and tidal evolution. The present 100-year point-mass run is not a billion-year stability proof.
