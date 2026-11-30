@@ -46,8 +46,8 @@ The 1,000-Earth-standard-year full-system integrations produced:
 
 | Integration timestep | Mean synodic period |
 |---|---:|
-| 0.0625 Earth day | 30.2520 days (initial distance trial) |
-| 0.03125 Earth day | 30.2500 days (recalibrated distance) |
+| 0.0625 Earth day | 30.2516 days |
+| 0.03125 Earth day | 30.2500 days |
 
 At 376,681 km, the finer 0.03125-day run gave a mean synodic period of 30.24996 Earth days, equivalent to 32.99996 local days. The mean sidereal period was 27.92307 Earth days and the measured apparent solar year was 363.00475 Earth days. This is a close match to the 30.25-day / 33-local-day design target.
 
@@ -127,7 +127,6 @@ Included:
 
 Not included:
 - Earth-2319's oblateness and equatorial bulge.
-- Earth-2319's oblateness and equatorial bulge.
 - Tidal dissipation and long-term lunar recession.
 - Solar radiation pressure.
 - Relativistic corrections.
@@ -154,13 +153,12 @@ See the companion [Variable Month and Intercalation Model](EARTH-2319_VARIABLE_M
 
 ## 9. NEXT TESTS
 
-1. Add the other seven planets and major perturbing bodies to the lunar integration.
-2. Add Earth-2319's oblateness and tidal evolution.
-3. Extend the Moon's integration to 1,000, 10,000 and longer years, checking numerical convergence.
-4. Calculate eclipse seasons from the nodal cycle.
-5. Generate a full apparent lunar ephemeris with phase, latitude, distance and rise/set data.
-6. Test the calendar correction rule against the full 396-local-day solar year.
-7. Define the special 28th event only after its astronomical trigger and recurrence rate have been tested.
+1. Add Earth-2319's oblateness and tidal evolution.
+2. Extend the Moon's integration to 10,000 years and longer, checking numerical convergence and sensitivity to initial conditions.
+3. Calculate eclipses and eclipse visibility from the refined nodal cycle.
+4. Generate a full apparent lunar ephemeris with phase, latitude, distance and rise/set data.
+5. Test the calendar correction rule against the full 396-local-day solar year.
+6. Define the special 28th event only after its astronomical trigger and recurrence rate have been tested.
 
 ---
 
