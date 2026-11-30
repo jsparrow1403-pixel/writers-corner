@@ -163,3 +163,8 @@ The same sector grid can be used for the Sun, Moon and planets, but each body ha
 
 **End of report.**  
 **Creator instruction respected:** all sectors remain unnamed pending completion of the blueprint.
+
+
+## 8. SUPERSEDED BY THE 100-YEAR FULL-SYSTEM MODEL
+
+The first-order values in this report (including the 376,693 km indicative lunar distance) have now been superseded by a 100-year Newtonian point-mass integration using the revised 0.996290-AU Earth-2319 orbit. The new model calibrates the Moon to approximately 376,706 km and measures a mean synodic period of 30.2499996 Earth-standard days (32.9999996 local days). It also generates a non-uniform first-orbit Moon sector-crossing table. Use [EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md) for the updated numerical results. This analytic report is retained for method comparison and audit history.
