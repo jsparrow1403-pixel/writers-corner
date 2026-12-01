@@ -110,13 +110,13 @@ A single large natural satellite is proposed for Earth-2319.
 | Number of major moons | 1 |
 | Mean diameter | Approximately 3,474 km |
 | Mass | Approximately 0.0123 Earth masses |
-| Previous calibrated semi-major axis | Approximately 376,681 km (historical; revalidation required) |
+| Calibrated semi-major axis in 100-year point-mass model | Approximately 376,706 km |
 | Orbital eccentricity | 0.055 |
-| Approximate closest distance | 353,709 km |
-| Approximate farthest distance | 394,881 km |
-| Previous sidereal orbital period | 30.4615 local-day units (historical; revalidation required) |
-| Sidereal period in Earth days | 27.923 days |
-| Target synodic phase cycle | 33 local days (not yet revalidated after leap-year revision) |
+| Keplerian periapsis estimate at e = 0.055 | Approximately 355,974 km |
+| Keplerian apoapsis estimate at e = 0.055 | Approximately 397,438 km |
+| Mean geocentric sidereal-longitude cycle in 100-year model | Approximately 27.9253 Earth-standard days |
+| Sidereal cycle in local-day units | Approximately 30.4640 local days |
+| Mean synodic phase cycle in 100-year model | 30.2499996 Earth-standard days (32.9999996 local days) |
 | Rotation | Synchronous / tidally locked (same face generally toward planet) |
 
 ### Why the lunar cycle matches the calendar
@@ -128,7 +128,7 @@ This gives:
 12 	imes 33 = 396	ext{ local days}
 ]
 
-The revised 100-year full-system point-mass model calibrates the lunar semi-major axis to approximately **376,706 km** for a mean synodic interval of 30.2499996 Earth-standard days (32.9999996 local days). The measured mean geocentric sidereal-longitude cycle is approximately 27.9253 Earth-standard days. This replaces the historical 376,681 km calibration from the former 363-day orbital model. See the 100-Year Lunar N-Body Recalibration Report for model scope and limitations.
+The revised 100-year full-system point-mass model calibrates the lunar semi-major axis to approximately **376,706 km** for a mean synodic interval of 30.2499996 Earth-standard days (32.9999996 local days). The same report gives a measured mean geocentric sidereal-longitude cycle of approximately 27.9253 Earth-standard days (30.4640 local days). These replace the historical 376,681 km calibration from the former 363-day orbital model. A small discrepancy remains between the directly measured sidereal-longitude cycle and the value inferred from the mean synodic and solar cycles; the different averaging definitions must be reconciled before adopting a definitive lunar ephemeris. See the 100-Year Lunar N-Body Recalibration Report for model scope and limitations.
 
 ### Tides
 A Moon with roughly lunar mass at this distance can create substantial tides, with the exact strength depending on the planet's oceans, coastlines, seafloor geometry and orbital inclination. The four ocean meeting points and unusual ocean colours are not explained by this lunar model; those remain separate worldbuilding and research topics.
