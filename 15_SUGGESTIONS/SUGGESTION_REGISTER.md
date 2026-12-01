@@ -316,3 +316,15 @@ This register consolidates suggestions that are recoverable from the existing Wr
 
 | SG-COS-052 | Keep the historical 28-member nakshatra lists distinct from the creator's proposed rare special 28th occurrence; the latter needs its own measurable trigger. | DOCUMENTED — UNDER REVIEW | Research framework created; no event trigger, name or cultural meaning selected. |
 | SG-COS-053 | Distinguish unequal real star groups from the 27 equal 13°20′ ecliptic coordinate divisions. | DOCUMENTED — TECHNICAL FOUNDATION | Nakshatra reference framework records the difference; actual sky map and star anchors remain pending. |
+
+
+## Z. SUN-1268 planetary periods, belt division and sky visibility
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-054 | Explicitly designate SUN-1268 as the central star throughout cosmology records and ensure all eight planets are described as orbiting it. | IMPLEMENTED IN CORE DOCUMENTS | Home galaxy, planetary data and orbital mechanics documents updated; audit remaining references during final consistency pass. |
+| SG-COS-055 | Divide the eight major planets into four inner and four outer planets using the 2.2–3.4 AU main asteroid belt as the proposed architectural boundary. | DOCUMENTED — PROPOSAL | Four inner planets and four outer planets recorded; belt is a distributed population, not a solid barrier. |
+| SG-COS-056 | Calculate each planet's orbital period and convert it to 22-hour local-day units; also calculate synodic recurrence intervals for conjunctions and relative alignments. | FIRST-PASS CALCULATIONS COMPLETED | Eight Keplerian periods and all 28 pairwise synodic estimates documented. Verify with a full-system N-body integration before using as precise event dates. |
+| SG-COS-057 | Treat planetary visibility as an apparent-position problem, not something determined by orbital period alone. | NEXT MODEL REQUIREMENT | Need elongation, phase, distance, apparent brightness, observer latitude, horizon and twilight in the apparent ephemeris. |
+| SG-COS-058 | Distinguish pairwise synodic recurrences from multi-planet straight-line alignments and true 3D near-collinearity. | NEXT MODEL REQUIREMENT | Alignment definitions and required vector/tolerance tests documented; long-term event search pending. |
+| SG-COS-059 | Keep the 396-day common civil year distinct from the approximately 396.24-local-day mean astronomical year and 397-day intercalary civil year. | IMPLEMENTED AS EXPLICIT QUALIFICATION | New orbital-period report preserves the distinction; reconcile fitted orbital elements and tropical/apparent-year definition before final almanac. |
