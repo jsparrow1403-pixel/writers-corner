@@ -214,3 +214,5 @@ The universe may expand without limits, but its documentation must remain organi
 - [EARTH-2319_NAKSHATRA_REFERENCE_AND_27_28_FRAMEWORK.md](../02_COSMOLOGY/EARTH-2319_NAKSHATRA_REFERENCE_AND_27_28_FRAMEWORK.md) — Historical Indian nakshatra reference, 27 equal divisions, distinction between a 28-member tradition and a rare fictional 28th occurrence; all names deferred. Status: RESEARCH-BACKED PROPOSAL.
 
 - [EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md](../02_COSMOLOGY/EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md) — Keplerian orbital periods for all eight planets around SUN-1268, asteroid-belt orbital range and first pairwise synodic estimates; includes alignment and visibility calculation requirements. Status: FIRST-PASS PROPOSAL — N-body ephemeris pending.
+
+- [EARTH-2319_ORBITAL_RECONCILIATION_AND_VISIBILITY_GEOMETRY.md](../02_COSMOLOGY/EARTH-2319_ORBITAL_RECONCILIATION_AND_VISIBILITY_GEOMETRY.md) — Mass-corrected isolated two-body orbital periods, calendar-year discrepancy, inner-planet maximum-elongation estimates, visibility requirements and precise definitions for alignment searches. Status: TECHNICAL REVIEW / PROPOSAL.
