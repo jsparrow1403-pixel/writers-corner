@@ -264,3 +264,5 @@ Progress is measured by completed and documented work, not by the number of idea
 | Earth-2319 100,000-Year Leap + J₂ Resonance Screen | NUMERICAL SCREEN COMPLETE — 6-hour step; energy drift ≈1.8×10⁻⁸; no sampled close encounters; V/VI near 5:2 but stable libration unconfirmed; VII/VIII 2:1 angles circulate |
 | WC-038 | Repeat planetary long-term stability, resonance and lunar stability tests with revised leap-model initial conditions | ChatGPT (numerical astronomy) | PARTLY COMPLETE — 10,000-YEAR TWO-TIMESTEP SCREEN AND 100,000-YEAR RESONANCE SCREEN COMPLETE; FINER 100,000-YEAR STEP/PHASE ENSEMBLE AND TIDAL SENSITIVITY PENDING |
 | WC-043 | Test revised outer-planet near-resonances over 100,000 years under the leap + J₂ model | ChatGPT (numerical dynamics) | RECORDED — V/VI NEAR 5:2, LIBRATION UNCONFIRMED; VII/VIII NEAR 2:1, TESTED ANGLES CIRCULATE |
+
+| WC-033 | Validate sector crossing times at finer sampling cadence and integrate full-system apparent geocentric positions | ChatGPT (numerical ephemeris validation) | NEXT — 0.05-LOCAL-DAY GEOMETRIC TEST COMPLETE; 0.025 / 0.0125 CADENCE CONVERGENCE AND N-BODY PROPAGATION PENDING |
