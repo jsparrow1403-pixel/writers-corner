@@ -47,3 +47,14 @@ The original CSV files listed above remain historical outputs generated under th
 - [EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS_LEAP_MODEL.md](../EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS_LEAP_MODEL.md) — 49 revised Year 1 New Moon, first-quarter, Full Moon and last-quarter events from the 100-year leap-model integration. This report supersedes the old Year 1 lunar-phase CSV for current design work; a refreshed CSV remains pending.
 
 - [EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS_J2_MODEL.md](../EARTH-2319_YEAR1_LUNAR_PHASE_EVENTS_J2_MODEL.md) — Current first-year 49-event lunar phase table from the 100-year J₂ integration. This supersedes the point-mass-only phase table for current design work; tides and apparent corrections remain pending.
+
+
+## Revised leap-model geometric test outputs
+
+- [Daily geometric positions, elapsed local-day boundaries 0–397](EARTH-2319_LEAP_MODEL_GEOMETRIC_EPHEMERIS_DAY0_TO397.csv) — 398 snapshots covering the reference epoch, common-year boundary and leap-year end.
+- [Unnamed 27-sector crossing events, elapsed local days 0–397](EARTH-2319_LEAP_MODEL_27_SECTOR_CROSSINGS_DAY0_TO397.csv) — 464 crossings detected from 0.05-local-day samples with linear interpolation.
+- [First-pass geometric ephemeris and sector-crossing report](../EARTH-2319_FIRST_PASS_GEOMETRIC_EPHEMERIS_AND_SECTOR_CROSSING_TEST.md) — method, event counts, corrections and limitations.
+
+The revised model uses the 100-year J₂ measured mean solar cycle of 363.221992 Earth-standard days (396.242173 local days), Earth-2319 semi-major axis 0.996290 AU, and the 100-year J₂ lunar calibration of 376,706.18 km. The new geometric files are a first-pass Keplerian sky test: they do not replace the time-resolved full-system lunar/J₂ integration and do not yet include apparent-position corrections or a coupled spin-axis precession solution.
+
+**Important correction:** planetary synodic periods describe repeating configurations relative to the star; they are not the time for geocentric longitude to cross the 27 fixed-star sectors. Use the actual longitude-crossing event file for sector ingress/egress.
