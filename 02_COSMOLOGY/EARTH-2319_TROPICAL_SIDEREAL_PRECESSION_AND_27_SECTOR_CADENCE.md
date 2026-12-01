@@ -20,8 +20,8 @@ This calculation uses the latest provisional system values currently in the repo
 | Earth-2319 mean radius | 5,989 km |
 | Mean solar day | 22 hours |
 | Mean astronomical year target | 396.2422 local solar days |
-| Equivalent orbital period used in first-order calculation | 363.2220167 Earth-standard days |
-| Semi-major axis | 0.996295 AU |
+| Equivalent orbital period used in first-order calculation | 363.221992 Earth-standard days |
+| Semi-major axis | 0.996290 AU |
 | Orbital eccentricity | 0.0167 |
 | Axial tilt | 23.5° |
 | Provisional J₂ | 0.00122 |
@@ -153,7 +153,7 @@ therefore:
 
 1/P_sidereal = 1/P_synodic + 1/P_year.
 
-With P_synodic = 33 local days = 30.25 Earth-standard days and P_year = 363.2220167 Earth-standard days:
+With P_synodic = 33 local days = 30.25 Earth-standard days and P_year = 363.221992 Earth-standard days:
 
 - Mean lunar sidereal period ≈ 27.92439 Earth-standard days.
 - In local-day units ≈ 30.46297 local days.
@@ -247,3 +247,8 @@ These are candidate classes only, not selections. Their recurrence intervals can
 - Planet names, division names and cultural meanings: deferred until the complete blueprint is ready.
 
 **End of report.**
+
+
+## 11. ALIGNMENT WITH THE LATEST 100-YEAR J₂ CALIBRATION
+
+A repository audit found a newer calibration than the earlier leap-year proposal summary. The current Earth-2319 semi-major axis is **0.996290 AU**, not 0.996295 AU. The 100-year J₂ integration measures a mean apparent solar-longitude cycle of **363.221992 Earth-standard days = 396.242173 local days**. This differs from the 396.2422-day target by about 2.3 seconds per year and is within the current model's stated numerical resolution. The lunar semi-major axis is **376,706.18 km**, calibrated in the 100-year J₂ model to a mean synodic interval of 30.2499999 Earth days (32.9999999 local days). These are the current numerical baselines for the next ephemeris test. The 100-year J₂ report includes Newtonian mutual point-mass gravity plus the provisional J₂ term; it does not include time-evolving spin-axis precession or tidal dissipation.
