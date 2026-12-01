@@ -60,3 +60,5 @@ The revised model uses the 100-year J₂ measured mean solar cycle of 363.221992
 **Important correction:** planetary synodic periods describe repeating configurations relative to the star; they are not the time for geocentric longitude to cross the 27 fixed-star sectors. Use the actual longitude-crossing event file for sector ingress/egress.
 
 - [Sector-crossing sampling convergence test](../EARTH-2319_SECTOR_CROSSING_SAMPLING_CONVERGENCE_TEST.md) — compares 0.05, 0.025 and 0.0125-local-day sampling; all crossing counts match in the current geometric model, with maximum event-time difference about 9.42 seconds.
+
+- [Leap-model full-system first-year Moon and star sector crossings](EARTH-2319_LEAP_MODEL_NBODY_FIRST_YEAR_MOON_STAR_SECTOR_CROSSINGS.csv) — 27 first lunar-orbit boundary crossings and 27 annual star-longitude boundary crossings extracted from the 100-year full-system Newtonian point-mass recalibration report. This is a higher-fidelity event source than the constant-period Moon track in the geometric CSV, but it does not provide a complete all-planet crossing catalogue.
