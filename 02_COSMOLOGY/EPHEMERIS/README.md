@@ -62,3 +62,8 @@ The revised model uses the 100-year J₂ measured mean solar cycle of 363.221992
 - [Sector-crossing sampling convergence test](../EARTH-2319_SECTOR_CROSSING_SAMPLING_CONVERGENCE_TEST.md) — compares 0.05, 0.025 and 0.0125-local-day sampling; all crossing counts match in the current geometric model, with maximum event-time difference about 9.42 seconds.
 
 - [Leap-model full-system first-year Moon and star sector crossings](EARTH-2319_LEAP_MODEL_NBODY_FIRST_YEAR_MOON_STAR_SECTOR_CROSSINGS.csv) — 27 first lunar-orbit boundary crossings and 27 annual star-longitude boundary crossings extracted from the 100-year full-system Newtonian point-mass recalibration report. This is a higher-fidelity event source than the constant-period Moon track in the geometric CSV, but it does not provide a complete all-planet crossing catalogue.
+
+
+## SUN-1268 planetary orbital periods
+
+- [EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md](../EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md) — Keplerian periods for all eight planets, orbital-period ranges across the main asteroid belt, all 28 pairwise synodic estimates, and the requirements for alignment and visibility searches. These are first-pass two-body estimates, not precision event predictions.
