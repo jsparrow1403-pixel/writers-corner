@@ -1,31 +1,31 @@
 body,local_day_from_epoch,elapsed_earth_standard_days,longitude_deg,boundary_deg,crossing_direction,sector_entered,method
-Star,14.62435,13.4056517,13.333333,13.333333,prograde,2,linear interpolation between 0.05-local-day samples
-Star,29.36232,26.9154585,26.666667,26.666667,prograde,3,linear interpolation between 0.05-local-day samples
-Star,44.21148,40.5271945,40.000000,40.000000,prograde,4,linear interpolation between 0.05-local-day samples
-Star,59.16323,54.2329653,53.333333,53.333333,prograde,5,linear interpolation between 0.05-local-day samples
-Star,74.20306,68.0194710,66.666667,66.666667,prograde,6,linear interpolation between 0.05-local-day samples
-Star,89.31125,81.8686442,80.000000,80.000000,prograde,7,linear interpolation between 0.05-local-day samples
-Star,104.46397,95.7586366,93.333333,93.333333,prograde,8,linear interpolation between 0.05-local-day samples
-Star,119.63465,109.6650992,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
-Star,134.79564,123.5626656,120.000000,120.000000,prograde,10,linear interpolation between 0.05-local-day samples
-Star,149.91984,137.4265193,133.333333,133.333333,prograde,11,linear interpolation between 0.05-local-day samples
-Star,164.98245,151.2339163,146.666667,146.666667,prograde,12,linear interpolation between 0.05-local-day samples
-Star,179.96240,164.9655367,160.000000,160.000000,prograde,13,linear interpolation between 0.05-local-day samples
-Star,194.84353,178.6065665,173.333333,173.333333,prograde,14,linear interpolation between 0.05-local-day samples
-Star,209.61539,192.1474445,186.666667,186.666667,prograde,15,linear interpolation between 0.05-local-day samples
-Star,224.27372,205.5842462,200.000000,200.000000,prograde,16,linear interpolation between 0.05-local-day samples
-Star,238.82042,218.9187169,213.333333,213.333333,prograde,17,linear interpolation between 0.05-local-day samples
-Star,253.26326,232.1579899,226.666667,226.666667,prograde,18,linear interpolation between 0.05-local-day samples
-Star,267.61532,245.3140467,240.000000,240.000000,prograde,19,linear interpolation between 0.05-local-day samples
-Star,281.89416,258.4029774,253.333333,253.333333,prograde,20,linear interpolation between 0.05-local-day samples
-Star,296.12083,271.4440983,266.666667,266.666667,prograde,21,linear interpolation between 0.05-local-day samples
-Star,310.31888,284.4589763,280.000000,280.000000,prograde,22,linear interpolation between 0.05-local-day samples
-Star,324.51316,297.4703967,293.333333,293.333333,prograde,23,linear interpolation between 0.05-local-day samples
-Star,338.72870,310.5013045,306.666667,306.666667,prograde,24,linear interpolation between 0.05-local-day samples
-Star,352.98954,323.5737421,320.000000,320.000000,prograde,25,linear interpolation between 0.05-local-day samples
-Star,367.31761,336.7078068,333.333333,333.333333,prograde,26,linear interpolation between 0.05-local-day samples
-Star,381.73162,349.9206542,346.666667,346.666667,prograde,27,linear interpolation between 0.05-local-day samples
-Star,396.24609,363.2255833,0.000000,0.000000,prograde,1,linear interpolation between 0.05-local-day samples
+Star,14.62420,13.4055186,13.333333,13.333333,prograde,2,linear interpolation between 0.05-local-day samples
+Star,29.36203,26.9151913,26.666667,26.666667,prograde,3,linear interpolation between 0.05-local-day samples
+Star,44.21105,40.5267922,40.000000,40.000000,prograde,4,linear interpolation between 0.05-local-day samples
+Star,59.16265,54.2324270,53.333333,53.333333,prograde,5,linear interpolation between 0.05-local-day samples
+Star,74.20232,68.0187957,66.666667,66.666667,prograde,6,linear interpolation between 0.05-local-day samples
+Star,89.31036,81.8678315,80.000000,80.000000,prograde,7,linear interpolation between 0.05-local-day samples
+Star,104.46293,95.7576860,93.333333,93.333333,prograde,8,linear interpolation between 0.05-local-day samples
+Star,119.63347,109.6640106,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
+Star,134.79430,123.5614390,120.000000,120.000000,prograde,10,linear interpolation between 0.05-local-day samples
+Star,149.91835,137.4251551,133.333333,133.333333,prograde,11,linear interpolation between 0.05-local-day samples
+Star,164.98082,151.2324150,146.666667,146.666667,prograde,12,linear interpolation between 0.05-local-day samples
+Star,179.96062,164.9638990,160.000000,160.000000,prograde,13,linear interpolation between 0.05-local-day samples
+Star,194.84159,178.6047934,173.333333,173.333333,prograde,14,linear interpolation between 0.05-local-day samples
+Star,209.61331,192.1455370,186.666667,186.666667,prograde,15,linear interpolation between 0.05-local-day samples
+Star,224.27150,205.5822054,200.000000,200.000000,prograde,16,linear interpolation between 0.05-local-day samples
+Star,238.81805,218.9165436,213.333333,213.333333,prograde,17,linear interpolation between 0.05-local-day samples
+Star,253.26075,232.1556852,226.666667,226.666667,prograde,18,linear interpolation between 0.05-local-day samples
+Star,267.61267,245.3116114,240.000000,240.000000,prograde,19,linear interpolation between 0.05-local-day samples
+Star,281.89136,258.4004122,253.333333,253.333333,prograde,20,linear interpolation between 0.05-local-day samples
+Star,296.11789,271.4414037,266.666667,266.666667,prograde,21,linear interpolation between 0.05-local-day samples
+Star,310.31580,284.4561524,280.000000,280.000000,prograde,22,linear interpolation between 0.05-local-day samples
+Star,324.50994,297.4674436,293.333333,293.333333,prograde,23,linear interpolation between 0.05-local-day samples
+Star,338.72533,310.4982221,306.666667,306.666667,prograde,24,linear interpolation between 0.05-local-day samples
+Star,352.98603,323.5705299,320.000000,320.000000,prograde,25,linear interpolation between 0.05-local-day samples
+Star,367.31396,336.7044642,333.333333,333.333333,prograde,26,linear interpolation between 0.05-local-day samples
+Star,381.72783,349.9171805,346.666667,346.666667,prograde,27,linear interpolation between 0.05-local-day samples
+Star,396.24216,363.2219776,0.000000,0.000000,prograde,1,linear interpolation between 0.05-local-day samples
 Moon,1.11328,1.0205041,13.333333,13.333333,prograde,2,linear interpolation between 0.05-local-day samples
 Moon,2.19864,2.0154204,26.666667,26.666667,prograde,3,linear interpolation between 0.05-local-day samples
 Moon,3.25852,2.9869759,40.000000,40.000000,prograde,4,linear interpolation between 0.05-local-day samples
@@ -677,89 +677,89 @@ Moon,396.00739,363.0067732,306.666667,306.666667,retrograde,23,linear interpolat
 Moon,396.00553,363.0050729,320.000000,320.000000,retrograde,24,linear interpolation between 0.05-local-day samples
 Moon,396.00368,363.0033726,333.333333,333.333333,retrograde,25,linear interpolation between 0.05-local-day samples
 Moon,396.00182,363.0016723,346.666667,346.666667,retrograde,26,linear interpolation between 0.05-local-day samples
-Planet I,25.45676,23.3353616,0.000000,0.000000,prograde,1,linear interpolation between 0.05-local-day samples
-Planet I,36.39073,33.3581668,13.333333,13.333333,prograde,2,linear interpolation between 0.05-local-day samples
-Planet I,45.43020,41.6443534,26.666667,26.666667,prograde,3,linear interpolation between 0.05-local-day samples
-Planet I,53.79428,49.3114266,40.000000,40.000000,prograde,4,linear interpolation between 0.05-local-day samples
-Planet I,61.85182,56.6975054,53.333333,53.333333,prograde,5,linear interpolation between 0.05-local-day samples
-Planet I,69.81080,63.9932352,66.666667,66.666667,prograde,6,linear interpolation between 0.05-local-day samples
-Planet I,77.86917,71.3800757,80.000000,80.000000,prograde,7,linear interpolation between 0.05-local-day samples
-Planet I,86.32594,79.1321127,93.333333,93.333333,prograde,8,linear interpolation between 0.05-local-day samples
-Planet I,95.88715,87.8965527,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
-Planet I,112.64371,103.2567332,120.000000,120.000000,prograde,10,linear interpolation between 0.05-local-day samples
-Planet I,116.50464,106.7959196,120.000000,120.000000,retrograde,9,linear interpolation between 0.05-local-day samples
-Planet I,138.15268,126.6399557,106.666667,106.666667,retrograde,8,linear interpolation between 0.05-local-day samples
-Planet I,142.35951,130.4962139,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
-Planet I,159.22544,145.9566562,120.000000,120.000000,prograde,10,linear interpolation between 0.05-local-day samples
-Planet I,168.86868,154.7962930,133.333333,133.333333,prograde,11,linear interpolation between 0.05-local-day samples
-Planet I,177.31739,162.5409409,146.666667,146.666667,prograde,12,linear interpolation between 0.05-local-day samples
-Planet I,185.28499,169.8445709,160.000000,160.000000,prograde,13,linear interpolation between 0.05-local-day samples
-Planet I,193.08413,176.9937826,173.333333,173.333333,prograde,14,linear interpolation between 0.05-local-day samples
-Planet I,200.93030,184.1861062,186.666667,186.666667,prograde,15,linear interpolation between 0.05-local-day samples
-Planet I,209.04350,191.6232077,200.000000,200.000000,prograde,16,linear interpolation between 0.05-local-day samples
-Planet I,217.76928,199.6218418,213.333333,213.333333,prograde,17,linear interpolation between 0.05-local-day samples
-Planet I,228.04805,209.0440416,226.666667,226.666667,prograde,18,linear interpolation between 0.05-local-day samples
-Planet I,260.36718,238.6699167,226.666667,226.666667,retrograde,17,linear interpolation between 0.05-local-day samples
-Planet I,277.67860,254.5387163,226.666667,226.666667,prograde,18,linear interpolation between 0.05-local-day samples
-Planet I,289.67018,265.5310022,240.000000,240.000000,prograde,19,linear interpolation between 0.05-local-day samples
-Planet I,298.66107,273.7726448,253.333333,253.333333,prograde,20,linear interpolation between 0.05-local-day samples
-Planet I,306.86418,281.2921688,266.666667,266.666667,prograde,21,linear interpolation between 0.05-local-day samples
-Planet I,314.77168,288.5407057,280.000000,280.000000,prograde,22,linear interpolation between 0.05-local-day samples
-Planet I,322.60245,295.7189149,293.333333,293.333333,prograde,23,linear interpolation between 0.05-local-day samples
-Planet I,330.50381,302.9618255,306.666667,306.666667,prograde,24,linear interpolation between 0.05-local-day samples
-Planet I,338.63723,310.4174569,320.000000,320.000000,prograde,25,linear interpolation between 0.05-local-day samples
-Planet I,347.29419,318.3530033,333.333333,333.333333,prograde,26,linear interpolation between 0.05-local-day samples
-Planet I,357.34301,327.5644304,346.666667,346.666667,prograde,27,linear interpolation between 0.05-local-day samples
-Planet I,388.78899,356.3899102,346.666667,346.666667,retrograde,26,linear interpolation between 0.05-local-day samples
-Planet II,4.75504,4.3587908,40.000000,40.000000,prograde,4,linear interpolation between 0.05-local-day samples
-Planet II,16.82153,15.4197358,53.333333,53.333333,prograde,5,linear interpolation between 0.05-local-day samples
-Planet II,29.18473,26.7526649,66.666667,66.666667,prograde,6,linear interpolation between 0.05-local-day samples
-Planet II,41.91677,38.4237101,80.000000,80.000000,prograde,7,linear interpolation between 0.05-local-day samples
-Planet II,55.14308,50.5478249,93.333333,93.333333,prograde,8,linear interpolation between 0.05-local-day samples
-Planet II,69.11511,63.3555211,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
-Planet II,84.44953,77.4120686,120.000000,120.000000,prograde,10,linear interpolation between 0.05-local-day samples
-Planet II,103.55358,94.9241172,133.333333,133.333333,prograde,11,linear interpolation between 0.05-local-day samples
-Planet II,142.22056,130.3688486,133.333333,133.333333,retrograde,10,linear interpolation between 0.05-local-day samples
-Planet II,198.13064,181.6197517,133.333333,133.333333,prograde,11,linear interpolation between 0.05-local-day samples
-Planet II,214.69056,196.7996767,146.666667,146.666667,prograde,12,linear interpolation between 0.05-local-day samples
-Planet II,229.03741,209.9509612,160.000000,160.000000,prograde,13,linear interpolation between 0.05-local-day samples
-Planet II,242.39652,222.1968057,173.333333,173.333333,prograde,14,linear interpolation between 0.05-local-day samples
-Planet II,255.18104,233.9159517,186.666667,186.666667,prograde,15,linear interpolation between 0.05-local-day samples
-Planet II,267.57882,245.2805843,200.000000,200.000000,prograde,16,linear interpolation between 0.05-local-day samples
-Planet II,279.68937,256.3819234,213.333333,213.333333,prograde,17,linear interpolation between 0.05-local-day samples
-Planet II,291.57162,267.2739865,226.666667,226.666667,prograde,18,linear interpolation between 0.05-local-day samples
-Planet II,303.26446,277.9924189,240.000000,240.000000,prograde,19,linear interpolation between 0.05-local-day samples
-Planet II,314.79678,288.5637114,253.333333,253.333333,prograde,20,linear interpolation between 0.05-local-day samples
-Planet II,326.19284,299.0101023,266.666667,266.666667,prograde,21,linear interpolation between 0.05-local-day samples
-Planet II,337.47526,309.3523201,280.000000,280.000000,prograde,22,linear interpolation between 0.05-local-day samples
-Planet II,348.66670,319.6111374,293.333333,293.333333,prograde,23,linear interpolation between 0.05-local-day samples
-Planet II,359.79076,329.8081950,306.666667,306.666667,prograde,24,linear interpolation between 0.05-local-day samples
-Planet II,370.87233,339.9663015,320.000000,320.000000,prograde,25,linear interpolation between 0.05-local-day samples
-Planet II,381.93741,350.1092891,333.333333,333.333333,prograde,26,linear interpolation between 0.05-local-day samples
-Planet II,393.01251,360.2614658,346.666667,346.666667,prograde,27,linear interpolation between 0.05-local-day samples
-Planet IV,3.32287,3.0459654,40.000000,40.000000,prograde,4,linear interpolation between 0.05-local-day samples
-Planet IV,24.65326,22.5988231,53.333333,53.333333,prograde,5,linear interpolation between 0.05-local-day samples
-Planet IV,45.76024,41.9468896,66.666667,66.666667,prograde,6,linear interpolation between 0.05-local-day samples
-Planet IV,66.67442,61.1182226,80.000000,80.000000,prograde,7,linear interpolation between 0.05-local-day samples
-Planet IV,87.41277,80.1283682,93.333333,93.333333,prograde,8,linear interpolation between 0.05-local-day samples
-Planet IV,107.98462,98.9859011,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
-Planet IV,128.39640,117.6966962,120.000000,120.000000,prograde,10,linear interpolation between 0.05-local-day samples
-Planet IV,148.65518,136.2672526,133.333333,133.333333,prograde,11,linear interpolation between 0.05-local-day samples
-Planet IV,168.77154,154.7072459,146.666667,146.666667,prograde,12,linear interpolation between 0.05-local-day samples
-Planet IV,188.76157,173.0314392,160.000000,160.000000,prograde,13,linear interpolation between 0.05-local-day samples
-Planet IV,208.64844,191.2610721,173.333333,173.333333,prograde,14,linear interpolation between 0.05-local-day samples
-Planet IV,228.46348,209.4248527,186.666667,186.666667,prograde,15,linear interpolation between 0.05-local-day samples
-Planet IV,248.24692,227.5596783,200.000000,200.000000,prograde,16,linear interpolation between 0.05-local-day samples
-Planet IV,268.04861,245.7112293,213.333333,213.333333,prograde,17,linear interpolation between 0.05-local-day samples
-Planet IV,287.92869,263.9346310,226.666667,226.666667,prograde,18,linear interpolation between 0.05-local-day samples
-Planet IV,307.95871,282.2954825,240.000000,240.000000,prograde,19,linear interpolation between 0.05-local-day samples
-Planet IV,328.22378,300.8718013,253.333333,253.333333,prograde,20,linear interpolation between 0.05-local-day samples
-Planet IV,348.82682,319.7579169,266.666667,266.666667,prograde,21,linear interpolation between 0.05-local-day samples
-Planet IV,369.89722,339.0724504,280.000000,280.000000,prograde,22,linear interpolation between 0.05-local-day samples
-Planet IV,391.60923,358.9751276,293.333333,293.333333,prograde,23,linear interpolation between 0.05-local-day samples
-Planet V,7.67405,7.0345454,80.000000,80.000000,prograde,7,linear interpolation between 0.05-local-day samples
-Planet V,85.10158,78.0097851,93.333333,93.333333,prograde,8,linear interpolation between 0.05-local-day samples
-Planet V,150.27435,137.7514913,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
-Planet VII,238.58301,218.7010891,346.666667,346.666667,retrograde,26,linear interpolation between 0.05-local-day samples
-Planet VII,300.74626,275.6840681,346.666667,346.666667,prograde,27,linear interpolation between 0.05-local-day samples
-Planet VIII,293.46034,269.0053075,253.333333,253.333333,prograde,20,linear interpolation between 0.05-local-day samples
+Planet I,25.45654,23.3351617,0.000000,0.000000,prograde,1,linear interpolation between 0.05-local-day samples
+Planet I,36.39054,33.3579904,13.333333,13.333333,prograde,2,linear interpolation between 0.05-local-day samples
+Planet I,45.43001,41.6441714,26.666667,26.666667,prograde,3,linear interpolation between 0.05-local-day samples
+Planet I,53.79407,49.3112307,40.000000,40.000000,prograde,4,linear interpolation between 0.05-local-day samples
+Planet I,61.85159,56.6972895,53.333333,53.333333,prograde,5,linear interpolation between 0.05-local-day samples
+Planet I,69.81054,63.9929913,66.666667,66.666667,prograde,6,linear interpolation between 0.05-local-day samples
+Planet I,77.86886,71.3797896,80.000000,80.000000,prograde,7,linear interpolation between 0.05-local-day samples
+Planet I,86.32555,79.1317525,93.333333,93.333333,prograde,8,linear interpolation between 0.05-local-day samples
+Planet I,95.88656,87.8960131,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
+Planet I,112.63701,103.2505934,120.000000,120.000000,prograde,10,linear interpolation between 0.05-local-day samples
+Planet I,116.51218,106.8028341,120.000000,120.000000,retrograde,9,linear interpolation between 0.05-local-day samples
+Planet I,138.16130,126.6478616,106.666667,106.666667,retrograde,8,linear interpolation between 0.05-local-day samples
+Planet I,142.35151,130.4888860,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
+Planet I,159.22444,145.9557407,120.000000,120.000000,prograde,10,linear interpolation between 0.05-local-day samples
+Planet I,168.86790,154.7955775,133.333333,133.333333,prograde,11,linear interpolation between 0.05-local-day samples
+Planet I,177.31667,162.5402852,146.666667,146.666667,prograde,12,linear interpolation between 0.05-local-day samples
+Planet I,185.28428,169.8439250,160.000000,160.000000,prograde,13,linear interpolation between 0.05-local-day samples
+Planet I,193.08340,176.9931149,173.333333,173.333333,prograde,14,linear interpolation between 0.05-local-day samples
+Planet I,200.92951,184.1853851,186.666667,186.666667,prograde,15,linear interpolation between 0.05-local-day samples
+Planet I,209.04260,191.6223870,200.000000,200.000000,prograde,16,linear interpolation between 0.05-local-day samples
+Planet I,217.76817,199.6208222,213.333333,213.333333,prograde,17,linear interpolation between 0.05-local-day samples
+Planet I,228.04631,209.0424510,226.666667,226.666667,prograde,18,linear interpolation between 0.05-local-day samples
+Planet I,260.37215,238.6744743,226.666667,226.666667,retrograde,17,linear interpolation between 0.05-local-day samples
+Planet I,277.67511,254.5355146,226.666667,226.666667,prograde,18,linear interpolation between 0.05-local-day samples
+Planet I,289.66852,265.5294767,240.000000,240.000000,prograde,19,linear interpolation between 0.05-local-day samples
+Planet I,298.65971,273.7713974,253.333333,253.333333,prograde,20,linear interpolation between 0.05-local-day samples
+Planet I,306.86292,281.2910141,266.666667,266.666667,prograde,21,linear interpolation between 0.05-local-day samples
+Planet I,314.77044,288.5395726,280.000000,280.000000,prograde,22,linear interpolation between 0.05-local-day samples
+Planet I,322.60119,295.7177599,293.333333,293.333333,prograde,23,linear interpolation between 0.05-local-day samples
+Planet I,330.50248,302.9606073,306.666667,306.666667,prograde,24,linear interpolation between 0.05-local-day samples
+Planet I,338.63576,310.4161145,320.000000,320.000000,prograde,25,linear interpolation between 0.05-local-day samples
+Planet I,347.29244,318.3514016,333.333333,333.333333,prograde,26,linear interpolation between 0.05-local-day samples
+Planet I,357.34042,327.5620496,346.666667,346.666667,prograde,27,linear interpolation between 0.05-local-day samples
+Planet I,388.79591,356.3962521,346.666667,346.666667,retrograde,26,linear interpolation between 0.05-local-day samples
+Planet II,4.75502,4.3587677,40.000000,40.000000,prograde,4,linear interpolation between 0.05-local-day samples
+Planet II,16.82144,15.4196501,53.333333,53.333333,prograde,5,linear interpolation between 0.05-local-day samples
+Planet II,29.18455,26.7525073,66.666667,66.666667,prograde,6,linear interpolation between 0.05-local-day samples
+Planet II,41.91651,38.4234652,80.000000,80.000000,prograde,7,linear interpolation between 0.05-local-day samples
+Planet II,55.14269,50.5474647,93.333333,93.333333,prograde,8,linear interpolation between 0.05-local-day samples
+Planet II,69.11453,63.3549866,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
+Planet II,84.44858,77.4111991,120.000000,120.000000,prograde,10,linear interpolation between 0.05-local-day samples
+Planet II,103.55129,94.9220203,133.333333,133.333333,prograde,11,linear interpolation between 0.05-local-day samples
+Planet II,142.22670,130.3744780,133.333333,133.333333,retrograde,10,linear interpolation between 0.05-local-day samples
+Planet II,198.12769,181.6170536,133.333333,133.333333,prograde,11,linear interpolation between 0.05-local-day samples
+Planet II,214.68848,196.7977766,146.666667,146.666667,prograde,12,linear interpolation between 0.05-local-day samples
+Planet II,229.03564,209.9493329,160.000000,160.000000,prograde,13,linear interpolation between 0.05-local-day samples
+Planet II,242.39487,222.1952997,173.333333,173.333333,prograde,14,linear interpolation between 0.05-local-day samples
+Planet II,255.17946,233.9145037,186.666667,186.666667,prograde,15,linear interpolation between 0.05-local-day samples
+Planet II,267.57727,245.2791610,200.000000,200.000000,prograde,16,linear interpolation between 0.05-local-day samples
+Planet II,279.68782,256.3805058,213.333333,213.333333,prograde,17,linear interpolation between 0.05-local-day samples
+Planet II,291.57007,267.2725633,226.666667,226.666667,prograde,18,linear interpolation between 0.05-local-day samples
+Planet II,303.26289,277.9909832,240.000000,240.000000,prograde,19,linear interpolation between 0.05-local-day samples
+Planet II,314.79519,288.5622586,253.333333,253.333333,prograde,20,linear interpolation between 0.05-local-day samples
+Planet II,326.19123,299.0086298,266.666667,266.666667,prograde,21,linear interpolation between 0.05-local-day samples
+Planet II,337.47363,309.3508259,280.000000,280.000000,prograde,22,linear interpolation between 0.05-local-day samples
+Planet II,348.66504,319.6096198,293.333333,293.333333,prograde,23,linear interpolation between 0.05-local-day samples
+Planet II,359.78908,329.8066522,306.666667,306.666667,prograde,24,linear interpolation between 0.05-local-day samples
+Planet II,370.87062,339.9647315,320.000000,320.000000,prograde,25,linear interpolation between 0.05-local-day samples
+Planet II,381.93566,350.1076893,333.333333,333.333333,prograde,26,linear interpolation between 0.05-local-day samples
+Planet II,393.01073,360.2598333,346.666667,346.666667,prograde,27,linear interpolation between 0.05-local-day samples
+Planet IV,3.32285,3.0459497,40.000000,40.000000,prograde,4,linear interpolation between 0.05-local-day samples
+Planet IV,24.65313,22.5987039,53.333333,53.333333,prograde,5,linear interpolation between 0.05-local-day samples
+Planet IV,45.76000,41.9466661,66.666667,66.666667,prograde,6,linear interpolation between 0.05-local-day samples
+Planet IV,66.67407,61.1178947,80.000000,80.000000,prograde,7,linear interpolation between 0.05-local-day samples
+Planet IV,87.41229,80.1279369,93.333333,93.333333,prograde,8,linear interpolation between 0.05-local-day samples
+Planet IV,107.98404,98.9853676,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
+Planet IV,128.39570,117.6960618,120.000000,120.000000,prograde,10,linear interpolation between 0.05-local-day samples
+Planet IV,148.65438,136.2665186,133.333333,133.333333,prograde,11,linear interpolation between 0.05-local-day samples
+Planet IV,168.77063,154.7064137,146.666667,146.666667,prograde,12,linear interpolation between 0.05-local-day samples
+Planet IV,188.76056,173.0305102,160.000000,160.000000,prograde,13,linear interpolation between 0.05-local-day samples
+Planet IV,208.64733,191.2600480,173.333333,173.333333,prograde,14,linear interpolation between 0.05-local-day samples
+Planet IV,228.46226,209.4237355,186.666667,186.666667,prograde,15,linear interpolation between 0.05-local-day samples
+Planet IV,248.24560,227.5584708,200.000000,200.000000,prograde,16,linear interpolation between 0.05-local-day samples
+Planet IV,268.04720,245.7099356,213.333333,213.333333,prograde,17,linear interpolation between 0.05-local-day samples
+Planet IV,287.92719,263.9332565,226.666667,226.666667,prograde,18,linear interpolation between 0.05-local-day samples
+Planet IV,307.95713,282.2940358,240.000000,240.000000,prograde,19,linear interpolation between 0.05-local-day samples
+Planet IV,328.22214,300.8702948,253.333333,253.333333,prograde,20,linear interpolation between 0.05-local-day samples
+Planet IV,348.82513,319.7563697,266.666667,266.666667,prograde,21,linear interpolation between 0.05-local-day samples
+Planet IV,369.89552,339.0708924,280.000000,280.000000,prograde,22,linear interpolation between 0.05-local-day samples
+Planet IV,391.60757,358.9736086,293.333333,293.333333,prograde,23,linear interpolation between 0.05-local-day samples
+Planet V,7.67402,7.0345183,80.000000,80.000000,prograde,7,linear interpolation between 0.05-local-day samples
+Planet V,85.10101,78.0092575,93.333333,93.333333,prograde,8,linear interpolation between 0.05-local-day samples
+Planet V,150.27336,137.7505774,106.666667,106.666667,prograde,9,linear interpolation between 0.05-local-day samples
+Planet VII,238.57938,218.6977685,346.666667,346.666667,retrograde,26,linear interpolation between 0.05-local-day samples
+Planet VII,300.74471,275.6826463,346.666667,346.666667,prograde,27,linear interpolation between 0.05-local-day samples
+Planet VIII,293.45789,269.0030624,253.333333,253.333333,prograde,20,linear interpolation between 0.05-local-day samples
