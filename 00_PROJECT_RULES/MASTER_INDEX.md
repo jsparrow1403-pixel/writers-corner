@@ -210,3 +210,5 @@ The universe may expand without limits, but its documentation must remain organi
 - [EARTH-2319_FIRST_PASS_GEOMETRIC_EPHEMERIS_AND_SECTOR_CROSSING_TEST.md](../02_COSMOLOGY/EARTH-2319_FIRST_PASS_GEOMETRIC_EPHEMERIS_AND_SECTOR_CROSSING_TEST.md) — 397-day geometric sky test and unnamed sector-crossing results. Status: FIRST-PASS TEST — full N-body apparent ephemeris pending.
 
 - [EARTH-2319_SECTOR_CROSSING_SAMPLING_CONVERGENCE_TEST.md](../02_COSMOLOGY/EARTH-2319_SECTOR_CROSSING_SAMPLING_CONVERGENCE_TEST.md) — Compares three sampling intervals for the first-pass 27-sector event catalogue. Status: VALIDATION TEST — geometric model only; full N-body convergence pending.
+
+- [EARTH-2319_NAKSHATRA_REFERENCE_AND_27_28_FRAMEWORK.md](../02_COSMOLOGY/EARTH-2319_NAKSHATRA_REFERENCE_AND_27_28_FRAMEWORK.md) — Historical Indian nakshatra reference, 27 equal divisions, distinction between a 28-member tradition and a rare fictional 28th occurrence; all names deferred. Status: RESEARCH-BACKED PROPOSAL.
