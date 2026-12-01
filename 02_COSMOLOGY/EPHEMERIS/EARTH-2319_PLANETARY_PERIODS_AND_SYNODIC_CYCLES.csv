@@ -1,0 +1,39 @@
+record_type,body_or_pair,semi_major_axis_AU,period_Earth_standard_days,period_22h_local_days,period_EARTH2319_orbits
+planet,Planet I,0.390000,88.959985,97.047256,0.24491662
+planet,Planet II,0.700000,213.916779,233.363759,0.58893641
+planet,EARTH-2319,0.996290,363.225598,396.246107,1.00000000
+planet,Planet IV,1.520000,684.483797,746.709597,1.88445914
+planet,Planet V,5.200000,4331.145821,4724.886350,11.92412057
+planet,Planet VI,9.600000,10864.372309,11852.042518,29.91081128
+planet,Planet VII,19.200000,30729.085331,33522.638543,84.60054995
+planet,Planet VIII,30.100000,60318.083446,65801.545577,166.06231447
+belt_boundary,Asteroid belt inner edge,2.200,1191.878022,1300.230570,
+belt_boundary,Asteroid belt outer edge,3.400,2289.898148,2498.070707,
+pairwise_synodic,Planet I / Planet II,,152.292907,166.137717,
+pairwise_synodic,Planet I / EARTH-2319,,117.814783,128.525218,
+pairwise_synodic,Planet I / Planet IV,,102.248923,111.544279,
+pairwise_synodic,Planet I / Planet V,,90.825504,99.082368,
+pairwise_synodic,Planet I / Planet VI,,89.694424,97.848462,
+pairwise_synodic,Planet I / Planet VII,,89.218270,97.329022,
+pairwise_synodic,Planet I / Planet VIII,,89.091381,97.190598,
+pairwise_synodic,Planet II / EARTH-2319,,520.398262,567.707195,
+pairwise_synodic,Planet II / Planet IV,,311.161988,339.449442,
+pairwise_synodic,Planet II / Planet V,,225.031144,245.488521,
+pairwise_synodic,Planet II / Planet VI,,218.213345,238.050922,
+pairwise_synodic,Planet II / Planet VII,,215.416374,234.999680,
+pairwise_synodic,Planet II / Planet VIII,,214.678130,234.194324,
+pairwise_synodic,EARTH-2319 / Planet IV,,773.900983,844.255618,
+pairwise_synodic,EARTH-2319 / Planet V,,396.475469,432.518693,
+pairwise_synodic,EARTH-2319 / Planet VI,,375.789258,409.951917,
+pairwise_synodic,EARTH-2319 / Planet VII,,367.570373,400.985861,
+pairwise_synodic,EARTH-2319 / Planet VIII,,365.426134,398.646692,
+pairwise_synodic,Planet IV / Planet V,,812.962408,886.868081,
+pairwise_synodic,Planet IV / Planet VI,,730.507687,796.917477,
+pairwise_synodic,Planet IV / Planet VII,,700.077882,763.721326,
+pairwise_synodic,Planet IV / Planet VIII,,692.340410,755.280447,
+pairwise_synodic,Planet V / Planet VI,,7202.441369,7857.208766,
+pairwise_synodic,Planet V / Planet VII,,5041.762804,5500.104877,
+pairwise_synodic,Planet V / Planet VIII,,4666.202978,5090.403248,
+pairwise_synodic,Planet VI / Planet VII,,16806.294828,18334.139813,
+pairwise_synodic,Planet VI / Planet VIII,,13251.141328,14455.790540,
+pairwise_synodic,Planet VII / Planet VIII,,62642.186329,68336.930540,
