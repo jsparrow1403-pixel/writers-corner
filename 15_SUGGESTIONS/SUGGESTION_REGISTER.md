@@ -303,3 +303,11 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | SG-COS-043 | Track planetary spin and lunar orbital angular momentum together when modelling tidal evolution. | NEXT MODEL REQUIREMENT | First-order spin/orbit bookkeeping recorded; implement equal-and-opposite tidal torques in the N-body integrator. |
 | SG-COS-044 | Separate the tropical seasonal longitude from the sidereal stellar reference used for the 27-sector grid. | IMPLEMENTED AS FRAMEWORK | Technical document establishes two-coordinate recommendation; fixed stellar zero point and precession conversion pending. |
 | SG-COS-045 | Keep the rare auspicious 28th occurrence distinct from 28 equal angular divisions and from a narrow historical 28th interval. | IMPLEMENTED AS GOVERNANCE | 27-sector geometry remains working proposal; rare-event trigger and recurrence remain unresolved. |
+
+
+## Q. Sector-crossing numerical validation
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-049 | Test sector-crossing detection at progressively finer sampling intervals before using event times in an almanac. | COMPLETED FOR FIRST-PASS GEOMETRIC MODEL | 0.05, 0.025 and 0.0125 local-day tests returned identical crossing counts; maximum coarse-to-fine event-time difference about 9.42 seconds. Repeat with full N-body/J₂ trajectories. |
+| SG-COS-050 | Treat the synodic period as a conjunction-cycle measure, not a fixed-star longitude sector-crossing period. | IMPLEMENTED AS CORRECTION | The sector-cadence shortcut was withdrawn; actual geocentric longitude crossings are measured from the ephemeris. |
