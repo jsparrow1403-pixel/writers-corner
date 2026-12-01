@@ -311,3 +311,5 @@ This register consolidates suggestions that are recoverable from the existing Wr
 |---|---|---|---|
 | SG-COS-049 | Test sector-crossing detection at progressively finer sampling intervals before using event times in an almanac. | COMPLETED FOR FIRST-PASS GEOMETRIC MODEL | 0.05, 0.025 and 0.0125 local-day tests returned identical crossing counts; maximum coarse-to-fine event-time difference about 9.42 seconds. Repeat with full N-body/J₂ trajectories. |
 | SG-COS-050 | Treat the synodic period as a conjunction-cycle measure, not a fixed-star longitude sector-crossing period. | IMPLEMENTED AS CORRECTION | The sector-cadence shortcut was withdrawn; actual geocentric longitude crossings are measured from the ephemeris. |
+
+| SG-COS-051 | Reconcile the direct full-system mean lunar sidereal-longitude cycle with the value derived from mean synodic and solar periods before locking lunar sector timing. | OPEN — REQUIRED | Full-system report gives about 27.9253 Earth days; simple mean-rate relation gives about 27.92439 days. Compare definitions and averaging windows, then adopt one documented reference. |
