@@ -339,3 +339,16 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | SG-COS-062 | Define apparent sky groupings separately from heliocentric three-dimensional near-collinearity. | DOCUMENTED | New report sets out five distinct geometry definitions and the required tolerances. |
 | SG-COS-063 | Calculate planetary visibility using elongation, phase, distance, brightness, observer latitude, horizon and twilight, not orbital period alone. | REQUIREMENTS DOCUMENTED | Actual apparent ephemeris and observer-grid calendar remain pending. |
 | SG-COS-064 | Generate a shared-epoch osculating-element table for all eight planets before long-term alignment searches. | PENDING INPUT AUDIT | Existing reports do not yet provide a complete verified eight-planet element set in one canonical table. |
+
+
+## AB. Apparent sky and visibility corrections
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-065 | Add one-way light-time correction before using planetary geocentric positions for precision sector crossings and conjunctions. | IMPLEMENTED FIRST EPOCH TEST | Current orbital-element register used; one-epoch retarded positions and angular corrections recorded. Full N-body apparent ephemeris pending. |
+| SG-COS-066 | Record elongation, phase angle, illuminated fraction, distance and angular diameter as separate apparent-sky quantities. | IMPLEMENTED FIRST EPOCH TEST | All seven non-home planets evaluated at the reference epoch. Full-year curves pending. |
+| SG-COS-067 | Do not calculate or claim planetary apparent magnitudes until geometric albedo and phase functions are specified. | OPEN — INPUT REQUIRED | Planetary radii exist; albedos and phase functions do not. |
+| SG-COS-068 | Add observer latitude/longitude, horizon, twilight and topocentric parallax before publishing a local visibility calendar. | OPEN — INPUT REQUIRED | Global observer grid and terrain horizon model not yet defined. |
+| SG-COS-069 | Keep geometric longitude conjunction, true angular conjunction and heliocentric 3D near-collinearity as separate event classes. | DOCUMENTED | Definitions and required tests recorded in the consolidated orbital report; full event search pending. |
+| SG-COS-070 | Reconcile the printed Earth-2319 two-body period against a fresh mass-corrected calculation. | OPEN — SOURCE CLEANUP | Formula gives approximately 363.225118 Earth-standard days at the current a and masses; one source table prints 363.225598. |
+| SG-COS-071 | Regenerate common-year and leap-year sector crossings using the full apparent N-body/J₂ ephemeris. | NEXT MODEL REQUIREMENT | Current sector catalogues are geometric; light-time correction has only been tested at the reference epoch. |
