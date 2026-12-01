@@ -205,3 +205,6 @@ The universe may expand without limits, but its documentation must remain organi
 
 - [EARTH-2319_TIDAL_EVOLUTION_SCENARIOS_AND_LONG_TERM_CALENDAR_SENSITIVITY.md](../02_COSMOLOGY/EARTH-2319_TIDAL_EVOLUTION_SCENARIOS_AND_LONG_TERM_CALENDAR_SENSITIVITY.md) — Weak, moderate and strong present-epoch lunar recession scenarios and approximate spin/calendar sensitivity. Status: PROPOSAL — tidal law and ocean dissipation unresolved.
 - [EARTH-2319_27_SECTOR_GEOMETRY_AND_REFERENCE_FRAME.md](../02_COSMOLOGY/EARTH-2319_27_SECTOR_GEOMETRY_AND_REFERENCE_FRAME.md) — Unnamed 27 equal divisions, boundary rules, tropical/sidereal distinction and special-28th separation. Status: TECHNICAL FRAMEWORK — creator review pending.
+
+- [EARTH-2319_TROPICAL_SIDEREAL_PRECESSION_AND_27_SECTOR_CADENCE.md](../02_COSMOLOGY/EARTH-2319_TROPICAL_SIDEREAL_PRECESSION_AND_27_SECTOR_CADENCE.md) — First-order axial precession estimate, tropical/sidereal conversion and measured 27-sector crossing cadence. Status: PROPOSAL — coupled spin-axis model pending.
+- [EARTH-2319_FIRST_PASS_GEOMETRIC_EPHEMERIS_AND_SECTOR_CROSSING_TEST.md](../02_COSMOLOGY/EARTH-2319_FIRST_PASS_GEOMETRIC_EPHEMERIS_AND_SECTOR_CROSSING_TEST.md) — 397-day geometric sky test and unnamed sector-crossing results. Status: FIRST-PASS TEST — full N-body apparent ephemeris pending.
