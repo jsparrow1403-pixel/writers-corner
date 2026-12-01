@@ -212,3 +212,5 @@ The universe may expand without limits, but its documentation must remain organi
 - [EARTH-2319_SECTOR_CROSSING_SAMPLING_CONVERGENCE_TEST.md](../02_COSMOLOGY/EARTH-2319_SECTOR_CROSSING_SAMPLING_CONVERGENCE_TEST.md) — Compares three sampling intervals for the first-pass 27-sector event catalogue. Status: VALIDATION TEST — geometric model only; full N-body convergence pending.
 
 - [EARTH-2319_NAKSHATRA_REFERENCE_AND_27_28_FRAMEWORK.md](../02_COSMOLOGY/EARTH-2319_NAKSHATRA_REFERENCE_AND_27_28_FRAMEWORK.md) — Historical Indian nakshatra reference, 27 equal divisions, distinction between a 28-member tradition and a rare fictional 28th occurrence; all names deferred. Status: RESEARCH-BACKED PROPOSAL.
+
+- [EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md](../02_COSMOLOGY/EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md) — Keplerian orbital periods for all eight planets around SUN-1268, asteroid-belt orbital range and first pairwise synodic estimates; includes alignment and visibility calculation requirements. Status: FIRST-PASS PROPOSAL — N-body ephemeris pending.
