@@ -4,7 +4,7 @@
 **Department:** 02 — Cosmology  
 **Document Status:** DRAFT — Calculated proposal  
 **Canon Status:** PROPOSAL — Awaiting creator review  
-**Central star:** Sun (working label; near-solar G2V star)  
+**Central star:** SUN-1268 (creator-designated name; near-solar G2V star)  
 **Units:** Earth masses, Earth radii, Earth surface gravity, astronomical units (AU), kilometres and Earth-standard days unless stated otherwise.
 
 ---
@@ -51,7 +51,7 @@ The orbital periods below are calculated from the proposed semi-major axes using
 | Mean distance from star | 149.043 million km |
 | Periapsis distance | Approximately 146.554 million km |
 | Apoapsis distance | Approximately 151.532 million km |
-| Keplerian two-body orbital period | Approximately 363.21927 Earth-standard days |
+| Keplerian two-body orbital period at 0.996290 AU | Approximately 363.225598 Earth-standard days |
 | 100-year mean apparent solar-longitude cycle | Approximately 363.221996 Earth-standard days |
 | Common civil year | 396 local solar days |
 | Leap civil year | 397 local solar days |
@@ -74,7 +74,7 @@ The labels are temporary. Names will be developed after the project's language a
 |---:|---|---:|---:|---:|---:|---:|---:|---|
 | I | Rocky | 0.39 AU | 58.34 million km | 88.96 Earth days | 0.055 M⊕ | 0.38 R⊕ | 0.38 g | 58.6 Earth days, prograde |
 | II | Rocky | 0.70 AU | 104.72 million km | 213.92 Earth days | 0.65 M⊕ | 0.88 R⊕ | 0.84 g | 34 Earth hours, prograde |
-| III — Earth-2319 | Terrestrial | 0.996290 AU | 149.043 million km | 363.21927 Earth days (Keplerian); 363.221996-day mean apparent solar-longitude cycle | 0.88 M⊕ | 0.94 R⊕ | 0.996 g | 22-hour solar day |
+| III — Earth-2319 | Terrestrial | 0.996290 AU | 149.043 million km | 363.225598 Earth days (Keplerian); 363.221992-day mean apparent solar-longitude cycle | 0.88 M⊕ | 0.94 R⊕ | 0.996 g | 22-hour solar day |
 | IV | Rocky | 1.52 AU | 227.39 million km | 684.48 Earth days | 0.18 M⊕ | 0.56 R⊕ | 0.57 g | 25 Earth hours, prograde |
 | V | Gas giant | 5.20 AU | 777.91 million km | 4,331.15 Earth days | 220 M⊕ | 10.8 R⊕ | 1.89 g* | 10.5 Earth hours, prograde |
 | VI | Gas giant | 9.60 AU | 1,436.14 million km | 10,864.37 Earth days | 85 M⊕ | 9.4 R⊕ | 0.96 g* | 11.2 Earth hours, prograde |
@@ -213,3 +213,8 @@ The common civil year remains 396 local days, with a 397th intercalary day under
 ## 11. 100-YEAR LEAP-MODEL RECALIBRATION
 
 The Earth-2319 semi-major axis is now provisionally 0.996290 AU, calibrated against a 100-year Newtonian point-mass integration of the star, eight planets and Moon. The model's mean apparent solar-longitude cycle is 363.221996 Earth-standard days (396.242177 local days). The Moon's newly calibrated semi-major axis is approximately 376,706 km, yielding a 30.2499996-Earth-day mean synodic cycle (32.9999996 local days) over 1,207 sampled lunations. See [100-Year Full-System Lunar Recalibration](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md). Axial precession, tides and oblateness remain excluded.
+
+
+### Orbital-period reference update
+
+The previous Keplerian period listed for EARTH-2319 (363.21927 Earth days) did not follow from the current semi-major axis of 0.996290 AU under the one-solar-mass two-body formula. Recalculation gives **363.225598 Earth days**. The 100-year interacting model's mean apparent solar-longitude cycle remains **363.221992 Earth days**; these are distinct quantities and the small difference is being investigated. The full eight-planet orbital-period table, asteroid-belt orbital range and pairwise synodic estimates are in [EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md](EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md).
