@@ -64,7 +64,7 @@ The 396-day year and 2/8/2 month-count distribution are the creator-approved des
 
 The proposed star has one solar mass and one solar luminosity.
 
-The revised 100-year model uses a semi-major axis of 0.996290 AU. The two-body Keplerian period at this distance is approximately 363.21927 Earth-standard days; the interacting star + eight-planet + Moon model measures a mean apparent solar-longitude cycle of approximately 363.221996 Earth-standard days. In years:
+The revised 100-year model uses a semi-major axis of 0.996290 AU around SUN-1268. The strict two-body Keplerian period at this distance is approximately 363.225598 Earth-standard days; the interacting SUN-1268 + eight-planet + Moon model reports a mean apparent solar-longitude cycle of approximately 363.221992 Earth-standard days. These are distinct quantities and their small difference is under review. In years:
 
 \[
 P_{\rm Kep} = 363.21927/365.256 \approx 0.99442\text{ Earth years}
@@ -280,3 +280,8 @@ The calendar now uses a 396-day common year and a fractional orbital year of app
 ## 11. 100-YEAR FULL-SYSTEM RECALIBRATION UPDATE
 
 The current provisional Earth-2319 semi-major axis is 0.996290 AU. The 100-year point-mass model's mean apparent solar-longitude cycle is 363.221996 Earth-standard days (396.242177 local days). The Moon's recalibrated semi-major axis is approximately 376,706 km; the mean synodic interval is 30.2499996 Earth-standard days (32.9999996 local days). See [100-Year Full-System Lunar Recalibration](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md) and [Year 1 Planetary Stations and Aspects](EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_ASPECTS_LEAP_MODEL.md). The older orbital/lunar values in the original sections are retained for historical comparison only.
+
+
+## 11. PLANETARY ORBITAL PERIODS AND REPEATING CONFIGURATIONS
+
+SUN-1268 is the creator-designated central star. All eight major planets orbit it. The main asteroid belt lies between the four inner planets and four outer planets. The recalculated Keplerian periods, the 100-year Earth-2319 calendar-year comparison, the asteroid-belt period range and first pairwise synodic estimates are recorded in [EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md](EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md). Exact alignments and visibility windows require full-system position vectors and apparent-position calculations.
