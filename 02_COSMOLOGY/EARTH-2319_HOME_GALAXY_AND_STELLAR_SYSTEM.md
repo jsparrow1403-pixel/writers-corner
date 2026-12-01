@@ -15,7 +15,7 @@
 
 The system is designed to:
 1. Place Earth-2319 in a distinct galaxy, not the Milky Way.
-2. Give Earth-2319 a Sun-like star and a stable orbit receiving approximately Earth-like stellar energy.
+2. Give Earth-2319 a near-solar star, designated SUN-1268, and a stable orbit receiving approximately Earth-like stellar energy.
 3. Preserve the creator-established 22-hour solar day, 12-month calendar and Earth-like atmospheric composition.
 4. Produce a 396-local-day common year with a fractional orbital remainder and a leap-day cycle; twelve months follow the 2×32 + 8×33 + 2×34 distribution.
 5. Provide a stable single-star planetary system suitable for long-term climate and life.
@@ -90,9 +90,9 @@ Exact nearby star names, distances, binary systems and cluster catalogues are re
 
 ---
 
-## 4. THE HOME STAR — WORKING NAME: SUN
+## 4. THE HOME STAR — CREATOR-DESIGNATED NAME: SUN-1268
 
-The local star is designed as a near-solar analogue. “Sun” is a convenient working label, not a final proper name.
+The local star is a near-solar analogue. Its creator-designated name is **SUN-1268**.
 
 | Property | Proposed value |
 |---|---:|
@@ -134,7 +134,7 @@ The detailed mass, radius, gravity, rotation, orbital distance and period table 
 
 ### System layout (not to scale)
 
-`Star → I → II → Earth	ext{-}2319 → IV → Asteroid Belt → V → VI → VII → VIII → Kuiper Belt → outer comet reservoirs`
+`SUN-1268 → I → II → Earth	ext{-}2319 → IV → Asteroid Belt → V → VI → VII → VIII → Kuiper Belt → outer comet reservoirs`
 
 The layout is inspired by the broad architecture of our Solar System but uses its own proposed parameters.
 
@@ -145,7 +145,7 @@ The layout is inspired by the broad architecture of our Solar System but uses it
 ### 6.1 Main asteroid belt
 **Proposed range:** Approximately 2.2–3.4 AU from the star.
 
-A broad population of rocky and metallic bodies occupies the region between Planet IV and Planet V. The belt contains:
+A broad population of rocky and metallic bodies occupies the region between Planet IV and Planet V. This is the system's main architectural divider: four inner major planets (I, II, EARTH-2319 and IV) and four outer major planets (V, VI, VII and VIII). The belt contains:
 - Small asteroids and rubble-pile objects.
 - Larger differentiated bodies.
 - Collision fragments and families.
@@ -221,3 +221,13 @@ These sources support the real astronomical principles used to construct this pr
 
 **End of document.**  
 **Status reminder:** This is a creator-authorised proposal for review. It becomes approved canon only when the creator explicitly approves it.
+
+
+### 6.2 Inner and outer planetary groups
+
+The creator has confirmed the central star designation **SUN-1268** and the intended division of the eight major planets into two groups separated by the main asteroid belt:
+- Inner group: Planet I, Planet II, EARTH-2319 and Planet IV.
+- Main asteroid belt: 2.2–3.4 AU (proposed range).
+- Outer group: Planet V, Planet VI, Planet VII and Planet VIII.
+
+The belt is a broad distribution of independent orbits, not a solid boundary. The calculated orbital periods and first synodic-cycle estimates are recorded in [EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md](EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md).
