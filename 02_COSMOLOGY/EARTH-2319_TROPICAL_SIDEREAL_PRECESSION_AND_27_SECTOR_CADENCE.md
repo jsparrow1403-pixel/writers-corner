@@ -19,7 +19,7 @@ This calculation uses the latest provisional system values currently in the repo
 | Earth-2319 mass | 0.88 Earth masses |
 | Earth-2319 mean radius | 5,989 km |
 | Mean solar day | 22 hours |
-| Mean astronomical year target | 396.2422 local solar days |
+| Mean apparent solar-longitude cycle from 100-year J₂ model | 396.242173 local solar days |
 | Equivalent orbital period used in first-order calculation | 363.221992 Earth-standard days |
 | Semi-major axis | 0.996290 AU |
 | Orbital eccentricity | 0.0167 |
@@ -70,9 +70,9 @@ For the Moon, the torque depends on the angle between the spin axis and the luna
 
 | Torque source | First-order precession contribution |
 |---|---:|
-| Central star | 16.68 arcseconds/year |
-| Moon (nodal-cycle averaged approximation) | 38.02 arcseconds/year |
-| **Combined estimate** | **54.70 arcseconds/year** |
+| Central star | 16.6839 arcseconds/year |
+| Moon (nodal-cycle averaged approximation) | 38.0180 arcseconds/year |
+| **Combined estimate** | **54.7018 arcseconds/year** |
 
 This corresponds to a nominal full precession cycle of approximately:
 
@@ -265,3 +265,8 @@ A repository audit found a newer calibration than the earlier leap-year proposal
 - [Unnamed 27-sector crossing events, elapsed local days 0–397](EPHEMERIS/EARTH-2319_LEAP_MODEL_27_SECTOR_CROSSINGS_DAY0_TO397.csv)
 
 The daily file has 398 time-boundary rows (day 0 through day 397). Day 396 is the common-year boundary and, in a leap year, the start of intercalary day 397; day 397 is the end of the leap year. Sector crossings were detected from a 0.05-local-day sampling grid and linearly interpolated. These are geometric, Keplerian first-pass products; they omit planetary mutual perturbations, time-dependent lunar J₂ dynamics, light-time and aberration. They are an intermediate test dataset, not the final almanac.
+
+
+## 13. PRECESSION ESTIMATE UPDATED TO THE LATEST BASELINE
+
+Using the current semi-major axis of 0.996290 AU, the measured 363.221992-Earth-day mean apparent solar cycle, the 21 h 56 min 40.6 s sidereal rotation, and the stated J₂ / moment-of-inertia assumptions, the first-order values are: stellar torque 16.6839 arcseconds/year; lunar torque 38.0180 arcseconds/year; combined approximately **54.7018 arcseconds/year**, giving a nominal cycle of approximately **23,692.1 years**. These remain analytical estimates under the simplifications already listed, not a coupled spin-axis integration.
