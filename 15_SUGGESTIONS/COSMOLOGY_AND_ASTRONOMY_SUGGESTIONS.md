@@ -209,3 +209,10 @@ See the new technical records in `02_COSMOLOGY` and the master register for stat
 - Keep tropical longitude (seasonal equinox reference) distinct from sidereal longitude (fixed stellar reference).
 - Current 27-sector geometry: 27 equal divisions of 13°20′ each; labels remain numerical and unnamed.
 - Treat the special rare 28th as a separate event proposal, not as a 28th equal sector. Its trigger and recurrence remain unselected.
+
+
+## Sector-crossing convergence
+
+- Test sector-boundary crossing detection at progressively finer sampling intervals before relying on an almanac.
+- The first-pass 0.05 / 0.025 / 0.0125 local-day tests returned identical event counts; maximum coarse-to-fine difference was about 9.42 seconds in the idealised geometric model.
+- Repeat convergence checks with the full N-body planetary trajectory and time-resolved J₂ lunar orbit before treating the event times as physically accurate.
