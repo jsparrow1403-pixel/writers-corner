@@ -313,3 +313,6 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | SG-COS-050 | Treat the synodic period as a conjunction-cycle measure, not a fixed-star longitude sector-crossing period. | IMPLEMENTED AS CORRECTION | The sector-cadence shortcut was withdrawn; actual geocentric longitude crossings are measured from the ephemeris. |
 
 | SG-COS-051 | Reconcile the direct full-system mean lunar sidereal-longitude cycle with the value derived from mean synodic and solar periods before locking lunar sector timing. | OPEN — REQUIRED | Full-system report gives about 27.9253 Earth days; simple mean-rate relation gives about 27.92439 days. Compare definitions and averaging windows, then adopt one documented reference. |
+
+| SG-COS-052 | Keep the historical 28-member nakshatra lists distinct from the creator's proposed rare special 28th occurrence; the latter needs its own measurable trigger. | DOCUMENTED — UNDER REVIEW | Research framework created; no event trigger, name or cultural meaning selected. |
+| SG-COS-053 | Distinguish unequal real star groups from the 27 equal 13°20′ ecliptic coordinate divisions. | DOCUMENTED — TECHNICAL FOUNDATION | Nakshatra reference framework records the difference; actual sky map and star anchors remain pending. |
