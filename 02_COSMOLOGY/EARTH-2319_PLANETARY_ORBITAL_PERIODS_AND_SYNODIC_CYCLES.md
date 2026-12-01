@@ -178,3 +178,8 @@ Planetary orbital periods and ephemerides are essential to the eventual celestia
 These sources support the underlying physics. All Earth-2319 values remain proposed model calculations, not observations or approved canon.
 
 **Creator authority:** SUN-1268 is the designated central star. The orbital architecture and all numerical values remain proposals until reviewed and approved by the creator.
+
+
+## 11. MASS-CORRECTED PERIOD REVIEW — LATEST REFERENCE
+
+The first version of this report used the massless-planet approximation (P^2=a^3). The planetary masses in the current planetary register are not all negligible, especially Planet V (220 Earth masses). A mass-corrected isolated two-body recalculation is now recorded in [EARTH-2319_ORBITAL_PERIOD_RECONCILIATION_AND_VISIBILITY_GEOMETRY.md](EARTH-2319_ORBITAL_PERIOD_RECONCILIATION_AND_VISIBILITY_GEOMETRY.md). **Use that newer report as the current period reference.** The tables above are retained as the original first-pass values for audit history; they are superseded for current numerical work.
