@@ -71,6 +71,9 @@ Purpose: Creation, existence, time, space, celestial bodies and planes of existe
 - [EARTH-2319_27_PLUS_SPECIAL_28TH_CELESTIAL_DIVISION_MODEL.md](../02_COSMOLOGY/EARTH-2319_27_PLUS_SPECIAL_28TH_CELESTIAL_DIVISION_MODEL.md) — Comparison of 27 equal sectors, historical unequal 28-member scheme and rare special 28th event concept. Status: PROPOSAL — names deferred.
 - [EPHEMERIS archive](../02_COSMOLOGY/EPHEMERIS/README.md) — Original CSV ephemerides retained as historical pre-leap-model outputs; revised 100-year numerical reports are available, but full common/leap-year datasets still need regeneration. Status: HISTORICAL DATA + UPDATED REPORTS.
 
+
+- [EARTH-2319_CONSOLIDATED_ORBITAL_AND_APPARENT_SKY_PROGRESS.md](../02_COSMOLOGY/EARTH-2319_CONSOLIDATED_ORBITAL_AND_APPARENT_SKY_PROGRESS.md) — Consolidated current planetary architecture, numerical screens, lunar/calendar calibration, 27-sector framework and first light-time-corrected apparent-geometry snapshot. Status: TECHNICAL WORKING REPORT — PROPOSAL; full apparent ephemeris and visibility model pending.
+
 ### 03 — HISTORY
 Purpose: Historical eras, timelines, events, discoveries and the rise and fall of civilizations.
 
