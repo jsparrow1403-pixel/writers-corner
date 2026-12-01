@@ -180,6 +180,10 @@ Record significant creator decisions here.
 | DEC-008 | Cosmology design authority | Creator authorised ChatGPT to propose the home galaxy, star, planets, moons, orbital parameters, physics and celestial navigation architecture; proposals remain subject to creator approval | 2026-11-30 |
 | DEC-009 | Civil calendar structure | Use a 396-local-day year with 12 months: two 32-day, eight 33-day and two 34-day months. Month order and seasonal placement remain open for calculation. | 2026-11-30 |
 
+
+| WC-046 | Add light-time-corrected apparent planetary geometry and define the remaining inputs for a visibility almanac | ChatGPT (numerical astronomy) | RECORDED — one-epoch light-time snapshot, elongation, phase, illuminated fraction and angular diameter completed; full N-body apparent ephemeris, albedo/brightness and observer-grid visibility pending |
+| WC-047 | Reconcile the Earth-2319 two-body period value and regenerate sector crossings from the full apparent ephemeris | ChatGPT (orbital mechanics) | NEXT — source discrepancy identified (363.225598 vs 363.225118 Earth-standard days); common/leap-year apparent sector catalogue pending |
+
 No AI-generated decision may be entered as a creator decision without confirmation.
 
 ---
