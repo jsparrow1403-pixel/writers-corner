@@ -328,3 +328,14 @@ This register consolidates suggestions that are recoverable from the existing Wr
 | SG-COS-057 | Treat planetary visibility as an apparent-position problem, not something determined by orbital period alone. | NEXT MODEL REQUIREMENT | Need elongation, phase, distance, apparent brightness, observer latitude, horizon and twilight in the apparent ephemeris. |
 | SG-COS-058 | Distinguish pairwise synodic recurrences from multi-planet straight-line alignments and true 3D near-collinearity. | NEXT MODEL REQUIREMENT | Alignment definitions and required vector/tolerance tests documented; long-term event search pending. |
 | SG-COS-059 | Keep the 396-day common civil year distinct from the approximately 396.24-local-day mean astronomical year and 397-day intercalary civil year. | IMPLEMENTED AS EXPLICIT QUALIFICATION | New orbital-period report preserves the distinction; reconcile fitted orbital elements and tropical/apparent-year definition before final almanac. |
+
+
+## AA. Orbital reconciliation, alignment and visibility
+
+| ID | Suggestion | Status | Record / next action |
+|---|---|---|---|
+| SG-COS-060 | Include each planet's mass in the two-body Kepler calculation rather than treating all planets as massless test particles. | IMPLEMENTED IN NEW REVIEW | New report contains mass-corrected isolated star–planet periods; full N-body periods still pending. |
+| SG-COS-061 | Reconcile the 0.996290 AU Earth-2319 semi-major axis with the target mean year using the same defined observable and integration. | UNDER REVIEW | Isolated two-body diagnostic axis ≈0.99628433 AU; do not change model input until the 100-year model is refitted. |
+| SG-COS-062 | Define apparent sky groupings separately from heliocentric three-dimensional near-collinearity. | DOCUMENTED | New report sets out five distinct geometry definitions and the required tolerances. |
+| SG-COS-063 | Calculate planetary visibility using elongation, phase, distance, brightness, observer latitude, horizon and twilight, not orbital period alone. | REQUIREMENTS DOCUMENTED | Actual apparent ephemeris and observer-grid calendar remain pending. |
+| SG-COS-064 | Generate a shared-epoch osculating-element table for all eight planets before long-term alignment searches. | PENDING INPUT AUDIT | Existing reports do not yet provide a complete verified eight-planet element set in one canonical table. |
