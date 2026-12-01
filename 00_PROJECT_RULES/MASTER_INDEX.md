@@ -208,3 +208,5 @@ The universe may expand without limits, but its documentation must remain organi
 
 - [EARTH-2319_TROPICAL_SIDEREAL_PRECESSION_AND_27_SECTOR_CADENCE.md](../02_COSMOLOGY/EARTH-2319_TROPICAL_SIDEREAL_PRECESSION_AND_27_SECTOR_CADENCE.md) — First-order axial precession estimate, tropical/sidereal conversion and measured 27-sector crossing cadence. Status: PROPOSAL — coupled spin-axis model pending.
 - [EARTH-2319_FIRST_PASS_GEOMETRIC_EPHEMERIS_AND_SECTOR_CROSSING_TEST.md](../02_COSMOLOGY/EARTH-2319_FIRST_PASS_GEOMETRIC_EPHEMERIS_AND_SECTOR_CROSSING_TEST.md) — 397-day geometric sky test and unnamed sector-crossing results. Status: FIRST-PASS TEST — full N-body apparent ephemeris pending.
+
+- [EARTH-2319_SECTOR_CROSSING_SAMPLING_CONVERGENCE_TEST.md](../02_COSMOLOGY/EARTH-2319_SECTOR_CROSSING_SAMPLING_CONVERGENCE_TEST.md) — Compares three sampling intervals for the first-pass 27-sector event catalogue. Status: VALIDATION TEST — geometric model only; full N-body convergence pending.
