@@ -141,3 +141,14 @@ The 100-year J₂ integration is a more complete lunar dynamics model and remain
 8. Only when the blueprint is stable should celestial bodies and the 27 divisions receive final names.
 
 **Creator control:** all orbital elements and numerical results remain proposals. No planet or sector name is assigned by this report.
+
+
+## 9. CROSS-CHECK AGAINST THE 100-YEAR FULL-SYSTEM MODEL
+
+A separate event file has been created from the 100-year full-system Newtonian point-mass recalibration report:
+
+[EARTH-2319_LEAP_MODEL_NBODY_FIRST_YEAR_MOON_STAR_SECTOR_CROSSINGS.csv](EPHEMERIS/EARTH-2319_LEAP_MODEL_NBODY_FIRST_YEAR_MOON_STAR_SECTOR_CROSSINGS.csv)
+
+It records the first 27 Moon sector-boundary crossings from the first lunar circuit and all 27 star-longitude crossings over the first seasonal year. These are interpolated from the full-system integration's 0.25-Earth-day output and are more appropriate than the constant-period Moon track in the geometric CSV for those specific events. The full-system report does not provide a complete 397-day all-planet sector-crossing catalogue, so the 464-event Keplerian file remains a separate broad geometric exploration dataset, not the higher-fidelity final event list.
+
+The full-system report also gives a directly measured mean geocentric lunar sidereal-longitude cycle of approximately 27.9253 Earth-standard days. The simple synodic relation using the measured 30.2499996-day synodic interval and 363.221996-day solar cycle gives approximately 27.92439 days. This roughly 0.0009-day difference is a model/averaging-definition discrepancy that must be reconciled before selecting one definitive long-term lunar sidereal period. For exact first-year sector events, use the tabulated full-system crossing times rather than either constant-period approximation.
