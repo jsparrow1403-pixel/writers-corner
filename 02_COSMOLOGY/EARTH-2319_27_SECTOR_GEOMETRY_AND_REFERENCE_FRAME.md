@@ -89,7 +89,7 @@ Keep two coordinate values for each celestial body:
 1. **Tropical longitude** — measured from the equinox reference; used for seasons and the civil solar calendar.
 2. **Sidereal longitude** — measured from a fixed stellar zero point; used for the star-referenced 27-sector grid.
 
-The angular offset between the two systems must be explicitly calculated from the chosen epoch and precession model. No star or sector names are needed to do this.
+The angular offset between the two systems must be explicitly calculated from the chosen epoch and precession model. With the equinox regressing westward relative to the fixed stellar frame, tropical longitude = sidereal longitude + accumulated precession offset; sidereal longitude = tropical longitude − accumulated precession offset (modulo 360°). No star or sector names are needed to do this.
 
 The exact stellar anchor and precession convention remain open. Do not silently treat the vernal equinox as a permanently fixed star reference.
 
@@ -150,3 +150,8 @@ The original daily CSV ephemeris remains historical because it was generated und
 - Names and cultural interpretations: deferred by creator instruction.
 
 **End of framework.**
+
+
+## 9. FIRST-PASS GEOMETRIC CROSSING TEST
+
+A 397-local-day geometric ephemeris and unnamed sector-crossing CSVs have been generated. In the current first-pass test, the star crosses 27 sector boundaries; the Moon crosses 351 boundaries using a constant calibrated mean sidereal period; Planet I crosses 34 (including four retrograde recrossings); Planet II crosses 26 (including one retrograde recrossing); Planet IV crosses 20; Planet V crosses 3; Planet VI crosses 0; Planet VII crosses 2; and Planet VIII crosses 1. These are geometric Keplerian results for the selected initial orbital elements, not final apparent positions or a perturbation-complete almanac. The exact datasets and method limitations are documented in [EARTH-2319_TROPICAL_SIDEREAL_PRECESSION_AND_27_SECTOR_CADENCE.md](EARTH-2319_TROPICAL_SIDEREAL_PRECESSION_AND_27_SECTOR_CADENCE.md).
