@@ -266,3 +266,5 @@ Progress is measured by completed and documented work, not by the number of idea
 | WC-043 | Test revised outer-planet near-resonances over 100,000 years under the leap + J₂ model | ChatGPT (numerical dynamics) | RECORDED — V/VI NEAR 5:2, LIBRATION UNCONFIRMED; VII/VIII NEAR 2:1, TESTED ANGLES CIRCULATE |
 
 | WC-033 | Validate sector crossing times at finer sampling cadence and integrate full-system apparent geocentric positions | ChatGPT (numerical ephemeris validation) | NEXT — 0.05-LOCAL-DAY GEOMETRIC TEST COMPLETE; 0.025 / 0.0125 CADENCE CONVERGENCE AND N-BODY PROPAGATION PENDING |
+
+| WC-034 | Validate the geometric sector-crossing event times against finer sampling intervals | ChatGPT (numerical ephemeris validation) | COMPLETED FOR FIRST-PASS GEOMETRIC MODEL — 0.05 / 0.025 / 0.0125 LOCAL-DAY RUNS PRODUCED IDENTICAL EVENT COUNTS; MAXIMUM TIME DIFFERENCE ABOUT 9.42 SECONDS; PHYSICAL MODEL UNCERTAINTY REMAINS |
