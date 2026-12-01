@@ -67,3 +67,5 @@ The revised model uses the 100-year J₂ measured mean solar cycle of 363.221992
 ## SUN-1268 planetary orbital periods
 
 - [EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md](../EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md) — Keplerian periods for all eight planets, orbital-period ranges across the main asteroid belt, all 28 pairwise synodic estimates, and the requirements for alignment and visibility searches. These are first-pass two-body estimates, not precision event predictions.
+
+- [EARTH-2319_PLANETARY_PERIODS_AND_SYNODIC_CYCLES.csv](EARTH-2319_PLANETARY_PERIODS_AND_SYNODIC_CYCLES.csv) — Machine-readable table of all eight Keplerian orbital periods, 22-hour local-day equivalents, asteroid-belt boundary periods and all 28 pairwise synodic cycles.
