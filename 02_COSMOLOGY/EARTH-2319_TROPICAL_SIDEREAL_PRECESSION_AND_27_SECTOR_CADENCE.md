@@ -111,11 +111,13 @@ At the reference epoch:
 
 After the epoch, the equinox regresses relative to R₀. In this convention:
 
-**Sidereal longitude ≈ Tropical longitude + accumulated precession offset (modulo 360°).**
+**Tropical longitude ≈ Sidereal longitude + accumulated precession offset (modulo 360°).**
 
 Equivalently:
 
-**Tropical longitude ≈ Sidereal longitude − accumulated precession offset (modulo 360°).**
+**Sidereal longitude ≈ Tropical longitude − accumulated precession offset (modulo 360°).**
+
+Reason: the vernal equinox regresses westward in the fixed stellar frame. A fixed star therefore gains tropical longitude relative to the moving equinox, while its sidereal longitude remains fixed.
 
 This is a first-order conversion. A full model must include time-dependent precession, nutation and the selected ecliptic/equinox definitions.
 
@@ -137,58 +139,61 @@ The sectors are angular intervals, not equal-duration calendar units. A body cro
 
 ---
 
-## 6. MEAN SECTOR-CROSSING CADENCE
+## 6. FIRST-PASS SECTOR-CROSSING TEST — GEOMETRIC EPHEMERIS
 
-The following values are **mean intervals**, not predicted dates for individual crossings.
+A first-pass 397-local-day geometric ephemeris has now been generated from the orbital-element register. It samples the star and planets in geocentric ecliptic longitude and latitude at each local-day boundary, and searches for sector crossings using a 0.05-local-day sampling interval with linear interpolation.
 
-For the Moon, use its sidereal orbital period derived from the 33-local-day synodic design target and revised year:
+**Important correction:** a planet's synodic period is the interval between repeating alignments with the star (for example, conjunction to conjunction). It is not the time required for the planet's geocentric longitude to travel through 360° against the fixed stars. Dividing a planetary synodic period by 27 therefore does not give its sector-crossing cadence. The earlier mean-cadence table used that incorrect shortcut and is withdrawn.
 
-P_sidereal Moon = 1 / (1/P_synodic −?).
+### Actual sector crossings found in the 397-day geometric test
 
-For a prograde Moon, the synodic relation is:
+| Body | Crossings detected | Prograde | Retrograde | Mean interval between detected crossings (local days) |
+|---|---:|---:|---:|---:|
+| Star | 27 | 27 | 0 | 14.678 |
+| Moon | 351 | 351 | 0 | 1.128 |
+| Planet I | 34 | 30 | 4 | 11.010 |
+| Planet II | 26 | 25 | 1 | 15.530 |
+| Planet IV | 20 | 20 | 0 | 20.436 |
+| Planet V | 3 | 3 | 0 | 71.300* |
+| Planet VI | 0 | 0 | 0 | — |
+| Planet VII | 2 | 1 | 1 | 62.165* |
+| Planet VIII | 1 | 1 | 0 | — |
 
-1/P_synodic = 1/P_sidereal − 1/P_year
+*For bodies with very few crossings, the mean gap is only the mean between the detected events in this particular 397-day window. It is not a stable long-term cadence.
 
-therefore:
+### Interpretation
 
-1/P_sidereal = 1/P_synodic + 1/P_year.
+- The star crosses all 27 sector boundaries once in one mean seasonal year.
+- The Moon completes about 13 sidereal circuits during the test window, producing 351 sector crossings (13 × 27).
+- Planet I and Planet II show retrograde recrossings, which is why their detected crossing counts can exceed or differ from a simple 27-sector annual count.
+- The outer planets move slowly against the stellar background. Some do not cross any boundary during this particular year.
+- These are first-pass geometric results from the selected initial orbital elements. They are not final apparent sky positions.
 
-With P_synodic = 33 local days = 30.25 Earth-standard days and P_year = 363.221992 Earth-standard days:
+### Synodic periods — a separate conjunction-cycle quantity
 
-- Mean lunar sidereal period ≈ 27.92439 Earth-standard days.
-- In local-day units ≈ 30.46297 local days.
-- Mean time per 27-sector interval ≈ **1.12826 local days**.
+Using the provisional Keplerian orbital periods and the revised Earth-2319 mean year, approximate conjunction-to-conjunction cycles are:
 
-For planets, the apparent geocentric synodic period relative to Earth-2319 is:
+| Body | Approximate geocentric synodic period (Earth-standard days) |
+|---|---:|
+| Planet I | 117.82 |
+| Planet II | 520.42 |
+| Planet IV | 773.89 |
+| Planet V | 396.47 |
+| Planet VI | 375.79 |
+| Planet VII | 367.57 |
+| Planet VIII | 365.42 |
 
-1/S = |1/Pplanet − 1/PEarth2319|.
+These synodic values are useful for conjunction, opposition and recurring aspect calculations. They must not be used as the denominator for fixed-star sector-crossing rates.
 
-Mean sector cadence is S/27, converted into 22-hour local-day units.
+### Moon's separate cycles
 
-| Body | Heliocentric orbital period (Earth days) | Geocentric synodic period (Earth days) | Mean time per 13°20′ sector (local days) |
-|---|---:|---:|---:|
-| Moon — sidereal passage | 27.92439 | — | 1.12826 |
-| Star — annual apparent circuit, sidereal reference | 363.22202 | — | 14.67564 |
-| Planet I | 88.96 | 117.81519 | 4.76021 |
-| Planet II | 213.92 | 520.42468 | 21.02726 |
-| Planet IV | 684.48 | 773.88958 | 31.26827 |
-| Planet V | 4,331.15 | 396.47117 | 16.01904 |
-| Planet VI | 10,864.37 | 375.78543 | 15.18325 |
-| Planet VII | 30,729.09 | 367.56671 | 14.85118 |
-| Planet VIII | 60,318.08 | 365.42251 | 14.76455 |
+Using the calibrated mean synodic interval of 30.2499999 Earth-standard days and the 100-year J₂ mean apparent solar year of 363.221992 Earth-standard days:
 
-The Earth-2319 row is the reference planet and has no geocentric synodic period relative to itself.
+- Mean lunar sidereal period ≈ 27.9243897 Earth-standard days.
+- Equivalent local-day duration ≈ 30.46297 local days.
+- Mean interval per 27-sector lunar circuit ≈ 1.12826 local days.
 
-### Important interpretation
-
-- The Moon completes a sidereal circuit through all 27 divisions in about 30.463 local days.
-- Its synodic phase cycle is separately targeted at 33 local days.
-- The star's apparent annual circuit through the fixed stellar grid averages about 14.676 local days per sector.
-- Inner and outer planets have different synodic periods. Their apparent motion is not uniform.
-- Outer planets can slow, appear stationary and move retrograde. They may cross a sector boundary more than once before continuing forward.
-- The table is useful for planning output cadence and detecting approximate event frequency. It is not a substitute for integrating actual apparent longitudes.
-
----
+The actual Moon's longitude varies non-uniformly due to eccentricity, perturbations and J₂. The 351 crossings in the first-pass file use a constant mean sidereal period for the lunar geometric track; they are not a substitute for the time-resolved N-body + J₂ lunar ephemeris.
 
 ## 7. WHY ACTUAL CROSSING DATES ARE STILL PENDING
 
@@ -252,3 +257,11 @@ These are candidate classes only, not selections. Their recurrence intervals can
 ## 11. ALIGNMENT WITH THE LATEST 100-YEAR J₂ CALIBRATION
 
 A repository audit found a newer calibration than the earlier leap-year proposal summary. The current Earth-2319 semi-major axis is **0.996290 AU**, not 0.996295 AU. The 100-year J₂ integration measures a mean apparent solar-longitude cycle of **363.221992 Earth-standard days = 396.242173 local days**. This differs from the 396.2422-day target by about 2.3 seconds per year and is within the current model's stated numerical resolution. The lunar semi-major axis is **376,706.18 km**, calibrated in the 100-year J₂ model to a mean synodic interval of 30.2499999 Earth days (32.9999999 local days). These are the current numerical baselines for the next ephemeris test. The 100-year J₂ report includes Newtonian mutual point-mass gravity plus the provisional J₂ term; it does not include time-evolving spin-axis precession or tidal dissipation.
+
+
+## 12. GEOMETRIC EPHEMERIS FILES CREATED
+
+- [Daily geometric ephemeris, elapsed local-day boundaries 0–397](EPHEMERIS/EARTH-2319_LEAP_MODEL_GEOMETRIC_EPHEMERIS_DAY0_TO397.csv)
+- [Unnamed 27-sector crossing events, elapsed local days 0–397](EPHEMERIS/EARTH-2319_LEAP_MODEL_27_SECTOR_CROSSINGS_DAY0_TO397.csv)
+
+The daily file has 398 time-boundary rows (day 0 through day 397). Day 396 is the common-year boundary and, in a leap year, the start of intercalary day 397; day 397 is the end of the leap year. Sector crossings were detected from a 0.05-local-day sampling grid and linearly interpolated. These are geometric, Keplerian first-pass products; they omit planetary mutual perturbations, time-dependent lunar J₂ dynamics, light-time and aberration. They are an intermediate test dataset, not the final almanac.
