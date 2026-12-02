@@ -287,3 +287,12 @@ Progress is measured by completed and documented work, not by the number of idea
 
 | WC-048 | After the 100-year validation gate passes, regenerate the full common-year and leap-year state-vector, sector-crossing and apparent-sky ephemerides | ChatGPT (numerical ephemeris) | BLOCKED BY WC-047 — DO NOT PROMOTE THE NEW OR OLD GEOMETRIC CSV TABLES TO FINAL ALMANAC |
 
+
+
+## AC. First-year full-system trajectory and year calibration
+
+| ID | Task | Owner | Status |
+|---|---|---|---|
+| WC-046 | Propagate the first complete Earth-2319 year using SUN-1268, eight planets, the Moon and provisional J2; export state vectors and a geometric sky ephemeris. | ChatGPT (numerical integration) | FIRST-PASS RUN COMPLETE — 9-minute velocity-Verlet run, 58,116 steps, 398 epochs; energy drift approximately 1.31×10⁻¹¹. Geometric solar-longitude return occurred at 395.667657 local days, 0.574543 local day earlier than the target mean year. Validation report recorded; not a final almanac. |
+| WC-047 | Reconcile the nominal gravitational parameter, osculating elements, initial orbital phases, and sidereal/apparent/tropical year definitions; repeat a multi-year integration and measure successive equinox intervals. | ChatGPT (orbital mechanics) | OPEN — diagnostic two-body refit gives a = 0.996283355861 AU for 363.2220167 Earth days; full-system first-year seasonal return still differs. Do not promote the diagnostic axis to approved data. |
+| WC-048 | After WC-047 passes, regenerate the common-year and leap-year state-vector, sector-crossing and apparent-sky ephemerides. | ChatGPT (numerical ephemeris) | BLOCKED — first-year CSVs are validation outputs only; light-time, aberration, precession and topocentric corrections are not yet included. |
