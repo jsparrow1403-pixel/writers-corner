@@ -278,3 +278,12 @@ Progress is measured by completed and documented work, not by the number of idea
 | WC-044 | Calculate all eight planetary orbital periods around SUN-1268; define inner/outer groups divided by the asteroid belt; estimate synodic cycles and specify alignment/visibility modelling | ChatGPT (orbital mechanics and ephemeris) | FIRST-PASS REPORT CREATED — KEPLERIAN PERIODS AND 28 PAIRWISE SYNODIC ESTIMATES RECORDED; FULL N-BODY ALIGNMENT SEARCH AND APPARENT VISIBILITY CALENDAR PENDING |
 
 | WC-045 | Reconcile planetary periods using proposed planet masses; audit Earth-2319's semi-major axis against the mean apparent year; specify visibility and alignment calculation requirements | ChatGPT (orbital mechanics) | MASS-CORRECTED TWO-BODY REVIEW COMPLETED; SEMI-MAJOR AXIS DIAGNOSTIC IDENTIFIED; FULL N-BODY REFIT, STATE-VECTOR EXPORT, APPARENT VISIBILITY AND LONG-TERM ALIGNMENT SEARCH STILL PENDING |
+
+
+| Earth-2319 Year 1 Full-System N-Body Trajectory | NUMERICAL RUN COMPLETE — SUN + eight planets + Moon + provisional J₂; 9-minute leapfrog; 398 epochs; energy drift 1.313×10⁻¹¹; first solar-longitude return at 395.667657 local days, exposing a year-calibration mismatch |
+| WC-046 | Propagate and export the first complete Earth-2319 year using the shared-epoch planetary elements, Moon and provisional J₂; validate the trajectory and solar-year return | ChatGPT (numerical integration) | RECORDED — FIRST-YEAR TRAJECTORY COMPLETE; NUMERICAL CONSERVATION GOOD; CALENDAR RETURN DOES NOT MATCH 396.2422-LOCAL-DAY TARGET; RAW CSV EXPORTS GENERATED IN WORKING SESSION, REPOSITORY ARCHIVE PENDING |
+
+| WC-047 | Reconcile nominal gravitational parameters, Earth-2319 osculating elements and the distinction between sidereal, apparent and tropical year; repeat a consistent 100-year integration | ChatGPT (orbital mechanics) | NEXT — FIRST-YEAR RUN FOUND 0.574543-LOCAL-DAY EARLY SOLAR-LONGITUDE RETURN; REFIT AND MULTI-YEAR VALIDATION REQUIRED BEFORE ALMANAC RELEASE |
+
+| WC-048 | After the 100-year validation gate passes, regenerate the full common-year and leap-year state-vector, sector-crossing and apparent-sky ephemerides | ChatGPT (numerical ephemeris) | BLOCKED BY WC-047 — DO NOT PROMOTE THE NEW OR OLD GEOMETRIC CSV TABLES TO FINAL ALMANAC |
+
