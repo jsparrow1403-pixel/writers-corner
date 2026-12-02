@@ -69,3 +69,11 @@ The revised model uses the 100-year J₂ measured mean solar cycle of 363.221992
 - [EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md](../EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md) — Keplerian periods for all eight planets, orbital-period ranges across the main asteroid belt, all 28 pairwise synodic estimates, and the requirements for alignment and visibility searches. These are first-pass two-body estimates, not precision event predictions.
 
 - [EARTH-2319_PLANETARY_PERIODS_AND_SYNODIC_CYCLES.csv](EARTH-2319_PLANETARY_PERIODS_AND_SYNODIC_CYCLES.csv) — Machine-readable table of all eight Keplerian orbital periods, 22-hour local-day equivalents, asteroid-belt boundary periods and all 28 pairwise synodic cycles.
+
+
+## First-year full-system trajectory validation
+
+- [EARTH-2319_YEAR1_NBODY_TRAJECTORY_AND_VALIDATION_REPORT.md](../EARTH-2319_YEAR1_NBODY_TRAJECTORY_AND_VALIDATION_REPORT.md) — first-year SUN-1268 + eight planets + Moon integration with provisional Earth-2319 J₂. The numerical integration is well behaved, but the first geometric solar-longitude return differs from the intended 396.2422-local-day mean-year target. Treat this as a diagnostic run, not a final almanac.
+- Companion state-vector and geocentric-sky CSV exports were generated with the report in the working session. They have not yet been committed to this repository; do not mistake the older CSV datasets above for this new N-body output.
+
+**Validation gate:** reconcile the nominal gravitational parameters and osculating Earth-2319 orbit, then run a consistent 100-year integration to distinguish individual annual intervals from the long-term mean. Regenerate the common-year/leap-year apparent ephemeris only after that test passes.
