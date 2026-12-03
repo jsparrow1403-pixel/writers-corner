@@ -18,7 +18,7 @@ Gate 2 checks whether the current eight-planet orbital layout is geometrically c
 
 1. The eight initial orbital ellipses do not radially overlap. Every adjacent pair has a positive perihelion-to-aphelion gap.
 2. Adjacent mutual-Hill spacings range from 7.98 to 59.55. The tightest pair is Planet V–Planet VI.
-3. The current 0.996290-AU Earth-2319 orbit has a two-body Keplerian period of approximately 363.225249 standard days using the Model B planet mass. This differs from the calendar's 128-year mean target of 363.222005 standard days.
+3. The current 0.996290-AU Earth-2319 orbit has a two-body Keplerian period of approximately 363.225781 standard days using the Model B planet mass. This differs from the calendar's 128-year mean target of 363.222005 standard days.
 4. The repository's earlier 100-year apparent solar-longitude result of about 363.221996 standard days belongs to an earlier 0.88-Earth-mass model and is not validated for Model B.
 5. The available archive does not contain enough source code and initial-state data to reproduce that old 100-year result independently.
 6. The orbital period ratios identify 5:2 and near-2:1 commensurability candidates, but no resonance is confirmed for Model B.
@@ -93,20 +93,20 @@ where:
 - \(M_\star\) and \(m_p\) are in solar masses.
 - \(P\) is in Julian years.
 
-The result is converted using 365.256363 standard days per Julian year. These are nominal Keplerian periods. Mutual perturbations cause osculating elements and instantaneous orbital periods to vary.
+The result is converted using 365.256898359 standard days per Gaussian dynamical year, derived from the nominal solar gravitational parameter and the AU. The same gravitational constant and time unit are used in the Cartesian state generator. These are nominal Keplerian periods. Mutual perturbations cause osculating elements and instantaneous orbital periods to vary.
 
 ### 3.2 Calculated period register
 
 | Body | Semi-major axis (AU) | Period (standard days) | Period (22-hour local days) |
 |---|---:|---:|---:|
-| Planet I | 0.39000 | 88.960 | 97.047 |
-| Planet II | 0.70000 | 213.917 | 233.363 |
-| Earth-2319 | 0.996290 | **363.225** | **396.246** |
-| Planet IV | 1.52000 | 684.484 | 746.709 |
-| Planet V | 5.20000 | 4,329.080 | 4,722.633 |
-| Planet VI | 9.60000 | 10,862.820 | 11,850.349 |
-| Planet VII | 19.20000 | 30,728.415 | 33,521.906 |
-| Planet VIII | 30.10000 | 60,316.530 | 65,799.851 |
+| Planet I | 0.39000 | 88.960108 | 97.047391 |
+| Planet II | 0.70000 | 213.916831 | 233.363815 |
+| Earth-2319 | 0.996290 | **363.225781** | **396.246307** |
+| Planet IV | 1.52000 | 684.484690 | 746.710571 |
+| Planet V | 5.20000 | 4,329.086402 | 4,722.639711 |
+| Planet VI | 9.60000 | 10,862.835964 | 11,850.366506 |
+| Planet VII | 19.20000 | 30,728.459607 | 33,521.955935 |
+| Planet VIII | 30.10000 | 60,316.618629 | 65,799.947595 |
 
 The local-day column is a unit conversion only: one 22-hour local day equals 22/24 standard days. It does not mean these planets have 22-hour rotations.
 
@@ -119,9 +119,9 @@ The calendar proposal is:
 - Mean standard-day duration = \(396.2421875×22/24=363.222005208\) standard days.
 
 For the current Earth-2319 semi-major axis and mass:
-- Two-body Keplerian period = 363.225249 standard days.
-- Difference from calendar mean = 0.0032435 standard days.
-- Difference in clock time = approximately 4 minutes 40 seconds per mean year.
+- Two-body Keplerian period = 363.225781 standard days.
+- Difference from calendar mean = 0.0037759 standard days.
+- Difference in clock time = approximately 5 minutes 26 seconds per mean year.
 
 If the target were a purely two-body sidereal orbital period of 363.222005 standard days, the corresponding semi-major axis would be approximately:
 
@@ -284,7 +284,7 @@ The existing active orbit \(a=0.996290\) AU is retained as the baseline because 
 
 However, this Gate 2 audit corrects the nominal two-body Keplerian period to 363.225249 standard days when the 0.64-Earth-mass planet is included in the two-body gravitational parameter.
 
-The exact two-body semi-major axis for a 363.222005-standard-day target is about 0.99628407 AU. This value is retained as a sensitivity candidate only.
+The exact two-body semi-major axis for a 363.222005-standard-day target is about 0.99628310 AU. This value is retained as a sensitivity candidate only.
 
 The 100-year apparent solar-longitude result must be reproduced using:
 - One exact Cartesian initial-state file.
