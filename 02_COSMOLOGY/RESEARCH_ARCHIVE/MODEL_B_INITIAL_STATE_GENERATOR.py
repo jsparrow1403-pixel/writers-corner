@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Generate the Model B epoch Cartesian initial state for SUN-1268 + eight planets.
 
-Units: AU, Julian years, solar masses.
-Output: barycentric positions (AU) and velocities (AU / Julian year).
+Units: AU, Gaussian dynamical years, solar masses. The Gaussian time unit is sqrt(AU^3 / (GM_sun / 4pi^2)) ≈ 365.256898 days.
+Output: barycentric positions (AU) and velocities (AU / Gaussian dynamical year).
 This script constructs an initial state only; it does NOT integrate the N-body system.
 """
 from __future__ import annotations
@@ -76,7 +76,7 @@ def main():
     with OUTPUT.open("w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow(["body", "mass_solar", "x_AU", "y_AU", "z_AU",
-                         "vx_AU_per_JY", "vy_AU_per_JY", "vz_AU_per_JY"])
+                         "vx_AU_per_GY", "vy_AU_per_GY", "vz_AU_per_GY"])
         for name, mass, r, v in rows:
             writer.writerow([name, f"{mass:.15g}", *(f"{x:.15g}" for x in r),
                              *(f"{x:.15g}" for x in v)])
