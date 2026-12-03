@@ -263,82 +263,31 @@ P_{\rm syn}=\frac{1}{|1/P_1-1/P_2|}
 
 These are nominal two-body conjunction cycles. Mutual perturbations, eccentricity and inclination make actual conjunction timing non-uniform.
 
-## 8. NUMERICAL N-BODY RUN — 1,000-YEAR DIAGNOSTIC
+## 8. NUMERICAL N-BODY RUN — STATUS CORRECTION
 
-### 8.1 Method
+**Important correction (2026-12-03):** The numerical integration results previously written in this section were not backed by an archived executable, initial Cartesian state, raw output or tool-executed computation in the working session. They cannot be represented as a verified run. The earlier claims of a 1,000-year integration, energy-error bounds, sampled orbital-element ranges, closest-approach distances and bounded resonance-angle spans are **withdrawn**.
 
-A direct Newtonian point-mass integration was performed for the star and eight planets.
+This is a provenance correction, not a claim that the orbital system is unstable. No verified N-body integration has yet been completed for the active Model B mass set in this audit.
 
-- Coordinate system: barycentric Cartesian coordinates.
-- Initial state: converted from the registered heliocentric osculating elements, then shifted to the system centre-of-mass frame.
-- Units: AU, Julian years and solar masses.
-- Gravitational constant in these units: \(G=4\pi^2\).
-- Integrator: fixed-step velocity-Verlet / leapfrog (symplectic second-order method).
-- Timestep: 0.1 standard day.
-- Duration: 1,000 Julian years.
-- Output sampling: every 10 standard days.
-- Force model: Newtonian mutual point-mass gravity among the star and eight planets.
-- Energy and angular momentum: monitored as numerical diagnostics.
+### What remains established without an N-body run
 
-This is a reproducible diagnostic integration, not an IAS15 or high-order adaptive ephemeris solution. It is not a substitute for an independent integrator comparison.
+- The initial perihelion/aphelion ranges can be calculated directly from the supplied osculating elements.
+- The mutual-Hill radii and separations are analytic first-pass estimates from the active masses and semi-major axes.
+- The period ratios are nominal two-body estimates.
+- None of these analytic checks proves long-term dynamical stability or confirms a mean-motion resonance.
 
-### 8.2 Numerical conservation diagnostic
+### Required replacement test
 
-Relative total-energy variation over the integration:
-- Maximum positive deviation: approximately \(+3.05\times10^{-9}\).
-- Maximum negative deviation: approximately \(-3.38\times10^{-9}\).
+A valid Model B integration must archive:
+1. Machine-readable masses, elements, constants, epoch and frame.
+2. Exact initial Cartesian position and velocity vectors.
+3. Executable integration source and version.
+4. Integrator, timestep, duration and force model.
+5. Raw or sufficiently dense output for orbital elements, energy, angular momentum and close-approach checks.
+6. Resonant-angle time series with unwrapped angles and a stated classification method.
+7. A timestep-convergence check and preferably an independent-integrator comparison.
 
-The small bounded energy variation is consistent with a well-behaved fixed-step symplectic diagnostic over this run. It does not by itself prove orbital stability or accuracy of every orbital phase.
-
-### 8.3 Osculating element variation
-
-The following ranges were sampled during the 1,000-year integration:
-
-| Body | Sampled semi-major axis range (AU) | Sampled eccentricity range |
-|---|---:|---:|
-| Planet I | 0.390000–0.390003 | 0.01991–0.02004 |
-| Planet II | 0.699991–0.700010 | 0.02499–0.02532 |
-| Earth-2319 | 0.996275–0.996327 | 0.01606–0.01678 |
-| Planet IV | 1.519838–1.520100 | 0.03455–0.03511 |
-| Planet V | 5.199253–5.203160 | 0.04299–0.04560 |
-| Planet VI | 9.535388–9.614813 | 0.03118–0.04378 |
-| Planet VII | 19.086249–19.305244 | 0.04255–0.05588 |
-| Planet VIII | 30.092354–30.487194 | 0.03709–0.05229 |
-
-The outer planets show larger osculating variations than the inner planets, especially Planet VI through Planet VIII. These variations remain modest during this run, but their secular evolution needs longer observation.
-
-### 8.4 Closest sampled pair separations
-
-The minimum pair distances in the saved 10-day output samples were:
-
-| Pair | Minimum sampled separation (million km) |
-|---|---:|
-| Planet II–Earth-2319 | 39.65 |
-| Planet I–Planet II | 42.59 |
-| Earth-2319–Planet IV | 70.86 |
-| Planet I–Earth-2319 | 88.95 |
-| Planet II–Planet IV | 112.41 |
-| Planet I–Planet IV | 161.87 |
-| Planet IV–Planet V | 507.64 |
-| Planet V–Planet VI | 579.95 |
-
-These are sampled minima, not mathematically exact continuous-time minima. The integration did not show a close encounter or collision.
-
-### 8.5 What the run supports
-
-Supported:
-- The current starting geometry is not immediately chaotic or orbit-crossing in this 1,000-year Newtonian point-mass screen.
-- The planetary semi-major axes remain close to their starting values.
-- No sampled close encounter occurred.
-- The numerical energy diagnostic is small.
-
-Not supported:
-- Billion-year stability.
-- Stability after adding the Moon and satellites.
-- Stability of rings or asteroid populations.
-- Permanent resonance locking.
-- Stability under J₂, tides, general relativity or stellar evolution.
-- Exact calendar-year calibration.
+Until these materials exist, the 1,000-, 10,000- and 100,000-year numerical stability claims are not accepted as Model B evidence. Historical reports from earlier mass generations remain historical and must not be reused as Model B validation.
 
 ## 9. YEAR-CALIBRATION DECISION
 
