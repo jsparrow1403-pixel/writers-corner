@@ -88,12 +88,14 @@ The repository's first-year versus 100-year reconciliation document already iden
 
 For an isolated star–planet two-body orbit:
 
-P = 365.256363004 × sqrt(a³ / (Mstar + mplanet))
+P = 365.256898359 × sqrt(a³ / (Mstar + mplanet))
 
 where:
 - a is in AU.
 - Masses are in solar masses.
 - P is in standard days.
+
+**Unit convention:** The Model B generator sets G = 4π² in AU³, solar masses and Gaussian dynamical years. Its corresponding day conversion is 365.256898359 standard days under the historical Gaussian convention. This is an internal, self-consistent model unit; it is not the modern sidereal year (about 365.25636 days). Modern IAU standards define the AU in metres and determine the solar mass parameter observationally rather than defining the AU through the Gaussian constant. If the project later switches to SI/modern GM units, the constants and time conversion must be changed together.
 
 Inputs:
 - a = 0.996290 AU
@@ -102,8 +104,8 @@ Inputs:
 - Earth mass / solar mass = approximately 3.0034896 × 10⁻⁶.
 
 Result:
-- **Two-body sidereal period = 363.225249 standard days.**
-- **Equivalent 22-hour day count = 396.245726 local days.**
+- **Two-body Keplerian period = 363.225781 standard days.**
+- **Equivalent 22-hour day count = 396.246307 local days.**
 
 Calendar target from the current 128-year proposal:
 - 396 common days per year.
@@ -112,10 +114,10 @@ Calendar target from the current 128-year proposal:
 - At 22 hours per local day, this is **363.222005 standard days**.
 
 Difference:
-- 0.0032435 standard day.
-- Approximately 4 minutes 40 seconds per mean year.
+- 0.0037759 standard day.
+- Approximately 5 minutes 26 seconds per mean year.
 
-A two-body semi-major axis for that exact target period is approximately **0.99628407 AU**. This is a sensitivity calculation only, not a proposed replacement.
+A two-body semi-major axis for that exact target period is approximately **0.99628310 AU**. This is a sensitivity calculation only, not a proposed replacement.
 
 ### Important distinction
 
@@ -197,7 +199,7 @@ Gate 2 cannot close until:
 
 ## 8. NEXT ACTION
 
-The next executable task is to create the Model B input manifest and initial Cartesian state generator, then validate the isolated two-body orbit before adding the other planets. This is the cleanest way to separate an error in orbital-element conversion from an error in the full N-body model.
+The Model B input manifest, state generator and nine-body Cartesian state now exist in the archive. A separate state-vector audit has independently recovered all eight planetary osculating elements from the stored barycentric CSV and verified the system barycentre to floating-point round-off. The generator script itself has been source-reviewed but not executed in this session. The next executable task is an isolated SUN-1268–Earth-2319 two-body integration against the corrected analytic period, followed by the full nine-body calibration. See 07_MODEL_B_INITIAL_STATE_AND_ANALYTIC_RECALCULATION_AUDIT.md.
 
 **No orbital parameter is changed by this audit. No calendar value is approved by this audit.**
 
