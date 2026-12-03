@@ -2,7 +2,7 @@
 
 **Project:** Writer's Corner / Earth-2319  
 **Model:** Model B — selective scaling  
-**Status:** FIRST-PASS CALCULATIONS AND 1,000-YEAR NUMERICAL SCREEN COMPLETE; CALENDAR CALIBRATION AND LONG-TERM STABILITY REMAIN OPEN  
+**Status:** ANALYTIC FIRST-PASS CHECKS COMPLETE; MODEL B NUMERICAL INTEGRATION NOT YET VERIFIED; CALENDAR CALIBRATION REMAINS OPEN  
 **Canon status:** Provisional technical results; creator approval remains required  
 **Central star:** SUN-1268, 1.000 solar mass  
 **Planetary model:** Star + eight planets, using the active Model B mass register  
@@ -18,12 +18,10 @@ Gate 2 checks whether the current eight-planet orbital layout is geometrically c
 
 1. The eight initial orbital ellipses do not radially overlap. Every adjacent pair has a positive perihelion-to-aphelion gap.
 2. Adjacent mutual-Hill spacings range from 7.98 to 59.55. The tightest pair is Planet V–Planet VI.
-3. A Newtonian point-mass integration of SUN-1268 plus all eight planets was run for 1,000 model years using a fixed 0.1-standard-day leapfrog timestep.
-4. No planetary close encounter or orbit crossing appeared in the sampled integration.
-5. Relative total-energy variation remained within approximately +3.05 × 10⁻⁹ / −3.38 × 10⁻⁹ over the run.
-6. The Jupiter/Saturn analogue pair is near the 5:2 period ratio; the Uranus/Neptune analogue pair is near 2:1. Candidate resonant angles remain bounded over this 1,000-year screen, but this is not enough to prove libration.
-7. The current 0.996290-AU Earth-2319 orbit has a two-body Keplerian period of approximately 363.22525 standard days using the Model B planet mass. This differs from the calendar's 128-year mean target of 363.222005 standard days.
-8. The repository's earlier 100-year apparent solar-longitude result of about 363.221996 standard days is close to the calendar target, but it is not the same quantity as the two-body sidereal Keplerian period. The earlier calibration must be reproduced with a common event definition before the semi-major axis is changed.
+3. The current 0.996290-AU Earth-2319 orbit has a two-body Keplerian period of approximately 363.225249 standard days using the Model B planet mass. This differs from the calendar's 128-year mean target of 363.222005 standard days.
+4. The repository's earlier 100-year apparent solar-longitude result of about 363.221996 standard days belongs to an earlier 0.88-Earth-mass model and is not validated for Model B.
+5. The available archive does not contain enough source code and initial-state data to reproduce that old 100-year result independently.
+6. The orbital period ratios identify 5:2 and near-2:1 commensurability candidates, but no resonance is confirmed for Model B.
 
 **Decision:** Keep the current orbital elements as the active test architecture. Do not declare final orbital stability or freeze the year calibration yet.
 
@@ -228,20 +226,11 @@ where \(R_{H,m}\) is the mutual Hill radius and \(\Delta\) is the orbital separa
 
 A period ratio near a rational number does not establish resonance. A true mean-motion resonance requires the appropriate critical resonant angle to librate rather than circulate. Resonance can also be affected by apsidal precession and three-body interactions.
 
-### 6.1 Preliminary critical-angle screen
+### 6.1 Resonance status
 
-From the 1,000-year integration:
-- The tested 5:2 critical-angle combinations for Planet V–Planet VI remained within bounded ranges over this interval, with angular spans around 2.79–3.54 radians.
-- The two tested 2:1 critical angles for Planet VII–Planet VIII varied over roughly 0.82–0.92 radians.
+The period ratios above identify candidate commensurabilities only. The previously written claims about bounded critical-angle spans were not supported by an archived Model B integration source, initial state and raw angle histories; those claims are withdrawn.
 
-These results show slow angular behaviour over the test interval. They do **not** prove permanent libration: a slowly circulating angle can look bounded over a short observation window. The resonance status is therefore **candidate / unresolved**.
-
-Next test:
-1. Extend the integration to at least 10,000 and then 100,000 years.
-2. Track every relevant first- and second-order critical angle.
-3. Use unwrapped angle histories and phase portraits.
-4. Repeat with nearby initial phases and slightly perturbed semi-major axes.
-5. Determine whether the angle truly librates, circulates or switches behaviour.
+**Current classification:** Planet V–Planet VI is near the 5:2 period ratio; Planet VII–Planet VIII is near 2:1. Neither is a confirmed resonance. Critical-angle integration and initial-condition sensitivity tests remain outstanding.
 
 ## 7. ADJACENT SYNODIC PERIODS
 
