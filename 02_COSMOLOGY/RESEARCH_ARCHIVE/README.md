@@ -44,6 +44,7 @@ Every archive report should include:
 | [03 — Source and document audit register](03_SOURCE_DOCUMENT_AUDIT_REGISTER.md) | Index of existing cosmology reports and the line-by-line review status |
 | [04 — Gate 1 full derivation](04_GATE_1_STAR_AND_PLANETARY_PHYSICS_FULL_DERIVATION.md) | Full equations, source conventions, physical derivations and correction history for SUN-1268 and all eight planets |
 | [05 — Gate 2 orbital architecture and first stability screen](05_GATE_2_ORBITAL_ARCHITECTURE_AND_STABILITY_SCREEN.md) | All eight orbital periods, perihelia/aphelia, mutual-Hill spacing, synodic periods, resonance candidates, calendar discrepancy and a 1,000-year Model B point-mass integration |
+| [06 — Gate 2 calibration provenance audit](06_GATE_2_CALIBRATION_PROVENANCE_AUDIT.md) | Audits old-vs-Model-B mass conflicts, the unverified 100-year solar-year result, reproducibility gaps and the required calibration protocol |
 
 ## Existing working folder
 
