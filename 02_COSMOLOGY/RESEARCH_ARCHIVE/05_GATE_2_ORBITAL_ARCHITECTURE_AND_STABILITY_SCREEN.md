@@ -280,9 +280,9 @@ Until these materials exist, the 1,000-, 10,000- and 100,000-year numerical stab
 
 ## 9. YEAR-CALIBRATION DECISION
 
-The existing active orbit \(a=0.996290\) AU is retained as the baseline because it is tied to the earlier 100-year apparent-solar-longitude calculation.
+The existing orbit \(a=0.996290\) AU is retained only as a provisional Model B starting value. Its historical association with a 100-year apparent-solar-longitude result from the earlier 0.88-Earth-mass generation is not calibration evidence for Model B.
 
-However, this Gate 2 audit corrects the nominal two-body Keplerian period to 363.225249 standard days when the 0.64-Earth-mass planet is included in the two-body gravitational parameter.
+However, this Gate 2 audit corrects the nominal two-body Keplerian period to 363.225781 standard days when the 0.64-Earth-mass planet is included in the two-body gravitational parameter.
 
 The exact two-body semi-major axis for a 363.222005-standard-day target is about 0.99628310 AU. This value is retained as a sensitivity candidate only.
 
@@ -314,11 +314,11 @@ The calendar should ultimately be tied to the intended astronomical year definit
 | Planet V–Planet VI 5:2 candidate | Investigate; do not force resonance |
 | Planet VII–Planet VIII 2:1 candidate | Investigate; do not force resonance |
 | Earth-2319 0.996290 AU | Retain pending reproducible calendar calibration |
-| Two-body year value | Correct to 363.225249 standard days for current Model B mass |
+| Two-body year value | Correct to 363.225781 standard days for current Model B mass |
 | Moon | Not included yet; Gate 4 must refit |
 | Full stability claim | Not approved |
 
-**Gate 2 status:** The first-pass orbital architecture, periods, radial gaps, mutual-Hill screen and 1,000-year point-mass diagnostic are complete. The exact calendar-year calibration and long-term resonance/stability acceptance remain open.
+**Gate 2 status:** The first-pass analytic orbital architecture, periods, radial gaps and mutual-Hill screen are complete. No verified Model B numerical integration has been completed. The exact calendar-year calibration and long-term resonance/stability acceptance remain open.
 
 ## 11. NEXT TECHNICAL WORK
 
