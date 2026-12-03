@@ -43,11 +43,11 @@ Every archive report should include:
 | [02 — Ten completion gates](02_TEN_COSMOLOGY_COMPLETION_GATES.md) | The ten remaining workstreams from physical architecture to naming-ready atlas |
 | [03 — Source and document audit register](03_SOURCE_DOCUMENT_AUDIT_REGISTER.md) | Index of existing cosmology reports and the line-by-line review status |
 | [04 — Gate 1 full derivation](04_GATE_1_STAR_AND_PLANETARY_PHYSICS_FULL_DERIVATION.md) | Full equations, source conventions, physical derivations and correction history for SUN-1268 and all eight planets |
-| [05 — Gate 2 orbital architecture and first stability screen](05_GATE_2_ORBITAL_ARCHITECTURE_AND_STABILITY_SCREEN.md) | All eight orbital periods, perihelia/aphelia, mutual-Hill spacing, synodic periods, resonance candidates, calendar discrepancy and a 1,000-year Model B point-mass integration |
+| [05 — Gate 2 orbital architecture and first stability screen](05_GATE_2_ORBITAL_ARCHITECTURE_AND_STABILITY_SCREEN.md) | Analytic periods, radial ranges, mutual-Hill spacing, synodic periods, resonance candidates and the corrected calibration status; no verified Model B N-body run claimed |
 | [06 — Gate 2 calibration provenance audit](06_GATE_2_CALIBRATION_PROVENANCE_AUDIT.md) | Audits old-vs-Model-B mass conflicts, the unverified 100-year solar-year result, reproducibility gaps and the required calibration protocol |
 
 
-| [06 — Gate 2 calibration provenance audit](06_GATE_2_CALIBRATION_PROVENANCE_AUDIT.md) | Audits old-vs-Model-B mass conflicts, the unverified 100-year solar-year result, reproducibility gaps and the required calibration protocol |
+
 | [Model B input manifest](MODEL_B_INPUT_MANIFEST.json) | Machine-readable star/planet masses, orbital elements, epoch, units and frame for the current initial-state build |
 | [Model B initial-state generator](MODEL_B_INITIAL_STATE_GENERATOR.py) | Python source that converts the orbital elements into a barycentric Cartesian state; this is not an N-body integrator |
 | [Model B initial Cartesian state](MODEL_B_INITIAL_CARTESIAN_STATE.csv) | Nine-body barycentric positions and velocities generated from the manifest |
