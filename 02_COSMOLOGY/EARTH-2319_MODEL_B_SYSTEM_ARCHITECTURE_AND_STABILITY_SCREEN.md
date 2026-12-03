@@ -1,5 +1,14 @@
 # EARTH-2319 — MODEL B SYSTEM ARCHITECTURE & STABILITY SCREEN
 
+> [!CAUTION]
+> **BASELINE RECONCILIATION REQUIRED — THIS DOCUMENT IS NOT THE CURRENT PROJECT EPHEMERIS.**
+>
+> This report was assembled before reconciling all later cosmology records in the repository. The project tracker and calibration audit show a more developed working baseline: Earth-2319 at approximately **0.996290 AU**, a calibrated 396-local-day civil year with leap intercalation, and an existing full-system lunar/J2 model whose candidate lunar distance is approximately **376,706 km**. This report's 0.989194-AU orbit, 363-standard-day sidereal assumption, and 336,109-km moon are from a separate earlier simplified baseline. **Do not merge these values into the active model or treat this report's 10,000-year screen as validation of the active leap/J2 system.**
+>
+> The planetary-only integration below is retained as a diagnostic comparison of Model A and Model B mass scaling under its stated assumptions. Its result is not a substitute for the repository's existing 10,000-year and 100,000-year leap/J2 stability work. The active model must be re-run with the exact registered orbital elements, reference epoch, Moon state vector, J2 convention and calendar calibration. Any conflicts must be reconciled before selecting final values.
+>
+> The Model B mass register and physical scaling are proposed independently of the orbital baseline. They still require comparison against the project's latest mass register before adoption. All values in this report remain proposals, not canon.
+
 **Department:** 02 — Cosmology  
 **Status:** TECHNICAL PROPOSAL — CREATOR REVIEW PENDING  
 **Canon status:** NOT APPROVED  
