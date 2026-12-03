@@ -45,6 +45,7 @@ Every archive report should include:
 | [04 — Gate 1 full derivation](04_GATE_1_STAR_AND_PLANETARY_PHYSICS_FULL_DERIVATION.md) | Full equations, source conventions, physical derivations and correction history for SUN-1268 and all eight planets |
 | [05 — Gate 2 orbital architecture and first stability screen](05_GATE_2_ORBITAL_ARCHITECTURE_AND_STABILITY_SCREEN.md) | Analytic periods, radial ranges, mutual-Hill spacing, synodic periods, resonance candidates and the corrected calibration status; no verified Model B N-body run claimed |
 | [06 — Gate 2 calibration provenance audit](06_GATE_2_CALIBRATION_PROVENANCE_AUDIT.md) | Audits old-vs-Model-B mass conflicts, the unverified 100-year solar-year result, reproducibility gaps and the required calibration protocol |
+| [07 — Gate 2 analytic arithmetic reconciliation](07_GATE_2_ANALYTIC_ARITHMETIC_RECONCILIATION.md) | Reconciles the Model B two-body period, calendar difference and diagnostic semi-major axis; explicitly separates arithmetic from unrun numerical validation |
 
 
 
