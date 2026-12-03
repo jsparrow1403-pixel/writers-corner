@@ -149,10 +149,10 @@ The Earth-2319 row has been updated to **0.996290 AU** following the 100-year fu
 
 The original period note above contains an incorrect two-body period value. Recalculation using the current Model B Earth-2319 mass (0.64 Earth masses), SUN-1268 mass (1.00 solar mass), and a = 0.996290 AU gives:
 
-- Two-body Keplerian period: **363.225249 standard days**.
-- Equivalent 22-hour local-day units: **396.245726 local days**.
+- Two-body Keplerian period: **363.225781 standard days**.
+- Equivalent 22-hour local-day units: **396.246307 local days**.
 - Calendar mean implied by 396 common days plus 31 intercalary days per 128 years: **363.222005 standard days**.
-- Difference: **0.0032435 standard days**, approximately **4 minutes 40 seconds per mean year**.
+- Difference: **0.0037759 standard days**, approximately **5 minutes 26 seconds per mean year**.
 
 The two-body semi-major axis corresponding exactly to the calendar mean is approximately **0.99628407 AU**. This is a diagnostic comparison only and is not approved as a replacement.
 
