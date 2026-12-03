@@ -183,3 +183,54 @@ These sources support the underlying physics. All Earth-2319 values remain propo
 ## 11. MASS-CORRECTED PERIOD REVIEW — LATEST REFERENCE
 
 The first version of this report used the massless-planet approximation (P^2=a^3). The planetary masses in the current planetary register are not all negligible, especially Planet V (220 Earth masses). A mass-corrected isolated two-body recalculation is now recorded in [EARTH-2319_ORBITAL_PERIOD_RECONCILIATION_AND_VISIBILITY_GEOMETRY.md](EARTH-2319_ORBITAL_PERIOD_RECONCILIATION_AND_VISIBILITY_GEOMETRY.md). **Use that newer report as the current period reference.** The tables above are retained as the original first-pass values for audit history; they are superseded for current numerical work.
+
+
+## 12. MODEL B MASS-CORRECTED PERIOD TABLE — CURRENT ANALYTIC REFERENCE
+
+**Audit date:** 2026-12-03  
+**Status:** Analytic two-body periods only; full-system numerical calibration remains open.
+
+The earlier mass-corrected review still used an inconsistent/rounded period set. The table below is recalculated consistently from the active Model B masses and the current semi-major axes. For each isolated star–planet pair, the gravitational parameter includes both the star and that planet:
+
+`P = 365.256363004 × sqrt[a³ / (Mstar + mplanet)]`
+
+where masses are in solar masses, (a) is in AU, and the period is in standard days. One Earth mass is taken as 3.0034896149 × 10⁻⁶ solar masses.
+
+| Body | a (AU) | Mass (Earth masses) | Period (standard days) | Equivalent 22-hour local days |
+|---|---:|---:|---:|---:|
+| Planet I | 0.39000 | 0.055274 | 88.959978 | 97.047248 |
+| Planet II | 0.70000 | 0.814999 | 213.916517 | 233.363473 |
+| Earth-2319 | 0.996290 | 0.640000 | 363.225249 | 396.245726 |
+| Planet IV | 1.52000 | 0.107447 | 684.483687 | 746.709477 |
+| Planet V | 5.20000 | 317.828361 | 4,329.080057 | 4,722.632789 |
+| Planet VI | 9.60000 | 95.160888 | 10,862.820042 | 11,850.349137 |
+| Planet VII | 19.20000 | 14.535738 | 30,728.414568 | 33,521.906802 |
+| Planet VIII | 30.10000 | 17.147737 | 60,316.530223 | 65,799.851153 |
+
+These are isolated two-body periods. They are not the measured periods of a fully interacting nine-body system. Mutual perturbations and secular evolution require numerical integration.
+
+### Corrected adjacent synodic periods
+
+Using the above nominal two-body periods:
+
+| Adjacent pair | Synodic period (standard days) | Equivalent 22-hour local days |
+|---|---:|---:|
+| Planet I–Planet II | 152.293018 | 166.137838 |
+| Planet II–Earth-2319 | 520.397429 | 567.706286 |
+| Earth-2319–Planet IV | 773.899539 | 844.254043 |
+| Planet IV–Planet V | 813.035074 | 886.947353 |
+| Planet V–Planet VI | 7,197.411851 | 7,851.722019 |
+| Planet VI–Planet VII | 16,802.781171 | 18,330.306732 |
+| Planet VII–Planet VIII | 62,641.074128 | 68,335.717230 |
+
+### Earth-2319 calendar comparison
+
+For the current 396-common-day plus 31-leap-days-per-128-years proposal:
+- Mean civil year = 396.2421875 local days.
+- Mean duration = 363.222005 standard days.
+- Current isolated two-body period = 363.225249 standard days.
+- Difference = approximately 0.0032435 standard day (4 minutes 40 seconds) per mean year.
+
+The old 100-year apparent-solar-longitude value of about 363.221996 standard days was calculated under an earlier 0.88-Earth-mass configuration. It is not a Model B result and must not be used as its calibration without a new integration.
+
+**Use this Section 12 table instead of the earlier Section 3 table for the current Model B analytic baseline.** The older table is retained for provenance only.
