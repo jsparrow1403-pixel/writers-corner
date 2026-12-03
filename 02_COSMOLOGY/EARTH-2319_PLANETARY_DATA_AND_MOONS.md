@@ -2,219 +2,321 @@
 
 **Project:** Writer's Corner  
 **Department:** 02 — Cosmology  
-**Document Status:** DRAFT — Calculated proposal  
-**Canon Status:** PROPOSAL — Awaiting creator review  
-**Central star:** SUN-1268 (creator-designated name; near-solar G2V star)  
-**Units:** Earth masses, Earth radii, Earth surface gravity, astronomical units (AU), kilometres and Earth-standard days unless stated otherwise.
+**Document status:** ACTIVE WORKING REGISTER — Gate 1  
+**Canon status:** Model B selected as working architecture; numerical values remain proposals pending creator review  
+**Central star:** SUN-1268  
+**Physical reference:** NASA/JPL Solar System Dynamics — Planetary Physical Parameters  
+**Data convention:** JPL mean radius for volume/density and escape-velocity calculations; JPL equatorial radius and equatorial gravity reported separately.
+
+> **Model B is now the active construction model.** Earth-2319 has 80% of Earth's mean radius and 64% of Earth's mass. The other seven planets initially retain the mass and size of their real Solar System analogues. Do not mix this register with the historical 0.94-radius / 0.88-mass Earth-2319 model or the earlier custom-reduced giant-planet masses.
 
 ---
 
-## 1. CALCULATION BASIS
+## 1. GATE 1 — PURPOSE AND COMPLETION CRITERIA
 
-The initial planetary architecture uses:
-- Central star mass: **1.00 solar mass**.
-- Central star luminosity: **1.00 solar luminosity**.
-- Eight major planets.
-- Low-eccentricity, broadly coplanar orbits for long-term stability.
-- Earth-2319 common civil year: 396 local solar days; proposed leap year: 397 local solar days.
-- 100-year mean apparent solar-longitude cycle: approximately 363.221996 Earth-standard days (396.242177 local days).
-- Earth-2319 solar day: **22 hours**.
-- Earth-2319 common civil year: **396 local solar days**, divided into two 32-day, eight 33-day and two 34-day months; a 397th intercalary day is inserted under the proposed 128-year rule.
+This register establishes the star and physical properties of all eight major planets before the next orbital-stability recalculation.
 
-For a star with one solar mass, Kepler's third law in Solar System units is:
+Gate 1 covers:
+- Star mass, luminosity, radius, spectral type and age assumption.
+- Planetary classification, mean/equatorial radius, diameter, mass and density.
+- Surface gravity and escape velocity.
+- Sidereal rotation and axial obliquity.
+- The special Earth-2319 scale and gravity calculation.
+- A consistent source and unit convention.
 
+Gate 1 does **not** settle:
+- Orbital elements, long-term stability or resonance behaviour (Gate 2 and Gate 5).
+- Atmospheric composition, climate or surface pressure.
+- Internal structure and magnetic dynamo (Gate 3).
+- Satellite populations, rings, dwarf planets and small-body masses (Gates 4 and 6–9).
+
+## 2. MODEL B RULES
+
+### 2.1 Selective scaling
+
+Let Earth's mean radius be (R_E=6,371.0084) km and Earth's mass be (M_E=5.97217\times10^{24}) kg, using the JPL physical-parameter table.
+
+Earth-2319 is defined for this working model as:
 [
-P^2 = a^3
+R_{2319}=0.80R_E
+]
+[
+M_{2319}=0.64M_E
 ]
 
-where (P) is the orbital period in Earth years and (a) is the orbital semi-major axis in AU. The listed distances are orbital semi-major axes (average orbital scale), not fixed instantaneous distances. Real orbital distances vary slightly along each ellipse.
-
-The orbital periods below are calculated from the proposed semi-major axes using the near-solar stellar mass. Values are rounded; they are not observational measurements.
-
----
-
-## 2. EARTH-2319 — PROPOSED PHYSICAL PARAMETERS
-
-| Property | Proposed value |
-|---|---:|
-| Mean diameter | 11,977 km |
-| Mean radius | 5,989 km |
-| Mass | 0.88 Earth masses |
-| Mass in kilograms | (5.26 	imes 10^{24}) kg |
-| Mean density | Approximately 5.84 g/cm³ |
-| Surface gravity | 0.996 g (approximately 9.77 m/s²) |
-| Solar day | 22 hours |
-| Sidereal rotation period | Approximately 21 h 56 min 40 s |
-| Axial tilt | 23.5° |
-| Orbital eccentricity | 0.0167 |
-| Semi-major axis | 0.996290 AU |
-| Mean distance from star | 149.043 million km |
-| Periapsis distance | Approximately 146.554 million km |
-| Apoapsis distance | Approximately 151.532 million km |
-| Keplerian two-body orbital period at 0.996290 AU | Approximately 363.225598 Earth-standard days |
-| 100-year mean apparent solar-longitude cycle | Approximately 363.221996 Earth-standard days |
-| Common civil year | 396 local solar days |
-| Leap civil year | 397 local solar days |
-
-### Why these dimensions?
-The creator established that Earth-2319 has a smaller diameter than Earth, but had not selected its mass or gravity. The proposed radius is 94% of Earth's radius and its mass is 88% of Earth's mass. This combination gives surface gravity close to Earth's while producing a slightly higher mean density.
-
-This is physically possible as a composition choice, though the planet's internal structure and iron/silicate ratio should be examined in a later geophysics pass.
-
-### Stellar energy received
-At 0.996290 AU from a one-solar-luminosity star, Earth-2319 receives approximately **1.00746 times Earth's present solar irradiance** at the top of the atmosphere, averaged for the same orbital geometry. This is close to Earth-like and does not by itself require a radically different atmosphere.
-
----
-
-## 3. EIGHT-PLANET REGISTER
-
-The labels are temporary. Names will be developed after the project's language and naming rules are established.
-
-| Order | Type | Semi-major axis | Mean distance | Orbital period | Mass | Radius | Surface gravity | Rotation proposal |
-|---:|---|---:|---:|---:|---:|---:|---:|---|
-| I | Rocky | 0.39 AU | 58.34 million km | 88.96 Earth days | 0.055 M⊕ | 0.38 R⊕ | 0.38 g | 58.6 Earth days, prograde |
-| II | Rocky | 0.70 AU | 104.72 million km | 213.92 Earth days | 0.65 M⊕ | 0.88 R⊕ | 0.84 g | 34 Earth hours, prograde |
-| III — Earth-2319 | Terrestrial | 0.996290 AU | 149.043 million km | 363.225598 Earth days (Keplerian); 363.221992-day mean apparent solar-longitude cycle | 0.88 M⊕ | 0.94 R⊕ | 0.996 g | 22-hour solar day |
-| IV | Rocky | 1.52 AU | 227.39 million km | 684.48 Earth days | 0.18 M⊕ | 0.56 R⊕ | 0.57 g | 25 Earth hours, prograde |
-| V | Gas giant | 5.20 AU | 777.91 million km | 4,331.15 Earth days | 220 M⊕ | 10.8 R⊕ | 1.89 g* | 10.5 Earth hours, prograde |
-| VI | Gas giant | 9.60 AU | 1,436.14 million km | 10,864.37 Earth days | 85 M⊕ | 9.4 R⊕ | 0.96 g* | 11.2 Earth hours, prograde |
-| VII | Ice giant | 19.20 AU | 2,872.28 million km | 30,729.09 Earth days | 15 M⊕ | 3.9 R⊕ | 0.99 g* | 17 Earth hours, retrograde |
-| VIII | Ice giant | 30.10 AU | 4,502.90 million km | 60,318.08 Earth days | 17 M⊕ | 4.0 R⊕ | 1.06 g* | 16 Earth hours, prograde |
-
-*For giant planets, the quoted gravity is an approximate reference-level gravity based on the adopted radius. It is not gravity at a solid surface; gas and ice giants do not have an ordinary solid surface like Earth.
-
-### Orbital periods in Earth-2319 calendar-day equivalents
-For comparison with Earth-2319's 22-hour day, the approximate orbital periods correspond to:
-- Planet I: 97.05 Earth-2319 day-length units.
-- Planet II: 233.36.
-- Earth-2319: 396.
-- Planet IV: 746.71.
-- Planet V: 4,724.89.
-- Planet VI: 11,852.04.
-- Planet VII: 33,522.64.
-- Planet VIII: 65,801.55.
-
-These are conversions into 22-hour units, not the number of local days experienced on each other planet.
-
-### Rotation caveat
-The rotation periods for planets other than Earth-2319 are first-pass design values. Their axial tilts, atmospheric circulation, seasons, moon interactions and possible spin-orbit resonances need a later consistency review. Planet VII's retrograde spin is intentional as a possible distinctive feature, but is not required by the orbital model.
-
----
-
-## 4. EARTH-2319'S MOON — WORKING LABEL: MOON
-
-A single large natural satellite is proposed for Earth-2319.
-
-| Property | Proposed value |
-|---|---:|
-| Number of major moons | 1 |
-| Mean diameter | Approximately 3,474 km |
-| Mass | Approximately 0.0123 Earth masses |
-| Calibrated semi-major axis in 100-year point-mass model | Approximately 376,706 km |
-| Orbital eccentricity | 0.055 |
-| Keplerian periapsis estimate at e = 0.055 | Approximately 355,974 km |
-| Keplerian apoapsis estimate at e = 0.055 | Approximately 397,438 km |
-| Mean geocentric sidereal-longitude cycle in 100-year model | Approximately 27.9253 Earth-standard days |
-| Sidereal cycle in local-day units | Approximately 30.4640 local days |
-| Mean synodic phase cycle in 100-year model | 30.2499996 Earth-standard days (32.9999996 local days) |
-| Rotation | Synchronous / tidally locked (same face generally toward planet) |
-
-### Why the lunar cycle matches the calendar
-Earth-2319 completes one orbit around its star in 396 local solar days. The Moon's mean phase cycle remains a provisional target of approximately 33 local solar days. Individual conjunction-to-conjunction intervals vary. The common civil year uses two 32-day, eight 33-day and two 34-day months, with a separate leap day under the proposed 128-year rule. Lunar phase alignment must be recalculated against the revised orbital year.
-
-This gives:
-
+Therefore:
 [
-12 	imes 33 = 396	ext{ local days}
+R_{2319}=5,096.80672\text{ km}
+]
+[
+D_{2319}=10,193.61344\text{ km}
+]
+[
+M_{2319}=3.8221888\times10^{24}\text{ kg}
 ]
 
-The revised 100-year full-system point-mass model calibrates the lunar semi-major axis to approximately **376,706 km** for a mean synodic interval of 30.2499996 Earth-standard days (32.9999996 local days). The same report gives a measured mean geocentric sidereal-longitude cycle of approximately 27.9253 Earth-standard days (30.4640 local days). These replace the historical 376,681 km calibration from the former 363-day orbital model. A small discrepancy remains between the directly measured sidereal-longitude cycle and the value inferred from the mean synodic and solar cycles; the different averaging definitions must be reconciled before adopting a definitive lunar ephemeris. See the 100-Year Lunar N-Body Recalibration Report for model scope and limitations.
+The equatorial radius is also scaled by 0.8:
+[
+R_{eq,2319}=0.8(6,378.1366)=5,102.50928\text{ km}
+]
+and the equatorial diameter is 10,205.01856 km.
 
-### Tides
-A Moon with roughly lunar mass at this distance can create substantial tides, with the exact strength depending on the planet's oceans, coastlines, seafloor geometry and orbital inclination. The four ocean meeting points and unusual ocean colours are not explained by this lunar model; those remain separate worldbuilding and research topics.
+### 2.2 Why 0.64 Earth masses?
 
----
+Surface gravity at a given radius is:
+[
+g=\frac{GM}{R^2}
+]
 
-## 5. MOONS OF THE OTHER PLANETS
+Relative to Earth:
+[
+\frac{g_{2319}}{g_E}=\frac{0.64}{0.80^2}=1
+]
 
-The first system architecture reserves natural satellites for the giant planets and smaller moons for selected rocky planets.
+So the selected radius/mass combination gives approximately Earth-like surface gravity, before allowing for differences in shape, rotation and internal mass distribution.
 
-Provisional satellite plan:
-- Planet I: no major moon.
-- Planet II: one small moon.
-- Earth-2319: one major moon.
-- Planet IV: two small moons.
-- Planet V: a large satellite family and a ring system.
-- Planet VI: a large satellite family and a prominent ring system.
-- Planet VII: several medium and small moons; faint rings are possible.
-- Planet VIII: several small moons.
+Mean density scales as mass divided by volume:
+[
+\frac{\rho_{2319}}{\rho_E}=\frac{0.64}{0.80^3}=1.25
+]
 
-Exact counts, names, masses, orbital distances and moon compositions are deliberately left for a dedicated satellite catalogue. These details should be selected after checking Hill spheres, tidal evolution and long-term orbital stability.
+Using JPL's Earth mean density of 5.5134 g/cm³:
+[
+\rho_{2319}=6.89175\text{ g/cm}^3
+]
 
----
+This is a **25% higher mean density than Earth**. It is a demanding but not automatically impossible geophysical design. Gate 3 must determine whether a plausible iron-rich interior, core fraction, mantle, heat budget and magnetic dynamo can produce it.
 
-## 6. DWARF PLANETS
+### 2.3 What Model B does to the other planets
 
-The system should contain multiple dwarf planets, not just the eight major planets.
+The seven non-home planets initially keep the physical parameters of their Solar System analogues:
+- Planet I — Mercury analogue.
+- Planet II — Venus analogue.
+- Planet IV — Mars analogue.
+- Planet V — Jupiter analogue.
+- Planet VI — Saturn analogue.
+- Planet VII — Uranus analogue.
+- Planet VIII — Neptune analogue.
 
-Proposed distribution:
-- One large dwarf-planet candidate in the main asteroid belt.
-- At least three major trans-Neptunian dwarf-planet candidates in the Kuiper belt.
-- Additional smaller icy bodies in the scattered disk.
+This is a starting physical register, not a claim that their orbits, atmospheres, moons or histories must be identical to our Solar System. Their masses may be adjusted later only if the full-system dynamical tests demonstrate a need, and any adjustment must be documented.
 
-A dwarf planet must be treated as a distinct category from a major planet and a small asteroid. Final classification, masses, dimensions, orbital inclinations and names remain to be set in the small-body catalogue.
+## 3. SUN-1268 — CENTRAL STAR
 
----
-
-## 7. ASTEROID, COMET AND METEOR REGIONS
-
-| Region | Proposed range | Main contents |
+| Property | Working value | Status / explanation |
 |---|---:|---|
-| Main asteroid belt | 2.2–3.4 AU | Rocky and metallic asteroids; dwarf-planet candidate |
-| Kuiper belt | 35–55 AU | Icy bodies, dwarf planets and comet reservoirs |
-| Scattered outer disk | 55–2,000 AU (working) | Distant icy bodies on elongated orbits |
-| Oort-like cloud | 2,000–100,000 AU (working) | Distant, roughly spherical comet reservoir |
+| Stellar class | G2V | Near-solar main-sequence star |
+| Mass | 1.000 solar mass | Retained from active repository baseline |
+| Mass in kg | ~1.98847 × 10³⁰ kg | Solar reference value |
+| Radius | 1.000 solar radius | Working assumption |
+| Radius in km | ~695,700 km | Solar reference value |
+| Luminosity | 1.000 solar luminosity | Working assumption |
+| Effective temperature | ~5,772 K | Solar reference analogue |
+| Colour | Yellow-white | Consistent with G-type photosphere |
+| Multiplicity | Single star | Keeps planetary architecture simpler |
+| Age | ~4.6 billion years | Provisional solar-age analogue |
+| Activity | Ordinary mature main-sequence star | No extreme activity assumed |
 
-The Oort-like cloud is a theoretical outer-system feature, not a directly observed shell. Its exact boundaries are uncertain even in the real Solar System.
+**Decision:** Retain the one-solar-mass, one-solar-luminosity star from the existing project baseline. The later 0.98-solar-mass comparison is treated as a sensitivity experiment, not the active baseline.
+
+**Caution:** Mass, luminosity, radius and temperature are related by stellar evolution and cannot be selected independently without limit. The values above intentionally use a solar twin as the baseline. If the star's age or composition is later changed substantially, a consistent stellar-evolution model should update all four quantities together.
+
+## 4. MASTER PHYSICAL REGISTER — ALL EIGHT PLANETS
+
+All masses, radii, densities, rotation periods, equatorial gravities and escape velocities for the seven analogue planets are taken from the JPL physical-parameter table. Earth-2319 is calculated from the Model B scale.
+
+| Order / body | Analogue / class | Mean diameter (km) | Equatorial diameter (km) | Mass (Earth masses) | Mass (10²⁴ kg) | Mean density (g/cm³) |
+|---|---|---:|---:|---:|---:|---:|
+| Planet I | Mercury / rocky | 4,878.8 | 4,881.06 | 0.055274 | 0.330103 | 5.4289 |
+| Planet II | Venus / rocky | 12,103.6 | 12,103.6 | 0.814999 | 4.86731 | 5.2430 |
+| Earth-2319 | Earth / terrestrial | **10,193.61** | **10,205.02** | **0.640000** | **3.822189** | **6.8917** |
+| Planet IV | Mars / rocky | 6,779.0 | 6,792.38 | 0.107447 | 0.641691 | 3.9340 |
+| Planet V | Jupiter / gas giant | 139,822 | 142,984 | 317.828361 | 1,898.125 | 1.3262 |
+| Planet VI | Saturn / gas giant | 116,464 | 120,536 | 95.160888 | 568.317 | 0.6871 |
+| Planet VII | Uranus / ice giant | 50,724 | 51,118 | 14.535738 | 86.8099 | 1.2700 |
+| Planet VIII | Neptune / ice giant | 49,244 | 49,528 | 17.147737 | 102.4092 | 1.6380 |
+
+**Radius convention:** Mean radius is the radius of a sphere with the same volume as the planet. Equatorial radius is the radius at the equator. Giant planets are noticeably oblate, so their equatorial and mean diameters are not interchangeable. Density is calculated from total mass and the volume corresponding to mean radius.
+
+### 4.1 Gravity and escape velocity
+
+| Body | Equatorial gravity (m/s²) | Gravity (Earth = 1) | Escape velocity (km/s) | Interpretation |
+|---|---:|---:|---:|---|
+| Planet I | 3.70 | 0.378 | 4.25 | Low-gravity rocky world |
+| Planet II | 8.87 | 0.905 | 10.36 | Near-Earth gravity, dense rocky world |
+| Earth-2319 | **~9.80** | **~1.000** | **~10.01** | Earth-like surface gravity, lower escape speed |
+| Planet IV | 3.71 | 0.378 | 5.03 | Mars-like low-gravity world |
+| Planet V | 24.79 | 2.530 | 60.20 | Gravity quoted at the equatorial reference level; no solid surface |
+| Planet VI | 10.44 | 1.065 | 36.09 | Gravity quoted at the equatorial reference level; no solid surface |
+| Planet VII | 8.87 | 0.905 | 21.38 | Gravity quoted at the equatorial reference level; no solid surface |
+| Planet VIII | 11.15 | 1.138 | 23.56 | Gravity quoted at the equatorial reference level; no solid surface |
+
+The Earth-gravity comparison uses JPL's Earth equatorial gravity of 9.80 m/s². For Earth-2319, the equatorial radius is scaled by 0.8 and mass by 0.64, so the first-order equatorial gravity remains the same. Its escape velocity is lower because escape velocity scales as (sqrt{M/R}), giving (sqrt{0.64/0.80}=0.8944) of Earth's escape velocity.
+
+**Important distinction:** Escape velocity is not the same as atmospheric retention. Atmospheric retention also depends on gas molecular mass, upper-atmosphere temperature, stellar activity, magnetic environment, impacts and geological replenishment. Earth-2319's atmosphere is examined in Gate 3.
+
+## 5. ROTATION AND AXIAL TILT REGISTER
+
+Rotation periods below are sidereal rotation periods: one spin relative to distant stars. A negative sign indicates retrograde rotation relative to the adopted prograde convention. Axial obliquity is measured relative to the perpendicular to the orbital plane.
+
+| Body | Sidereal rotation period | Approx. hours | Axial tilt / obliquity | Spin sense | Working treatment |
+|---|---:|---:|---:|---|---|
+| Planet I | +58.6462 Earth days | +1,407.51 h | 0.034° | Prograde | Mercury analogue |
+| Planet II | −243.018 Earth days | −5,832.43 h | 177.36° | Retrograde | Venus analogue |
+| Earth-2319 | **~0.9143591 Earth days** | **21 h 56 min 40.6 s** | **23.44°** | Prograde | 22-hour mean solar day |
+| Planet IV | +1.02595676 Earth days | +24.62296 h | 25.19° | Prograde | Mars analogue |
+| Planet V | +0.41354 Earth days | +9.92496 h | 3.13° | Prograde | Jupiter analogue |
+| Planet VI | +0.44401 Earth days | +10.65624 h | 26.73° | Prograde | Saturn analogue |
+| Planet VII | −0.71833 Earth days | −17.23992 h | 97.77° | Retrograde / extreme obliquity | Uranus analogue |
+| Planet VIII | +0.67125 Earth days | +16.1100 h | 28.32° | Prograde | Neptune analogue |
+
+The seven analogue planets inherit their reference spin and obliquity as initial physical proposals. They can be changed later if story/world requirements demand it, but changes must be tested against angular-momentum history, satellite tides, seasons and climate.
+
+### 5.1 Earth-2319: 22-hour solar day versus sidereal rotation
+
+The 22-hour day is a **mean solar day**, not the rotation period relative to distant stars. Because Earth-2319 also orbits SUN-1268, its prograde sidereal rotation must be slightly shorter.
+
+Using the active repository's 100-year mean apparent solar-longitude cycle as the first approximation, (P_{year}=363.221996) standard Earth days:
+
+[
+\frac{1}{P_{sid}}=\frac{1}{P_{solar}}+\frac{1}{P_{year}}
+]
+
+with (P_{solar}=22/24) standard Earth days, giving:
+[
+P_{sid}\approx0.9143591\text{ days}=21\text{ h }56\text{ min }40.6\text{ s}
+]
+
+This is the correct first-order conversion for a prograde planet. The final value will be refined with the actual apparent-solar-day definition and integrated orbit.
+
+### 5.2 Axial tilt and seasons
+
+Earth-2319's 23.44° tilt is retained as a near-Earth starting choice. It provides a familiar seasonal mechanism. The final climate and seasonal severity will also depend on:
+- Orbital eccentricity.
+- Precession of the rotational axis.
+- Atmospheric composition and pressure.
+- Ocean heat transport and land distribution.
+- Cloud, ice and surface albedo.
+- Solar luminosity and stellar activity.
+
+The 27-sector celestial grid is a sky-coordinate framework; it does not determine axial tilt or seasons.
+
+## 6. EARTH-2319 PHYSICAL CONSEQUENCES
+
+### 6.1 Compact but dense terrestrial planet
+
+The selected Model B values imply:
+- Mean radius: 5,096.807 km.
+- Mean diameter: 10,193.613 km.
+- Mass: 3.82219 × 10²⁴ kg.
+- Mean density: 6.8917 g/cm³.
+- Equatorial surface gravity: approximately 9.80 m/s².
+- Escape velocity: approximately 10.01 km/s.
+
+This creates a smaller planet with familiar surface gravity, but it does not create an Earth clone. Lower escape velocity and higher mean density affect atmosphere retention, interior pressure, tectonics and long-term thermal evolution.
+
+### 6.2 Interior implications — unresolved, not assumed
+
+A 25% density increase over Earth cannot be explained by merely shrinking Earth's materials uniformly. The planet likely requires a different bulk composition and/or a different distribution of heavy elements.
+
+Gate 3 must examine at least:
+1. Iron-core mass fraction and core radius.
+2. Silicate mantle composition and pressure-dependent density.
+3. Core light elements and liquid/solid state.
+4. Radiogenic heat inventory and secular cooling.
+5. Moment of inertia and rotational flattening.
+6. Magnetic dynamo viability.
+7. Volcanic and tectonic heat transport.
+
+No core radius, magnetic-field strength or tectonic regime is fixed in this Gate 1 register.
+
+### 6.3 Stellar energy at the current orbit
+
+The active orbital register currently places Earth-2319 at (a=0.996290) AU around a one-solar-luminosity star, with (e=0.0167).
+
+At the semi-major axis, the inverse-square irradiance factor is:
+[
+S/S_E=1/a^2\approx1.00746
+]
+
+The orbit-averaged inverse-square factor, including eccentricity, is approximately:
+[
+\langle S\rangle/S_E=\frac{1}{a^2\sqrt{1-e^2}}\approx1.00760
+]
+
+So the first-order mean incident stellar energy is about **0.76% higher than Earth's present solar reference**. This is a geometric flux calculation, not a climate simulation. The orbital baseline itself remains subject to Gate 2's calibration audit.
+
+## 7. IMPORTANT CORRECTIONS TO THE OLD REGISTER
+
+The former working document used a different physical design:
+- Earth-2319: 0.94 Earth radii and 0.88 Earth masses.
+- Planet II: 0.65 Earth masses.
+- Planet IV: 0.18 Earth masses.
+- Planet V: 220 Earth masses.
+- Planet VI: 85 Earth masses.
+
+Those are now **historical pre-Model-B values**. They are preserved in:
+`RESEARCH_ARCHIVE/HISTORICAL_PLANETARY_DATA_AND_MOONS_PRE_MODEL_B.md`.
+
+The new Model B register uses the analogue masses for all seven non-home planets and 0.64 Earth masses for Earth-2319. Do not carry forward old Hill radii, resonance spacing, lunar calibrations, satellite stability results or J₂ values without recalculation.
+
+## 8. GATE 1 STATUS
+
+| Subtask | Status | Result |
+|---|---|---|
+| Select working star baseline | COMPLETE — proposal | 1.00 solar mass, luminosity and radius; G2V |
+| Establish Model B scale | COMPLETE — proposal | 0.80 Earth radius, 0.64 Earth mass |
+| Include all eight planets | COMPLETE — proposal | Mercury through Neptune analogues, Venus included |
+| Standardise physical data | COMPLETE — proposal | JPL mean/equatorial radius convention |
+| Calculate mass and density register | COMPLETE — proposal | All eight bodies tabulated |
+| Calculate gravity and escape velocity | COMPLETE — proposal | All eight bodies tabulated |
+| Set spin and obliquity references | COMPLETE — proposal | Analogue values; Earth-2319 sidereal conversion derived |
+| Validate Earth-2319 interior | OPEN — Gate 3 | Requires geophysical model |
+| Validate stellar evolution consistency | OPEN — sensitivity check | Solar-twin baseline retained |
+| Validate orbital stability with new masses | OPEN — Gates 2 and 5 | Must rerun all integrations |
+
+**Gate 1 is complete as a consistent reference register, not as final canon or proof of habitability.** The mass/radius inputs are now ready to be passed to Gate 2 and Gate 5. Geophysical and dynamical validation remain separate gates.
+
+## 9. REPRODUCIBLE CALCULATION NOTES
+
+Constants and formulae:
+- Gravitational constant: (G=6.67430\times10^{-11}\text{ m}^3\text{ kg}^{-1}\text{ s}^{-2}).
+- Earth mass: (5.97217\times10^{24}\) kg.
+- Earth mean radius: 6,371.0084 km.
+- Earth equatorial radius: 6,378.1366 km.
+- Density: (ho=M/(4\pi R_{mean}^3/3)).
+- Equatorial gravity approximation: (g_{eq}=GM/R_{eq}^2); JPL's published equatorial gravity is used for the seven analogue planets.
+- Escape speed: (v_{esc}=\sqrt{2GM/R_{mean}}).
+- Mass in Earth units: (M/M_E).
+- Earth-2319's Model B scale: (R/R_E=0.8), (M/M_E=0.64).
+
+The table is intentionally not a complete planetary ephemeris. Orbital periods, semi-major axes, eccentricities, inclinations and angular phases remain in the orbital-element and orbital-period registers and will be reconciled under Gate 2.
+
+## 10. SOURCES AND REFERENCES
+
+### Primary source — planetary physical parameters
+
+1. NASA/JPL Solar System Dynamics, **Planetary Physical Parameters**: https://ssd.jpl.nasa.gov/planets/phys_par.html  
+   Used for equatorial radius, mean radius, mass, bulk density, sidereal rotation period, equatorial gravity and escape velocity. JPL defines mean radius as the radius of a sphere with equivalent volume and equatorial gravity as gravitational acceleration at the equator. The page also documents the underlying references for its physical values.
+
+2. NASA/NSSDC, **Planetary Fact Sheet — Metric**: https://nssdc.gsfc.nasa.gov/planetary/factsheet/  
+   Independent cross-check for planetary mass, diameter, density, gravity, escape velocity, rotation, axial tilt and orbital reference values.
+
+3. NASA/NSSDC, **Planetary Fact Sheet Notes**: https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html  
+   Used for the definition of obliquity to orbit and the distinction between retrograde Venus rotation and the usual prograde convention.
+
+### Constants and stellar reference
+
+4. NASA/JPL Solar System Dynamics, **Astrodynamic Parameters**: https://ssd.jpl.nasa.gov/astro_par.html  
+   Used for the astronomical unit, Julian year, gravitational constant and related standard astrodynamic constants.
+
+5. NASA Sun overview: https://science.nasa.gov/sun/  
+   General reference for solar properties and the Sun as a G-type main-sequence star.
+
+### Scope note
+
+These sources provide real Solar System reference measurements and physical definitions. They do not prove that a fictional system with these values will remain stable, that Earth-2319's interior is viable, or that the proposed star's full evolutionary history matches every adopted value. Those questions are addressed in later gates.
 
 ---
 
-## 8. IMPORTANT SCIENTIFIC LIMITATIONS
-
-1. The orbital table uses a one-solar-mass star and Kepler's third law. Full numerical integration would be needed to test long-term stability over billions of years.
-2. Low eccentricities and broadly aligned orbital planes are assumed, but exact eccentricities, inclinations and long-term resonances are not yet specified.
-3. Planetary masses and radii for the seven non-home planets are design choices, not outputs forced by the calendar.
-4. Giant-planet gravity values refer to adopted reference radii, not solid surfaces.
-5. Planetary rotation rates are proposed independently and need further spin-history checks.
-6. The Moon's orbit is selected to align its synodic phase cycle with the 33-day calendar month. Tidal evolution over geological time should be checked later.
-7. The system's detailed climate, seasons and atmospheric circulation require separate modelling.
-
----
-
-## 9. SCIENTIFIC REFERENCES
-
-- NASA — Orbits and Kepler's Laws: https://science.nasa.gov/solar-system/orbits-and-keplers-laws/
-- NASA JPL — Exploring Exoplanets with Kepler: https://www.jpl.nasa.gov/edu/resources/lesson-plan/exploring-exoplanets-with-kepler/
-- NASA — Gravity and Mechanics: https://science.nasa.gov/learn/basics-of-space-flight/chapter3-3/
-- ESA — Small Objects in the Solar System: https://www.esa.int/media/Small_objects_in_the_solar_system
-- NASA — Solar System Facts: https://science.nasa.gov/solar-system/solar-system-facts/
-
----
-
-**End of document.**  
-**Status reminder:** This is a calculated proposal. Creator review is required before it becomes approved canon.
-
-
-## 10. LEAP-YEAR RECALCULATION STATUS
-
-The common civil year remains 396 local days, with a 397th intercalary day under the proposed 128-year rule (31 leap days per cycle). The mean astronomical-year target is 396.2422 local days. The initial 0.996295-AU / 363.2220167-day first-order estimate is historical and superseded by the 100-year model below. Do not treat the former 376,681 km lunar value or its derived precession rates as current.
-
-
-## 11. 100-YEAR LEAP-MODEL RECALIBRATION
-
-The Earth-2319 semi-major axis is now provisionally 0.996290 AU, calibrated against a 100-year Newtonian point-mass integration of the star, eight planets and Moon. The model's mean apparent solar-longitude cycle is 363.221996 Earth-standard days (396.242177 local days). The Moon's newly calibrated semi-major axis is approximately 376,706 km, yielding a 30.2499996-Earth-day mean synodic cycle (32.9999996 local days) over 1,207 sampled lunations. See [100-Year Full-System Lunar Recalibration](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md). Axial precession, tides and oblateness remain excluded.
-
-
-### Orbital-period reference update
-
-The previous Keplerian period listed for EARTH-2319 (363.21927 Earth days) did not follow from the current semi-major axis of 0.996290 AU under the one-solar-mass two-body formula. Recalculation gives **363.225598 Earth days**. The 100-year interacting model's mean apparent solar-longitude cycle remains **363.221992 Earth days**; these are distinct quantities and the small difference is being investigated. The full eight-planet orbital-period table, asteroid-belt orbital range and pairwise synodic estimates are in [EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md](EARTH-2319_PLANETARY_ORBITAL_PERIODS_AND_SYNODIC_CYCLES.md).
+**End of active Gate 1 planetary register.**  
+**Next:** Gate 2 — orbital architecture reconciliation, Keplerian periods, orbital crossings, mutual Hill spacing and the 1-year versus 100-year solar-longitude calibration.
