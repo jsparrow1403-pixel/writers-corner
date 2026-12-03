@@ -46,6 +46,12 @@ Every archive report should include:
 | [05 — Gate 2 orbital architecture and first stability screen](05_GATE_2_ORBITAL_ARCHITECTURE_AND_STABILITY_SCREEN.md) | All eight orbital periods, perihelia/aphelia, mutual-Hill spacing, synodic periods, resonance candidates, calendar discrepancy and a 1,000-year Model B point-mass integration |
 | [06 — Gate 2 calibration provenance audit](06_GATE_2_CALIBRATION_PROVENANCE_AUDIT.md) | Audits old-vs-Model-B mass conflicts, the unverified 100-year solar-year result, reproducibility gaps and the required calibration protocol |
 
+
+| [06 — Gate 2 calibration provenance audit](06_GATE_2_CALIBRATION_PROVENANCE_AUDIT.md) | Audits old-vs-Model-B mass conflicts, the unverified 100-year solar-year result, reproducibility gaps and the required calibration protocol |
+| [Model B input manifest](MODEL_B_INPUT_MANIFEST.json) | Machine-readable star/planet masses, orbital elements, epoch, units and frame for the current initial-state build |
+| [Model B initial-state generator](MODEL_B_INITIAL_STATE_GENERATOR.py) | Python source that converts the orbital elements into a barycentric Cartesian state; this is not an N-body integrator |
+| [Model B initial Cartesian state](MODEL_B_INITIAL_CARTESIAN_STATE.csv) | Nine-body barycentric positions and velocities generated from the manifest |
+
 ## Existing working folder
 
 The main reports remain in `../` (the parent `02_COSMOLOGY` directory). Historical and diagnostic files are retained there until their status is explicitly updated. This archive does not replace them.
