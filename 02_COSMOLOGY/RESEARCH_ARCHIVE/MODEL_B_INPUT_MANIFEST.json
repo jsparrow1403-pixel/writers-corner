@@ -2,8 +2,8 @@
   "model": "Model B selective scaling",
   "epoch": "Proposed Year 1 Day 1 northern vernal equinox; fictional epoch; absolute time standard unresolved",
   "central_star": {"name": "SUN-1268", "mass_solar": 1.0},
-  "units": {"length": "AU", "time": "Julian year", "mass": "solar mass", "velocity": "AU per Julian year"},
-  "G_AU3_solar_mass_JY2": 39.47841760435743,
+  "units": {"length": "AU", "time": "Gaussian dynamical year (~365.256898 standard days)", "mass": "solar mass", "velocity": "AU per Gaussian dynamical year"},
+  "G_AU3_solar_mass_GY2": 39.47841760435743,
   "earth_mass_in_solar_masses": 0.0000030034896149156,
   "coordinate_frame": "Right-handed ecliptic frame; XY plane is Earth-2319 reference orbital plane; +X is vernal-equinox direction; +Y is 90 degrees east along ecliptic; +Z is north",
   "bodies": [
