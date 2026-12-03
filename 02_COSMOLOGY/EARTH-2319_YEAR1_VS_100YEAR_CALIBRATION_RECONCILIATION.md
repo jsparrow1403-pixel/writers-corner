@@ -21,8 +21,8 @@ The first-year run and the 100-year reports do not currently agree on the first 
 Using one consistent nominal solar gravitational parameter and Earth-2319's proposed mass:
 
 - At 0.996290 AU, the isolated two-body period is **363.225781 Earth-standard days** (recalculated from the active Model B mass and Gaussian time convention).
-- At 0.996283355861 AU, it is approximately **363.222734 Earth-standard days** under the same convention.
-- The difference is approximately **0.003047 day**, or **4.39 minutes**.
+- At 0.996283355861 AU, it is approximately **363.222148 Earth-standard days** under the same convention.
+- The difference is approximately **0.003633 day**, or **5.23 minutes**.
 
 The first-year return differs from the 100-year report's first-year return by approximately **0.524464 Earth-standard day**, or **0.57214 local day**.
 
