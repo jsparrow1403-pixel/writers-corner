@@ -2,7 +2,7 @@
 
 **Purpose:** Preserve the full reasoning behind the cosmology project so every result can be audited, reproduced, challenged and corrected without losing prior work.
 
-**Status:** ARCHIVE OPEN — line-by-line audit in progress  
+**Status:** ARCHIVE OPEN — Gate 1 reference register completed; downstream validation in progress  
 **Canon status:** Research records and proposals only; Creator's Law remains in force.  
 **Working architecture direction:** Model B — selective scaling, pending complete revalidation against the repository's active baseline.
 
@@ -42,6 +42,7 @@ Every archive report should include:
 | [01 — Baseline reconciliation audit](01_BASELINE_RECONCILIATION_AUDIT.md) | Explains the conflicting model generations and establishes the corrected Model B starting register |
 | [02 — Ten completion gates](02_TEN_COSMOLOGY_COMPLETION_GATES.md) | The ten remaining workstreams from physical architecture to naming-ready atlas |
 | [03 — Source and document audit register](03_SOURCE_DOCUMENT_AUDIT_REGISTER.md) | Index of existing cosmology reports and the line-by-line review status |
+| [04 — Gate 1 full derivation](04_GATE_1_STAR_AND_PLANETARY_PHYSICS_FULL_DERIVATION.md) | Full equations, source conventions, physical derivations and correction history for SUN-1268 and all eight planets |
 
 ## Existing working folder
 
