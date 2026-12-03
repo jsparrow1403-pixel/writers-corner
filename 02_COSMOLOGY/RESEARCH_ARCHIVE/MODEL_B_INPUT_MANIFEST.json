@@ -1,0 +1,23 @@
+{
+  "model": "Model B selective scaling",
+  "epoch": "Proposed Year 1 Day 1 northern vernal equinox; fictional epoch; absolute time standard unresolved",
+  "central_star": {"name": "SUN-1268", "mass_solar": 1.0},
+  "units": {"length": "AU", "time": "Julian year", "mass": "solar mass", "velocity": "AU per Julian year"},
+  "G_AU3_solar_mass_JY2": 39.47841760435743,
+  "earth_mass_in_solar_masses": 0.0000030034896149156,
+  "coordinate_frame": "Right-handed ecliptic frame; XY plane is Earth-2319 reference orbital plane; +X is vernal-equinox direction; +Y is 90 degrees east along ecliptic; +Z is north",
+  "bodies": [
+    {"name":"Planet I","mass_earth":0.055274,"a_AU":0.39,"e":0.02,"i_deg":0.7,"Omega_deg":35,"omega_deg":110,"M0_deg":35},
+    {"name":"Planet II","mass_earth":0.814999,"a_AU":0.7,"e":0.025,"i_deg":1.1,"Omega_deg":82,"omega_deg":245,"M0_deg":118},
+    {"name":"Earth-2319","mass_earth":0.64,"a_AU":0.99629,"e":0.0167,"i_deg":0,"Omega_deg":0,"omega_deg":102,"M0_deg":76.1331},
+    {"name":"Planet IV","mass_earth":0.107447,"a_AU":1.52,"e":0.035,"i_deg":1.6,"Omega_deg":140,"omega_deg":35,"M0_deg":250},
+    {"name":"Planet V","mass_earth":317.828361,"a_AU":5.2,"e":0.045,"i_deg":1,"Omega_deg":210,"omega_deg":160,"M0_deg":75},
+    {"name":"Planet VI","mass_earth":95.160888,"a_AU":9.6,"e":0.035,"i_deg":2,"Omega_deg":260,"omega_deg":300,"M0_deg":190},
+    {"name":"Planet VII","mass_earth":14.535738,"a_AU":19.2,"e":0.05,"i_deg":1.2,"Omega_deg":320,"omega_deg":70,"M0_deg":320},
+    {"name":"Planet VIII","mass_earth":17.147737,"a_AU":30.1,"e":0.04,"i_deg":1.8,"Omega_deg":15,"omega_deg":220,"M0_deg":15}
+  ],
+  "initial_state_construction": "Solve Kepler equation for eccentric anomaly; construct each planet's heliocentric state with star-plus-planet two-body gravitational parameter; rotate perifocal coordinates by Rz(Omega) Rx(i) Rz(omega); shift all nine bodies into the system barycentric position and velocity frame.",
+  "scope": "Star plus eight planets only. Moon, other satellites, J2, tides, general relativity, asteroids and other small bodies excluded. This is a state generator, not an N-body integrator.",
+  "limitations": ["Orbital elements are proposed design inputs, not observations.","The absolute epoch/time standard remains unresolved.","The reference frame is fixed; axial/equinox precession is excluded.","The earlier 100-year apparent-solar-year result belongs to an older mass generation and is not reproduced by this manifest."],
+  "output_file": "MODEL_B_INITIAL_CARTESIAN_STATE.csv"
+}
