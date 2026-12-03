@@ -190,47 +190,44 @@ The first version of this report used the massless-planet approximation (P^2=a^3
 **Audit date:** 2026-12-03  
 **Status:** Analytic two-body periods only; full-system numerical calibration remains open.
 
-The earlier mass-corrected review still used an inconsistent/rounded period set. The table below is recalculated consistently from the active Model B masses and the current semi-major axes. For each isolated star–planet pair, the gravitational parameter includes both the star and that planet:
+The previous mass-corrected review used an inconsistent time conversion. The values below consistently use the solar gravitational parameter and the AU to define the Gaussian dynamical year, approximately 365.256898359 standard days. For each isolated star–planet pair:
 
-`P = 365.256363004 × sqrt[a³ / (Mstar + mplanet)]`
+`P = 365.256898359 × sqrt[a³ / (Mstar + mplanet)]`
 
-where masses are in solar masses, (a) is in AU, and the period is in standard days. One Earth mass is taken as 3.0034896149 × 10⁻⁶ solar masses.
+where masses are in solar masses and (a) is in AU. One Earth mass is taken as 3.0034896149 × 10⁻⁶ solar masses.
 
 | Body | a (AU) | Mass (Earth masses) | Period (standard days) | Equivalent 22-hour local days |
 |---|---:|---:|---:|---:|
-| Planet I | 0.39000 | 0.055274 | 88.959978 | 97.047248 |
-| Planet II | 0.70000 | 0.814999 | 213.916517 | 233.363473 |
-| Earth-2319 | 0.996290 | 0.640000 | 363.225249 | 396.245726 |
-| Planet IV | 1.52000 | 0.107447 | 684.483687 | 746.709477 |
-| Planet V | 5.20000 | 317.828361 | 4,329.080057 | 4,722.632789 |
-| Planet VI | 9.60000 | 95.160888 | 10,862.820042 | 11,850.349137 |
-| Planet VII | 19.20000 | 14.535738 | 30,728.414568 | 33,521.906802 |
-| Planet VIII | 30.10000 | 17.147737 | 60,316.530223 | 65,799.851153 |
+| Planet I | 0.39000 | 0.055274 | 88.960108 | 97.047391 |
+| Planet II | 0.70000 | 0.814999 | 213.916831 | 233.363815 |
+| Earth-2319 | 0.996290 | 0.640000 | 363.225781 | 396.246307 |
+| Planet IV | 1.52000 | 0.107447 | 684.484690 | 746.710571 |
+| Planet V | 5.20000 | 317.828361 | 4,329.086402 | 4,722.639711 |
+| Planet VI | 9.60000 | 95.160888 | 10,862.835964 | 11,850.366506 |
+| Planet VII | 19.20000 | 14.535738 | 30,728.459607 | 33,521.955935 |
+| Planet VIII | 30.10000 | 17.147737 | 60,316.618629 | 65,799.947595 |
 
-These are isolated two-body periods. They are not the measured periods of a fully interacting nine-body system. Mutual perturbations and secular evolution require numerical integration.
+These are isolated two-body periods. They are not measured periods of the fully interacting nine-body system.
 
 ### Corrected adjacent synodic periods
 
-Using the above nominal two-body periods:
-
 | Adjacent pair | Synodic period (standard days) | Equivalent 22-hour local days |
 |---|---:|---:|
-| Planet I–Planet II | 152.293018 | 166.137838 |
-| Planet II–Earth-2319 | 520.397429 | 567.706286 |
-| Earth-2319–Planet IV | 773.899539 | 844.254043 |
-| Planet IV–Planet V | 813.035074 | 886.947353 |
-| Planet V–Planet VI | 7,197.411851 | 7,851.722019 |
-| Planet VI–Planet VII | 16,802.781171 | 18,330.306732 |
-| Planet VII–Planet VIII | 62,641.074128 | 68,335.717230 |
+| Planet I–Planet II | 152.293242 | 166.138082 |
+| Planet II–Earth-2319 | 520.398192 | 567.707118 |
+| Earth-2319–Planet IV | 773.900674 | 844.255280 |
+| Planet IV–Planet V | 813.036265 | 886.948653 |
+| Planet V–Planet VI | 7,197.422400 | 7,851.733528 |
+| Planet VI–Planet VII | 16,802.805798 | 18,330.333598 |
+| Planet VII–Planet VIII | 62,641.165940 | 68,335.817390 |
 
 ### Earth-2319 calendar comparison
 
-For the current 396-common-day plus 31-leap-days-per-128-years proposal:
-- Mean civil year = 396.2421875 local days.
-- Mean duration = 363.222005 standard days.
-- Current isolated two-body period = 363.225249 standard days.
-- Difference = approximately 0.0032435 standard day (4 minutes 40 seconds) per mean year.
+- Mean civil year from 396 common days plus 31 intercalary days per 128 years = 396.2421875 local days = 363.222005 standard days.
+- Current isolated two-body period = 363.225781 standard days.
+- Difference = approximately 0.0037759 standard day, or 5 minutes 26 seconds per mean year.
+- A two-body semi-major axis matching the target exactly would be approximately 0.99628310 AU.
 
-The old 100-year apparent-solar-longitude value of about 363.221996 standard days was calculated under an earlier 0.88-Earth-mass configuration. It is not a Model B result and must not be used as its calibration without a new integration.
+The last value is a diagnostic sensitivity calculation only, not an approved replacement. The old 100-year apparent-solar-longitude result was produced with an earlier 0.88-Earth-mass model and is not a Model B calibration.
 
-**Use this Section 12 table instead of the earlier Section 3 table for the current Model B analytic baseline.** The older table is retained for provenance only.
+**Use this Section 12 table instead of the earlier tables for the current Model B analytic baseline.** Older tables remain for provenance only.
