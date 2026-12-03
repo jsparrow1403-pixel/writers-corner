@@ -1,0 +1,62 @@
+# EARTH-2319 COSMOLOGY — RESEARCH ARCHIVE
+
+**Purpose:** Preserve the full reasoning behind the cosmology project so every result can be audited, reproduced, challenged and corrected without losing prior work.
+
+**Status:** ARCHIVE OPEN — line-by-line audit in progress  
+**Canon status:** Research records and proposals only; Creator's Law remains in force.  
+**Working architecture direction:** Model B — selective scaling, pending complete revalidation against the repository's active baseline.
+
+## Why this folder exists
+
+The main `02_COSMOLOGY` directory is the working reference. It should make the current state easy to understand. This archive is the detailed record behind it.
+
+Every archive report should include:
+1. The question being answered.
+2. Creator-established inputs and design constraints.
+3. External scientific references and what each source supports.
+4. Definitions, equations, units and constants.
+5. Step-by-step derivations.
+6. Input tables and reference epoch.
+7. Numerical method, integrator, timestep, duration and tolerances.
+8. Results, uncertainty and limitations.
+9. Conflicts with earlier reports.
+10. Decision status: accepted working value, proposal, historical, superseded or unresolved.
+11. Reproduction instructions and file locations.
+12. What must happen next.
+
+## Archive rules
+
+- Never silently overwrite historical calculations.
+- Never call an analytical estimate an N-body simulation.
+- Never call a short numerical screen proof of billion-year stability.
+- Every numerical output must identify the exact mass set, orbital elements, epoch, force model, timestep and integrator.
+- A result from a different model generation must not be blended into the current model.
+- All eight planets must appear in every complete planetary register. Venus / Planet II must never be omitted.
+- Final astronomical names remain deferred until the physical blueprint is complete.
+- Creator approval is required before proposals become canon.
+
+## Archive index
+
+| File | Purpose |
+|---|---|
+| [01 — Baseline reconciliation audit](01_BASELINE_RECONCILIATION_AUDIT.md) | Explains the conflicting model generations and establishes the corrected Model B starting register |
+| [02 — Ten completion gates](02_TEN_COSMOLOGY_COMPLETION_GATES.md) | The ten remaining workstreams from physical architecture to naming-ready atlas |
+| [03 — Source and document audit register](03_SOURCE_DOCUMENT_AUDIT_REGISTER.md) | Index of existing cosmology reports and the line-by-line review status |
+
+## Existing working folder
+
+The main reports remain in `../` (the parent `02_COSMOLOGY` directory). Historical and diagnostic files are retained there until their status is explicitly updated. This archive does not replace them.
+
+## Current authoritative caution
+
+The recent file `EARTH-2319_MODEL_B_SYSTEM_ARCHITECTURE_AND_STABILITY_SCREEN.md` is a simplified comparison from a different baseline. It is **not** the current active orbital model and its 10,000-year run must not be cited as validation of the leap-year/J₂ Model B system. See the reconciliation audit before using any number from it.
+
+## Reference sources
+
+- JPL planetary physical parameters: https://ssd.jpl.nasa.gov/planets/phys_par.html
+- JPL Horizons manual: https://ssd.jpl.nasa.gov/horizons/manual.html
+- JPL Horizons API: https://ssd-api.jpl.nasa.gov/doc/horizons.html
+- IAU 2006 planet and dwarf-planet definition: https://www.iau.org/static/resolutions/Resolution_GA26-5-6.pdf
+- NASA Solar System overview: https://science.nasa.gov/solar-system/
+
+**Archive principle:** If a result cannot be traced to its inputs and method, it is not ready to become a reference value.
