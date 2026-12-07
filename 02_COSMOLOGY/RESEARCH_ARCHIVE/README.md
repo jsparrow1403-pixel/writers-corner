@@ -2,9 +2,9 @@
 
 **Purpose:** Preserve the full reasoning behind the cosmology project so every result can be audited, reproduced, challenged and corrected without losing prior work.
 
-**Status:** ARCHIVE OPEN — Gate 1 reference register completed; downstream validation in progress  
+**Status:** ARCHIVE OPEN — consolidated cosmos blueprint assembled; first-pass geophysics, satellite/ring and small-body architecture added; detailed validation remains in progress  
 **Canon status:** Research records and proposals only; Creator's Law remains in force.  
-**Working architecture direction:** Model B — selective scaling, pending complete revalidation against the repository's active baseline.
+**Working architecture direction:** Model B — selective scaling; old 0.88-Earth-mass lunar calibration is historical and not valid for active Model B.
 
 ## Why this folder exists
 
@@ -46,6 +46,9 @@ Every archive report should include:
 | [05 — Gate 2 orbital architecture and first stability screen](05_GATE_2_ORBITAL_ARCHITECTURE_AND_STABILITY_SCREEN.md) | Analytic periods, radial ranges, mutual-Hill spacing, synodic periods, resonance candidates and the corrected calibration status; no verified Model B N-body run claimed |
 | [06 — Gate 2 calibration provenance audit](06_GATE_2_CALIBRATION_PROVENANCE_AUDIT.md) | Audits old-vs-Model-B mass conflicts, the unverified 100-year solar-year result, reproducibility gaps and the required calibration protocol |
 | [07 — Gate 2 analytic arithmetic reconciliation](07_GATE_2_ANALYTIC_ARITHMETIC_RECONCILIATION.md) | Reconciles the Model B two-body period, calendar difference and diagnostic semi-major axis; explicitly separates arithmetic from unrun numerical validation |
+| [Earth-2319 geophysical model — first pass](EARTH-2319_GEOPHYSICAL_MODEL_FIRST_PASS.md) | Two-layer density screen, core/mantle estimates, dynamo feasibility, rotation parameter and atmosphere-mass implications |
+| [Moon systems and ring architecture — first pass](EARTH-2319_MOON_SYSTEMS_AND_RING_ARCHITECTURE_FIRST_PASS.md) | Hill-sphere screening for all eight planets, satellite-family architecture and ring constraints |
+| [Asteroid, dwarf-planet and comet architecture](EARTH-2319_ASTEROID_DWARF_PLANET_AND_COMET_ARCHITECTURE.md) | Small-body populations, dwarf-planet analogue periods, resonance candidates and formation framework |
 
 
 
