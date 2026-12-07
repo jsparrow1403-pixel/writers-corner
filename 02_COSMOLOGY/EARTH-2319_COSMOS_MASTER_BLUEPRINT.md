@@ -248,7 +248,7 @@ With e = 0.055, the Moon's angular diameter is approximately:
 - **0.540° at pericentre** — slightly larger than the star's apparent disk, allowing total solar eclipses when alignment is central.
 - **0.483° at apocentre** — smaller than the star's disk, allowing annular solar eclipses.
 
-Therefore Earth-2319 can experience both total and annular solar eclipses, as well as partial eclipses. Lunar eclipses are also possible when the Moon passes through the planet's shadow near full phase. Eclipses do not occur every month because the lunar orbit is inclined; they cluster in eclipse seasons around node alignments.
+Disk-size geometry makes total or annular eclipses possible in principle at suitable lunar distances, but that does not guarantee the Moon reaches a node at the right time. The first-year interacting ten-body screen finds **two partial solar-eclipse candidates and no lunar eclipse**; neither solar event is central, so neither is total nor annular. The closest full-Moon alignment misses the estimated umbra. See **RESEARCH_ARCHIVE/EARTH-2319_YEAR_1_ECLIPSE_GEOMETRY_SCREEN.md**. A later-year total, annular or lunar eclipse remains possible as nodal and apsidal geometry evolves.
 
 ### 5.7 Tidal forcing comparison
 
@@ -433,8 +433,8 @@ The consolidated architecture is arranged in this order:
 6. **Rings** — first-pass giant-planet ring architecture and fluid Roche-limit screens complete; particle distributions, masses, edges and shepherd moons remain open.
 7. **Asteroid architecture** — first-pass belt, Trojan, near-Earth object and Centaur families defined.
 8. **Dwarf planets and comets** — five analogue placements and Keplerian periods calculated; resonance candidates and outer reservoirs documented.
-9. **Celestial calendar and navigation** — leap-cycle arithmetic and two-body season lengths calculated; interacting-system Year 1 station events calculated; apparent ephemeris, eclipse tables and reference meridian remain open.
-10. **Celestial atlas and naming** — 27-sector framework, epoch sky snapshot and interacting-system station events assembled; local background-star catalogue and complete numerical daily CSV remain open. Names follow only after these are completed.
+9. **Celestial calendar and navigation** — 63/256 leap-cycle arithmetic and interacting-system Year 1 station events calculated; first-year eclipse geometry screened (two partial solar candidates, no lunar eclipse); apparent-position corrections, contact times and reference meridian remain open.
+10. **Celestial atlas and naming** — 27-sector framework, epoch sky snapshot, interacting-system station events and compact 10-day sample assembled; the full daily CSV, local background-star catalogue and apparent sky atlas remain open. Names follow only after these are completed.
 
 This order is deliberate: finish the physical system first, then its observable sky, then names. No naming task should delay the physical architecture.
 
@@ -469,4 +469,4 @@ These sources ground the Solar System reference architecture and physical laws. 
 
 No proposal becomes canon merely because it appears in this document. The creator retains final authority.
 
-**Next detailed task:** generate and commit the numerical Year 1 ephemeris CSV from the archived ten-body generator, add apparent-position corrections and eclipse windows, define the local background-star catalogue, and run a longer-term stability screen. Only after these remaining physical/observational tasks are resolved should we begin naming. Long-term stability remains a verification track; no unsupported stability claim is accepted.
+**Next detailed task:** generate and commit the full daily Year 1 ephemeris CSV from the archived ten-body generator; add light-time/aberration and observer corrections; refine eclipse contact times; define the local background-star catalogue; and extend the long-term stability screen. The compact 10-day sample and first-year eclipse geometry screen are already archived. Only after the remaining physical/observational tasks and a final consistency audit should we begin naming. Long-term stability remains a verification track; no unsupported stability claim is accepted.
