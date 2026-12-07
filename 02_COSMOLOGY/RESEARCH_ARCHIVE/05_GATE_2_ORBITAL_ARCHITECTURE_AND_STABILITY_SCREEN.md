@@ -110,30 +110,24 @@ The result is converted using 365.256898359 standard days per Gaussian dynamical
 
 The local-day column is a unit conversion only: one 22-hour local day equals 22/24 standard days. It does not mean these planets have 22-hour rotations.
 
-### 3.3 Earth-2319 year discrepancy
+### 3.3 Earth-2319 year and calendar comparison — active Model B
 
-The calendar proposal is:
-- 396 local days in a common civil year.
-- 31 intercalary days over a 128-year cycle.
-- Mean local year = \(396+31/128=396.2421875\) local days.
-- Mean standard-day duration = \(396.2421875×22/24=363.222005208\) standard days.
+The current civil-calendar proposal is:
+- 396 local days in a common year.
+- 63 intercalary days over a 256-year cycle.
+- Mean local year = `396 + 63/256 = 396.24609375` local days.
+- Mean standard-day duration = `396.24609375 × 22/24 = 363.225585938` standard days.
 
 For the current Earth-2319 semi-major axis and mass:
-- Two-body Keplerian period = 363.225781 standard days.
-- Difference from calendar mean = 0.0037759 standard days.
-- Difference in clock time = approximately 5 minutes 26 seconds per mean year.
+- Two-body Keplerian period = **363.225781 standard days**.
+- Equivalent local-day count = **396.246307 local days**.
+- Difference from the leap-cycle mean = approximately **16.85 seconds per year**.
 
-If the target were a purely two-body sidereal orbital period of 363.222005 standard days, the corresponding semi-major axis would be approximately:
+This is a close practical calendar approximation. The final seasonal calendar must track the tropical year (equinox-to-equinox), not simply the isolated two-body sidereal period.
 
-\[
-a_{\rm 2body,target}\approx0.99628407\ {\rm AU}
-\]
+The earlier 100-year full-system apparent solar-longitude result near 363.221996 standard days is retired. It came from a superseded 0.88-Earth-mass Earth-2319 model and is not valid calibration evidence for active Model B.
 
-That is a diagnostic candidate, not an approved replacement.
-
-The previously reported 100-year full-system apparent solar-longitude result near 363.221996 standard days is historical and invalid for active Model B because it used the superseded 0.88-Earth-mass Earth-2319 model. It must not be used as a calibration value.
-
-**Calibration decision:** Keep 0.996290 AU as the active provisional orbit. A fresh Model B tropical-year integration remains open; the old 100-year apparent-solar result is retired.
+**Calibration decision:** Keep 0.996290 AU as the active provisional orbit. A new Model B apparent-solar/tropical-year integration remains open; do not use the old 100-year output or its first-year event table.
 
 ## 4. PERIHELION, APHELION AND INITIAL ORBIT-CROSSING SCREEN
 
