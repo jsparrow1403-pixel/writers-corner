@@ -247,6 +247,37 @@ The orbit-averaged inverse-square factor, including eccentricity, is approximate
 
 So the first-order mean incident stellar energy is about **0.76% higher than Earth's present solar reference**. This is a geometric flux calculation, not a climate simulation. The orbital baseline itself remains subject to Gate 2's calibration audit.
 
+## 6.4 EARTH-2319 MOON — ACTIVE MODEL B FIRST-PASS REGISTER
+
+The earlier full-system lunar calibration at approximately 376,706 km belongs to the superseded 0.88-Earth-mass model. It is historical and must not be used for active Model B.
+
+The active Model B first-pass analytic lunar values are:
+
+| Property | Working value | Basis |
+|---|---:|---|
+| Mass ratio to Earth-2319 | 0.0123 | Earth–Moon analogue |
+| Mass | 4.7013 × 10²² kg | Calculated from 0.0123 × Earth-2319 mass |
+| Mass in Earth masses | 0.007872 | Calculated |
+| Mean density | ~3.34 g/cm³ | Lunar-like assumption |
+| Mean diameter | ~2,995 km | Mass and density scaling |
+| Semi-major axis | ~336,424 km | Two-body solution for 33-local-day synodic target |
+| Eccentricity | 0.055 | Working lunar analogue |
+| Pericentre | ~317,921 km | a(1−e) |
+| Apocentre | ~354,928 km | a(1+e) |
+| Sidereal period | ~27.9244 standard days | Synodic/sidereal relation |
+| Synodic period | 30.25 standard days = 33 local days | Design target |
+| Inclination | ~5.1° to orbital reference plane | Working analogue; plane convention must be maintained |
+
+The orbit is inside the approximate Earth-2319 prograde Hill-sphere screening limit of 629,000 km and comfortably outside the rough fluid Roche limit of about 16,000 km. These are first-pass checks, not a full coupled integration.
+
+The lunar apparent diameter ranges approximately from 0.483° at apocentre to 0.540° at pericentre. SUN-1268's apparent diameter varies approximately from 0.526° at Earth-2319 aphelion to 0.544° at perihelion. The ranges overlap: both total and annular solar eclipses are geometrically possible, depending on the simultaneous planet-star distance, lunar distance and node alignment. This is a geometry screen, not an eclipse ephemeris.
+
+The simple lunar tidal-forcing scale is about 96% of the present Earth–Moon lunar contribution. Actual tide heights depend on ocean basins, coastlines, depth and resonance.
+
+Detailed equations and the satellite/ring architecture are recorded in:
+- `RESEARCH_ARCHIVE/EARTH-2319_MOON_SYSTEMS_AND_RING_ARCHITECTURE_FIRST_PASS.md`
+- `EARTH-2319_COSMOS_MASTER_BLUEPRINT.md`
+
 ## 7. IMPORTANT CORRECTIONS TO THE OLD REGISTER
 
 The former working document used a different physical design:
@@ -272,9 +303,9 @@ The new Model B register uses the analogue masses for all seven non-home planets
 | Calculate mass and density register | COMPLETE — proposal | All eight bodies tabulated |
 | Calculate gravity and escape velocity | COMPLETE — proposal | All eight bodies tabulated |
 | Set spin and obliquity references | COMPLETE — proposal | Analogue values; Earth-2319 sidereal conversion derived |
-| Validate Earth-2319 interior | OPEN — Gate 3 | Requires geophysical model |
+| Earth-2319 interior first-pass model | COMPLETE — first-pass proposal | Two-layer density screen; full EOS/thermal validation remains open |
 | Validate stellar evolution consistency | OPEN — sensitivity check | Solar-twin baseline retained |
-| Validate orbital stability with new masses | OPEN — Gates 2 and 5 | Must rerun all integrations |
+| Validate orbital stability with new masses | OPEN — Gates 2 and 5 | Two-year numerical integrity screen only; long-term stability remains open |
 
 **Gate 1 is complete as a consistent reference register, not as final canon or proof of habitability.** The mass/radius inputs are now ready to be passed to Gate 2 and Gate 5. Geophysical and dynamical validation remain separate gates.
 
@@ -320,5 +351,5 @@ These sources provide real Solar System reference measurements and physical defi
 
 ---
 
-**End of active Gate 1 planetary register.**  
-**Next:** Gate 2 — orbital architecture reconciliation, Keplerian periods, orbital crossings, mutual Hill spacing and the 1-year versus 100-year solar-longitude calibration.
+**End of active planetary physical register.**  
+**Next:** Detailed Model B orbital and satellite validation; long-term stability and tropical-year calibration remain open.
