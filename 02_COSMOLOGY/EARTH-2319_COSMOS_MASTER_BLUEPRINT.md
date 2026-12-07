@@ -235,6 +235,39 @@ These are screening estimates, not a full three-body lunar stability integration
 - The mass ratio and distance imply broadly Earth-like lunar tidal forcing at first order, but actual tides depend on basin geometry, ocean depth and coastline shape.
 - The planet's long-term spin evolution depends on tidal history; a 22-hour day is a design starting point, not proof of a specific ancient Moon-forming history.
 
+### 5.5 First-pass orbit shape and inclination
+
+Use a modestly elliptical orbit rather than a perfectly circular one:
+- Eccentricity: **0.055** (working analogue to the real Moon).
+- Inclination: **approximately 5.1°** to Earth-2319's orbital plane (working analogue; the final reference plane and nodal geometry must be stated consistently).
+- Mean semi-major axis: **336,424 km**.
+- Approximate pericentre: **317,921 km**.
+- Approximate apocentre: **354,928 km**.
+
+These are osculating two-body estimates. Solar perturbations, precession and tides make the actual orbit vary over time.
+
+### 5.6 Eclipse geometry
+
+At the mean orbital distance:
+- Moon's angular diameter: approximately **0.510°**.
+- SUN-1268's angular diameter from Earth-2319: approximately **0.535°**.
+
+With e = 0.055, the Moon's angular diameter is approximately:
+- **0.540° at pericentre** — slightly larger than the star's apparent disk, allowing total solar eclipses when alignment is central.
+- **0.483° at apocentre** — smaller than the star's disk, allowing annular solar eclipses.
+
+Therefore Earth-2319 can experience both total and annular solar eclipses, as well as partial eclipses. Lunar eclipses are also possible when the Moon passes through the planet's shadow near full phase. Eclipses do not occur every month because the lunar orbit is inclined; they cluster in eclipse seasons around node alignments.
+
+### 5.7 Tidal forcing comparison
+
+A simple first-order lunar tidal-forcing scale is proportional to lunar mass divided by orbital distance cubed. Compared with Earth's Moon:
+
+`(M_m/M_{Moon}) / (a_m/a_{Moon})^3 ≈ 0.64 / (336424/384400)^3 ≈ 0.96`
+
+So the proposed Moon produces roughly **96% of the present Earth–Moon lunar tidal forcing** in this simplified comparison. That is a useful Earth-like starting point. It does not predict actual tide heights, which depend on ocean depth, basin shape, coastlines, resonance and the star's tidal contribution.
+
+The proposed satellite orbit is therefore a good first-pass match for the setting: slightly closer, smaller, with a 33-local-day synodic cycle and broadly familiar tidal and eclipse behaviour.
+
 ## 6. OTHER PLANETARY MOONS
 
 Use real Solar System moon families as the starting template. Do not invent exact moon counts until individual satellite orbits are chosen and tested.
