@@ -347,6 +347,20 @@ These are reference orbital distances from our Solar System, not locked Earth-23
 - **Oort-like comet reservoir:** a distant, roughly spherical comet cloud is a plausible Solar System analogue, but its exact existence and structure in this fictional system are a proposal, not a direct consequence of the current eight-planet calculation.
 - **Comets:** short-period and long-period families, with trajectories altered by planetary perturbations and passing stars.
 
+## 8.1 DWARF PLANET AND COMET ARCHITECTURE
+
+The first-pass small-body layout is now recorded in **RESEARCH_ARCHIVE/EARTH-2319_ASTEROID_DWARF_PLANET_AND_COMET_ARCHITECTURE.md**.
+
+| Analogue | Reference orbit (AU) | Keplerian period (years) | Region |
+|---|---:|---:|---|
+| Ceres-like | 2.77 | 4.61 | Main asteroid belt |
+| Pluto-like | 39.48 | 248.08 | Resonant Kuiper belt; 3:2 candidate |
+| Haumea-like | 43.13 | 283.25 | Kuiper belt; 12:7 candidate |
+| Makemake-like | 45.79 | 309.85 | Classical Kuiper belt |
+| Eris-like | 67.67 | 556.67 | Scattered/distant trans-Neptunian region |
+
+The periods are isolated Keplerian estimates. Pluto-like and Haumea-like resonance candidates are not confirmed until their resonant critical angles are integrated. Main-belt asteroids, Trojans, near-Earth objects, Centaurs, the Kuiper belt, scattered disk and an Oort-like comet reservoir are now defined as the small-body families.
+
 ## 9. ROTATION, TILT, SEASONS AND THE CELESTIAL SKY
 
 ### 9.1 Earth-2319 spin and tilt
