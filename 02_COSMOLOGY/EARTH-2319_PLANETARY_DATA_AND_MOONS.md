@@ -270,7 +270,7 @@ The active Model B first-pass analytic lunar values are:
 
 The orbit is inside the approximate Earth-2319 prograde Hill-sphere screening limit of 629,000 km and comfortably outside the rough fluid Roche limit of about 16,000 km. These are first-pass checks, not a full coupled integration.
 
-The lunar apparent diameter ranges approximately from 0.483° at apocentre to 0.540° at pericentre. SUN-1268's apparent diameter varies approximately from 0.526° at Earth-2319 aphelion to 0.544° at perihelion. The ranges overlap: both total and annular solar eclipses are geometrically possible, depending on the simultaneous planet-star distance, lunar distance and node alignment. This is a geometry screen, not an eclipse ephemeris.
+The lunar apparent diameter ranges approximately from 0.483° at apocentre to 0.540° at pericentre. SUN-1268's apparent diameter varies approximately from 0.526° at Earth-2319 aphelion to 0.544° at perihelion. The ranges overlap: a total eclipse is possible when the Moon is near pericentre while Earth-2319 is nearer aphelion; an annular eclipse is possible when the Moon is near apocentre. These are geometric possibilities only and still require alignment near a lunar node. This is a geometry screen, not an eclipse ephemeris.
 
 The simple lunar tidal-forcing scale is about 96% of the present Earth–Moon lunar contribution. Actual tide heights depend on ocean basins, coastlines, depth and resonance.
 
