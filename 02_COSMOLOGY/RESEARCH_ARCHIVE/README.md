@@ -53,9 +53,9 @@ Every archive report should include:
 | [Model B Year 1 numerical ephemeris generator](MODEL_B_NUMERICAL_EPHEMERIS_GENERATOR.py) | Reproducible ten-body Newtonian integration and daily geocentric coordinate/sector CSV generation |
 | [Model B N-body verification runner](MODEL_B_NBODY_VERIFICATION_RUNNER.py) | Reproduces the 100-year nine-body planetary screen and two-year ten-body lunar screen, with timestep pairs and conservation summaries |
 | [Satellite orbits and ring limits](EARTH-2319_SATELLITE_ORBITS_AND_RING_LIMITS_MODEL_B.md) | First-pass major moon orbital distances/periods for all outer planets, inner Mars-like moons and fluid Roche-limit ring screens |
-| [Satellite orbits and ring limits](EARTH-2319_SATELLITE_ORBITS_AND_RING_LIMITS_MODEL_B.md) | First-pass major moon orbital distances/periods for all outer planets, inner Mars-like moons and fluid Roche-limit ring screens |
 | [Celestial atlas and 27-sector framework](EARTH-2319_CELESTIAL_ATLAS_AND_27_SECTOR_FRAMEWORK.md) | 27 equal sectors, proposed special 28th overlay, epoch sky snapshot and navigation/precession rules |
-| [Celestial motion and station register](../EARTH-2319_CELESTIAL_MOTION_AND_STATION_REGISTER.md) | Year-1 direct/retrograde stationary points from the geometric two-body ephemeris |
+| [Year 1 interacting ephemeris — 10-day sample](../EARTH-2319_CELESTIAL_EPHEMERIS_YEAR_1_NUMERICAL_10DAY_SAMPLE.csv) | Ten-body Newtonian geocentric longitude sample, Moon phase elongation and sector positions across the year |
+| [Celestial motion and station register](../EARTH-2319_CELESTIAL_MOTION_AND_STATION_REGISTER.md) | Year-1 direct/retrograde stationary points from the interacting ten-body geometric ephemeris |
 
 
 
