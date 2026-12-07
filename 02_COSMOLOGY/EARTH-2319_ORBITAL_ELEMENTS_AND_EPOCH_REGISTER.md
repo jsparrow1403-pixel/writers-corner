@@ -17,7 +17,7 @@
 
 For a clean starting sky:
 - The apparent star (Sun) is assigned ecliptic longitude 0° at the equinox.
-- The Moon is assigned new-Moon phase at the epoch, so its geocentric longitude is near the star's longitude. Its exact latitude depends on the lunar orbital orientation.
+- The Moon is provisionally assigned a near-new-Moon phase at the epoch. Its latitude is intentionally offset from the ecliptic so the epoch does not automatically imply a solar eclipse; the candidate lunar elements are in Section 9.
 - The equinox direction and Earth-2319 orbital plane at this epoch define the fixed base coordinate frame for the unnamed 27-sector grid.
 - The absolute time standard and exact civil meridian remain open and must be fixed before local clock times can be generated.
 
@@ -53,7 +53,7 @@ The Earth-2319 orbit defines the reference plane. Its inclination is therefore 0
 |---|---:|---:|---:|---:|---:|---:|---|
 | Planet I | 0.39000 | 0.020 | 0.7 | 35 | 110 | 35 | Proposed |
 | Planet II | 0.70000 | 0.025 | 1.1 | 82 | 245 | 118 | Proposed |
-| Earth-2319 | 0.996290 | 0.0167 | 0.0 | — | ϖ = 102 | 76.1331 | Revised 100-year N-body calibrated reference orbit |
+| Earth-2319 | 0.996290 | 0.0167 | 0.0 | — | ϖ = 102 | 76.1331 | Active Model B provisional reference orbit |
 | Planet IV | 1.52000 | 0.035 | 1.6 | 140 | 35 | 250 | Proposed |
 | Planet V | 5.20000 | 0.045 | 1.0 | 210 | 160 | 75 | Proposed |
 | Planet VI | 9.60000 | 0.035 | 2.0 | 260 | 300 | 190 | Proposed |
@@ -158,3 +158,30 @@ The original orbital-element set remains a provisional test architecture. Its in
 
 The prior 1,000-year stability statement and any resonance-angle claims without reproducible Model B source, initial states and raw output are withdrawn. The available two-year numerical run is only a short numerical integrity screen, not long-term stability proof.
 
+
+
+## 9. EARTH-2319 MOON — PROVISIONAL OSCULATING ELEMENTS
+
+The Moon's first-pass mean orbit is derived from the 33-local-day synodic target and the active Model B orbital period:
+
+- Synodic period: **30.25 standard days** = 33 local days.
+- Sidereal period: **27.924412 standard days**.
+- Semi-major axis: **336,425 km** from Earth-2319's centre.
+- Eccentricity: **0.055**.
+- Pericentre / apocentre: approximately **317,921 / 354,929 km**.
+
+To make the epoch snapshot reproducible without forcing an eclipse on Year 1 Day 1, use this **candidate** orientation in the ecliptic reference plane:
+
+| Element | Candidate value | Meaning |
+|---|---:|---|
+| Inclination | 5.1° | To Earth-2319's orbital plane |
+| Longitude of ascending node Ω | 30° | From the epoch +X direction |
+| Argument of periapsis ω | 60° | In the lunar orbital plane |
+| True anomaly at epoch | 270° | Places the Moon near the star-facing direction, away from a node |
+| Mean anomaly at epoch M₀ | approximately 264.0° | Eccentric-anomaly conversion for e = 0.055 |
+
+This is a phase/orientation proposal, not a fitted long-term lunar orbit. It places the Moon near new phase with a non-zero ecliptic latitude, avoiding a forced eclipse at the epoch. The exact apparent phase, nodal precession, apsidal precession, tides and full-system stability must be integrated before this becomes a final ephemeris. If the creator prefers Year 1 Day 1 to include an eclipse, the node can instead be aligned with the star direction.
+
+## 10. CELESTIAL ATLAS REFERENCE
+
+The 27-sector longitude grid, boundary table, epoch sky snapshot and treatment of a possible special 28th asterism are documented in [Celestial Atlas and 27-Sector Framework](RESEARCH_ARCHIVE/EARTH-2319_CELESTIAL_ATLAS_AND_27_SECTOR_FRAMEWORK.md). The 27 equal sectors remain the coordinate grid; a special 28th asterism, if adopted, should overlay it rather than silently changing all sector widths.
