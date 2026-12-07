@@ -18,7 +18,7 @@ Gate 2 checks whether the current eight-planet orbital layout is geometrically c
 
 1. The eight initial orbital ellipses do not radially overlap. Every adjacent pair has a positive perihelion-to-aphelion gap.
 2. Adjacent mutual-Hill spacings range from 7.98 to 59.55. The tightest pair is Planet V–Planet VI.
-3. The current 0.996290-AU Earth-2319 orbit has a two-body Keplerian period of approximately 363.225781 standard days using the Model B planet mass. This differs from the calendar's 128-year mean target of 363.222005 standard days.
+3. The current 0.996290-AU Earth-2319 orbit has a two-body Keplerian period of approximately 363.225781 standard days using the Model B planet mass. This is compared with the current 256-year leap-cycle mean of 396.24609375 local days (363.225586 standard days), a difference of about 16.85 seconds per year.
 4. The repository's earlier 100-year apparent solar-longitude result of about 363.221996 standard days belongs to an earlier 0.88-Earth-mass model and is not validated for Model B.
 5. The available archive does not contain enough source code and initial-state data to reproduce that old 100-year result independently.
 6. The orbital period ratios identify 5:2 and near-2:1 commensurability candidates, but no resonance is confirmed for Model B.
@@ -131,9 +131,9 @@ a_{\rm 2body,target}\approx0.99628407\ {\rm AU}
 
 That is a diagnostic candidate, not an approved replacement.
 
-The previous 100-year full-system calculation reports a mean apparent solar-longitude cycle near 363.221996 standard days. That differs from the calendar mean by less than one second per year, but it is an apparent-solar-cycle measurement in an interacting system, not the two-body sidereal period. The two results must not be treated as interchangeable.
+The previously reported 100-year full-system apparent solar-longitude result near 363.221996 standard days is historical and invalid for active Model B because it used the superseded 0.88-Earth-mass Earth-2319 model. It must not be used as a calibration value.
 
-**Calibration decision:** Keep 0.996290 AU in the active register until the earlier 100-year result is reproduced from the exact initial state, time scale, integration code and solar-longitude event definition. The first-year versus 100-year discrepancy remains open.
+**Calibration decision:** Keep 0.996290 AU as the active provisional orbit. A fresh Model B tropical-year integration remains open; the old 100-year apparent-solar result is retired.
 
 ## 4. PERIHELION, APHELION AND INITIAL ORBIT-CROSSING SCREEN
 
@@ -284,7 +284,7 @@ The existing orbit \(a=0.996290\) AU is retained only as a provisional Model B s
 
 However, this Gate 2 audit corrects the nominal two-body Keplerian period to 363.225781 standard days when the 0.64-Earth-mass planet is included in the two-body gravitational parameter.
 
-The exact two-body semi-major axis for a 363.222005-standard-day target is about 0.99628310 AU. This value is retained as a sensitivity candidate only.
+The 63/256 leap-cycle mean is close to the active two-body period; no semi-major-axis change is currently proposed. The seasonal-year refinement must be performed using the Model B tropical-year model.
 
 The 100-year apparent solar-longitude result must be reproduced using:
 - One exact Cartesian initial-state file.
@@ -322,8 +322,8 @@ The calendar should ultimately be tied to the intended astronomical year definit
 
 ## 11. NEXT TECHNICAL WORK
 
-1. Reproduce the earlier 100-year apparent solar-longitude calibration from archived initial conditions.
-2. Resolve the first-year versus 100-year event discrepancy.
+1. Build and run a new Model B apparent-solar/tropical-year integration using the current 0.64-Earth-mass input and archived initial-state generator.
+2. Verify event convergence and the selected equinox reference.
 3. Run 10,000-year and 100,000-year tests using the corrected Model B masses and the same orbital-element baseline.
 4. Test multiple initial phases around the Planet V–Planet VI and Planet VII–Planet VIII resonance candidates.
 5. Add the refitted Earth-2319 Moon and a realistic J₂ range.
