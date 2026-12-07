@@ -1,9 +1,11 @@
-# EARTH-2319 — 100-YEAR FULL-SYSTEM LUNAR RECALIBRATION REPORT
+# HISTORICAL — EARTH-2319 100-YEAR LUNAR RECALIBRATION (PRE-MODEL-B)
 
 **Department:** 02 — Cosmology  
-**Status:** NUMERICAL TEST COMPLETE — PROPOSAL  
+
+> **IMPORTANT — DO NOT USE AS ACTIVE MODEL B EVIDENCE.** This archived run used Earth-2319 = **0.88 Earth masses**, whereas the active Model B register uses **0.64 Earth masses**. It also used a Moon mass of 0.0123 Earth masses rather than the active proposed 0.007872 Earth masses (0.0123 of Earth-2319's mass). Therefore the reported 376,706 km lunar orbit, 33-day synodic calibration, precession rates, sector crossing tables and 100-year apparent solar-year result are historical outputs for a different mass model. They must not be used as validated Model B values. The report is preserved for provenance only. A new Model B integration must be generated from the active manifest and archived source before any full-system lunar or calendar calibration is accepted.
+**Status:** SUPERSEDED HISTORICAL REPORT — NOT VALID FOR ACTIVE MODEL B  
 **Canon status:** NOT APPROVED — creator review pending  
-**Model:** Newtonian point-mass integration: star + eight planets (including Earth-2319) + Moon  
+**Historical model:** Newtonian point-mass integration using a pre-Model-B Earth-2319 mass  
 **Integrator:** Fixed-step velocity-Verlet / leapfrog  
 **Purpose:** Recalibrate the lunar orbit for the revised leap-year model and test the 33-local-day mean synodic target.
 
