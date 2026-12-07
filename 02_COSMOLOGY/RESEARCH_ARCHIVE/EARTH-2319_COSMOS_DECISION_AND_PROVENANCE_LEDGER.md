@@ -95,3 +95,18 @@ Append future entries under this heading using:
 - Follow-up required
 
 **Preservation promise:** Historical work remains part of the project's record. Corrections improve the active model; they do not erase the path that led us there.
+
+
+### 2026-12-07 — Corrected ten-body Year 1 integration screen
+
+**Finding:** The corrected Earth–Moon barycentric initial-state construction was independently reproduced and integrated with the eight planets, star and Moon using DOP853.
+
+**Results:** 398 requested states returned successfully; 299,528 solver evaluations; maximum sampled relative energy deviation approximately 1.15e-14; maximum relative angular-momentum vector deviation approximately 4.45e-15. The fixed-reference-plane next solar-longitude crossing was estimated at 396.24784136 local days, about 121.56 seconds later than the isolated two-body endpoint.
+
+**Limitations:** This is a fixed-inertial-plane geometric cycle, not a fully physical tropical year. Half-step convergence did not complete. The full CSV artifact has not yet been committed, and corrected eclipse events have not yet been recalculated.
+
+**Report:** `EARTH-2319_CORRECTED_MODEL_B_YEAR_1_INTEGRATION_SCREEN.md`
+
+**Commit:** `84028ad47d9575373ca48b28556f3a8e93515211`
+
+**Status:** Corrected one-year integration screen completed; daily artifact, convergence, eclipse rerun and calendar closure remain open.
