@@ -1,7 +1,7 @@
 # EARTH-2319 — ASTEROIDS, DWARF PLANETS AND COMETS
 
 **Model:** B — Solar System mirror  
-**Status:** First-pass small-body architecture and orbital-period estimates  
+**Status:** First-pass small-body architecture and orbital-period estimates; current Model B reference values reconciled  
 **Canon status:** Proposed orbital families; individual object names and elements deferred
 
 ## 1. ARCHITECTURE AT A GLANCE
