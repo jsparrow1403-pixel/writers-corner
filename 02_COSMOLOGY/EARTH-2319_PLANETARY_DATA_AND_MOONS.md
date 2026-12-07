@@ -214,20 +214,22 @@ The selected Model B values imply:
 
 This creates a smaller planet with familiar surface gravity, but it does not create an Earth clone. Lower escape velocity and higher mean density affect atmosphere retention, interior pressure, tectonics and long-term thermal evolution.
 
-### 6.2 Interior implications — unresolved, not assumed
+### 6.2 Interior implications — first-pass Gate 3 model now available
 
-A 25% density increase over Earth cannot be explained by merely shrinking Earth's materials uniformly. The planet likely requires a different bulk composition and/or a different distribution of heavy elements.
+A 25% density increase over Earth cannot be explained by merely shrinking Earth's materials uniformly. Earth-2319 needs a metal-rich differentiated composition.
 
-Gate 3 must examine at least:
-1. Iron-core mass fraction and core radius.
-2. Silicate mantle composition and pressure-dependent density.
-3. Core light elements and liquid/solid state.
-4. Radiogenic heat inventory and secular cooling.
-5. Moment of inertia and rotational flattening.
-6. Magnetic dynamo viability.
-7. Volcanic and tectonic heat transport.
+The first-pass two-layer screening model uses effective mean densities of 10.5 g/cm³ for the iron-alloy core and 4.2 g/cm³ for the silicate mantle. It requires approximately:
+- 65.1% of total mass in the core (about 2.488 × 10²⁴ kg).
+- 34.9% of total mass in the mantle (about 1.334 × 10²⁴ kg).
+- Core radius about 3,839 km.
+- Mantle thickness about 1,258 km before crust.
 
-No core radius, magnetic-field strength or tectonic regime is fixed in this Gate 1 register.
+These are transparent illustrative values, not a pressure-dependent equation-of-state solution. The likely formation route is substantial early mantle stripping, but this remains a hypothesis.
+
+The 22-hour rotation gives a rotational parameter q ≈ 0.00327. This is close to Earth's order of magnitude; J₂ must not be copied from Earth because the interior density profile differs.
+
+A conducting liquid outer core with sustained thermal/compositional convection is a plausible dynamo route. Inner-core size/state, heat budget, tectonic regime, exact field strength and atmospheric escape remain open. The complete first-pass assumptions and calculations are in:
+`RESEARCH_ARCHIVE/EARTH-2319_GEOPHYSICAL_MODEL_FIRST_PASS.md`.
 
 ### 6.3 Stellar energy at the current orbit
 
