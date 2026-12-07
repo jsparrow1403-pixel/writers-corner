@@ -221,13 +221,15 @@ These are isolated two-body periods. They are not measured periods of the fully 
 | Planet VI–Planet VII | 16,802.805798 | 18,330.333598 |
 | Planet VII–Planet VIII | 62,641.165940 | 68,335.817390 |
 
-### Earth-2319 calendar comparison
+### Earth-2319 calendar comparison — active Model B proposal
 
-- Mean civil year from 396 common days plus 31 intercalary days per 128 years = 396.2421875 local days = 363.222005 standard days.
-- Current isolated two-body period = 363.225781 standard days.
-- Difference = approximately 0.0037759 standard day, or 5 minutes 26 seconds per mean year.
-- A two-body semi-major axis matching the target exactly would be approximately 0.99628310 AU.
+- Common year: 396 local solar days.
+- Proposed leap rule: 63 intercalary days per 256 years.
+- Mean civil year: 396.24609375 local days.
+- Active isolated two-body period: 363.225781 standard days = 396.246307 local days.
+- Difference: approximately 16.85 seconds per year, or about 72 minutes over 256 years.
 
-The last value is a diagnostic sensitivity calculation only, not an approved replacement. The old 100-year apparent-solar-longitude result was produced with an earlier 0.88-Earth-mass model and is not a Model B calibration.
+This is an approximate civil-calendar fit to the current two-body period. The final seasonal calendar must track the tropical year, including the selected equinox/precession model. The former 31/128 leap rule is superseded. The old 100-year apparent-solar-longitude result is not accepted for Model B because its underlying mass configuration was not reproducibly archived and it conflicts with the current model's calibration provenance.
+
 
 **Use this Section 12 table instead of the earlier tables for the current Model B analytic baseline.** Older tables remain for provenance only.
