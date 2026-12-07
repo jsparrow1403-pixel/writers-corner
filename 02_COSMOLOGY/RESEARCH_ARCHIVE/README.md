@@ -50,6 +50,8 @@ Every archive report should include:
 | [Moon systems and ring architecture — first pass](EARTH-2319_MOON_SYSTEMS_AND_RING_ARCHITECTURE_FIRST_PASS.md) | Hill-sphere screening for all eight planets, satellite-family architecture and ring constraints |
 | [Asteroid, dwarf-planet and comet architecture](EARTH-2319_ASTEROID_DWARF_PLANET_AND_COMET_ARCHITECTURE.md) | Small-body populations, dwarf-planet analogue periods, resonance candidates and formation framework |
 | [Model B numerical verification](EARTH-2319_MODEL_B_NUMERICAL_VERIFICATION_REPORT.md) | 100-year nine-body Newtonian planetary screen, two-year ten-body lunar screen, timestep refinement and conservation checks |
+| [Model B Year 1 numerical ephemeris generator](MODEL_B_NUMERICAL_EPHEMERIS_GENERATOR.py) | Reproducible ten-body Newtonian integration and daily geocentric coordinate/sector CSV generation |
+| [Satellite orbits and ring limits](EARTH-2319_SATELLITE_ORBITS_AND_RING_LIMITS_MODEL_B.md) | First-pass major moon orbital distances/periods for all outer planets, inner Mars-like moons and fluid Roche-limit ring screens |
 | [Satellite orbits and ring limits](EARTH-2319_SATELLITE_ORBITS_AND_RING_LIMITS_MODEL_B.md) | First-pass major moon orbital distances/periods for all outer planets, inner Mars-like moons and fluid Roche-limit ring screens |
 | [Celestial atlas and 27-sector framework](EARTH-2319_CELESTIAL_ATLAS_AND_27_SECTOR_FRAMEWORK.md) | 27 equal sectors, proposed special 28th overlay, epoch sky snapshot and navigation/precession rules |
 | [Celestial motion and station register](../EARTH-2319_CELESTIAL_MOTION_AND_STATION_REGISTER.md) | Year-1 direct/retrograde stationary points from the geometric two-body ephemeris |
