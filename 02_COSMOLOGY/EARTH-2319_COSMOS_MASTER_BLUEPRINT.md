@@ -1,0 +1,404 @@
+# EARTH-2319 — COSMOS MASTER BLUEPRINT
+
+**Project:** Writer's Corner  
+**Department:** 02 — Cosmology  
+**Document status:** CONSOLIDATED WORKING BLUEPRINT — first-pass architecture assembled  
+**Canon status:** Proposed values remain subject to creator review; creator-established inputs are identified separately  
+**Active model:** Model B — Solar System mirror with selective scaling  
+**Central star:** SUN-1268  
+**Purpose:** One ordered reference for the complete local cosmos. This document consolidates the working design; it does not replace detailed derivations or erase historical calculations.
+
+> **Design rule:** One Solar System, one set of physical laws, a different world. Use our Solar System as the physical template, then make small, controlled differences. Do not invent a physical exception merely to make the setting exotic.
+
+---
+
+## 0. HOW TO READ THIS BLUEPRINT
+
+Each item is labelled as one of:
+
+- **Established input:** explicitly selected by the creator or already accepted as a project constraint.
+- **Calculated:** follows from the listed inputs and standard physical equations.
+- **Working proposal:** a practical first-pass design choice, not yet canon.
+- **Open verification:** needs a more complete numerical or scientific test, but does not prevent the rest of the blueprint from progressing.
+
+The active physical model is Model B. Historical Model A and pre-Model-B values remain in the research archive and must not be mixed into current calculations.
+
+## 1. COSMIC ADDRESS AND CENTRAL STAR
+
+### 1.1 Home galaxy
+
+**Working proposal**
+- Galaxy designation: E-2319 (catalogue label; final proper name deferred).
+- Galaxy type: mature barred spiral.
+- Approximate disk diameter: 110,000 light-years.
+- Four major spiral arms; a quiet minor-spur neighbourhood for the home system.
+- Home system: outer half of the stellar disk, approximately 26,000 light-years from the galactic centre and 60 light-years above the mid-plane.
+- Central black hole: quiet, low-accretion supermassive black hole, provisionally around 4.3 million solar masses.
+
+These are broad setting choices, not measurements of a real galaxy. The exact arm map and local star catalogue are not required to finish the planetary system.
+
+### 1.2 SUN-1268
+
+| Property | Working value | Status |
+|---|---:|---|
+| Star type | G2V | Solar analogue proposal |
+| Mass | 1.000 solar mass | Active baseline |
+| Radius | 1.000 solar radius | Active baseline |
+| Luminosity | 1.000 solar luminosity | Active baseline |
+| Effective temperature | approximately 5,772 K | Solar analogue |
+| Age | approximately 4.6 billion years | Provisional |
+| Multiplicity | Single star | Working proposal |
+
+A solar twin is the cleanest reference: it lets the planets follow familiar formation and climate physics. Mass, radius, luminosity, temperature, age and composition must remain mutually consistent under stellar evolution; the values above deliberately approximate the Sun rather than claim a detailed stellar-evolution solution.
+
+## 2. THE EIGHT MAJOR PLANETS
+
+The system follows the familiar architecture: four inner rocky planets, an asteroid belt, two gas giants and two ice giants. The seven analogue planets retain the physical parameters of their Solar System counterparts. Earth-2319 is selectively scaled.
+
+### 2.1 Planet order and orbit register
+
+| Order | Working body label | Solar System analogue | Semi-major axis (AU) | Eccentricity | Inclination |
+|---:|---|---|---:|---:|---:|
+| I | Planet I | Mercury | 0.390 | 0.020 | 0.7° |
+| II | Planet II | Venus | 0.700 | 0.025 | 1.1° |
+| III | Earth-2319 | Earth | 0.996290 | 0.0167 | 0° |
+| IV | Planet IV | Mars | 1.520 | 0.035 | 1.6° |
+| V | Planet V | Jupiter | 5.200 | 0.045 | 1.0° |
+| VI | Planet VI | Saturn | 9.600 | 0.035 | 2.0° |
+| VII | Planet VII | Uranus | 19.200 | 0.050 | 1.2° |
+| VIII | Planet VIII | Neptune | 30.100 | 0.040 | 1.8° |
+
+The orbital elements above are the current provisional Model B input set. The semi-major axes closely mirror the Solar System. The argument of periapsis, ascending node and initial mean anomaly remain in the dedicated orbital-element register; they are epoch-dependent orientations/phases, not permanent physical constants.
+
+### 2.2 Physical register
+
+| Body | Mean diameter (km) | Mass (Earth masses) | Mean density (g/cm³) | Surface/equatorial gravity (m/s²) |
+|---|---:|---:|---:|---:|
+| Planet I | 4,878.8 | 0.055274 | 5.4289 | 3.70 |
+| Planet II | 12,103.6 | 0.814999 | 5.2430 | 8.87 |
+| Earth-2319 | 10,193.61 | 0.640000 | 6.8917 | approximately 9.80 |
+| Planet IV | 6,779.0 | 0.107447 | 3.9340 | 3.71 |
+| Planet V | 139,822 | 317.828361 | 1.3262 | 24.79 at reference level |
+| Planet VI | 116,464 | 95.160888 | 0.6871 | 10.44 at reference level |
+| Planet VII | 50,724 | 14.535738 | 1.2700 | 8.87 at reference level |
+| Planet VIII | 49,244 | 17.147737 | 1.6380 | 11.15 at reference level |
+
+For the giant planets, the quoted gravity is at the adopted reference/equatorial level; they have no solid surface. Detailed values, equatorial diameters, escape speeds, rotation and axial tilts remain in **EARTH-2319_PLANETARY_DATA_AND_MOONS.md**.
+
+### 2.3 The Model B Earth-2319 calculation
+
+**Established design input:** Earth = 100; Earth-2319 = 80 by diameter.
+
+The model uses:
+- Mean radius = 0.80 Earth radii = 5,096.80672 km.
+- Mean diameter = 10,193.61344 km.
+- Mass = 0.64 Earth masses = 3.8221888 × 10²⁴ kg.
+- Mean density = 1.25 Earth densities = approximately 6.8917 g/cm³.
+
+The gravity check is:
+
+`g_{2319}/g_E = 0.64/(0.80)^2 = 1.00`
+
+So the first-order surface gravity remains Earth-like. Density is:
+
+`rho_{2319}/rho_E = 0.64/(0.80)^3 = 1.25`
+
+This is a compact, unusually dense terrestrial planet. It requires a plausibly iron-rich interior; it is not justified by shrinking Earth's materials uniformly. Core size/composition, mantle, heat flow, tectonics and dynamo remain Gate 3 work.
+
+## 3. ORBITAL PERIODS, YEAR AND SOLAR ENERGY
+
+### 3.1 Keplerian first-pass periods
+
+For a planet orbiting a one-solar-mass star, the useful first approximation is Kepler's third law:
+
+`P² ≈ a³`
+
+when P is in Julian years and a is in AU. Planet mass can be included in the denominator for the two-body correction. The following values are the current analytical Model B estimates, not full-system measured periods.
+
+| Body | Period (standard Earth days) | Period (22-hour local days) |
+|---|---:|---:|
+| Planet I | 88.960 | 97.047 |
+| Planet II | 213.917 | 233.364 |
+| Earth-2319 | 363.226 | 396.246 |
+| Planet IV | 684.485 | 746.711 |
+| Planet V | 4,329.086 | 4,722.640 |
+| Planet VI | 10,862.836 | 11,850.367 |
+| Planet VII | 30,728.460 | 33,521.956 |
+| Planet VIII | 60,316.619 | 65,799.948 |
+
+Conversion: one local day is 22 hours, so local-day count = standard-day count × 24/22.
+
+### 3.2 Calendar arithmetic and a small orbital mismatch
+
+**Established inputs**
+- Mean solar day: 22 hours.
+- Common year: 396 local days.
+- Twelve months: two 32-day months, eight 33-day months and two 34-day months.
+
+`2(32) + 8(33) + 2(34) = 396 days`
+
+A proposed leap rule inserts 31 days over 128 years (every fourth year except the 128th year). Its mean calendar year is:
+
+`396 + 31/128 = 396.2421875 local days`
+
+In standard Earth time:
+
+`396.2421875 × 22/24 = 363.2220052 days`
+
+**Reconciliation:** the current two-body period at a = 0.996290 AU is approximately 363.225781 standard days, or 396.246307 local days. That is about 326.2 seconds (5 minutes 26 seconds) longer than the proposed mean calendar year.
+
+A diagnostic semi-major axis that matches the calendar target in the isolated two-body approximation is:
+
+`a_target = 0.996283096 AU`
+
+This is only about 0.000006904 AU (approximately 1,033 km) inside the current value. **Working decision:** retain 0.996290 AU as the active orbital input for now; record 0.996283096 AU as the calendar-calibration candidate. Do not silently replace the active value. The final choice belongs in the Gate 2 reconciliation after apparent solar longitude and integration settings are checked.
+
+### 3.3 Stellar energy received by Earth-2319
+
+For a one-solar-luminosity star, flux at semi-major axis a is proportional to 1/a². At a = 0.996290 AU:
+
+- Flux at the semi-major axis: approximately 1.00746 Earth solar constants.
+- Orbit-averaged inverse-square flux, including e = 0.0167: approximately 1.00760 Earth solar constants.
+
+This is about 0.76% above Earth's reference value. It is a modest geometric difference, not a climate simulation. Axial tilt, atmosphere, oceans, albedo, clouds and geography still determine climate.
+
+## 4. ASTEROID BELT AND THE INNER/OUTER DIVISION
+
+**Working proposal:** retain a main asteroid belt broadly between approximately 2.2 and 3.4 AU, between Planet IV and Planet V.
+
+The belt provides the familiar division between the inner rocky planets and the outer giant planets. It is not a solid wall; it is an enormous region of small bodies separated by vast distances. Gravitational resonances with Planet V (the Jupiter analogue) create gaps and structure in the belt.
+
+Include:
+- Main-belt asteroids, including a Ceres-like dwarf planet.
+- Trojan populations associated with the giant planets, especially Planet V.
+- Near-Earth asteroids on orbits that approach the inner planets.
+- Centaurs in the transition region between the giant planets.
+- Collisional fragments and families.
+
+Exact asteroid counts are not fixed. Catalogue populations depend on survey limits and discovery; the setting should describe a population, not an arbitrary fixed number.
+
+## 5. EARTH-2319'S MOON — FIRST-PASS CALCULATION
+
+**Working proposal:** one substantial natural satellite, using the Earth–Moon system as the reference. The creator's proposed mean synodic cycle is approximately 33 local days.
+
+### 5.1 Mass and size
+
+Retain approximately the real Moon-to-Earth mass ratio:
+
+`M_moon/M_planet ≈ 0.0123`
+
+For Earth-2319 mass 3.8221888 × 10²⁴ kg:
+
+- Moon mass ≈ 4.7013 × 10²² kg.
+- Moon mass ≈ 0.007872 Earth masses.
+- If mean density is lunar-like, diameter ≈ 0.928 times the real Moon's diameter, or approximately 3,230 km.
+
+The diameter is a density-based estimate, not an independent chosen input.
+
+### 5.2 Orbit needed for a 33-local-day synodic month
+
+A 33-local-day synodic month equals 30.25 standard Earth days. With an Earth-2319 orbital year of approximately 363.222 standard days, the corresponding prograde sidereal lunar period is:
+
+`1/P_sidereal = 1/P_synodic + 1/P_year`
+
+`P_sidereal ≈ 27.9244 standard days`
+
+Using Newton's two-body form of Kepler's third law with the Earth-2319 and Moon masses gives:
+
+- Mean orbital distance (semi-major axis) ≈ 336,424 km from the planet's centre.
+- Distance in Earth-2319 mean radii ≈ 66.0.
+- Mean synodic period = 30.25 standard days = 33 local days.
+
+This is a plausible, slightly closer-in Earth–Moon analogue. The orbit is not forced to make every civil month begin exactly at new Moon; actual phase times vary.
+
+### 5.3 Basic orbital safety checks
+
+- Earth-2319 Hill radius at approximately 0.996 AU: about 1.29 million km.
+- The prograde satellite orbit is about 0.26 of that Hill radius.
+- A rough prograde stability envelope is often taken as a fraction near 0.49 of the Hill radius for a low-eccentricity satellite around a planet on a near-circular stellar orbit. The proposed lunar orbit lies inside this approximate envelope.
+- A fluid Roche-limit estimate using the proposed planet and lunar-like satellite densities is about 16,000 km from the planet's centre; the proposed orbit at 336,424 km is comfortably outside it.
+
+These are screening estimates, not a full three-body lunar stability integration. Moon inclination, eccentricity, nodal precession, tidal dissipation and solar perturbations remain to be specified.
+
+### 5.4 Expected effects
+
+- The Moon should be tidally locked, showing nearly the same hemisphere to the planet.
+- Its phases follow the synodic cycle; eclipses occur only when the Moon is near a node during syzygy.
+- The mass ratio and distance imply broadly Earth-like lunar tidal forcing at first order, but actual tides depend on basin geometry, ocean depth and coastline shape.
+- The planet's long-term spin evolution depends on tidal history; a 22-hour day is a design starting point, not proof of a specific ancient Moon-forming history.
+
+## 6. OTHER PLANETARY MOONS
+
+Use real Solar System moon families as the starting template. Do not invent exact moon counts until individual satellite orbits are chosen and tested.
+
+| Planet | First-pass satellite architecture | Physical inspiration |
+|---|---|---|
+| Planet I | No major moon | Mercury analogue |
+| Planet II | No major moon | Venus analogue |
+| Earth-2319 | One large moon | Earth–Moon analogue |
+| Planet IV | Two small moons | Mars' small/captured satellites |
+| Planet V | Several major moons plus smaller irregular moons | Jupiter system; include rocky/icy and potentially subsurface-ocean candidates |
+| Planet VI | Many icy moons; at least one large moon with a substantial atmosphere is possible | Saturn system; Titan-like world |
+| Planet VII | Several medium/small icy moons | Uranus system |
+| Planet VIII | One large captured/irregular moon candidate plus smaller satellites | Neptune system; Triton-like capture history |
+
+**Rule:** every moon must have a physically plausible orbit inside its planet's stable satellite region and outside the relevant Roche limit. Large moons should be treated as geological worlds with their own histories, not decorative dots. Moon counts and names remain deferred.
+
+## 7. PLANETARY RINGS
+
+**Working proposal:** mirror the known four giant-planet ring systems rather than giving every planet spectacular rings.
+
+| Planet | Ring treatment | Notes |
+|---|---|---|
+| Planet I | No major ring | No need to add one |
+| Planet II | No major ring | No need to add one |
+| Earth-2319 | No permanent major ring | A temporary impact/debris ring is possible only as a future event |
+| Planet IV | No major ring | Small moons instead |
+| Planet V | Faint, dusty ring | Jupiter-like, subtle |
+| Planet VI | Prominent, bright ring system | Saturn-like, dominant ring display |
+| Planet VII | Narrow, dark rings | Uranus-like |
+| Planet VIII | Faint, dark, narrow rings | Neptune-like |
+
+Ring material must remain inside the relevant planet's Roche region or be dynamically maintained by shepherd moons/resonances. Ring brightness depends on particle size, composition, optical depth, age and viewing geometry. The rings' exact radii, masses and shepherd moons are open calculations.
+
+## 8. DWARF PLANETS AND OUTER SMALL-BODY REGIONS
+
+Use the real Solar System's broad architecture as the mirror.
+
+### 8.1 Dwarf-planet analogue set
+
+| Working analogue | Approximate reference orbit (AU) | Proposed location/use |
+|---|---:|---|
+| Ceres-like | 2.77 | Main asteroid belt |
+| Pluto-like | 39.5 | Resonant Kuiper-belt object |
+| Haumea-like | 43.1 | Kuiper belt; rapid rotation/elongated shape analogue |
+| Makemake-like | 45.4 | Kuiper belt |
+| Eris-like | 67.8 | Scattered/distant trans-Neptunian region |
+
+These are reference orbital distances from our Solar System, not locked Earth-2319 orbital elements. Their eccentricities, inclinations, sizes, masses, rotations and moons should be selected as a coherent family, not copied blindly. Formal dwarf-planet classification is a dynamical/geophysical classification, not simply a size label.
+
+### 8.2 Outer reservoirs
+
+- **Kuiper-belt analogue:** broad region beginning near Planet VIII's orbit, approximately 30 AU, with a major classical population extending roughly 30–50 AU.
+- **Scattered disk:** more eccentric and inclined trans-Neptunian objects, extending farther out.
+- **Centaurs:** transitional bodies between the giant planets and the Kuiper-belt region.
+- **Oort-like comet reservoir:** a distant, roughly spherical comet cloud is a plausible Solar System analogue, but its exact existence and structure in this fictional system are a proposal, not a direct consequence of the current eight-planet calculation.
+- **Comets:** short-period and long-period families, with trajectories altered by planetary perturbations and passing stars.
+
+## 9. ROTATION, TILT, SEASONS AND THE CELESTIAL SKY
+
+### 9.1 Earth-2319 spin and tilt
+
+- Mean solar day: 22 hours (creator-established).
+- Sidereal spin: approximately 21 h 56 min 40.6 s in the current provisional conversion; refine against the final apparent solar-day model.
+- Axial tilt: approximately 23.44° (working near-Earth analogue).
+- Polar-circle latitude: approximately 66.56° north and south, from 90° − 23.44°.
+
+The seven other planets initially inherit their analogue rotations and obliquities as recorded in the planetary register.
+
+### 9.2 Five seasons
+
+The five seasons already established for the world are:
+- Spring
+- Summer
+- Monsoon
+- Autumn
+- Winter
+
+Spring, Summer, Autumn and Winter follow the annual solar geometry and the planet's axial tilt. Monsoon is a climatic circulation/rainfall regime, not a fifth equal astronomical quarter. Its onset and intensity can vary by region. This supports the established Wetland pattern of unpredictable rain and Wasteland's rare rainfall without breaking physics.
+
+The four astronomical seasons are not necessarily equal in duration because the orbit is elliptical. Exact dates require the final orbital orientation and a true tropical-year calculation.
+
+### 9.3 Local time and longitude
+
+Earth-2319 rotates 360° in 22 hours:
+
+- 16.3636° of rotation per local hour.
+- 1° longitude corresponds to 3 minutes 40 seconds of local solar time.
+- 15° corresponds to 55 minutes of local solar time.
+
+This gives the setting a distinct but straightforward navigation/timekeeping system. A reference meridian and civil time standard still need to be selected.
+
+### 9.4 Nakshatra-inspired sky framework
+
+The creator requested a reference to the Hindu 27 Nakshatra tradition, but names are deliberately deferred. The system should be calculated from the apparent motion of the star and relevant planetary markers, not from arbitrary equal divisions without a stated purpose.
+
+**Working direction:** retain 27 principal sectors as the cultural/observational base and examine a rare 28th intercalary or special sector only if the astronomical scheme gives it a clear definition. A 28th sector must not be added merely to make the count unusual. The final count, boundaries, reference stars, precession handling and names are a later celestial-atlas task.
+
+Planetary positions can support navigation only when the observer has an ephemeris or repeatable sky observations. The planets do not all remain fixed in the same Nakshatra sector; they move against the stellar background.
+
+## 10. WHAT IS ALREADY CALCULATED, AND WHAT IS STILL A SCREEN
+
+### Calculated / established at first-pass level
+- Eight-planet order and analogue mapping, including Planet II (Venus).
+- Model B planetary masses/radii/densities and basic gravity register.
+- Provisional semi-major axes and Keplerian orbital periods.
+- 22-hour solar day and 396-day common calendar arithmetic.
+- 128-year / 31-leap-day mean calendar correction.
+- Calendar-to-orbit mismatch and diagnostic corrected semi-major axis.
+- Earth-2319 mean stellar flux estimate.
+- First-pass lunar mass, diameter estimate, sidereal/synodic period and orbital distance.
+- First-pass Hill/Roche screening for the proposed Moon.
+- Broad asteroid, Kuiper-belt, scattered-disk, dwarf-planet, ring and satellite architecture.
+
+### Numerical verification still open
+- Full multi-planet long-term stability over astronomically meaningful timescales.
+- Timestep/convergence comparison and solar-longitude event convergence.
+- Resonance confirmation; period ratios alone do not prove resonance.
+- Full Moon-plus-planets integration including lunar perturbations and tides.
+- Detailed moon and ring orbital stability.
+- Earth-2319 interior, magnetic dynamo, tectonics and atmosphere retention.
+- True tropical year, precession and exact equinox/solstice calendar.
+- Full ephemeris and the final Nakshatra-sector design.
+
+A prior short two-year Newtonian integration of the star plus eight planets passed energy and angular-momentum conservation checks at very small numerical error. That is a numerical integrity screen only; it is not proof of long-term stability. Earlier unsupported 1,000-year stability and resonance claims were withdrawn and must not be reused.
+
+## 11. COMPLETION ORDER — COSMOS WORK PLAN
+
+The consolidated architecture is arranged in this order:
+
+1. **Star and planetary physical register** — working reference complete.
+2. **Orbital architecture and calendar reconciliation** — baseline assembled; final numerical validation remains separate.
+3. **Earth-2319 geophysics** — next detailed calculation: core, mantle, density, heat budget, dynamo, J2 and atmosphere.
+4. **Earth-2319 Moon** — first-pass mass and orbit calculated; refine inclination/eccentricity/tides/eclipses.
+5. **Other planetary moons** — assign a compact Solar System-mirror family and check stability.
+6. **Rings** — assign radii, composition, Roche boundaries and shepherd moons.
+7. **Asteroid architecture** — belt, Trojans, near-Earth objects and Centaurs.
+8. **Dwarf planets and comets** — outer belt, resonances, scattered disk and distant reservoir.
+9. **Celestial calendar and navigation** — true tropical year, seasons, lunar phases, eclipses and planetary ephemerides.
+10. **Celestial atlas and naming** — planet names, moon names, Nakshatra names and galaxy proper name after the physical blueprint is reviewed.
+
+This order is deliberate: finish the physical system first, then its observable sky, then names. No naming task should delay the physical architecture.
+
+## 12. SOURCE AND REFERENCE BASIS
+
+Primary reference sources to use for detailed verification:
+
+1. NASA/JPL Solar System Dynamics — Planetary Physical Parameters: https://ssd.jpl.nasa.gov/planets/phys_par.html
+2. NASA/JPL Solar System Dynamics — Astrodynamic Parameters: https://ssd.jpl.nasa.gov/astro_par.html
+3. NASA — Solar System overview: https://science.nasa.gov/solar-system/
+4. NASA — Kepler's Laws / orbital mechanics: https://science.nasa.gov/solar-system/orbits-and-keplers-laws/
+5. NASA — Solar System formation: https://science.nasa.gov/solar-system/formation/
+6. NASA — Kuiper Belt: https://science.nasa.gov/solar-system/kuiper-belt/
+7. NASA — Seasons: https://science.nasa.gov/earth/seasons/
+8. NOAA — Monsoon explanation: https://oceanservice.noaa.gov/facts/monsoon.html
+9. IAU — Definition of a planet and dwarf planet: https://www.iau.org/public/themes/pluto/
+
+These sources ground the Solar System reference architecture and physical laws. They do not certify the fictional system's long-term stability, habitability or historical formation. Those require the model-specific calculations identified above.
+
+---
+
+## 13. CREATOR REVIEW CHECKPOINT
+
+**The working blueprint is now assembled as a coherent Solar System mirror.** The following are intentionally left as proposals pending creator review:
+
+- SUN-1268 as a solar twin in a barred spiral galaxy.
+- Model B's 0.80-radius / 0.64-mass Earth-2319.
+- The current eight-planet Model B orbital architecture.
+- The proposed 33-local-day lunar synodic cycle and calculated first-pass lunar orbit.
+- The mirror-system satellite, ring, asteroid and dwarf-planet architecture.
+- The 27-sector sky framework with a possible special 28th sector.
+
+No proposal becomes canon merely because it appears in this document. The creator retains final authority.
+
+**Next detailed task:** Earth-2319 geophysics, followed by a refined Moon/eclipses/tides sheet. The full long-term N-body validation remains a parallel verification task, not a reason to stop building the rest of the cosmos.
