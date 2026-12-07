@@ -178,10 +178,15 @@ To make the epoch snapshot reproducible without forcing an eclipse on Year 1 Day
 | Longitude of ascending node Ω | 30° | From the epoch +X direction |
 | Argument of periapsis ω | 60° | In the lunar orbital plane |
 | True anomaly at epoch | 270° | Places the Moon near the star-facing direction, away from a node |
-| Mean anomaly at epoch M₀ | approximately 264.0° | Eccentric-anomaly conversion for e = 0.055 |
+| Mean anomaly at epoch M₀ | 276.2994° | Eccentric-anomaly conversion for e = 0.055 and true anomaly 270° |
 
-This is a phase/orientation proposal, not a fitted long-term lunar orbit. It places the Moon near new phase with a non-zero ecliptic latitude, avoiding a forced eclipse at the epoch. The exact apparent phase, nodal precession, apsidal precession, tides and full-system stability must be integrated before this becomes a final ephemeris. If the creator prefers Year 1 Day 1 to include an eclipse, the node can instead be aligned with the star direction.
+This is a phase/orientation proposal, not a fitted long-term lunar orbit. The corrected Kepler conversion gives M₀ = 276.2994° for true anomaly 270° and e = 0.055. At the epoch, the Moon's geometric geocentric longitude is approximately 0.098° and latitude −2.547°: near new phase, but far enough from the ecliptic for no solar eclipse at that instant. A two-year ten-body Newtonian screen has now been completed; it shows bounded lunar motion with short-period osculating variations. This is not a long-term tidal or billion-year stability proof. If the creator prefers Year 1 Day 1 to include an eclipse, the node can instead be aligned with the star direction.
 
 ## 10. CELESTIAL ATLAS REFERENCE
 
 The 27-sector longitude grid, boundary table, epoch sky snapshot and treatment of a possible special 28th asterism are documented in [Celestial Atlas and 27-Sector Framework](RESEARCH_ARCHIVE/EARTH-2319_CELESTIAL_ATLAS_AND_27_SECTOR_FRAMEWORK.md). The 27 equal sectors remain the coordinate grid; a special 28th asterism, if adopted, should overlay it rather than silently changing all sector widths.
+
+
+## 11. NUMERICAL VERIFICATION REPORT
+
+The reproducible Model B short/medium numerical screens are recorded in [Model B Numerical Verification — 100-Year Planetary and 2-Year Lunar Screens](RESEARCH_ARCHIVE/EARTH-2319_MODEL_B_NUMERICAL_VERIFICATION_REPORT.md). The report includes the exact integrator settings, timestep refinement, conservation errors, orbital-element ranges and limitations. The 100-year planetary screen is a bounded first-pass test, not proof of geological-time stability.
