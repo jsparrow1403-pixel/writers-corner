@@ -145,21 +145,13 @@ Conversion: one local day is 22 hours, so local-day count = standard-day count Ã
 
 `2(32) + 8(33) + 2(34) = 396 days`
 
-A proposed leap rule inserts 31 days over 128 years (every fourth year except the 128th year). Its mean calendar year is:
+A revised leap rule inserts 63 days over 256 years (every fourth year except the 256th year of each cycle). Its mean calendar year is:
 
-`396 + 31/128 = 396.2421875 local days`
+`396 + 63/256 = 396.24609375 local days`
 
-In standard Earth time:
+The active Model B isolated two-body period at a = 0.996290 AU is approximately 363.225781 standard days, or 396.246307 local days. The difference is approximately **16.85 seconds per year**, accumulating to about **72 minutes over 256 years**.
 
-`396.2421875 Ã— 22/24 = 363.2220052 days`
-
-**Reconciliation:** the current two-body period at a = 0.996290 AU is approximately 363.225781 standard days, or 396.246307 local days. That is about 326.2 seconds (5 minutes 26 seconds) longer than the proposed mean calendar year.
-
-A diagnostic semi-major axis that matches the calendar target in the isolated two-body approximation is:
-
-`a_target = 0.996283096 AU`
-
-This is only about 0.000006904 AU (approximately 1,033 km) inside the current value. **Working decision:** retain 0.996290 AU as the active orbital input for now; record 0.996283096 AU as the calendar-calibration candidate. Do not silently replace the active value. The final choice belongs in the Gate 2 reconciliation after apparent solar longitude and integration settings are checked.
+This is a practical and close calendar approximation. **Working decision:** retain 0.996290 AU as the active orbital input and use the 63/256 leap cycle as the new calendar proposal. The final seasonal calendar must still be checked against the Model B tropical year, not only the isolated two-body sidereal period. The previous 31/128 correction and the older 100-year apparent-solar result belong to the superseded calibration and are retired.
 
 ### 3.3 Stellar energy received by Earth-2319
 
