@@ -216,7 +216,7 @@ This is a plausible, slightly closer-in Earth–Moon analogue. The orbit is not 
 - Earth-2319 Hill radius at approximately 0.996 AU: about 1.29 million km.
 - The prograde satellite orbit is about 0.26 of that Hill radius.
 - A rough prograde stability envelope is often taken as a fraction near 0.49 of the Hill radius for a low-eccentricity satellite around a planet on a near-circular stellar orbit. The proposed lunar orbit lies inside this approximate envelope.
-- A fluid Roche-limit estimate using the proposed planet and lunar-like satellite densities is about 16,000 km from the planet's centre; the proposed orbit at 336,424 km is comfortably outside it.
+- A fluid Roche-limit estimate using the proposed planet and lunar-like satellite densities is about 15,936 km from the planet's centre; the proposed orbit at 336,425 km is comfortably outside it.
 
 These are screening estimates, not a full three-body lunar stability integration. Moon inclination, eccentricity, nodal precession, tidal dissipation and solar perturbations remain to be specified.
 
@@ -232,7 +232,7 @@ These are screening estimates, not a full three-body lunar stability integration
 Use a modestly elliptical orbit rather than a perfectly circular one:
 - Eccentricity: **0.055** (working analogue to the real Moon).
 - Inclination: **approximately 5.1°** to Earth-2319's orbital plane (working analogue; the final reference plane and nodal geometry must be stated consistently).
-- Mean semi-major axis: **336,424 km**.
+- Mean semi-major axis: **336,425 km**.
 - Approximate pericentre: **317,921 km**.
 - Approximate apocentre: **354,928 km**.
 
@@ -351,7 +351,7 @@ The first-pass small-body layout is now recorded in **RESEARCH_ARCHIVE/EARTH-231
 | Makemake-like | 45.79 | 309.85 | Classical Kuiper belt |
 | Eris-like | 67.67 | 556.67 | Scattered/distant trans-Neptunian region |
 
-The periods are isolated Keplerian estimates. Pluto-like and Haumea-like resonance candidates are not confirmed until their resonant critical angles are integrated. Main-belt asteroids, Trojans, near-Earth objects, Centaurs, the Kuiper belt, scattered disk and an Oort-like comet reservoir are now defined as the small-body families.
+The periods are isolated Keplerian estimates. Pluto-like and Haumea-like resonance candidates are not confirmed until their resonant critical angles are integrated. Individual major-moon orbital analogues and giant-planet fluid Roche-limit estimates are recorded in **RESEARCH_ARCHIVE/EARTH-2319_SATELLITE_ORBITS_AND_RING_LIMITS_MODEL_B.md**. Main-belt asteroids, Trojans, near-Earth objects, Centaurs, the Kuiper belt, scattered disk and an Oort-like comet reservoir are now defined as the small-body families.
 
 ## 9. ROTATION, TILT, SEASONS AND THE CELESTIAL SKY
 
@@ -419,7 +419,7 @@ Planetary positions can support navigation only when the observer has an ephemer
 - True tropical year, precession and exact equinox/solstice calendar.
 - Full ephemeris and the final Nakshatra-sector design.
 
-A prior short two-year Newtonian integration of the star plus eight planets passed energy and angular-momentum conservation checks at very small numerical error. That is a numerical integrity screen only; it is not proof of long-term stability. Earlier unsupported 1,000-year stability and resonance claims were withdrawn and must not be reused.
+A 100-year nine-body Newtonian integration of the star plus eight planets has now passed timestep-refinement and energy/angular-momentum conservation checks; sampled orbital elements remain bounded and adjacent radial bands do not cross during the tested interval. A separate two-year ten-body run including the Moon also passed timestep refinement and conservation checks. These are finite-duration screens, not proof of million/billion-year stability. No mean-motion resonance is confirmed. Full methods and limitations are in **RESEARCH_ARCHIVE/EARTH-2319_MODEL_B_NUMERICAL_VERIFICATION_REPORT.md**.
 
 ## 11. COMPLETION ORDER — COSMOS WORK PLAN
 
@@ -428,13 +428,13 @@ The consolidated architecture is arranged in this order:
 1. **Star and planetary physical register** — working reference complete.
 2. **Orbital architecture and calendar reconciliation** — baseline assembled; final numerical validation remains separate.
 3. **Earth-2319 geophysics** — first-pass model assembled: ~65.1% illustrative core mass fraction, ~3,839 km core radius, ~1,258 km mantle thickness, q ≈ 0.00327; thermal evolution, dynamo, J₂ and atmosphere verification remain open.
-4. **Earth-2319 Moon** — first-pass mass, orbit and candidate epoch elements calculated; full perturbation/tidal integration remains open.
-5. **Other planetary moons** — first-pass family architecture and Hill-sphere screening complete; individual moon elements/stability remain open.
-6. **Rings** — first-pass giant-planet ring architecture complete; radii, masses, Roche limits and shepherd moons remain open.
+4. **Earth-2319 Moon** — mass, orbit and candidate epoch elements calculated; two-year ten-body numerical screen passed; long-term tides/J₂/spin evolution remain open.
+5. **Other planetary moons** — analogue-based orbital distances/periods for major moons now registered; individual physical parameters and coupled stability remain open.
+6. **Rings** — first-pass giant-planet ring architecture and fluid Roche-limit screens complete; particle distributions, masses, edges and shepherd moons remain open.
 7. **Asteroid architecture** — first-pass belt, Trojan, near-Earth object and Centaur families defined.
 8. **Dwarf planets and comets** — five analogue placements and Keplerian periods calculated; resonance candidates and outer reservoirs documented.
-9. **Celestial calendar and navigation** — leap-cycle arithmetic and two-body season lengths calculated; tropical-year integration, daily ephemerides, eclipse tables and reference meridian remain open.
-10. **Celestial atlas and naming** — 27-sector framework and epoch planet snapshot assembled; local star catalogue and daily ephemeris remain open. Names follow only after those are complete.
+9. **Celestial calendar and navigation** — leap-cycle arithmetic and two-body season lengths calculated; interacting-system Year 1 station events calculated; apparent ephemeris, eclipse tables and reference meridian remain open.
+10. **Celestial atlas and naming** — 27-sector framework, epoch sky snapshot and interacting-system station events assembled; local background-star catalogue and complete numerical daily CSV remain open. Names follow only after these are completed.
 
 This order is deliberate: finish the physical system first, then its observable sky, then names. No naming task should delay the physical architecture.
 
@@ -469,4 +469,4 @@ These sources ground the Solar System reference architecture and physical laws. 
 
 No proposal becomes canon merely because it appears in this document. The creator retains final authority.
 
-**Next detailed task:** complete Model B numerical verification, add the Moon to the integrated system, generate the 396-day sky ephemeris and eclipse/retrograde tables, and define the local star catalogue. Only after those physical/observational tasks are resolved should we begin naming. Long-term stability remains a verification track; no unsupported stability claim is accepted.
+**Next detailed task:** generate and commit the numerical Year 1 ephemeris CSV from the archived ten-body generator, add apparent-position corrections and eclipse windows, define the local background-star catalogue, and run a longer-term stability screen. Only after these remaining physical/observational tasks are resolved should we begin naming. Long-term stability remains a verification track; no unsupported stability claim is accepted.
