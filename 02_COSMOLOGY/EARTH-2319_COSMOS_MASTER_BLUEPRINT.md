@@ -285,6 +285,27 @@ Use real Solar System moon families as the starting template. Do not invent exac
 
 **Rule:** every moon must have a physically plausible orbit inside its planet's stable satellite region and outside the relevant Roche limit. Large moons should be treated as geological worlds with their own histories, not decorative dots. Moon counts and names remain deferred.
 
+## 6.1 SATELLITE STABILITY SCREEN — ALL EIGHT PLANETS
+
+Using the Model B masses and semi-major axes, the approximate Hill radius is:
+
+`R_H ≈ a [m/(3M_*)]^(1/3)`
+
+For low-eccentricity prograde satellites, 0.49 Hill radii is used as a rough outer screening boundary. It is not a universal hard limit and does not validate individual moons.
+
+| Parent | Hill radius (km) | Approx. prograde screening limit (km) |
+|---|---:|---:|
+| Planet I | 222,400 | 108,831 |
+| Planet II | 978,600 | 478,994 |
+| Earth-2319 | 1,284,600 | 628,964 |
+| Planet IV | 1,080,700 | 529,364 |
+| Planet V | 53,054,000 | 25,996,445 |
+| Planet VI | 65,525,000 | 32,107,301 |
+| Planet VII | 70,054,000 | 34,326,273 |
+| Planet VIII | 116,043,000 | 56,861,089 |
+
+The inner planets have compact satellite zones; the giant planets can host much larger regular and irregular satellite systems. The exact family architecture, orbital rules, ring physics and open calculations are recorded in **RESEARCH_ARCHIVE/EARTH-2319_MOON_SYSTEMS_AND_RING_ARCHITECTURE_FIRST_PASS.md**.
+
 ## 7. PLANETARY RINGS
 
 **Working proposal:** mirror the known four giant-planet ring systems rather than giving every planet spectacular rings.
