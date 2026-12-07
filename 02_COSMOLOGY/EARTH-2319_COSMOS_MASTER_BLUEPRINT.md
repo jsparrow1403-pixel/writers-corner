@@ -197,7 +197,7 @@ Calculation: for fixed density, diameter scales as the cube root of mass. Since 
 
 ### 5.2 Orbit needed for a 33-local-day synodic month
 
-A 33-local-day synodic month equals 30.25 standard Earth days. With an Earth-2319 orbital year of approximately 363.222 standard days, the corresponding prograde sidereal lunar period is:
+A 33-local-day synodic month equals 30.25 standard Earth days. With the active Model B orbital year of approximately 363.225781 standard days, the corresponding prograde sidereal lunar period is:
 
 `1/P_sidereal = 1/P_synodic + 1/P_year`
 
@@ -205,7 +205,7 @@ A 33-local-day synodic month equals 30.25 standard Earth days. With an Earth-231
 
 Using Newton's two-body form of Kepler's third law with the Earth-2319 and Moon masses gives:
 
-- Mean orbital distance (semi-major axis) ≈ 336,424 km from the planet's centre.
+- Mean orbital distance (semi-major axis) ≈ 336,425 km from the planet's centre.
 - Distance in Earth-2319 mean radii ≈ 66.0.
 - Mean synodic period = 30.25 standard days = 33 local days.
 
@@ -258,7 +258,7 @@ A simple first-order lunar tidal-forcing scale is proportional to lunar mass div
 
 So the proposed Moon produces roughly **96% of the present Earth–Moon lunar tidal forcing** in this simplified comparison. That is a useful Earth-like starting point. It does not predict actual tide heights, which depend on ocean depth, basin shape, coastlines, resonance and the star's tidal contribution.
 
-The proposed satellite orbit is therefore a good first-pass match for the setting: slightly closer, smaller, with a 33-local-day synodic cycle and broadly familiar tidal and eclipse behaviour.
+The proposed satellite orbit is therefore a good first-pass match for the setting: slightly closer, smaller, with a 33-local-day synodic cycle and broadly familiar tidal and eclipse behaviour. Its candidate epoch elements are now listed in the orbital-elements register; full perturbation integration remains open.
 
 ## 6. OTHER PLANETARY MOONS
 
@@ -391,7 +391,7 @@ This gives the setting a distinct but straightforward navigation/timekeeping sys
 
 The creator requested a reference to the Hindu 27 Nakshatra tradition, but names are deliberately deferred. The system should be calculated from the apparent motion of the star and relevant planetary markers, not from arbitrary equal divisions without a stated purpose.
 
-**Working direction:** retain 27 principal sectors as the cultural/observational base and examine a rare 28th intercalary or special sector only if the astronomical scheme gives it a clear definition. A 28th sector must not be added merely to make the count unusual. The final count, boundaries, reference stars, precession handling and names are a later celestial-atlas task.
+**Working direction:** retain 27 principal sectors as the cultural/observational base and examine a rare 28th intercalary or special sector only if the astronomical scheme gives it a clear definition. A 28th sector must not be added merely to make the count unusual. The current first-pass atlas uses 27 equal 13°20′ sectors. A possible special 28th asterism is treated as an overlay, not a 28th equal sector. Boundaries and the epoch snapshot are recorded in **RESEARCH_ARCHIVE/EARTH-2319_CELESTIAL_ATLAS_AND_27_SECTOR_FRAMEWORK.md**. Final cultural decision and names remain deferred.
 
 Planetary positions can support navigation only when the observer has an ephemeris or repeatable sky observations. The planets do not all remain fixed in the same Nakshatra sector; they move against the stellar background.
 
@@ -428,13 +428,13 @@ The consolidated architecture is arranged in this order:
 1. **Star and planetary physical register** — working reference complete.
 2. **Orbital architecture and calendar reconciliation** — baseline assembled; final numerical validation remains separate.
 3. **Earth-2319 geophysics** — first-pass model assembled: ~65.1% illustrative core mass fraction, ~3,839 km core radius, ~1,258 km mantle thickness, q ≈ 0.00327; thermal evolution, dynamo, J₂ and atmosphere verification remain open.
-4. **Earth-2319 Moon** — first-pass mass and orbit calculated; refine inclination/eccentricity/tides/eclipses.
-5. **Other planetary moons** — assign a compact Solar System-mirror family and check stability.
-6. **Rings** — assign radii, composition, Roche boundaries and shepherd moons.
-7. **Asteroid architecture** — belt, Trojans, near-Earth objects and Centaurs.
-8. **Dwarf planets and comets** — outer belt, resonances, scattered disk and distant reservoir.
-9. **Celestial calendar and navigation** — true tropical year, seasons, lunar phases, eclipses and planetary ephemerides.
-10. **Celestial atlas and naming** — planet names, moon names, Nakshatra names and galaxy proper name after the physical blueprint is reviewed.
+4. **Earth-2319 Moon** — first-pass mass, orbit and candidate epoch elements calculated; full perturbation/tidal integration remains open.
+5. **Other planetary moons** — first-pass family architecture and Hill-sphere screening complete; individual moon elements/stability remain open.
+6. **Rings** — first-pass giant-planet ring architecture complete; radii, masses, Roche limits and shepherd moons remain open.
+7. **Asteroid architecture** — first-pass belt, Trojan, near-Earth object and Centaur families defined.
+8. **Dwarf planets and comets** — five analogue placements and Keplerian periods calculated; resonance candidates and outer reservoirs documented.
+9. **Celestial calendar and navigation** — leap-cycle arithmetic and two-body season lengths calculated; tropical-year integration, daily ephemerides, eclipse tables and reference meridian remain open.
+10. **Celestial atlas and naming** — 27-sector framework and epoch planet snapshot assembled; local star catalogue and daily ephemeris remain open. Names follow only after those are complete.
 
 This order is deliberate: finish the physical system first, then its observable sky, then names. No naming task should delay the physical architecture.
 
@@ -469,4 +469,4 @@ These sources ground the Solar System reference architecture and physical laws. 
 
 No proposal becomes canon merely because it appears in this document. The creator retains final authority.
 
-**Next detailed task:** Earth-2319 geophysics, followed by a refined Moon/eclipses/tides sheet. The full long-term N-body validation remains a parallel verification task, not a reason to stop building the rest of the cosmos.
+**Next detailed task:** complete Model B numerical verification, add the Moon to the integrated system, generate the 396-day sky ephemeris and eclipse/retrograde tables, and define the local star catalogue. Only after those physical/observational tasks are resolved should we begin naming. Long-term stability remains a verification track; no unsupported stability claim is accepted.
