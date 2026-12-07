@@ -40,21 +40,21 @@ The initial-state generator was independently checked earlier: reconstructed Car
 - Duration: 100 Gaussian dynamical years (approximately 36,525.69 standard Earth days).
 - Initial state: current Model B barycentric Cartesian state from the manifest/generator.
 
-Two integrations were compared:
+Two integrations were compared using the same 10,001 output epochs (0.01 Gaussian-year spacing) and identical error tolerances. Only the maximum internal step was halved:
 
 | Run | Relative tolerance | Absolute tolerance | Maximum step | Function evaluations |
 |---|---:|---:|---:|---:|
-| A — baseline | 1 × 10⁻¹⁰ | 1 × 10⁻¹² | 0.002 Gaussian year | 600,014 |
-| B — refined | 2 × 10⁻¹⁰ | 2 × 10⁻¹² | 0.001 Gaussian year | 1,200,002 |
+| A — baseline | 1 × 10⁻¹¹ | 1 × 10⁻¹³ | 0.0015 Gaussian year | 830,009 |
+| B — refined | 1 × 10⁻¹¹ | 1 × 10⁻¹³ | 0.00075 Gaussian year | 1,630,013 |
 
-Both runs completed successfully. The refined run halves the maximum timestep. The sampled minimum/maximum osculating semi-major axes and eccentricities agree between the two runs to within approximately 3 × 10⁻¹³ in the reported AU/eccentricity values. This demonstrates numerical convergence of these summary ranges for this specific 100-year screen; it does not establish convergence of every possible long-term dynamical quantity.
+Both runs completed successfully. The refined run halves the maximum timestep while retaining identical tolerances and output epochs. The sampled minimum/maximum osculating semi-major axes and eccentricities agree between the two runs to within approximately 8.7 × 10⁻¹³ in the reported AU/eccentricity values. This demonstrates numerical convergence of these summary ranges for this specific 100-year screen; it does not establish convergence of every possible long-term dynamical quantity.
 
 ### 2.2 Conservation checks
 
 | Quantity | Baseline run | Refined run |
 |---|---:|---:|
-| Relative total-energy change | 2.48 × 10⁻¹⁴ | 7.27 × 10⁻¹⁵ |
-| Relative angular-momentum change | 8.91 × 10⁻¹⁵ | 2.26 × 10⁻¹⁶ |
+| Relative total-energy change | 4.93 × 10⁻¹⁴ | 1.22 × 10⁻¹⁴ |
+| Relative angular-momentum change | 1.47 × 10⁻¹⁴ | 3.44 × 10⁻¹⁵ |
 | Solver result | Success | Success |
 
 The very small conservation errors indicate that the numerical integrations preserve the Newtonian invariants well over this test interval.
@@ -66,13 +66,13 @@ The following are sampled heliocentric osculating elements during the refined 10
 | Body | Semi-major axis min (AU) | Semi-major axis max (AU) | Eccentricity min | Eccentricity max |
 |---|---:|---:|---:|---:|
 | Planet I | 0.389999 | 0.390002 | 0.019995 | 0.020019 |
-| Planet II | 0.699991 | 0.700010 | 0.024992 | 0.025064 |
-| Earth-2319 | 0.996277 | 0.996326 | 0.016618 | 0.016776 |
-| Planet IV | 1.519840 | 1.520085 | 0.034802 | 0.035106 |
-| Planet V | 5.199725 | 5.202956 | 0.043416 | 0.045087 |
-| Planet VI | 9.539642 | 9.610371 | 0.033101 | 0.041192 |
-| Planet VII | 19.093726 | 19.303539 | 0.042793 | 0.054251 |
-| Planet VIII | 30.092973 | 30.461944 | 0.037732 | 0.048727 |
+| Planet II | 0.699991 | 0.700010 | 0.024990 | 0.025064 |
+| Earth-2319 | 0.996275 | 0.996326 | 0.016617 | 0.016776 |
+| Planet IV | 1.519839 | 1.520086 | 0.034802 | 0.035107 |
+| Planet V | 5.199714 | 5.202964 | 0.043416 | 0.045087 |
+| Planet VI | 9.539618 | 9.610373 | 0.033101 | 0.041195 |
+| Planet VII | 19.093658 | 19.303550 | 0.042791 | 0.054251 |
+| Planet VIII | 30.092963 | 30.462063 | 0.037732 | 0.048729 |
 
 Interpretation:
 - The inner four planets show very small osculating-element variation in this 100-year screen.
