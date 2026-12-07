@@ -14,7 +14,7 @@ A fresh ten-body DOP853 integration was run across one complete Model B two-body
 - Newtonian point-mass gravity.
 - rtol = 5 × 10⁻¹¹; atol = 5 × 10⁻¹³.
 - Maximum step = 0.00004 Gaussian dynamical year.
-- 372,917 force evaluations; solver completed successfully.
+- The current reproducible ephemeris generator completes successfully (299,528 force evaluations in the archived run); an earlier event-finding run reported a different evaluation count, so the count is implementation-run-specific and not used as a physical result.
 
 Geocentric longitude was calculated from the interacting integration's positions. Stationary points were located by finding roots of the geocentric longitude rate. These event times therefore include mutual Newtonian perturbations among the ten modelled bodies.
 
@@ -81,11 +81,11 @@ Retrograde motion is an apparent line-of-sight effect caused by the relative orb
 
 ## 4. EPHEMERIS STATUS
 
-The existing `EARTH-2319_CELESTIAL_EPHEMERIS_YEAR_1_GEOMETRIC.csv` is a daily independent-Kepler planning ephemeris. It is not the output of the interacting ten-body integration. The station events above have now been upgraded to the interacting-system model, but the daily CSV should be regenerated from the interacting integration before it is used as the canonical almanac.
+The existing `EARTH-2319_CELESTIAL_EPHEMERIS_YEAR_1_GEOMETRIC.csv` remains the older independent-Kepler planning ephemeris. A new ten-body Newtonian integration has now generated a compact 10-local-day sampled geometric geocentric ephemeris in `EARTH-2319_CELESTIAL_EPHEMERIS_YEAR_1_NUMERICAL_10DAY_SAMPLE.csv`. The full-resolution daily output can be regenerated with `RESEARCH_ARCHIVE/MODEL_B_NUMERICAL_EPHEMERIS_GENERATOR.py`. Neither dataset includes light-time, aberration, J₂, tides, GR or observer/topocentric effects.
 
 ## 5. REMAINING PRECISION WORK
 
-1. Export daily vectors from the interacting ten-body integration and replace the independent-Kepler CSV.
+1. Generate and archive the full-resolution daily CSV from the interacting ten-body integration; the current 10-day sample is a compact preview.
 2. Add light-time and aberration to generate apparent geocentric positions.
 3. Add an observer location and horizon/refraction model for rise/set and visibility.
 4. Add the local background-star catalogue and proper motions.
