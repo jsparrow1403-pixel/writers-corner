@@ -191,9 +191,9 @@ For Earth-2319 mass 3.8221888 × 10²⁴ kg:
 
 - Moon mass ≈ 4.7013 × 10²² kg.
 - Moon mass ≈ 0.007872 Earth masses.
-- If mean density is lunar-like, diameter ≈ 0.928 times the real Moon's diameter, or approximately 3,230 km.
+- If mean density is lunar-like (approximately 3.34 g/cm³), the calculated diameter is approximately **2,995 km**. This is about 0.862 times the real Moon's diameter, consistent with its mass being 0.64 times the real Moon's mass at equal density.
 
-The diameter is a density-based estimate, not an independent chosen input.
+Calculation: for fixed density, diameter scales as the cube root of mass. Since the proposed Moon mass is 0.64 of the real Moon's mass, its diameter is approximately `D_moon × (0.64)^(1/3) ≈ 0.862 D_moon`. The diameter is a density-based estimate, not an independent chosen input.
 
 ### 5.2 Orbit needed for a 33-local-day synodic month
 
