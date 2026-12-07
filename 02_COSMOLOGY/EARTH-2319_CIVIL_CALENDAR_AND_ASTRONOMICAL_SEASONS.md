@@ -45,7 +45,7 @@ The creator-selected calendar arithmetic is exact by construction:
 396\times22=8,712\text{ hours}=363\text{ Earth days}
 \]
 
-The common civil year is shorter than the mean astronomical year by 0.2422 local day. A proposed 128-year leap cycle compensates for this accumulated seasonal drift.
+The common civil year is shorter than the current Model B two-body year reference by approximately 0.246307 local day. The proposed 256-year leap cycle (63 intercalary days) averages 396.24609375 local days, differing by about 16.85 seconds per year in the isolated two-body comparison. The final seasonal calendar must track the tropical year after the Model B apparent-solar-longitude and precession model is verified.
 
 ---
 
