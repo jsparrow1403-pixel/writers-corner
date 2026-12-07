@@ -402,7 +402,7 @@ Planetary positions can support navigation only when the observer has an ephemer
 - Model B planetary masses/radii/densities and basic gravity register.
 - Provisional semi-major axes and Keplerian orbital periods.
 - 22-hour solar day and 396-day common calendar arithmetic.
-- 128-year / 31-leap-day mean calendar correction.
+- 256-year / 63-leap-day calendar approximation (about 16.85 seconds/year from the isolated two-body reference).
 - Calendar-to-orbit mismatch and diagnostic corrected semi-major axis.
 - Earth-2319 mean stellar flux estimate.
 - First-pass lunar mass, diameter estimate, sidereal/synodic period and orbital distance.
