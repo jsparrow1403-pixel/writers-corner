@@ -92,8 +92,18 @@ def build_initial_state() -> tuple[np.ndarray, np.ndarray]:
 
     moon_mass = MOON[0] * EARTH_MASS_SOLAR
     moon_r_rel, moon_v_rel = relative_state(MOON, G * (masses[3] + moon_mass))
-    positions.append(positions[3] + moon_r_rel)
-    velocities.append(velocities[3] + moon_v_rel)
+    # Preserve the Earth-Moon pair barycentre at the original Earth
+    # analogue state. The earlier version placed Earth at the pair barycentre
+    # and Moon at Earth + r_rel, which displaced the pair COM by
+    # moon_mass/(earth_mass + moon_mass) * r_rel.
+    earth_mass = masses[3]
+    pair_mass = earth_mass + moon_mass
+    earth_r = positions[3].copy()
+    earth_v = velocities[3].copy()
+    positions[3] = earth_r - (moon_mass / pair_mass) * moon_r_rel
+    velocities[3] = earth_v - (moon_mass / pair_mass) * moon_v_rel
+    positions.append(earth_r + (earth_mass / pair_mass) * moon_r_rel)
+    velocities.append(earth_v + (earth_mass / pair_mass) * moon_v_rel)
     masses.append(moon_mass)
 
     m = np.asarray(masses)
