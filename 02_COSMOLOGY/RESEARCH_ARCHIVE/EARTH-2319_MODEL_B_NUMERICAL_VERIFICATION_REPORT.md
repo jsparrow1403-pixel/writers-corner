@@ -82,6 +82,35 @@ Interpretation:
 
 The smallest sampled pair separation was approximately **0.265064 AU**, between Planet II and Earth-2319, at about 21.74 Gaussian years. This is a sampled minimum, not a mathematically certified continuous minimum, but it is far from a close encounter.
 
+### 2.4 Instantaneous radial separation screen
+
+Across the same refined 100-year integration, the sampled heliocentric distance ranges were:
+
+| Body | Minimum star-distance (AU) | Maximum star-distance (AU) |
+|---|---:|---:|
+| Planet I | 0.382195 | 0.397806 |
+| Planet II | 0.682457 | 0.717537 |
+| Earth-2319 | 0.979610 | 1.012988 |
+| Planet IV | 1.466652 | 1.573199 |
+| Planet V | 4.967096 | 5.433694 |
+| Planet VI | 9.211403 | 9.931232 |
+| Planet VII | 18.256222 | 20.094580 |
+| Planet VIII | 28.940448 | 31.551601 |
+
+The minimum sampled radial gap between adjacent planetary orbits remained positive:
+
+| Adjacent pair | Minimum sampled radial gap (AU) |
+|---|---:|
+| Planet I – Planet II | 0.284686 |
+| Planet II – Earth-2319 | 0.262144 |
+| Earth-2319 – Planet IV | 0.453738 |
+| Planet IV – Planet V | 3.398784 |
+| Planet V – Planet VI | 3.791542 |
+| Planet VI – Planet VII | 8.401635 |
+| Planet VII – Planet VIII | 10.454833 |
+
+This supports the statement that no adjacent radial orbit crossing occurred in the sampled 100-year integration. It is a sampled diagnostic, not a proof that no crossing could occur between output times or over longer timescales.
+
 ### 2.4 What this does and does not establish
 
 **Established by this test:** the stated initial conditions integrate successfully for 100 years under the stated point-mass Newtonian model; energy and angular momentum are conserved to very high numerical accuracy; the sampled orbital elements remain bounded; the half-step summary comparison agrees closely.
