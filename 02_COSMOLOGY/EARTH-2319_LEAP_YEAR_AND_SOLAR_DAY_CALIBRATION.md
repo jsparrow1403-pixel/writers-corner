@@ -67,44 +67,35 @@ This is a practical approximation, not a claim that the orbital year remains per
 
 The leap day should remain an **intercalary day outside the twelve months**, preserving the common-year 2 × 32 + 8 × 33 + 2 × 34 structure. Its cultural name and placement are deferred.
 
-## 5. ORBITAL RECALIBRATION
+## 5. ACTIVE ORBITAL BASELINE — MODEL B
 
-For the one-solar-mass star, Kepler's third law gives the semi-major axis from the orbital period.
+The active orbit is retained at **a = 0.996290 AU**, with eccentricity **e = 0.0167**, around SUN-1268 at 1.00 solar mass. This is the current Model B proposal; do not replace it merely to force an isolated two-body period to match the civil calendar.
 
-The earlier proposal used:
-- Orbital period: 363.000 Earth-standard days.
-- Semi-major axis: approximately 0.995889 AU.
+Using the active Earth-2319 mass (0.64 Earth masses) and the Gaussian dynamical-year convention:
 
-The leap-year target changes the orbital period to approximately 363.2220167 Earth-standard days. Keeping the same one-solar-mass star, the recalculated semi-major axis is approximately:
+- Isolated two-body Keplerian period: **363.225781 standard Earth days**.
+- Equivalent 22-hour local days: **396.246307**.
+- Mean orbital distance scale: approximately **149.043 million km**.
+- Periapsis: approximately **146.554 million km**.
+- Apoapsis: approximately **151.532 million km**.
 
-**0.996295 AU**
+The two-body period is not the same as the full-system apparent solar-longitude cycle or the tropical year. A previous 100-year result near 363.221996 days is retired because its underlying mass model was not the active 0.64-Earth-mass Model B configuration.
 
-With eccentricity held at 0.0167:
-- Mean orbital scale: approximately 149.044 million km.
-- Periapsis: approximately 146.555 million km.
-- Apoapsis: approximately 151.533 million km.
-
-The mean top-of-atmosphere stellar irradiance becomes approximately 1.00745 times Earth's present solar constant for a one-solar-luminosity star. The periapsis and apoapsis values are approximately 1.04196 and 0.97463 Earth solar constants respectively.
-
-These are first-order Keplerian values. The complete planetary and lunar ephemerides must be regenerated using the revised Earth-2319 orbit.
-
----
+The mean irradiance at the semi-major axis around a one-solar-luminosity star is approximately 1.00746 Earth solar constants; the orbit-averaged inverse-square flux including eccentricity is approximately 1.00760. This is a geometric estimate, not a climate result.
 
 ## 6. SIDEREAL ROTATION PERIOD
 
 The 22-hour value is the **mean solar day**, not the sidereal rotation period.
 
-For a prograde planet, the relationship is:
+For a prograde planet:
 
-1 / sidereal rotation period = 1 / solar day + 1 / orbital period
+`1/P_sidereal = 1/P_solar + 1/P_year`
 
-Using a 22-hour solar day and a 363.2220167-Earth-day orbital period gives a sidereal rotation period of approximately:
+Using P_solar = 22/24 standard Earth days and the current two-body P_year = 363.225781 standard Earth days gives:
 
-**21 hours, 56 minutes, 40.6 seconds**
+**21 hours, 56 minutes, 40.6 seconds** (approximately).
 
-This is close to the earlier estimate, but it is recalculated against the revised year. The sidereal period is the rotation relative to distant stars; the solar day is the interval relevant to sunrise-to-sunrise civil time.
-
----
+This is a first-order conversion. The final civil-day definition and spin rate should be checked against the adopted apparent-solar and tropical-year model.
 
 ## 7. MONTHS AND LUNAR PHASES
 
@@ -141,8 +132,8 @@ The previous calculations remain useful as historical test runs, but they must n
 
 ## 9. SCIENTIFIC LIMITATIONS
 
-- The 396.2422-day target is a calendar design choice, not a measured property.
-- The 128-year rule is a close rational approximation to the chosen fractional day.
+- The 396.24609375-local-day leap-cycle mean is a calendar approximation to the active two-body reference, not a measured tropical year.
+- The 63/256 rule is a close rational approximation to the current two-body year; the final seasonal correction awaits tropical-year modelling.
 - Real orbital elements evolve under planetary perturbations; the year is not perfectly constant over geological time.
 - The tropical year, sidereal year and anomalistic year are not identical. The civil calendar should ultimately track the chosen seasonal reference, normally the tropical year.
 - Long-term tidal evolution changes the Moon's orbit and may alter lunar phase timing.
