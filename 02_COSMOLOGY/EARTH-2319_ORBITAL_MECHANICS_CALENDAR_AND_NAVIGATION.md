@@ -274,7 +274,7 @@ The working civil year contains 396 local solar days divided into 12 months: two
 
 ## 10. LEAP-YEAR REVISION — CURRENT PROPOSAL
 
-The calendar now uses a 396-day common year and a fractional orbital year of approximately 396.2422 local solar days. A proposed 128-year cycle inserts 31 leap days (every fourth year except the 128th year of the cycle). The leap day is provisionally outside the twelve months, preserving the month pattern. The 100-year model measures a mean apparent solar-longitude cycle of approximately 363.221996 Earth-standard days and uses a semi-major axis of approximately 0.996290 AU. Full detail and limitations are in [EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md](EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md).
+The calendar uses a 396-day common year and a proposed 256-year cycle with 63 leap days (every fourth year except the 256th year). The mean civil year is 396.24609375 local days, within about 16.85 seconds/year of the current isolated two-body period. The leap day is provisionally outside the twelve months. The older 100-year apparent-solar result is retired because it used a superseded Earth-2319 mass model. Full detail and limitations are in [EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md](EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md).
 
 
 ## 11. HISTORICAL 100-YEAR FULL-SYSTEM RECALIBRATION — SUPERSEDED
