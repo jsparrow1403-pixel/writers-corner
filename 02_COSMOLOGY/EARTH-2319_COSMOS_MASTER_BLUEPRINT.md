@@ -103,7 +103,15 @@ So the first-order surface gravity remains Earth-like. Density is:
 
 `rho_{2319}/rho_E = 0.64/(0.80)^3 = 1.25`
 
-This is a compact, unusually dense terrestrial planet. It requires a plausibly iron-rich interior; it is not justified by shrinking Earth's materials uniformly. Core size/composition, mantle, heat flow, tectonics and dynamo remain Gate 3 work.
+This is a compact, unusually dense terrestrial planet. It requires a plausibly iron-rich interior; it is not justified by shrinking Earth's materials uniformly.
+
+**Gate 3 first-pass result:** an illustrative two-layer model using effective mean densities of 10.5 g/cm³ for the iron-alloy core and 4.2 g/cm³ for the silicate mantle needs a core mass fraction of approximately 65.1% to reach the target bulk density. It yields a core radius near 3,839 km and a mantle thickness near 1,258 km before crust. This is a transparent screening model, not a pressure-dependent equation-of-state solution. It suggests a metal-rich, Mercury-like differentiated planet, potentially formed through substantial early mantle stripping.
+
+The 22-hour rotation gives a rotational parameter q ≈ 0.00327, close to Earth's order of magnitude. Do not assign J₂ yet; the altered density profile must be included in a hydrostatic figure calculation.
+
+A conducting liquid outer core with sustained thermal/compositional convection can plausibly support a dynamo. The presence and size of a solid inner core remain open. For an Earth-like atmospheric composition and near-Earth surface pressure, the smaller surface area means total atmospheric mass would be about 0.64 Earth atmospheric masses. Literal retention of Earth's entire atmospheric mass instead would imply about 1.56 times Earth's surface pressure. The recommended working direction is Earth-like composition and pressure, with atmospheric mass scaled accordingly.
+
+Detailed assumptions, equations, caveats and sources are recorded in **RESEARCH_ARCHIVE/EARTH-2319_GEOPHYSICAL_MODEL_FIRST_PASS.md**. The model still needs a proper equation-of-state, thermal-evolution, dynamo and atmospheric-escape analysis before its exact interior is treated as validated.
 
 ## 3. ORBITAL PERIODS, YEAR AND SOLAR ENERGY
 
@@ -359,7 +367,7 @@ The consolidated architecture is arranged in this order:
 
 1. **Star and planetary physical register** — working reference complete.
 2. **Orbital architecture and calendar reconciliation** — baseline assembled; final numerical validation remains separate.
-3. **Earth-2319 geophysics** — next detailed calculation: core, mantle, density, heat budget, dynamo, J2 and atmosphere.
+3. **Earth-2319 geophysics** — first-pass model assembled: ~65.1% illustrative core mass fraction, ~3,839 km core radius, ~1,258 km mantle thickness, q ≈ 0.00327; thermal evolution, dynamo, J₂ and atmosphere verification remain open.
 4. **Earth-2319 Moon** — first-pass mass and orbit calculated; refine inclination/eccentricity/tides/eclipses.
 5. **Other planetary moons** — assign a compact Solar System-mirror family and check stability.
 6. **Rings** — assign radii, composition, Roche boundaries and shepherd moons.
