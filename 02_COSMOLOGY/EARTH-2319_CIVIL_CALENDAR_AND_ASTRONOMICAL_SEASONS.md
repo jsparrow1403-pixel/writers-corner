@@ -28,9 +28,9 @@
 | Month distribution | 2 × 32, 8 × 33, 2 × 34 days |
 | Common civil year | 396 local solar days |
 | Leap civil year | 397 local solar days |
-| Mean astronomical year target | 396.2422 local solar days |
+| Model B two-body year reference | 396.246307 local solar days |
 | Mean year duration | 8,717.3284 hours / 363.2220167 Earth-standard days |
-| Proposed leap rule | 31 intercalary days per 128 years |
+| Proposed leap rule | 63 intercalary days per 256 years |
 | Axial tilt | 23.5° |
 | Orbital eccentricity | 0.0167 |
 | Calendar reference | Northern vernal equinox (proposed) |
@@ -278,7 +278,7 @@ The sequence and lengths shift as periapsis moves around the orbit, even though 
 
 ## 12. LEAP-DAY CALENDAR REVISION — PROVISIONAL
 
-The common year remains 396 local solar days with the 2×32 + 8×33 + 2×34 month distribution. The mean astronomical year is now provisionally targeted at 396.2422 local solar days. The proposed correction is a 128-year cycle with 31 leap days: insert a day every fourth year except the 128th year of the cycle. This produces a mean civil year of 396.2421875 days, differing from the target by about 0.0016 local day over 128 years. The leap day remains outside the twelve months in this proposal. The seasonal intervals and month-order candidate must be recalculated with the revised orbital period and selected orbital orientation.
+The common year remains 396 local solar days with the 2×32 + 8×33 + 2×34 month distribution. The active Model B two-body orbital reference is approximately 396.246307 local days. The current leap proposal is a 256-year cycle with 63 leap days: insert a day every fourth year except the 256th year of the cycle. This produces a mean civil year of 396.24609375 days, differing from the two-body reference by about 16.85 seconds per year. The leap day remains outside the twelve months. The final seasonal alignment must be checked against the tropical year, not assumed from the two-body period.
 
 See [EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md](EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md) for derivation, orbital recalibration and limitations.
 
@@ -290,7 +290,7 @@ The season-duration table and month-order comparison earlier in this document we
 
 ## 9. LEAP-YEAR AND MONTH-SEQUENCE UPDATE
 
-The common year remains 396 days with two 32-day months, eight 33-day months and two 34-day months. The proposed mean astronomical year is 396.2422 local days. The proposed 128-year correction inserts a day every fourth year except the 128th year, yielding 31 leap days per cycle. The leap day is outside the twelve months and is provisionally inserted after the last month of a leap year.
+The common year remains 396 days with two 32-day months, eight 33-day months and two 34-day months. The active Model B two-body year reference is 396.246307 local days. The proposed 256-year correction inserts a day every fourth year except the 256th year, yielding 63 leap days per cycle and a mean civil year of 396.24609375 days. The leap day is outside the twelve months and is provisionally inserted after the last month of a leap year.
 
 A candidate month order now places the lengths as 33, 33, 34 / 33, 33, 34 / 32, 33, 33 / 32, 33, 33. The four blocks are 100, 100, 98 and 98 days. With the current provisional periapsis orientation, the updated astronomical intervals are approximately 100.672, 101.572, 97.430 and 96.569 local days. The block fit is close but not exact; final placement requires the tropical-year and precession model.
 
