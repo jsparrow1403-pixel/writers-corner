@@ -29,48 +29,43 @@ The 22-hour solar day and 396-day common-year month structure are retained in th
 
 ---
 
-## 3. TARGET MEAN YEAR AND LEAP-DAY FRACTION
+## 3. TARGET MEAN YEAR AND LEAP-DAY FRACTION — MODEL B UPDATE
 
-A useful Earth-like target is a mean astronomical year of **396.2422 local solar days**.
+The active Model B orbit uses a = **0.996290 AU** around a one-solar-mass star. The isolated two-body period, including Earth-2319's mass in the gravitational parameter, is approximately **363.225781 standard Earth days**.
 
 At 22 hours per local solar day:
 
-- Mean orbital year = 396.2422 × 22 = **8,717.3284 hours**.
-- In Earth-standard days = 8,717.3284 ÷ 24 = **363.2220167 days**.
-- Common civil year = 396 days.
-- Fraction to accumulate annually = **0.2422 local day**.
+- Mean orbital period = **396.246307 local days**.
+- Common civil year = 396 local days.
+- Required fractional correction = approximately **0.246307 local day per year**.
 
-The extra fraction is approximately 5 hours, 19 minutes and 42.2 seconds per year. It is not a separate daily clock correction; it is the difference between the orbital year and 396 complete 22-hour solar days.
+This replaces the earlier 396.2422-day target, which was tied to a superseded orbital calibration.
 
----
+## 4. RECOMMENDED LEAP RULE — 256-YEAR CYCLE
 
-## 4. RECOMMENDED LEAP RULE — 128-YEAR CYCLE
+A simple every-four-years rule would add 64 days in 256 years (0.25 day/year), slightly too many. A close and easy-to-remember correction is:
 
-A simple every-four-years rule inserts 32 leap days over 128 years, averaging 0.25 day per year. That is slightly too many for the target 0.2422.
+1. Add one intercalary day every fourth year.
+2. The 256th year of each 256-year cycle is not a leap year.
+3. All other years divisible by four are leap years.
 
-A closer and still easy-to-remember rule is:
-
-1. A leap day is added every fourth year.
-2. The 128th year of each 128-year cycle is **not** a leap year.
-3. All other years divisible by four within the cycle are leap years.
-
-This produces 31 leap days in 128 years.
+This produces **63 leap days in 256 years**.
 
 | Quantity | Result |
 |---|---:|
 | Common-year days | 396 |
 | Leap-year days | 397 |
-| Leap days in 128 years | 31 |
-| Total civil days in 128 years | 50,719 |
-| Mean civil year | 396.2421875 local days |
-| Target astronomical year | 396.2422 local days |
-| Difference after 128 years | 0.0016 local day (about 2 min 6.7 sec) |
+| Leap days in 256 years | 63 |
+| Total civil days in 256 years | 101,439 |
+| Mean calendar year | 396.24609375 local days |
+| Model B two-body orbital target | 396.24630655 local days |
+| Difference | 0.00021280 local day/year |
+| Drift | approximately 16.85 seconds/year |
+| Accumulated drift over 256 years | approximately 72 minutes |
 
-The calendar's accumulated error is therefore only about 2 minutes 6.7 seconds after 128 years in this idealised fixed-year model. This is much closer than inserting one day every four years without an exception.
+This is a practical approximation, not a claim that the orbital year remains perfectly constant for 256 years. It is much closer to the current Model B two-body period than the former 31/128 rule.
 
-The leap day should provisionally be an **intercalary day outside the twelve months**. This preserves the normal 2 × 32 + 8 × 33 + 2 × 34 month structure. Its cultural name and placement in the year are intentionally undecided.
-
----
+The leap day should remain an **intercalary day outside the twelve months**, preserving the common-year 2 × 32 + 8 × 33 + 2 × 34 structure. Its cultural name and placement are deferred.
 
 ## 5. ORBITAL RECALIBRATION
 
@@ -161,8 +156,11 @@ The previous calculations remain useful as historical test runs, but they must n
 The calendar must stay aligned with the seasons, so its target is properly a **tropical year** (for example, vernal equinox to vernal equinox). Kepler's third law gives the planet's **sidereal orbital period** relative to an inertial direction. These are not exactly identical because the equinox reference direction can precess. The 363.2220167-Earth-day value used above is therefore a first-order approximation in which the tropical and sidereal year are treated as equal. Before finalising the system, select the axial-precession and apsidal-precession model, calculate the resulting tropical year, and make a small final adjustment to the semi-major axis if necessary. This refinement does not change the leap-calendar arithmetic; it refines the orbital input that realises the chosen seasonal year.
 
 
-## 11. UPDATED 100-YEAR ORBITAL CALIBRATION
+## 11. MODEL B CALIBRATION STATUS — HISTORICAL 100-YEAR RESULT RETIRED
 
-The first-order 0.996295-AU estimate has been superseded by the 100-year full-system point-mass calibration. The revised provisional semi-major axis is **0.996290 AU**. The 100-year model measures a mean apparent solar-longitude cycle of **363.221996 Earth-standard days**, equivalent to **396.242177 local days**. The 128-year leap rule averages 396.2421875 local days, differing from this model mean by about 0.0000104 local day per year, or approximately 1 minute 45 seconds over 128 years. This comparison is within the simplified model and does not include axial/equinox precession; the final tropical-year calibration remains open.
+An earlier 100-year apparent-solar-longitude result of 363.221996 standard Earth days was generated under a superseded planetary mass/model configuration. It is **not valid evidence for current Model B** and must not be used to calibrate the calendar.
 
-The two-body Keplerian orbital period at 0.996290 AU is approximately 363.21927 Earth-standard days. It must not be conflated with the mean apparent solar-longitude cycle measured in the interacting planetary system.
+The active Model B first-pass reference is the isolated two-body period of approximately 363.225781 standard Earth days at a = 0.996290 AU, equivalent to approximately 396.246307 local days. The 63/256 leap rule averages 396.24609375 local days and differs by about 16.85 seconds per year.
+
+The final civil calendar should track the tropical year (seasonal equinox-to-equinox year), not blindly equate it with the sidereal two-body period. The current leap rule is a practical baseline; refine only after a Model B apparent-solar-longitude/tropical-year integration with documented convergence and spin-axis precession. Do not reuse the retired 100-year output.
+
