@@ -132,11 +132,11 @@ The creator established that the polar regions have distinctive seasonal pattern
 ## 6. THE MOON AND THE 33-DAY MONTH
 
 The proposed Moon has:
-- Current 100-year full-system point-mass lunar calibration: approximately 376,706 km for the revised 0.996290-AU Earth-2319 orbit.
+- Historical pre-Model-B full-system lunar calibration: approximately 376,706 km; **superseded and not valid for the active 0.64-Earth-mass Model B**.
 - Sidereal orbital period: approximately 30.4615 local day-length units, or 27.923 Earth days.
 - Synodic phase cycle: exactly 33 local solar days in the design model.
 
-The synodic cycle is the time from one matching lunar phase to the next (for example, new Moon to new Moon). It differs from the sidereal orbital period because Earth-2319 moves around the star while the Moon orbits the planet. The current 376,706 km value is calibrated in a 100-year full-system point-mass model for the revised orbit. The former 376,681 km value is historical.
+The synodic cycle is the time from one matching lunar phase to the next (for example, new Moon to new Moon). It differs from the sidereal orbital period because Earth-2319 moves around the star while the Moon orbits the planet. The 376,706 km value was calibrated in a pre-Model-B run using Earth-2319 = 0.88 Earth masses. It is historical only. The active Model B Moon mass and orbital distance require a fresh integration; the 336,424 km analytic value in the cosmos blueprint is only a first-pass two-body estimate.
 
 This gives a natural alignment:
 
@@ -277,9 +277,9 @@ The working civil year contains 396 local solar days divided into 12 months: two
 The calendar now uses a 396-day common year and a fractional orbital year of approximately 396.2422 local solar days. A proposed 128-year cycle inserts 31 leap days (every fourth year except the 128th year of the cycle). The leap day is provisionally outside the twelve months, preserving the month pattern. The 100-year model measures a mean apparent solar-longitude cycle of approximately 363.221996 Earth-standard days and uses a semi-major axis of approximately 0.996290 AU. Full detail and limitations are in [EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md](EARTH-2319_LEAP_YEAR_AND_SOLAR_DAY_CALIBRATION.md).
 
 
-## 11. 100-YEAR FULL-SYSTEM RECALIBRATION UPDATE
+## 11. HISTORICAL 100-YEAR FULL-SYSTEM RECALIBRATION — SUPERSEDED
 
-The current provisional Earth-2319 semi-major axis is 0.996290 AU. The 100-year point-mass model's mean apparent solar-longitude cycle is 363.221996 Earth-standard days (396.242177 local days). The Moon's recalibrated semi-major axis is approximately 376,706 km; the mean synodic interval is 30.2499996 Earth-standard days (32.9999996 local days). See [100-Year Full-System Lunar Recalibration](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md) and [Year 1 Planetary Stations and Aspects](EARTH-2319_YEAR1_PLANETARY_STATIONS_AND_ASPECTS_LEAP_MODEL.md). The older orbital/lunar values in the original sections are retained for historical comparison only.
+The linked 100-year lunar recalibration was produced using the superseded 0.88-Earth-mass Earth-2319 model and is historical only. Its 376,706 km lunar distance and apparent-year results must not be used for active Model B. See [Historical 100-Year Lunar Recalibration](EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md) for provenance. The active Model B Moon remains at a first-pass analytic distance near 336,424 km until a new integration is completed.
 
 
 ## 11. PLANETARY ORBITAL PERIODS AND REPEATING CONFIGURATIONS
