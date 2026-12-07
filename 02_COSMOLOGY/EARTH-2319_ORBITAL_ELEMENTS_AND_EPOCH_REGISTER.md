@@ -138,32 +138,23 @@ These references support the calculation methods. They do not validate the ficti
 **Creator review note:** All values in this register are proposals. The creator may approve, revise or reject any of them. Sector names remain intentionally deferred.
 
 
-## 7. LEAP-YEAR ORBITAL REVISION
+## 7. ACTIVE MODEL B YEAR AND LEAP-CALENDAR REFERENCE
 
-The Earth-2319 row has been updated to **0.996290 AU** following the 100-year full-system point-mass calibration. The two-body Keplerian period at this semi-major axis is approximately 363.21927 Earth-standard days; the 100-year numerical model measures a mean apparent solar-longitude cycle of 363.221996 Earth-standard days (396.242177 local days). This matches the calendar target of 396.2422 local days to within the present model's numerical resolution. The epoch phase and periapsis orientation remain design choices. Axial/equinox precession is not yet included, so this is not the final tropical-year solution.
+Earth-2319's active provisional semi-major axis remains **0.996290 AU**. With the current 0.64-Earth-mass planet and one-solar-mass star, the isolated two-body period is approximately **363.225781 standard Earth days**, or **396.246307 22-hour local-day units**.
 
-## 8. GATE 2 AUDIT NOTE — MODEL B PERIOD AND SPACING CORRECTIONS
+The working civil calendar remains 396 days in common years, with a proposed 63 leap days per 256 years (every fourth year except the 256th year). This gives a mean civil year of 396.24609375 local days, differing from the isolated two-body reference by about 16.85 seconds per year.
 
-**Audit date:** 2026-12-03  
-**Detailed report:** RESEARCH_ARCHIVE/05_GATE_2_ORBITAL_ARCHITECTURE_AND_STABILITY_SCREEN.md
+The civil calendar ultimately needs to track the tropical year (equinox-to-equinox). The former 100-year apparent-solar result near 363.221996 days is retired: its original run used a superseded 0.88-Earth-mass Earth-2319 model and is not current Model B evidence. Do not use it to calibrate the active calendar.
 
-The original period note above contains an incorrect two-body period value. Recalculation using the current Model B Earth-2319 mass (0.64 Earth masses), SUN-1268 mass (1.00 solar mass), and a = 0.996290 AU gives:
+## 8. GATE 2 AUDIT NOTE — ACTIVE MODEL B ANALYTIC REFERENCE
 
-- Two-body Keplerian period: **363.225781 standard days**.
-- Equivalent 22-hour local-day units: **396.246307 local days**.
-- Calendar mean implied by 396 common days plus 31 intercalary days per 128 years: **363.222005 standard days**.
-- Difference: **0.0037759 standard days**, approximately **5 minutes 26 seconds per mean year**.
+The current Model B Earth-2319 two-body period at 0.996290 AU is:
+- **363.225781 standard days**.
+- **396.246307 local 22-hour days**.
 
-The two-body semi-major axis corresponding exactly to the calendar mean is approximately **0.99628407 AU**. This is a diagnostic comparison only and is not approved as a replacement.
+The 63/256 leap rule averages 396.24609375 local days, about 16.85 seconds/year shorter than this isolated two-body period. The exact seasonal-year match remains open pending a reproducible Model B apparent-solar/tropical-year calculation.
 
-The earlier 100-year full-system apparent solar-longitude result near 363.221996 standard days is a different measurement from the two-body sidereal Keplerian period. Retain the registered 0.996290 AU as the active test value until the original full-system calibration is reproduced from its exact initial state and event definition. Do not treat the earlier apparent-solar result as a two-body period.
+The original orbital-element set remains a provisional test architecture. Its initial radial bands do not overlap; adjacent mutual-Hill spacing and period ratios are documented in the Gate 2 archive. Period ratios near 5:2 (Planet V–Planet VI) and 2:1 (Planet VII–Planet VIII) are candidates only. No resonance is confirmed without critical-angle libration evidence.
 
-The Gate 2 first-pass screen also finds:
-- No initial radial overlap among the eight planetary ellipses.
-- Adjacent mutual-Hill spacing from 7.98 to 59.55; Planet V–Planet VI is the tightest pair.
-- A 1,000-year Newtonian point-mass diagnostic integration without sampled close encounters or orbit crossing.
-- The 5:2 Planet V–Planet VI and 2:1 Planet VII–Planet VIII relationships remain resonance candidates, not confirmed resonances.
+The prior 1,000-year stability statement and any resonance-angle claims without reproducible Model B source, initial states and raw output are withdrawn. The available two-year numerical run is only a short numerical integrity screen, not long-term stability proof.
 
-These findings do not establish long-term or billion-year stability. See the detailed Gate 2 archive report for all eight periods, radial ranges, Hill radii, synodic periods, numerical method, diagnostics and limitations.
-
-**Register status:** orbital elements retained as a provisional test architecture; year calibration and long-term stability remain open.
