@@ -217,3 +217,16 @@ The sources differ in scholarly status and historical interpretation. Government
 This document proposes an integration method; it does not rename celestial bodies or make the Vedic-derived calendar vocabulary canon.
 
 **Recommended outcome:** Earth-2319 becomes a physically modern Solar System mirror whose inhabitants maintain a sophisticated Jyotiṣa-inspired observational calendar. Its year remains 396 local days, its day remains 22 hours, and its planets remain on existing Model B orbits. The sky is described in two complementary languages: modern celestial coordinates for physics and a 27-Nakṣatra / Pañcāṅga framework for cultural timekeeping and navigation.
+
+
+## 13. Creator direction — naming policy (December 2026)
+
+The creator has confirmed the following direction for the later naming stage:
+
+- Retain the traditional Nakṣatra names in their established form; do not invent replacement names for them.
+- Keep the 27-sector mathematical framework as the primary grid.
+- Preserve Abhijit as the special 28th Nakṣatra candidate/overlay, subject to the historical and geometric distinction described above.
+- Planet names are deferred. During the naming stage, use the corresponding traditional planetary names with numbered designations according to Earth-2319's planetary order. Until then, retain the technical labels Planet I, Planet II, Earth-2319, Planet IV, Planet V, Planet VI, Planet VII and Planet VIII.
+- Names for moons, dwarf planets, star groups and the galaxy remain deferred until the creator opens the naming stage.
+
+This is a creator-approved naming policy, not permission to rename or reorder the physical bodies. It does not alter Model B orbital elements, the 22-hour day, the 396-day year or any physical calculation.
