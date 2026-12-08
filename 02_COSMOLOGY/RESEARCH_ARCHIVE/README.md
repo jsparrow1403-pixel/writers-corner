@@ -58,6 +58,7 @@ Every archive report should include:
 | [Satellite orbits and ring limits](EARTH-2319_SATELLITE_ORBITS_AND_RING_LIMITS_MODEL_B.md) | First-pass major moon orbital distances/periods for all outer planets, inner Mars-like moons and fluid Roche-limit ring screens |
 | [Celestial atlas and 27-sector framework](EARTH-2319_CELESTIAL_ATLAS_AND_27_SECTOR_FRAMEWORK.md) | 27 equal sectors, proposed special 28th overlay, epoch sky snapshot and navigation/precession rules |
 | [Year 1 syzygy/eclipses screen CSV](EARTH-2319_YEAR1_SYZYGY_ECLIPSE_SCREEN.csv) | 24 refined New/Full Moon events, local-time labels and geocentric overlap screening |
+| [Final cosmos consistency audit](EARTH-2319_COSMOS_FINAL_CONSISTENCY_AUDIT.md) | Cross-document audit of the Model B star/planet baseline, calendar conflicts, ephemeris/eclipses, stability, Vedic overlay and remaining completion order |
 | [Task 4 analytical stability screen](EARTH-2319_TASK_4_ANALYTICAL_STABILITY_SCREEN.md) | Adjacent mutual-Hill spacing, Earth-2319 Hill sphere, Moon Roche-limit screen and resonance cautions |
 | [Year 1 syzygy/eclipses screening script](MODEL_B_YEAR1_ECLIPSE_SCREEN.py) | Reproducible DOP853 integration, New/Full Moon event root finding, geocentric eclipse overlap screen |
 | [Eclipse catalogue and calculation method](EARTH-2319_ECLIPSE_CATALOGUE_AND_CALCULATION_METHOD.md) | Solar/lunar eclipse geometry, total/annular feasibility, first-order node-cycle estimate and numerical event-catalogue workflow |
