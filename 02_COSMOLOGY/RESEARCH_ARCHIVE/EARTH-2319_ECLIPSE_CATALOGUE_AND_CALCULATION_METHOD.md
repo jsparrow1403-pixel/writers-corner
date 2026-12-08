@@ -299,3 +299,20 @@ The refined 24-event table has now been archived at:
 The committed Python script `MODEL_B_YEAR1_ECLIPSE_SCREEN.py` is the reproducible generator. The CSV is an archived numerical result from the same integration and screening method. Re-run the script in the repository environment to independently reproduce and compare the output before treating the artifact as a release-grade build.
 
 **Task 3 update:** Year 1 syzygy event dates and first-pass geocentric overlap candidates are now calculated and archived. Local visibility/contact geometry and multi-year eclipse recurrence remain open.
+
+
+## 13. Corrected Year 1 event epochs — 3D minimum-separation method (2026-12-08)
+
+**This section supersedes the event epochs and times in Sections 11.2–11.3 and the earlier CSV summary in Section 12.** Those earlier epochs were longitude-equality times. They are retained as historical diagnostics, not final syzygy minima.
+
+The event script now uses longitude crossings only to bracket each New/Full Moon, then minimises the true three-dimensional geocentric angular separation. The archived CSV has been replaced with the corrected 24-event table and includes both the longitude-equality seed and the minimum-separation epoch.
+
+- Baseline: 188,237 function evaluations.
+- Refined: 376,457 function evaluations.
+- Both integrations reach 400 local days and return 24 events.
+- Maximum baseline/refined difference in minimum-separation epoch: approximately **0.000659 seconds**.
+- The two geocentric partial-overlap candidates remain near elapsed local days **32.632603** and **227.203795**.
+- No Full Moon in this first-year screen reaches geocentric umbral overlap.
+- These remain geocentric point-mass geometric screens, not surface visibility or contact predictions.
+
+The corrected CSV is the active Year 1 geocentric event table. The older event-time values printed earlier in this document must not be used for clock-time or calendar assignment.
