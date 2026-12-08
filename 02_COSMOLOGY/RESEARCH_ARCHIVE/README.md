@@ -56,6 +56,7 @@ Every archive report should include:
 | [Local stellar neighbourhood and sky model](EARTH-2319_LOCAL_STELLAR_NEIGHBOURHOOD_AND_SKY_MODEL.md) | Statistical 10/25/50 pc stellar census baseline, coordinate framework, population mix and catalogue schema |
 | [Satellite orbits and ring limits](EARTH-2319_SATELLITE_ORBITS_AND_RING_LIMITS_MODEL_B.md) | First-pass major moon orbital distances/periods for all outer planets, inner Mars-like moons and fluid Roche-limit ring screens |
 | [Celestial atlas and 27-sector framework](EARTH-2319_CELESTIAL_ATLAS_AND_27_SECTOR_FRAMEWORK.md) | 27 equal sectors, proposed special 28th overlay, epoch sky snapshot and navigation/precession rules |
+| [Vedic astronomical framework integration](EARTH-2319_VEDIC_ASTRONOMICAL_FRAMEWORK_INTEGRATION.md) | Research-backed adaptation of Vedāṅga Jyotiṣa, Pañcāṅga, tithi, Nakṣatra, yoga, Karaṇa and Siddhānta concepts to the unchanged 396-day / 22-hour Model B calendar; separates historical sources from modern physical calculations |
 | [Year 1 interacting ephemeris — 10-day sample](../EARTH-2319_CELESTIAL_EPHEMERIS_YEAR_1_NUMERICAL_10DAY_SAMPLE.csv) | Ten-body Newtonian geocentric longitude sample, Moon phase elongation and sector positions across the year |
 | [Celestial motion and station register](../EARTH-2319_CELESTIAL_MOTION_AND_STATION_REGISTER.md) | Year-1 direct/retrograde stationary points from the interacting ten-body geometric ephemeris |
 
