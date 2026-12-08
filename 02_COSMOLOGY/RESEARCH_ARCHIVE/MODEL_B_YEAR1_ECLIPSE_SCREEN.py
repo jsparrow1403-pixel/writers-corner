@@ -15,7 +15,7 @@ import math
 from pathlib import Path
 import numpy as np
 from scipy.integrate import solve_ivp
-from scipy.optimize import brentq
+from scipy.optimize import brentq, minimize_scalar
 
 HERE = Path(__file__).resolve().parent
 GENERATOR = HERE / "MODEL_B_NUMERICAL_EPHEMERIS_GENERATOR.py"
@@ -54,6 +54,13 @@ def unit(v):
 
 def signed_difference(angle, target):
     return (angle - target + 180.0) % 360.0 - 180.0
+
+
+def true_angular_separation(solution, day, kind):
+    sun, moon = vector_at(solution, day)
+    sun_u, moon_u = unit(sun), unit(moon)
+    target = moon_u if kind == "New" else -moon_u
+    return math.acos(float(np.clip(np.dot(sun_u, target), -1.0, 1.0)))
 
 
 def event_geometry(solution, day, kind):
@@ -128,12 +135,30 @@ def screen(max_step, rtol, atol):
             crossings = np.where((unwrapped[:-1] - target) * (unwrapped[1:] - target) <= 0)[0]
             for idx in crossings:
                 a, b = float(grid[idx]), float(grid[idx + 1])
-                root = brentq(lambda d: signed_difference(
+                longitude_root = brentq(lambda d: signed_difference(
                     (longitude_latitude(vector_at(solution, d)[1])[0] -
                      longitude_latitude(vector_at(solution, d)[0])[0]) % 360.0,
                     offset), a, b, xtol=1e-11)
-                if root > 1e-8:
-                    records.append(event_geometry(solution, root, kind))
+                # Longitude equality is only a bracket seed. With a tilted
+                # lunar orbit it is not the exact 3-D conjunction/opposition.
+                # Minimise the geocentric angular separation locally instead.
+                half_window = 0.75
+                lo = max(0.0, longitude_root - half_window)
+                hi = min(END_LOCAL_DAY, longitude_root + half_window)
+                minimum = minimize_scalar(
+                    lambda d: true_angular_separation(solution, d, kind),
+                    bounds=(lo, hi), method="bounded",
+                    options={"xatol": 1e-11})
+                event_day = float(minimum.x)
+                if not minimum.success:
+                    raise RuntimeError("3-D syzygy minimisation failed")
+                if event_day > 1e-8:
+                    record = event_geometry(solution, event_day, kind)
+                    record["longitude_equality_seed_local_day"] = longitude_root
+                    record["minimum_separation_local_day"] = event_day
+                    record["minimisation_offset_seconds"] = (
+                        event_day - longitude_root) * LOCAL_DAY_HOURS * 3600.0
+                    records.append(record)
     records.sort(key=lambda x: x["local_day"])
     return solution.nfev, records
 
