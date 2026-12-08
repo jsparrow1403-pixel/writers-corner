@@ -74,9 +74,18 @@ def angle_summary(angle_rad: np.ndarray) -> dict:
 
 
 def main():
-    masses, y0 = model.build_initial_state()
+    masses10, y10 = model.build_initial_state()
+    # Remove the Moon and rebuild a correctly packed nine-body state.
+    r10 = y10[:3*len(masses10)].reshape(len(masses10), 3)
+    v10 = y10[3*len(masses10):].reshape(len(masses10), 3)
+    masses = masses10[:N].copy()
+    r = r10[:N].copy()
+    v = v10[:N].copy()
+    r -= np.sum(masses[:, None] * r, axis=0) / np.sum(masses)
+    v -= np.sum(masses[:, None] * v, axis=0) / np.sum(masses)
+    y0 = np.concatenate([r.ravel(), v.ravel()])
     t_eval = np.linspace(0.0, 100.0, 20001)
-    sol = solve_ivp(model.acceleration_rhs(masses[:N]), (0.0, 100.0), y0[:6*N],
+    sol = solve_ivp(model.acceleration_rhs(masses), (0.0, 100.0), y0,
                     method="DOP853", rtol=1e-11, atol=1e-13,
                     max_step=0.00075, t_eval=t_eval)
     if not sol.success:
