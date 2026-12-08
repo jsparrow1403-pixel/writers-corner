@@ -141,9 +141,14 @@ def sector(lon: float) -> int:
 
 def main() -> None:
     masses, y0 = build_initial_state()
+    # Civil Year 1 is exactly 396 local days: elapsed day 0 through
+    # elapsed day 396 gives 397 daily samples (Day 1 start through the
+    # following New Year boundary). The astronomical orbital period is
+    # metadata only and must not be appended as a fractional civil-day row.
     period_local_days = 396.24630654545456
-    end_time = (period_local_days * 22.0 / 24.0) / GAUSSIAN_YEAR_DAYS
-    sample_days = list(range(397)) + [period_local_days]
+    civil_year_end_local_day = 396.0
+    end_time = (civil_year_end_local_day * 22.0 / 24.0) / GAUSSIAN_YEAR_DAYS
+    sample_days = list(range(397))
     sample_times = np.asarray([(d * 22.0 / 24.0) / GAUSSIAN_YEAR_DAYS
                                for d in sample_days])
     result = solve_ivp(acceleration_rhs(masses), (0.0, end_time), y0,
@@ -182,6 +187,8 @@ def main() -> None:
             writer.writerow([f"{day:.8f}", *values, f"{elong:.8f}"])
     print(f"Wrote {out_path}")
     print(f"Rows: {len(sample_days)}; bodies: 10; solver evaluations: {result.nfev}")
+    print(f"Civil-year endpoint: {civil_year_end_local_day:.1f} local days")
+    print(f"Mean two-body orbital period metadata: {period_local_days:.9f} local days")
     print("Geometric Newtonian positions only; not apparent/topocentric positions.")
 
 
