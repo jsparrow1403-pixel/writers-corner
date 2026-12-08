@@ -51,6 +51,7 @@ Every archive report should include:
 | [Asteroid, dwarf-planet and comet architecture](EARTH-2319_ASTEROID_DWARF_PLANET_AND_COMET_ARCHITECTURE.md) | Small-body populations, dwarf-planet analogue periods, resonance candidates and formation framework |
 | [Model B numerical verification](EARTH-2319_MODEL_B_NUMERICAL_VERIFICATION_REPORT.md) | 100-year nine-body Newtonian planetary screen, two-year ten-body lunar screen, timestep refinement and conservation checks |
 | [Model B Year 1 numerical ephemeris generator](MODEL_B_NUMERICAL_EPHEMERIS_GENERATOR.py) | Reproducible ten-body Newtonian integration and daily geocentric coordinate/sector CSV generation |
+| [Model B resonance-angle diagnostics](MODEL_B_RESONANCE_ANGLE_DIAGNOSTICS.py) | Rebuilds the nine-body state and evaluates candidate 5:2 and 2:1 critical angles over 100 years; diagnostic only |
 | [Model B N-body verification runner](MODEL_B_NBODY_VERIFICATION_RUNNER.py) | Reproduces the 100-year nine-body planetary screen and two-year ten-body lunar screen, with timestep pairs and conservation summaries |
 | [Year 1 eclipse geometry screen](EARTH-2319_YEAR_1_ECLIPSE_GEOMETRY_SCREEN.md) | First-year solar/lunar syzygy search, apparent disk overlap, eclipse candidates and limitations |
 | [Local stellar neighbourhood and sky model](EARTH-2319_LOCAL_STELLAR_NEIGHBOURHOOD_AND_SKY_MODEL.md) | Statistical 10/25/50 pc stellar census baseline, coordinate framework, population mix and catalogue schema |
