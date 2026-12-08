@@ -65,3 +65,34 @@ When the CSV is actually generated and checked, add:
 - Explicit statement that the data are geometric geocentric positions, not apparent/topocentric positions.
 
 Do not mark the daily ephemeris complete before these outputs exist in the repository.
+
+
+## 7. Model B Year 1 execution — updated result (December 2026)
+
+A corrected ten-body integration was executed for the Year 1 daily geometric ephemeris and the next northward solar-ecliptic-longitude crossing.
+
+- Bodies integrated: SUN-1268, eight planets and the Earth-2319 Moon.
+- Force model: Newtonian mutual point-mass gravity.
+- Baseline integration: DOP853, rtol=5e-11, atol=5e-13, maximum step 0.00004 Gaussian years.
+- Refined integration: DOP853, rtol=2.5e-11, atol=2.5e-13, maximum step 0.00002 Gaussian years.
+- Baseline function evaluations: 376,457.
+- Refined function evaluations: 752,897.
+- Both integrations reached the 400-local-day endpoint successfully.
+- Northward crossing of solar ecliptic longitude 0° in the fixed reference frame:
+  - Baseline: 396.2478413608867 local days.
+  - Refined: 396.24784136087004 local days.
+  - Difference: approximately 1.32 microseconds of Earth time.
+- This is a converged fixed-reference-plane seasonal-cycle estimate for the stated model and epoch. It is not a fully precessing tropical year; axial precession, nutation, relativistic corrections and apparent-position effects remain excluded.
+
+The ephemeris has 398 epochs: local days 0 through 396 inclusive, plus the refined next equinox crossing at 396.24784136087004 local days.
+
+### 7.1 Pañcāṅga fields
+
+The updated output includes:
+- Tithi index from Sun–Moon geocentric elongation in 12° intervals.
+- Karaṇa half-tithi index in 6° intervals.
+- Yoga index from the sum of geocentric solar and lunar longitudes in 13°20′ intervals.
+- Provisional seven-day Vāra cycle index, with Year 1 Day 0 assigned index 1 only as a technical placeholder.
+- Nakṣatra sidereal sector and traditional name deliberately left pending: a sidereal zero point / fixed-star reference epoch has not yet been selected. A tropical sector is not to be mislabelled as a traditional sidereal Nakṣatra.
+
+The data are geometric geocentric positions, not apparent or topocentric almanac positions. The CSV must be generated from the committed generator and its exact file hash recorded before repository acceptance.
