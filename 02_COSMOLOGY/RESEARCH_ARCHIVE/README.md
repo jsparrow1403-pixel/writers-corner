@@ -56,6 +56,7 @@ Every archive report should include:
 | [Local stellar neighbourhood and sky model](EARTH-2319_LOCAL_STELLAR_NEIGHBOURHOOD_AND_SKY_MODEL.md) | Statistical 10/25/50 pc stellar census baseline, coordinate framework, population mix and catalogue schema |
 | [Satellite orbits and ring limits](EARTH-2319_SATELLITE_ORBITS_AND_RING_LIMITS_MODEL_B.md) | First-pass major moon orbital distances/periods for all outer planets, inner Mars-like moons and fluid Roche-limit ring screens |
 | [Celestial atlas and 27-sector framework](EARTH-2319_CELESTIAL_ATLAS_AND_27_SECTOR_FRAMEWORK.md) | 27 equal sectors, proposed special 28th overlay, epoch sky snapshot and navigation/precession rules |
+| [Task 4 analytical stability screen](EARTH-2319_TASK_4_ANALYTICAL_STABILITY_SCREEN.md) | Adjacent mutual-Hill spacing, Earth-2319 Hill sphere, Moon Roche-limit screen and resonance cautions |
 | [Year 1 syzygy/eclipses screening script](MODEL_B_YEAR1_ECLIPSE_SCREEN.py) | Reproducible DOP853 integration, New/Full Moon event root finding, geocentric eclipse overlap screen |
 | [Eclipse catalogue and calculation method](EARTH-2319_ECLIPSE_CATALOGUE_AND_CALCULATION_METHOD.md) | Solar/lunar eclipse geometry, total/annular feasibility, first-order node-cycle estimate and numerical event-catalogue workflow |
 | [Year 1 ephemeris and seasonal-year execution report](EARTH-2319_YEAR_1_EPHEMERIS_AND_SEASONAL_YEAR_EXECUTION_REPORT.md) | Corrected ten-body integration, timestep refinement, fixed-reference seasonal crossing and leap-rule comparison |
