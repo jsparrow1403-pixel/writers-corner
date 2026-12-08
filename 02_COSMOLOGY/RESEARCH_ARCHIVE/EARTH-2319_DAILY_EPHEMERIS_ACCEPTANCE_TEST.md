@@ -96,3 +96,8 @@ The updated output includes:
 - Nakṣatra sidereal sector and traditional name deliberately left pending: a sidereal zero point / fixed-star reference epoch has not yet been selected. A tropical sector is not to be mislabelled as a traditional sidereal Nakṣatra.
 
 The data are geometric geocentric positions, not apparent or topocentric almanac positions. The CSV must be generated from the committed generator and its exact file hash recorded before repository acceptance.
+
+
+## 8. Repository acceptance correction — December 2026
+
+The purported 398-row CSV was inspected and found to contain a literal placeholder string, not numerical records. It was removed from the repository. The earlier acceptance claim must be disregarded. The corrected numerical ephemeris is not accepted until a reproducible integration script generates the data and independent checks confirm the row count, fields, finiteness, event geometry and file contents.
