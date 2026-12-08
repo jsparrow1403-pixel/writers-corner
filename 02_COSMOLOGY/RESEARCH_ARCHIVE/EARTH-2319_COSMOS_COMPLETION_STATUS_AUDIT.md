@@ -26,6 +26,16 @@ However, the project is **not yet naming-ready**. Some documents still have stal
 | 9. Dwarf planets and comets | ARCHITECTURE FIRST PASS | Five analogue candidates and outer reservoirs are outlined | Complete physical and orbital records, classification, satellite records and dynamical source pathways |
 | 10. Celestial atlas | FRAMEWORK FIRST PASS | 27 equal-sector coordinate grid, epoch snapshot, station register and first-year eclipse screen exist | Full daily ephemeris; apparent positions; eclipse contacts/seasons; lunar phases; rise/set and visibility assumptions; reconcile calendar; final audit |
 
+## Update — 2026-12-08 corrected Model B run
+
+The corrected ten-body source has now been integrated over the Year 1 reference interval. The report records 398 requested states, 299,528 solver evaluations, relative energy deviation about 1.15e-14 and relative angular-momentum-vector deviation about 4.45e-15. A preliminary fixed-reference-plane solar-longitude return is 396.24784136 local days. This is not a converged tropical-year measurement.
+
+The full 398-record CSV has still not been committed. The corrected eclipse event list has not been regenerated. The calendar comparison note shows that the proposed 63/256 leap rule fits the isolated two-body reference much more closely than the preliminary fixed-plane interacting-system cycle; do not change the rule until the cycle is converged and its seasonal reference convention is defined.
+
+New documents:
+- `EARTH-2319_CORRECTED_MODEL_B_YEAR_1_INTEGRATION_SCREEN.md`
+- `EARTH-2319_CALENDAR_RULE_PRELIMINARY_RECHECK.md`
+
 ## Corrections to prior progress language
 
 1. A 100-year integration is real evidence for the stated nine-body Newtonian model and interval. It is not a 100,000-year or billion-year stability result.
