@@ -281,3 +281,21 @@ Remaining for full Task 3:
 5. Attach Vāra/Tithi/Yoga/Karaṇa and Nakṣatra only after the civil-time and sidereal reference conventions are fixed.
 
 **Task 3 status:** first-year geocentric syzygy and overlap screening calculated; exact local eclipse catalogue and longer-term recurrence remain open.
+
+
+## 12. Archived Year 1 event table — committed
+
+The refined 24-event table has now been archived at:
+
+`02_COSMOLOGY/RESEARCH_ARCHIVE/EARTH-2319_YEAR1_SYZYGY_ECLIPSE_SCREEN.csv`
+
+- Commit: `431e80e55716de160adb02c875e9541978498679`
+- 24 records: 12 New Moon and 12 Full Moon events.
+- Includes event epoch in local days, provisional civil-day label, 22-hour local clock time, Moon ecliptic latitude, geocentric centre separation, apparent angular radii, eclipse-overlap screen and Sun/Moon distances.
+- The data were produced from the refined ten-body DOP853 solution using rtol 2.5e-11, atol 2.5e-13 and max_step 0.00004 Gaussian years. Corresponding event times agreed with the baseline run to a maximum of about 0.000360 seconds.
+- The civil-day labels assume elapsed day 0 is the start of Day 1; the final calendar epoch convention remains subject to Task 2.
+- This is a geocentric geometric screening table. It is not a topocentric visibility catalogue and does not include local contact paths.
+
+The committed Python script `MODEL_B_YEAR1_ECLIPSE_SCREEN.py` is the reproducible generator. The CSV is an archived numerical result from the same integration and screening method. Re-run the script in the repository environment to independently reproduce and compare the output before treating the artifact as a release-grade build.
+
+**Task 3 update:** Year 1 syzygy event dates and first-pass geocentric overlap candidates are now calculated and archived. Local visibility/contact geometry and multi-year eclipse recurrence remain open.
