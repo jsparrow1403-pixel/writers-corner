@@ -174,3 +174,110 @@ No event date or count is invented in this report.
 - Meeus, *Astronomical Algorithms*, chapters on eclipses and lunar theory (method reference; numerical values must be recalculated for Earth-2319).
 
 These references establish standard eclipse geometry and calculation conventions. They do not provide Earth-2319 event dates.
+
+
+## 11. Reproducible Year 1 syzygy screen — first execution (December 2026)
+
+A new script, `MODEL_B_YEAR1_ECLIPSE_SCREEN.py`, was added to the archive. It imports the committed Model B ten-body initial-state and force-model generator, integrates the full ten-body system, locates geocentric New/Full Moon events by root finding, and screens angular overlap.
+
+### 11.1 Numerical method and convergence
+
+- Force model: Newtonian mutual point-mass gravity, SUN-1268 + eight planets + Moon.
+- Integrator: DOP853 with dense output.
+- Baseline: max step 0.00008 Gaussian years, rtol 1e-9, atol 1e-11.
+- Refined: max step 0.00004 Gaussian years, rtol 2.5e-11, atol 2.5e-13.
+- Baseline function evaluations: 188,237.
+- Refined function evaluations: 376,457.
+- Both runs reached 400 local days successfully.
+- Both runs found the same 24 syzygies: 12 New Moons and 12 Full Moons.
+- Maximum corresponding event-time difference: approximately 0.000360 seconds.
+
+This validates the event-time root finding to sub-millisecond agreement between these two numerical settings for the current force model. It does not validate missing physical effects such as J2, tides, GR, precession or an apparent/topocentric observer model.
+
+### 11.2 Year 1 geocentric event screen
+
+The event epoch is elapsed local days from the fictional Year 1 Day 1 epoch. The fractional part converts to local clock time by multiplying by 22 hours. The following are geocentric geometric screening results, not local surface visibility predictions.
+
+| Elapsed local day | Civil day label* | Syzygy | Moon ecliptic latitude | Screen |
+|---:|---:|---|---:|---|
+| 32.632437 | Day 33 | New Moon | −0.0203° | Partial-overlap candidate |
+| 65.128400 | Day 66 | New Moon | +2.4800° | No overlap |
+| 97.518950 | Day 98 | New Moon | +4.2687° | No overlap |
+| 129.860048 | Day 130 | New Moon | +4.9002° | No overlap |
+| 162.215188 | Day 163 | New Moon | +4.2155° | No overlap |
+| 194.646629 | Day 195 | New Moon | +2.3607° | No overlap |
+| 227.205481 | Day 228 | New Moon | −0.2023° | Partial-overlap candidate |
+| 259.920908 | Day 260 | New Moon | −2.7485° | No overlap |
+| 292.791674 | Day 293 | New Moon | −4.4799° | No overlap |
+| 325.781858 | Day 326 | New Moon | −4.8145° | No overlap |
+| 358.820158 | Day 359 | New Moon | −3.6305° | No overlap |
+| 391.810769 | Day 392 | New Moon | −1.3293° | No overlap |
+| 15.205506 | Day 16 | Full Moon | +1.4187° | No umbral overlap |
+| 47.905094 | Day 48 | Full Moon | −1.2022° | No umbral overlap |
+| 80.674466 | Day 81 | Full Moon | −3.4508° | No umbral overlap |
+| 113.492504 | Day 114 | Full Moon | −4.7252° | No umbral overlap |
+| 146.330849 | Day 147 | Full Moon | −4.6977° | No umbral overlap |
+| 179.158979 | Day 180 | Full Moon | −3.3608° | No umbral overlap |
+| 211.945834 | Day 212 | Full Moon | −1.0437° | No umbral overlap |
+| 244.665523 | Day 245 | Full Moon | +1.6165° | No umbral overlap |
+| 277.307765 | Day 278 | Full Moon | +3.8196° | No umbral overlap |
+| 309.882494 | Day 310 | Full Moon | +4.8650° | No umbral overlap |
+| 342.412020 | Day 343 | Full Moon | +4.4127° | No umbral overlap |
+| 374.919221 | Day 375 | Full Moon | +2.6155° | No umbral overlap |
+
+*Day labels assume elapsed day 0 is the start of civil Day 1. The exact clock convention and local calendar epoch remain to be fixed.*
+
+### 11.3 Candidate event details
+
+**New Moon at elapsed day 32.632437 (civil Day 33)**
+
+- Local time: approximately 13:54:49.
+- Moon distance: approximately 323,195 km.
+- Sun distance: approximately 149,761,813 km.
+- Geocentric Sun–Moon centre separation: approximately 0.02027°.
+- Apparent solar radius: approximately 0.266161°.
+- Apparent lunar radius: approximately 0.265477°.
+- The Moon is about 2.46 arcseconds smaller in apparent radius than the Sun.
+- Geocentric axis offset at lunar distance: approximately 114 km.
+
+This is a strong partial-overlap candidate. Since the apparent lunar radius is smaller than the solar radius in the geocentric solution, a total eclipse is not supported by this particular event. Surface parallax can alter the observer's apparent centre separation, so local central-path classification still needs a surface observer calculation.
+
+**New Moon at elapsed day 227.205481 (civil Day 228)**
+
+- Local time: approximately 04:31:14.
+- Moon distance: approximately 325,822 km.
+- Sun distance: approximately 148,548,560 km.
+- Geocentric centre separation: approximately 0.20225°.
+- Apparent solar radius: approximately 0.268335°.
+- Apparent lunar radius: approximately 0.263336°.
+- Moon is about 18.0 arcseconds smaller in apparent radius.
+- Geocentric axis offset at lunar distance: approximately 1,150 km.
+
+This is also a partial-overlap candidate. It is not a central eclipse in the geocentric screen; local visibility requires Earth-surface projection and rotation.
+
+### 11.4 Corrected interpretation of eclipse types
+
+The earlier broad statement that total solar eclipses are geometrically possible was too strong. Under the current Moon size and orbit, the geocentric Year 1 events found are partial-overlap candidates only. The Moon's apparent angular radius is smaller than the Sun's at both candidates.
+
+The first-pass orbital-distance range alone does not prove a total eclipse impossible in every future epoch: lunar eccentricity, solar distance, orbital phase and surface parallax all matter. However, **no total or annular solar eclipse has been established** by this Year 1 screen. Do not include either as a confirmed event type until the full local cone/path calculation is done.
+
+Likewise, no lunar eclipse candidate was found among the 12 Full Moons in this Year 1 screen. This does not mean lunar eclipses never occur; the nodal geometry moves over the longer regression cycle.
+
+### 11.5 Deliverable and limitations
+
+The script is committed as:
+- `02_COSMOLOGY/RESEARCH_ARCHIVE/MODEL_B_YEAR1_ECLIPSE_SCREEN.py`
+
+It writes:
+- `02_COSMOLOGY/RESEARCH_ARCHIVE/EARTH-2319_YEAR1_SYZYGY_ECLIPSE_SCREEN.csv`
+
+The numerical event results above were calculated in the analysis session using the same model and tolerances described. The CSV itself has not yet been generated and committed from the reproducible script, so it is not yet an archived data deliverable.
+
+Remaining for full Task 3:
+1. Run the committed script in a reproducible environment and commit its output CSV.
+2. Calculate topocentric solar-eclipse paths on a rotating oblate Earth-2319.
+3. Calculate accurate umbral/penumbral lunar eclipse contacts.
+4. Extend the model through multiple eclipse seasons to identify actual recurrence intervals.
+5. Attach Vāra/Tithi/Yoga/Karaṇa and Nakṣatra only after the civil-time and sidereal reference conventions are fixed.
+
+**Task 3 status:** first-year geocentric syzygy and overlap screening calculated; exact local eclipse catalogue and longer-term recurrence remain open.
