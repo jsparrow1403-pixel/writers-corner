@@ -214,3 +214,29 @@ For the three requested latitude parallels, the geometric values are already kno
 6. Begin naming only after the creator reviews the naming-ready atlas.
 
 **Bottom line:** the Solar System mirror architecture is substantially assembled. The remaining work is no longer inventing the cosmos; it is reconciling a small number of numerical and convention-level issues so the same facts appear consistently throughout the repository.
+
+
+## 13. Reconciliation update — 2026-12-08
+
+This update records corrections and reproducible checks made after the first audit. It does not convert research proposals into canon.
+
+### Completed corrections
+- The daily ephemeris generator now samples elapsed local days 0 through 396 only (397 civil-year samples). The 396.246306545-day isolated orbital period is retained as metadata and is no longer appended as a fractional extra row.
+- The eclipse event finder now minimises actual 3D geocentric angular separation after bracketing with longitude crossings.
+- The archived 24-event Year 1 CSV has been replaced with corrected minimum-separation epochs.
+
+### Reproduced numerical checks
+- 100-year nine-body Newtonian planetary integration: baseline and half-step refined runs reproduced locally; relative energy and angular-momentum changes remained around 10^-14; closest sampled pair was Planet II–Earth-2319 at about 0.265556 AU; no sampled crossing, collision or ejection.
+- Two-year ten-body Moon-inclusive integration: baseline/refined runs reproduced; Moon remained bound; refined osculating eccentricity ranged about 0.03761–0.09405, showing meaningful short-period variation.
+- Candidate resonance critical angles appeared bounded during the 100-year sample, but this interval is not sufficient to distinguish true libration from slow circulation. No resonance is confirmed.
+- Corrected eclipse baseline/refined integrations found the same 24 events; minimum-separation epochs agreed to about 0.000659 seconds.
+
+### Calendar arithmetic correction
+The 63/256 intercalation mean differs from the current isolated two-body orbital period by 0.000212795 local days/year, or **18.39 seconds/year**. A prior note of approximately 16.85 seconds/year was an arithmetic error and is superseded. The 57/230 candidate remains unverified because the previously reported seasonal-year source data have not been reproduced. Keep 63/256 as a leading provisional candidate only; do not mark the leap rule final.
+
+### Remaining gates
+- Generate and inspect the 397-row daily civil-year ephemeris output.
+- Run the repository's corrected verification and resonance scripts in its own environment and archive their standard JSON outputs.
+- Derive Earth-2319's interior, figure and J2 before adding J2/tides to lunar integrations.
+- Reproduce the chosen fixed-reference seasonal-year convention before selecting the final intercalation rule.
+- Complete the naming-ready atlas review. Local eclipse contacts, billion-year stability and full satellite/ring integrations can continue as later research and need not block a first naming review if explicitly marked unresolved.
