@@ -228,3 +228,14 @@ The report records the successful runs and their output summaries. The actual fu
 - Hairer, Nørsett & Wanner, *Solving Ordinary Differential Equations I* (DOP853 family and numerical integration methods).
 
 These sources support the numerical methods and celestial-mechanics framework. The fictional-system outputs are generated from the project's stated Model B inputs.
+
+
+## 8. Reproduction-runner alignment correction (December 2026)
+
+The committed verification runner's Moon-inclusive block was aligned with the tolerances recorded in Section 3:
+- Baseline: rtol 2e-10, atol 2e-12, maximum step 0.00008 Gaussian year.
+- Refined: rtol 5e-11, atol 5e-13, maximum step 0.00004 Gaussian year.
+
+The previous runner used the baseline tolerance pair for both runs, which did not exactly reproduce the documented refined settings. The updated source now records each run's actual tolerances in its output.
+
+The 100-year planetary run remains as documented above. The updated runner has not yet been executed after this source correction in the current work session; no new JSON output is claimed from this commit.
