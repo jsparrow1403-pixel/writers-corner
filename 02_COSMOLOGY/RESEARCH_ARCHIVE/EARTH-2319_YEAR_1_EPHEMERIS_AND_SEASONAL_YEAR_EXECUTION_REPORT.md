@@ -85,3 +85,22 @@ The corresponding polar circles are ±66.56°. All new geographical names remain
 4. Add precession/nutation and apparent-position effects only if required for the final navigation-grade atlas.
 5. Continue eclipse and stability verification separately; this run does not close those workstreams.
 
+
+## 7. Archived CSV product — committed
+
+The 398-epoch CSV was generated from the refined ten-body dense-output integration and committed at:
+
+- `02_COSMOLOGY/EARTH-2319_CELESTIAL_EPHEMERIS_YEAR_1_NUMERICAL.csv`
+- Commit: `249bcbbe13ff00050c69d0f27c23e368316277a3`
+- Data rows: 398
+- Columns: 35
+- Integer epochs: 0 through 396 inclusive
+- Final epoch: 396.24784136087004 local days
+- Missing values: none
+- Geometric positions: Sun, eight planets and Moon relative to Earth-2319
+- Derived Pañcāṅga fields: Tithi, Karaṇa, Yoga and a provisional Vāra index
+- Nakṣatra sidereal sector/name: explicitly pending the selected sidereal reference epoch
+
+CSV values were generated from the refined DOP853 integration (rtol 2.5e-11, atol 2.5e-13, maximum step 0.00002 Gaussian years; 752,897 function evaluations). The final row is the refined fixed-reference northward equinox crossing, not an apparent/topocentric observation.
+
+Acceptance checks performed in the generation session: 398 rows, 35 columns, finite geometric coordinates, sector indices in 1–27, valid tithi/Karaṇa/yoga ranges, no missing values, and final solar longitude equal to 0° within numerical root tolerance. The CSV is therefore an archived geometric ephemeris product. It is not a navigation-grade apparent almanac.
