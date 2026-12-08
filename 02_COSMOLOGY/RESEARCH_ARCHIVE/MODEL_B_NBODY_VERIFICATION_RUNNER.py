@@ -148,14 +148,15 @@ def main() -> None:
     # 2-year Moon-inclusive pair: same tolerances/output epochs; half step.
     epochs2 = np.linspace(0.0, 2.0, 2001)
     lunar_runs = {}
-    for label, max_step in [("baseline", 0.00008), ("refined", 0.00004)]:
+    for label, max_step, rtol, atol in [("baseline", 0.00008, 2e-10, 2e-12),
+                                       ("refined", 0.00004, 5e-11, 5e-13)]:
         sol = solve_ivp(model.acceleration_rhs(masses10), (0.0, 2.0), y10,
-                        method="DOP853", rtol=2e-10, atol=2e-12,
+                        method="DOP853", rtol=rtol, atol=atol,
                         max_step=max_step, t_eval=epochs2)
         if not sol.success:
             raise RuntimeError(sol.message)
         lunar_runs[label] = {
-            "max_step_GY": max_step, "rtol": 2e-10, "atol": 2e-12,
+            "max_step_GY": max_step, "rtol": rtol, "atol": atol,
             "function_evaluations": sol.nfev,
             "conservation": conservation(y10, sol.y[:, -1], masses10),
             "moon_osculating_envelopes": moon_envelopes(sol, masses10),
