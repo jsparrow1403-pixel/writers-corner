@@ -38,12 +38,19 @@ def elements(r: np.ndarray, v: np.ndarray, mu: float) -> dict:
     a = -mu / (2.0 * energy)
     nvec = np.cross([0.0, 0.0, 1.0], h)
     nnorm = np.linalg.norm(nvec)
-    if nnorm < 1e-14 or e < 1e-12:
-        raise RuntimeError("Undefined node/periapsis for nearly circular/equatorial orbit")
-    nhat = nvec / nnorm
-    Omega = math.atan2(nhat[1], nhat[0])
-    omega = math.atan2(float(np.dot(np.cross(nhat, evec), hhat)),
-                       float(np.dot(nhat, evec)))
+    if e < 1e-12:
+        raise RuntimeError("Periapsis is undefined for a nearly circular orbit")
+    if nnorm < 1e-14:
+        # Equatorial orbit: the ascending node is undefined, but longitude
+        # of periapsis is well-defined in the reference plane. Set Omega=0
+        # and measure omega directly from the reference x-axis.
+        Omega = 0.0
+        omega = math.atan2(float(evec[1]), float(evec[0]))
+    else:
+        nhat = nvec / nnorm
+        Omega = math.atan2(nhat[1], nhat[0])
+        omega = math.atan2(float(np.dot(np.cross(nhat, evec), hhat)),
+                           float(np.dot(nhat, evec)))
     nu = math.atan2(float(np.dot(np.cross(evec, r), hhat)),
                     float(np.dot(evec, r)))
     E = 2.0 * math.atan2(math.sqrt(1-e) * math.sin(nu/2),
