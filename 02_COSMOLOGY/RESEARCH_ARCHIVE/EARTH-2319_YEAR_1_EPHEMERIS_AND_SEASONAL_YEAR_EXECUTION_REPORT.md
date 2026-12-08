@@ -86,21 +86,10 @@ The corresponding polar circles are ±66.56°. All new geographical names remain
 5. Continue eclipse and stability verification separately; this run does not close those workstreams.
 
 
-## 7. Archived CSV product — committed
+## 7. CSV acceptance correction — December 2026
 
-The 398-epoch CSV was generated from the refined ten-body dense-output integration and committed at:
+A repository inspection found that the file previously labelled `EARTH-2319_CELESTIAL_EPHEMERIS_YEAR_1_NUMERICAL.csv` contained a literal placeholder string rather than the claimed numerical records. The file was removed in commit `f37d25c27d7fcfd06044b05d78f3c3add69b6145`.
 
-- `02_COSMOLOGY/EARTH-2319_CELESTIAL_EPHEMERIS_YEAR_1_NUMERICAL.csv`
-- Commit: `249bcbbe13ff00050c69d0f27c23e368316277a3`
-- Data rows: 398
-- Columns: 35
-- Integer epochs: 0 through 396 inclusive
-- Final epoch: 396.24784136087004 local days
-- Missing values: none
-- Geometric positions: Sun, eight planets and Moon relative to Earth-2319
-- Derived Pañcāṅga fields: Tithi, Karaṇa, Yoga and a provisional Vāra index
-- Nakṣatra sidereal sector/name: explicitly pending the selected sidereal reference epoch
+Therefore, the earlier statement that a 398-row, 35-column numerical CSV had been committed and validated was incorrect. The integration and seasonal-crossing report above remains a reported calculation result, but the raw ephemeris data product is **not currently archived** and must be regenerated from a reproducible integration script before the daily ephemeris task can be considered fully accepted.
 
-CSV values were generated from the refined DOP853 integration (rtol 2.5e-11, atol 2.5e-13, maximum step 0.00002 Gaussian years; 752,897 function evaluations). The final row is the refined fixed-reference northward equinox crossing, not an apparent/topocentric observation.
-
-Acceptance checks performed in the generation session: 398 rows, 35 columns, finite geometric coordinates, sector indices in 1–27, valid tithi/Karaṇa/yoga ranges, no missing values, and final solar longitude equal to 0° within numerical root tolerance. The CSV is therefore an archived geometric ephemeris product. It is not a navigation-grade apparent almanac.
+No eclipse event dates have been calculated from the invalid placeholder. The eclipse catalogue is currently limited to first-pass physical geometry and a calculation workflow.
