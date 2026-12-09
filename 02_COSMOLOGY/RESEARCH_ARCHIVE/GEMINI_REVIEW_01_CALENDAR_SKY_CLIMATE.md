@@ -166,3 +166,55 @@ No option or trigger is canon until the creator decides.
 - Repository: `EARTH-2319_LUNAR_NBODY_RECALIBRATION_100_YEAR_REPORT.md` (historical 0.88-Earth-mass run).
 - Repository: `EARTH-2319_J2_INTEGRATION_AND_LUNAR_RECALIBRATION.md` (historical 0.88-Earth-mass run).
 - Repository: `EARTH-2319_27_PLUS_SPECIAL_28TH_CELESTIAL_DIVISION_MODEL.md`.
+
+
+---
+
+## 8. SOURCE-OF-TRUTH CORRECTION — REPOSITORY CONSISTENCY CHECK
+
+This section takes precedence over any wording above that conflicts with the active source documents fetched during the repository audit.
+
+### 8.1 Calendar rule status — correction
+
+The active files `EARTH-2319_CIVIL_CALENDAR_AND_ASTRONOMICAL_SEASONS.md` and `EARTH-2319_ORBITAL_ELEMENTS_AND_EPOCH_REGISTER.md` currently retain **63 intercalary days per 256 years** (every fourth year except year 256) as the working calendar proposal. Its mean is 396.24609375 local days, approximately 16.85 seconds per year shorter than the isolated two-body reference of 396.246307 local days.
+
+Therefore:
+- **63/256 remains the repository's current working candidate.**
+- Gemini's 57/230 comparison is an alternative analytical candidate only; it has not replaced 63/256.
+- Neither rule is creator-approved canon.
+- The earlier text calling 57/230 the "current best candidate" is withdrawn until its claimed seasonal-year input is traceable to a current, reproducible Model B report.
+
+### 8.2 Seasonal-year number — verification status correction
+
+The source documents inspected in this audit support the isolated two-body value of 396.246307 local days and explicitly state that the final tropical-year match remains open. The figure 396.24784136087004 local days and the associated DOP853 crossing-difference claim were not located in the active calendar and orbital-element registers inspected for this review.
+
+Until the exact underlying Model B simulation report, input manifest and output are identified, treat 396.24784136087004 as **UNVERIFIED / NOT ADOPTED**. Do not use it to change the calendar rule or orbital semi-major axis.
+
+### 8.3 Lunar orbit — source alignment
+
+The active orbital-element register already records the 336,425 km first-pass lunar semi-major axis for the 33-local-day synodic target, with a 0.64-Earth-mass planet and proposed 0.007872-Earth-mass Moon. This is a two-body starting value, not a completed full-system calibration.
+
+The 376,706 km value remains in the historical lunar integration and historical J₂ report. Those reports explicitly use the superseded 0.88-Earth-mass planet and 0.0123-Earth-mass Moon. Preserve them for provenance; do not treat their 33-local-day result as active Model B evidence.
+
+### 8.4 Current gate evidence — avoid overstating
+
+The orbital-element register records a two-year ten-body Newtonian screen and links a separate 100-year planetary / two-year lunar numerical verification report. These are useful numerical integrity and bounded-motion checks, but they do not constitute a 10,000-year or 100,000-year stability demonstration. The long-term stability requirement remains open.
+
+### 8.5 Corrected disposition
+
+| Item | Correct status |
+|---|---|
+| 22-hour mean solar day and sidereal distinction | Retain |
+| 2 × 32 + 8 × 33 + 2 × 34 month arithmetic | Retain |
+| 396.246307 local-day isolated two-body year | Active analytical reference |
+| 63/256 intercalary rule | Current working candidate; creator approval pending |
+| 57/230 intercalary rule | Alternative comparison only; not adopted |
+| 396.24784136087004 local-day seasonal cycle | Unverified until source run is located |
+| 376,706 km lunar orbit / 33-day result | Historical 0.88-Earth-mass model only |
+| 336,425 km lunar orbit | Active Model B first-pass value; full-system recalibration pending |
+| 27 equal sectors plus separate special event | Existing design study; no canon decision |
+| Wetland/Wasteland circulation explanations | Suggestions only; geography/climate modelling pending |
+| Four oceans versus five names | Open creator decision |
+| 10,000-year / 100,000-year stability | Not yet demonstrated |
+
+**Repository rule:** this review records findings and flags discrepancies. It does not silently supersede active source-of-truth documents or approve new canon.
