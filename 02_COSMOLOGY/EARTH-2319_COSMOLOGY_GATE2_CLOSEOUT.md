@@ -86,3 +86,13 @@ The creator has now assigned the official designations:
 - Earth-2319's Moon: **CHANDRA-2357**
 
 These names are creator-approved and must be preserved exactly. The asteroid belt separates the four inner planets from the four outer planets; it is not a planet. The remaining naming work concerns the home galaxy, other major moons, dwarf planets, celestial divisions and notable small-body groups.
+
+
+## Additional creator-approved cosmic names
+
+- Home galaxy: **ANTARIKSH-0314**.
+- Milky Way: **AAKASH GANGA-0618**.
+- Major dwarf planets: **RAHU-3553** and **KETU-4958**.
+- Northern guide star: **DHRUV-TARA**, the brightest star in Earth-2319's night sky and a north-finding navigation reference.
+
+ANTARIKSH-0314 remains the separate galaxy containing the SUN-1268 system; AAKASH GANGA-0618 is the Milky Way. DHRUV-TARA is inspired by Polaris's north-pole navigation role, with the fictional distinction that DHRUV-TARA is the brightest star seen at night from Earth-2319. Detailed physical/orbital data for the dwarf planets and guide star can be developed later if needed.
