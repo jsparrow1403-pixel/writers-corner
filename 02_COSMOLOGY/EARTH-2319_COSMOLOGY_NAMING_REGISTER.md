@@ -50,3 +50,29 @@ The following remain unnamed until the creator assigns names:
 3. Do not treat an analogue name as an in-world alias unless the creator explicitly establishes one.
 4. Do not invent names for currently open objects.
 5. The creator may assign further names in any order; add them to this register and update linked master references.
+
+
+## 6. Creator-approved galaxy, dwarf planets and guide star
+
+### Galaxies
+| Object / role | Official designation | Notes |
+|---|---|---|
+| Home galaxy of the SUN-1268 system | **ANTARIKSH-0314** | The fictional home galaxy; barred-spiral working concept retained. |
+| Milky Way | **AAKASH GANGA-0618** | Designation used for the Milky Way in the setting's naming convention. |
+
+**Continuity note:** Earth-2319 and the SUN-1268 system remain located in the separate home galaxy ANTARIKSH-0314, consistent with the established worldbuilding. AAKASH GANGA-0618 is the Milky Way's name; ANTARIKSH-0314 is not being placed inside the Milky Way.
+
+### Major dwarf planets
+| Object | Official designation | Notes |
+|---|---|---|
+| Major dwarf planet 1 | **RAHU-3553** | Creator-designated major dwarf planet. |
+| Major dwarf planet 2 | **KETU-4958** | Creator-designated major dwarf planet. |
+
+Their detailed orbits, physical properties, and any relationship to the asteroid belt or distant small-body populations remain open for later development. The names do not by themselves establish that they are a binary pair or that they occupy a particular orbital region.
+
+### Northern guide star
+| Object | Official designation | Role |
+|---|---|---|
+| Northern guide star | **DHRUV-TARA** | Brightest star in the night sky as seen from Earth-2319; positioned close to the north celestial pole and used for finding north and navigation. |
+
+**Astronomical inspiration:** Earth's Polaris (Dhruva Tara) is a useful model for the north-pointing role because it lies close to Earth's north celestial pole and appears nearly fixed in the northern sky. A small correction to the comparison: Polaris is not Earth's brightest night-sky star. DHRUV-TARA can nevertheless be made the brightest star visible from Earth-2319 while retaining the Polaris-like navigational role. This is a deliberate fictional sky choice, not a calculation or a claim about Polaris.
