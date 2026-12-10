@@ -76,3 +76,29 @@ Their detailed orbits, physical properties, and any relationship to the asteroid
 | Northern guide star | **DHRUV-TARA** | Brightest star in the night sky as seen from Earth-2319; positioned close to the north celestial pole and used for finding north and navigation. |
 
 **Astronomical inspiration:** Earth's Polaris (Dhruva Tara) is a useful model for the north-pointing role because it lies close to Earth's north celestial pole and appears nearly fixed in the northern sky. A small correction to the comparison: Polaris is not Earth's brightest night-sky star. DHRUV-TARA can nevertheless be made the brightest star visible from Earth-2319 while retaining the Polaris-like navigational role. This is a deliberate fictional sky choice, not a calculation or a claim about Polaris.
+
+
+## 7. Creator-defined comets and recurring celestial events
+
+These are creator-established worldbuilding descriptions. Their recurrence intervals are approximate ranges, not precision ephemerides. Their exact trajectories, visibility windows, radiant directions and viewing locations are intentionally deferred until a story or calendar requires them.
+
+| Name | Approximate recurrence / appearance | Nature and origin | Visibility from EARTH-2319 |
+|---|---|---|---|
+| **DHUNI'S TARA** | Every 75–76 years | A fast-moving object from the outer belt associated with VARUN-3324. It passes through the region of Earth's orbit without being captured by Earth, then continues sunward; the creator's current concept is that solar heat and forces eventually break it down into dust. | Naked-eye visible; culturally important as a rare sign associated with the belief that hard work pays off. |
+| **PANGA** | Every 133–134 years | A group/stream of asteroid fragments crossing Earth's orbital path. Most pass through; some are drawn into Earth's atmosphere/gravity and produce a spectacular meteor shower. | Requires binoculars or a telescope for the comet/group itself; the meteor event can make the night sky extraordinarily bright, almost like daylight. A once-in-a-lifetime spectacle people hope to witness. |
+| **DAMAK** | Every 263–265 years | A very large, solitary asteroid-like/cometary body associated with the outer belt of VARUN-3324. Its exact classification remains open. It is the oldest of these recorded celestial visitors in Earth-2319's history. | Requires binoculars or a telescope. |
+| **MHRA** | Every 6–7 years | A frequent asteroid-derived visitor originating in the asteroid belt between MANGAL-7682 and BRIHASPATI-1432. In the current account, a collision between two belt asteroids sends one fragment onto a path through the system; it may be captured or disrupted by Earth's gravity and sometimes breaks into dust. | Variable: sometimes visible, sometimes too diffuse/faint after fragmentation to observe. |
+
+### Historical context: DAMAK
+
+The first recorded DAMAK appearance in Earth-2319's historical chronology is placed approximately **15,000,000 years ago**, during the planet's own age of dinosaurs/giant reptiles. This is an Earth-2319 timeline designation and is not intended to match Earth's real geological chronology. DAMAK is remembered as the oldest known recurring visitor among these four named objects.
+
+### Important distinctions and open details
+
+- **PANGA is a stream/group event**, not one solitary comet. Its dramatic display is the resulting meteor shower.
+- **DAMAK is one large body**, not a swarm. Its asteroid-versus-comet classification is deliberately unresolved for now.
+- **MHRA is debris-born**, with a collision in the main asteroid belt as its proposed origin.
+- **DHUNI'S TARA is the naked-eye visitor** and carries the strongest cultural symbolism.
+- The phrase “outer belt of VARUN-3324” is retained as the creator's current source-region concept; its exact physical definition and boundary can be developed later.
+- The exact part of Earth-2319 from which each event is visible is not fixed. Viewing regions will change with rotation, season, orbit and the event's path; calculate or map them only when needed.
+- No exact orbital periods, impact probabilities, meteor counts, brightness magnitudes or dates are assigned in this stage.
