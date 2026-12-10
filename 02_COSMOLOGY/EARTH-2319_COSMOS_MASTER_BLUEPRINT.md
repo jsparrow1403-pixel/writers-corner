@@ -569,3 +569,13 @@ The creator has supplied and approved the following proper designations. These n
 The spellings and numerical identifiers above are creator-provided and are to be preserved exactly. The asteroid belt is a named system feature in this register, not a ninth planet. Solar System analogue labels are organizational references only; they are not alternate names.
 
 Other moons, dwarf planets, the home galaxy's proper name, celestial divisions and any named comet/asteroid groups remain open for the creator's later naming.
+
+
+## CREATOR-APPROVED COSMIC NAMES — ADDITIONAL OBJECTS
+
+- Home galaxy: **ANTARIKSH-0314** (separate galaxy from the Milky Way; barred-spiral working concept).
+- Milky Way: **AAKASH GANGA-0618**.
+- Major dwarf planets: **RAHU-3553** and **KETU-4958**.
+- Northern guide star: **DHRUV-TARA**, the brightest star in Earth-2319's night sky, placed close to its north celestial pole for navigation.
+
+The Milky Way is named AAKASH GANGA-0618; the SUN-1268 system remains in ANTARIKSH-0314, preserving the established separate-galaxy setting. DHRUV-TARA takes its navigational role from Earth's Polaris, but unlike Polaris is intentionally designated the brightest star visible in Earth-2319's night sky. No exact orbit or physical parameters are assigned here to RAHU-3553 or KETU-4958.
