@@ -470,3 +470,76 @@ These sources ground the Solar System reference architecture and physical laws. 
 No proposal becomes canon merely because it appears in this document. The creator retains final authority.
 
 **Next detailed task:** generate and commit the full daily Year 1 ephemeris CSV from the archived ten-body generator; add light-time/aberration and observer corrections; refine eclipse contact times; define the local background-star catalogue; and extend the long-term stability screen. The compact 10-day sample and first-year eclipse geometry screen are already archived. Only after the remaining physical/observational tasks and a final consistency audit should we begin naming. Long-term stability remains a verification track; no unsupported stability claim is accepted.
+
+
+---
+
+# COSMOLOGY FOUNDATION CLOSEOUT — 10 DECEMBER 2026
+
+**Status:** FOUNDATION CLOSED — WORKING WORLD MODEL  
+**Creator direction:** Build a believable imaginary system with room for future growth; do not pursue scientific perfection at the expense of completing the world.  
+**Active architecture:** Model B  
+**Central star:** SUN-1268
+
+This closeout is the practical authority for the current cosmology stage. It consolidates the working choices already present in this blueprint and the supporting registers. It does not claim that every subsystem is a precision scientific simulation.
+
+## A. Locked working framework
+
+The following are the project's stable working foundations. They may be expanded for story needs, but are not to be reopened for minor numerical refinement.
+
+- One mature, single, solar-analogue star: **SUN-1268**, provisionally G2V, with one solar mass and one solar luminosity.
+- Eight major planets in the existing Model B order: four inner rocky worlds (including Venus analogue Planet II and Earth-2319), followed by an asteroid belt, two gas giants and two ice giants.
+- Earth-2319 remains at 0.80 Earth mean radius and 0.64 Earth mass, giving approximately Earth-like surface gravity and a higher mean density.
+- Earth-2319's working day is 22 hours.
+- Its working common year is 396 local days. The selected annual month distribution remains two 32-day months, eight 33-day months and two 34-day months, in the existing provisional order.
+- The existing 63-intercalary-days-per-256-years rule remains the calendar's working correction. The intercalary day sits outside the twelve ordinary months. It is a practical civil convention, not a claim of a perfect tropical-year lock.
+- The working Earth-2319 orbit remains 0.996290 AU. Do not change it to chase old calibration targets.
+- Earth-2319 retains one substantial Moon, with the approximately 33-local-day synodic rhythm and approximately 336,425 km first-pass mean orbital distance as the working lunar model.
+- The 27 equal longitude sectors remain the coordinate framework. The special 28th concept remains a rare cultural/observational overlay, not a change to the width of all 27 sectors.
+- The asteroid belt remains the broad divider between the inner rocky planets and outer giant planets.
+- The existing moon families, ring concepts, dwarf-planet populations, Trojan groups, comets, Centaurs and distant small-body reservoirs remain part of the system architecture as recorded in the relevant registers.
+- The established home-galaxy concept remains a mature barred spiral with the local system in a relatively quiet outer-disk neighbourhood. The catalogue designation E-2319 remains a placeholder until the naming stage.
+
+## B. One-time reconciliation rules
+
+To prevent old drafts from reopening settled work:
+
+1. **Use Model B only.** Earlier 0.88-Earth-mass Earth-2319 models, older lunar distances, earlier custom giant-planet masses and superseded orbital fits are historical research, not active inputs.
+2. **Use the active orbital-elements register for the working planetary layout.** Its elements are a designed starting arrangement. Small differences between geometric and interacting snapshots are acceptable for the level of precision this fictional setting needs.
+3. **Use 63/256 as the active calendar rule.** Older 31/128 and 396.2422-day calibration proposals are retained as historical alternatives, not parallel active calendars.
+4. **Use the Moon's synodic period for phase language.** Do not confuse it with its sidereal orbital period. The 33-local-day value describes the phase-to-phase rhythm.
+5. **Treat resonances as story/worldbuilding features only where the existing records support them.** Period ratios may suggest a relationship; no new resonance claim is required to close this stage.
+6. **Treat climate and rainfall patterns as a separate planetary-climate design layer.** Orbital geometry supports seasons and long-term sky patterns, but does not alone explain Wetland rainfall or Wasteland aridity.
+7. **Treat the existing stability and trajectory work as confidence-building screens, not guarantees over geological time.** The system is accepted as a usable fictional foundation; no further simulation is a prerequisite for naming or storytelling.
+
+## C. What is intentionally allowed to remain open
+
+These are expansion opportunities, not blockers:
+- Exact stellar age, composition and future evolution.
+- Detailed planetary interiors, atmospheres, magnetic fields and geological histories.
+- Exact moon counts, individual moon orbits, ring particle populations and small-body catalogues.
+- The detailed physical trigger and recurrence of the rare 28th celestial occurrence.
+- Precision tropical-year, precession and long-term tidal evolution.
+- Full apparent-sky corrections, local visibility and navigation-grade ephemerides.
+- Exact star catalogue, constellation boundaries and cultural interpretations.
+- Fine-grained climate circulation and regional rainfall simulations.
+
+Future work may develop these only when the story, map, calendar or a specific worldbuilding question needs them. They are not unfinished prerequisites.
+
+## D. Gate 2 disposition
+
+**Gate 2 is CLOSED for worldbuilding purposes.**
+
+Closure means:
+- The system has a coherent star, eight-planet architecture, orbital layout, home world, Moon, calendar framework and celestial coordinate grid.
+- Existing calculations and agent reviews have been retained as supporting research.
+- No claim is made that every orbit is proven stable for billions of years or that the calendar is a precision astronomical almanac.
+- The remaining uncertainty is intentionally carried forward as flexible worldbuilding space.
+
+No more general-purpose orbital recalculation, agent review cycle or numerical stability campaign is authorised as a condition of progress. Reopen a specific technical question only if a concrete story or continuity problem requires it.
+
+## E. Next stage
+
+The next stage is **COSMOLOGY NAMING**: assign names to the eight planets, the Moon, major moons where appropriate, dwarf planets and important small-body groups, the home galaxy, and the 27 celestial divisions plus the rare 28th concept. Names will be recorded in a dedicated naming register so that no placeholder is silently replaced or lost.
+
+**Final principle:** believable first, internally coherent second, scientifically perfect never required. The cosmos is a living setting with room to grow.
