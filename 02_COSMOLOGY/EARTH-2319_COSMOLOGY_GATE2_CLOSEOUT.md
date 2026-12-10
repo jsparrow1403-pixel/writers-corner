@@ -67,3 +67,22 @@ Create the dedicated naming register for:
 All names are to be recorded centrally, with aliases and analogues preserved for traceability.
 
 **Design principle:** believable, coherent, expandable. Scientific perfection is not the objective.
+
+
+## Creator-approved proper names
+
+The creator has now assigned the official designations:
+
+- Central star: **SUN-1268**
+- Planet 1: **BUDH-2311**
+- Planet 2: **SHUKRA-9058**
+- Planet 3: **EARTH-2319**
+- Planet 4: **MANGAL-7682**
+- Asteroid Belt: **ASTEROID BELT**
+- Planet 5: **BRIHASPATI-1432**
+- Planet 6: **SHANI-7714**
+- Planet 7: **ARUN-1332**
+- Planet 8: **VARUN-3324**
+- Earth-2319's Moon: **CHANDRA-2357**
+
+These names are creator-approved and must be preserved exactly. The asteroid belt separates the four inner planets from the four outer planets; it is not a planet. The remaining naming work concerns the home galaxy, other major moons, dwarf planets, celestial divisions and notable small-body groups.
