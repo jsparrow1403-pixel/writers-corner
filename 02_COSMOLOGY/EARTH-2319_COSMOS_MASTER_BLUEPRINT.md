@@ -579,3 +579,13 @@ Other moons, dwarf planets, the home galaxy's proper name, celestial divisions a
 - Northern guide star: **DHRUV-TARA**, the brightest star in Earth-2319's night sky, placed close to its north celestial pole for navigation.
 
 The Milky Way is named AAKASH GANGA-0618; the SUN-1268 system remains in ANTARIKSH-0314, preserving the established separate-galaxy setting. DHRUV-TARA takes its navigational role from Earth's Polaris, but unlike Polaris is intentionally designated the brightest star visible in Earth-2319's night sky. No exact orbit or physical parameters are assigned here to RAHU-3553 or KETU-4958.
+
+
+## CREATOR-DEFINED RECURRING COMETS AND CELESTIAL EVENTS
+
+- **DHUNI'S TARA** — returns approximately every 75–76 years; naked-eye visible; fast outer-belt visitor associated with VARUN-3324; culturally symbolizes perseverance and the belief that hard work pays off.
+- **PANGA** — approximately every 133–134 years; a group/stream of asteroid fragments crossing Earth's orbital path; produces a spectacular meteor shower, with some fragments entering Earth's atmosphere and most passing through.
+- **DAMAK** — approximately every 263–265 years; one very large asteroid-like/cometary body from the outer belt of VARUN-3324; its first recorded appearance is placed about 15 million years ago in Earth-2319's dinosaur age.
+- **MHRA** — approximately every 6–7 years; asteroid-derived visitor from the belt between MANGAL-7682 and BRIHASPATI-1432, attributed to an asteroid collision; visibility varies as it may fragment into dust.
+
+The above intervals are approximate worldbuilding recurrence ranges. Classification, trajectories, exact visibility locations and viewing dates remain open for later development. PANGA is a fragment stream/meteor-shower event, DAMAK is a single large body, MHRA is collision-derived debris, and DHUNI'S TARA is the naked-eye symbolic visitor. See the Cosmology Naming Register for the full creator-provided descriptions.
