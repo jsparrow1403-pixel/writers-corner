@@ -59,14 +59,14 @@ The system follows the familiar architecture: four inner rocky planets, an aster
 
 | Order | Working body label | Solar System analogue | Semi-major axis (AU) | Eccentricity | Inclination |
 |---:|---|---|---:|---:|---:|
-| I | Planet I | Mercury | 0.390 | 0.020 | 0.7° |
-| II | Planet II | Venus | 0.700 | 0.025 | 1.1° |
-| III | Earth-2319 | Earth | 0.996290 | 0.0167 | 0° |
-| IV | Planet IV | Mars | 1.520 | 0.035 | 1.6° |
-| V | Planet V | Jupiter | 5.200 | 0.045 | 1.0° |
-| VI | Planet VI | Saturn | 9.600 | 0.035 | 2.0° |
-| VII | Planet VII | Uranus | 19.200 | 0.050 | 1.2° |
-| VIII | Planet VIII | Neptune | 30.100 | 0.040 | 1.8° |
+| I | BUDH-2311 | Mercury analogue | 0.390 | 0.020 | 0.7° |
+| II | SHUKRA-9058 | Venus analogue | 0.700 | 0.025 | 1.1° |
+| III | EARTH-2319 | Earth analogue | 0.996290 | 0.0167 | 0° |
+| IV | MANGAL-7682 | Mars analogue | 1.520 | 0.035 | 1.6° |
+| V | BRIHASPATI-1432 | Jupiter analogue | 5.200 | 0.045 | 1.0° |
+| VI | SHANI-7714 | Saturn analogue | 9.600 | 0.035 | 2.0° |
+| VII | ARUN-1332 | Uranus analogue | 19.200 | 0.050 | 1.2° |
+| VIII | VARUN-3324 | Neptune analogue | 30.100 | 0.040 | 1.8° |
 
 The orbital elements above are the current provisional Model B input set. The semi-major axes closely mirror the Solar System. The argument of periapsis, ascending node and initial mean anomaly remain in the dedicated orbital-element register; they are epoch-dependent orientations/phases, not permanent physical constants.
 
@@ -543,3 +543,29 @@ No more general-purpose orbital recalculation, agent review cycle or numerical s
 The next stage is **COSMOLOGY NAMING**: assign names to the eight planets, the Moon, major moons where appropriate, dwarf planets and important small-body groups, the home galaxy, and the 27 celestial divisions plus the rare 28th concept. Names will be recorded in a dedicated naming register so that no placeholder is silently replaced or lost.
 
 **Final principle:** believable first, internally coherent second, scientifically perfect never required. The cosmos is a living setting with room to grow.
+
+
+---
+
+## CREATOR-APPROVED NAMES — PLANETARY SYSTEM
+
+The creator has supplied and approved the following proper designations. These names replace the temporary Planet I–VIII labels wherever the current planetary architecture is referenced.
+
+| System order | Official designation | Role / analogue |
+|---:|---|---|
+| Central star | **SUN-1268** | Central star |
+| 1 | **BUDH-2311** | Mercury analogue |
+| 2 | **SHUKRA-9058** | Venus analogue |
+| 3 | **EARTH-2319** | Home world |
+| 4 | **MANGAL-7682** | Mars analogue |
+| — | **ASTEROID BELT** | Divider between inner and outer planetary groups |
+| 5 | **BRIHASPATI-1432** | Jupiter analogue |
+| 6 | **SHANI-7714** | Saturn analogue |
+| 7 | **ARUN-1332** | Uranus analogue |
+| 8 | **VARUN-3324** | Neptune analogue |
+
+**Earth-2319's natural satellite:** **CHANDRA-2357**.
+
+The spellings and numerical identifiers above are creator-provided and are to be preserved exactly. The asteroid belt is a named system feature in this register, not a ninth planet. Solar System analogue labels are organizational references only; they are not alternate names.
+
+Other moons, dwarf planets, the home galaxy's proper name, celestial divisions and any named comet/asteroid groups remain open for the creator's later naming.
