@@ -360,3 +360,12 @@ Progress is measured by completed and documented work, not by the number of idea
 | WC-068 | Verify all new orbital files and ensure old historical records remain intact | ChatGPT (repository continuity) | COMPLETE — all new technical files and linked master/tracker documents retrieved successfully; no historical file deleted |
 
 **Current technical authority:** `EARTH-2319_WORKING_SYSTEM_DYNAMICAL_ARCHITECTURE.md`; `EARTH-2319_MOON_ORBITAL_CATALOGUE_106.csv`; `EARTH-2319_ACTIVE_MODEL_B_1000_YEAR_PLANETARY_NBODY_SCREEN.md`; `EARTH-2319_ORBITAL_CALIBRATION_AUDIT_AND_GEOLOGY_HANDOFF.md`.
+
+
+## AJ. Final orbit-convention corrections
+
+| ID | Task | Owner | Status |
+|---|---|---|---|
+| WC-069 | Correct CHANDRA-2357 sidereal period using combined planet-moon mass and document satellite reference-plane transformations | ChatGPT (orbital data QA) | COMPLETE — CSV corrected to 27.924472 standard days; parent spin-pole transformations documented |
+| WC-070 | Refine DAMAK working perihelion to avoid an implausible inner-system crossing for a large outer-system body; distinguish canon recurrence from exact Kepler period | ChatGPT (small-body dynamics) | RECORDED — q≈33 AU working trajectory; exact orbit/phase fit remains open |
+
