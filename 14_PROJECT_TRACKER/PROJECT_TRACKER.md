@@ -307,3 +307,17 @@ Progress is measured by completed and documented work, not by the number of idea
 | WC-051 | After the baseline is reproduced, run timestep convergence and independent-integrator checks for successive solar-longitude returns. | ChatGPT (numerical validation) | BLOCKED BY WC-050 — do not release a final seasonal or apparent-sky almanac before this gate passes. |
 | WC-052 | After orbital calibration, add explicit tidal-dissipation and spin-evolution scenarios, then recalculate lunar orbital evolution. | ChatGPT (orbital dynamics) | PLANNED — k2/Q and spin angular momentum parameters remain unresolved; no tidal values are to be silently assumed. |
 | WC-053 | After the physical model is stable, regenerate common-year/leap-year state vectors, sector crossings and apparent-sky visibility products. | ChatGPT (numerical ephemeris) | BLOCKED BY WC-051 — first-year CSVs remain diagnostic working outputs, not final almanac data. |
+
+
+---
+
+## AF. Cosmology naming expansion and geology handoff
+
+| ID | Task | Owner | Status |
+|---|---|---|---|
+| WC-054 | Preserve all original Nakshatra names and record the creator's explicit lock; do not rename or replace any original name | Creator / ChatGPT (continuity record) | CREATOR-LOCKED — ORIGINAL NAKSHATRA NAMES SEALED; 27-SECTOR FRAMEWORK AND SPECIAL 28TH REFERENCE PRESERVED |
+| WC-055 | Record proposed MANGAL, BRIHASPATI, SHANI, ARUN and VARUN moon inventories, including 75 proposed BRIHASPATI moons and SHANI's VIRAJ VALAYA ring-origin concept | ChatGPT (astronomy research and worldbuilding) | PROPOSAL RECORDED — NAMES PRESERVED IN COSMOLOGY ADDENDUM; ORBITAL PARAMETERS AND STABILITY NOT YET ASSIGNED |
+| WC-056 | Record outer-system region names, YAMA-6821 / KALA-6822, AGNI-9001 supernova remnant and MEGHAVAN-9002 star-forming nebula | ChatGPT (astronomy research and worldbuilding) | PROPOSAL RECORDED — PLACEMENTS ARE PROVISIONAL; EXACT COORDINATES AND PHYSICAL PARAMETERS OPEN |
+| WC-057 | Begin planetary geology with EARTH-2319; establish interior structure before tectonics, minerals, surface processes and named landforms | ChatGPT + Creator | NEXT STAGE — COSMOLOGY NAMING PROPOSALS RECORDED; CREATOR APPROVAL AND GEOLOGY WORK TO FOLLOW |
+
+**Continuity note:** The 75-moon BRIHASPATI inventory is a fictional creator-requested count, not a claim about real Jupiter. The 12 / 8 / 7 counts for SHANI / ARUN / VARUN refer only to proposed individually named major moons, not complete satellite populations. All new names remain proposals unless the creator explicitly seals them. The original Nakshatra names are already creator-locked.
