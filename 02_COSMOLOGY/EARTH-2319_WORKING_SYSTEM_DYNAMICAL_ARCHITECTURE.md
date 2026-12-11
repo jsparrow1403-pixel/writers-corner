@@ -362,3 +362,44 @@ This is sufficient for first-pass geology, interior modelling, tectonic framewor
 
 **End of active working dynamical architecture.**  
 **Continuity status:** Canon names preserved; technical positions assigned as working baseline; full numerical certification remains explicitly open.
+
+
+---
+
+# TECHNICAL ADDENDUM — STAR SPIN, DWARF-PLANET PHASES AND MOON ROTATION
+
+## A. SUN-1268 rotation
+
+- Sidereal equatorial rotation: approximately 25.4 standard Earth days (solar-analogue value).
+- Differential rotation: equatorial regions rotate faster than high latitudes; the Sun does not have one rigid-body rotation period.
+- Spin-axis inclination relative to the planetary reference/ecliptic plane: approximately 7.25° as a solar-analogue starting value.
+- Planetary orbital direction remains prograde. Stellar spin is a separate angular-momentum vector.
+
+These are solar-analogue working values, not a dedicated stellar-rotation evolution calculation.
+
+## B. Dwarf-planet osculating phase seeds
+
+The following phase choices make the orbital layout reproducible at the existing reference epoch. Angles use the same ecliptic reference convention as the planetary orbital-element register.
+
+| Dwarf planet | a (AU) | e | i | Ω | ω | M₀ | Note |
+|---|---:|---:|---:|---:|---:|---:|---|
+| YAMA-6821 | 39.40 | 0.250 | 17° | 100° | 113° | 84.667° | Chosen to place the nominal Pluto-like 3:2 critical angle near 180° at the epoch |
+| RAHU-3553 | 47.78 | 0.080 | 8° | 210° | 70° | 225° | Near 2:1 period commensurability with VARUN; resonance not assumed |
+| KETU-4958 | 65.00 | 0.180 | 22° | 245° | 45° | 130° | Detached/scattered outer orbit |
+
+For YAMA, the candidate resonant angle is φ = 3λ_YAMA − 2λ_VARUN − ϖ_YAMA, with λ=M+Ω+ω and ϖ=Ω+ω. At the reference epoch these selected phases give approximately 180°. This is a deliberately chosen initial resonant phase, **not proof of libration or long-term resonance protection**. Because YAMA's perihelion is inside VARUN's aphelion range, a stable Pluto-like orbit depends on resonance protection; this is a priority validation target.
+
+RAHU's orbit is non-crossing in a simple radial sense relative to VARUN's nominal circular distance, but its near-2:1 period ratio is only a candidate. KETU's perihelion is outside RAHU's nominal aphelion, reducing direct radial overlap in the initial design.
+
+## C. Satellite rotation
+
+- CHANDRA-2357 is synchronous: its sidereal spin period equals its sidereal orbital period to first order.
+- Regular close-in major moons are assigned synchronous rotation as the default physical expectation, subject to each moon's tidal history.
+- Distant irregular captured satellites are not automatically synchronous; their rotation states remain unspecified and may be rapid, slow or tumbling.
+- The moon-orbit catalogue provides orbital periods, not a claim that every moon has a known rotation period.
+
+## D. Interpretation of the 106-moon orbital catalogue
+
+The companion CSV assigns a, e, i and reproducible angular phase seeds to each named moon. These are initial orbital elements, not a finished integration. Individual moon masses, diameters, densities, parent-planet J₂ values and spin-pole orientations must be assigned before the full satellite systems can be integrated together.
+
+The outermost BRIHASPATI retrograde moon has a=24.6 million km and e=0.27, giving an apocentre of approximately 31.24 million km (about 0.59 of BRIHASPATI's approximate Hill radius). This is a deliberately wide retrograde candidate and requires explicit long-term stability testing; do not call it validated from the Hill-radius screen alone.
