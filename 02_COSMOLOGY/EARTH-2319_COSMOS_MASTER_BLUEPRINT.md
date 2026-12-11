@@ -638,3 +638,8 @@ The new technical architecture assigns working orbital elements to all eight pla
 **Calibration warning:** the 396/397-day civil calendar is close to the isolated Keplerian sidereal year, but active Model B's multi-year tropical/equinox return has not yet passed a dedicated calibration gate. Do not publish precision seasonal dates or Milankovitch cycles from the current first-pass values.
 
 **Preservation:** all historical files, older satellite catalogues, prior orbital elements, stability screens, calibration failures and research notes remain in place. The new technical authority is additive and takes precedence only for the current working configuration where older values conflict.
+
+
+## CURRENT TECHNICAL REVISION — BRIHASPATI SATELLITE SPACING
+
+The 106-moon CSV and working dynamical architecture have been refined to remove radial overlap between BRIHASPATI's four principal moons and its 11 inner regular satellites. Current radial bands are: principal 0.42 / 0.67 / 1.07 / 1.88 million km; inner regular 2.4–4.4 million km; middle irregular prograde 6.0–11.6 million km; outer irregular prograde 12.5–18.2 million km; distant irregular retrograde 19.0–24.6 million km with low eccentricities. Periods have been recalculated. This is improved initial geometry, not full mutual-stability certification.
