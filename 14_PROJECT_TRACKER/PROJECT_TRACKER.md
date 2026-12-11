@@ -334,3 +334,19 @@ Progress is measured by completed and documented work, not by the number of idea
 | WC-060 | Begin EARTH-2319 planetary geology, starting with interior structure | ChatGPT + Creator | NEXT STAGE — cosmology naming and spatial-layout canon recorded |
 
 **Canon note:** BRIHASPATI-1432 has 75 named moons by creator decision. SHANI-7714, ARUN-1332 and VARUN-3324 have 12, 8 and 7 individually named major moons respectively; these are not assertions that no smaller satellites exist. RAHU-3553 and KETU-4958 are canon dwarf planets whose exact orbital slots remain unassigned. YAMA-6821 is canonically placed in HIM-VARTUL. AGNI-9001 and MEGHAVAN-9002 are distant objects within ANTARIKSH-0314, not objects orbiting SUN-1268. All original Nakshatra names remain locked and sealed.
+
+
+---
+
+## AH. Active Model B orbital architecture and validation
+
+| ID | Task | Owner | Status |
+|---|---|---|---|
+| WC-061 | Reconcile active Model B 0.64-Earth-mass branch against historical 0.88-mass simulations; preserve both as distinct branches | ChatGPT (continuity audit) | RECORDED — active Model B selected; historical reports retained and not mixed |
+| WC-062 | Assign working orbital elements to eight planets, 106 canon moons, three dwarf planets, ring divisions and recurring comet visitors | ChatGPT (orbital architecture) | RECORDED — analytic working layout in dynamical architecture + moon CSV; not all-body integrated |
+| WC-063 | Run active Model B star-plus-eight-planets N-body screen | ChatGPT (numerical screen) | COMPLETE — 1,000-year point-mass screen; bounded sampled elements and small energy drift; not geological-time proof |
+| WC-064 | Validate all moon systems, YAMA/RAHU resonance candidates, KETU detached orbit and SHANI ring debris dynamics | ChatGPT (future technical validation) | OPEN — moon masses, radii, J₂ and full initial states required |
+| WC-065 | Calibrate active Model B tropical/equinox year against the 396/397-day civil calendar | ChatGPT (future technical calibration) | OPEN — do not claim precision seasonal/almanac agreement yet |
+| WC-066 | Begin EARTH-2319 geology using active Model B physical and orbital baseline | ChatGPT + Creator | READY FOR FIRST-PASS GEOLOGY — carry orbital calibration caveats forward |
+
+**Archive protection:** no historical cosmology file is to be deleted or overwritten. The current dynamical architecture, moon orbital CSV, calibration audit and 1,000-year Model B screen are additive references. The 0.88-mass simulation branch remains historical evidence, not active Model B validation.
