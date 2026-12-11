@@ -146,3 +146,16 @@ All entries in this section are working proposals, not creator-sealed names. YAM
 ## 11. Naming-stage handoff
 
 The creator has directed that the next stage be **planetary geology**, beginning with EARTH-2319. Astronomical reference lines and Earth-2319's geographic reference framework will be developed alongside the Earth geology work. Do not reopen the already locked Nakshatra names.
+
+
+---
+
+## 12. Creator canon confirmation — 11 December 2026
+
+**CANON — creator-approved for current continuity.** The creator has explicitly confirmed that the moon names and astronomical names recorded in the companion system layout are no longer proposals. They are canon unless the creator explicitly changes them in the future.
+
+This includes the full moon inventories for MANGAL-7682, BRIHASPATI-1432 (75 moons), SHANI-7714 (12 major named moons), ARUN-1332 (8 major named moons), VARUN-3324 (7 major named moons), and YAMA-6821 (KALA-6822); SHANI's VIRAJ VALAYA ring system and its five divisions; the outer-region names ASHMA-PATTI, HIM-VARTUL, VIKSHIPTA-MANDAL and ANANT-MEGH; YAMA-6821; AGNI-9001; and MEGHAVAN-9002.
+
+The original 27 traditional Hindu Nakshatra names and special 28th reference remain locked exactly as previously recorded.
+
+See `EARTH-2319_PLANETARY_SYSTEM_CANON_AND_LAYOUT.md` for the authoritative orbital sequence, moon parentage, schematic layout and full moon list. Canon names and broad placements are fixed; exact orbital parameters, moon stability, ring dimensions and exact galactic coordinates remain unassigned technical details.
