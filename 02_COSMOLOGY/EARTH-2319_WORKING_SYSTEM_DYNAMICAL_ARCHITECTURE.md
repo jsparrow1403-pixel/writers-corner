@@ -408,3 +408,36 @@ The outermost BRIHASPATI retrograde moon has a=24.6 million km and e=0.27, givin
 ## 13. SATELLITE ORBIT CATALOGUE REFINEMENT — 11 DECEMBER 2026
 
 A validation pass found that the first draft's BRIHASPATI inner regular moon group overlapped the four principal moons in radial distance. The moon CSV and Section 6 table have therefore been refined additively: the four principal moons remain at 0.42, 0.67, 1.07 and 1.88 million km; the 11 inner regular moons are now at 2.4–4.4 million km; the 15 middle irregular prograde moons at 6.0–11.6 million km; the 20 outer irregular prograde moons at 12.5–18.2 million km; and the 25 distant irregular retrograde moons at 19.0–24.6 million km with low eccentricities (0.002–0.006). Their Kepler periods have been recalculated using the active BRIHASPATI mass. This removes the obvious radial overlap in the earlier draft but does not prove mutual stability; the full 75-moon N-body test remains open.
+
+
+## 14. Reference-plane and phase conventions
+
+The planet orbital elements in Section 3 use the Earth-2319 reference ecliptic plane. All eight planets orbit SUN-1268 prograde. Their ascending node, argument of periapsis and mean anomaly are measured in that common inertial reference frame at Year 1 Day 1.
+
+Moon orbital inclinations in the companion CSV are measured relative to the stated parent reference plane:
+- CHANDRA-2357: Earth-2319 heliocentric reference plane (existing candidate Ω=30°, ω=60°, M₀=276.2994°).
+- Regular moons of MANGAL, BRIHASPATI, SHANI, ARUN and VARUN: parent equatorial plane.
+- Irregular moons: parent equatorial plane, with inclination above 90° indicating retrograde motion.
+- KALA-6822: YAMA-6821 equatorial plane; YAMA's spin pole remains an open physical input.
+
+The CSV's Ω, ω and M₀ columns are deterministic phase seeds in each row's stated reference plane. To create full inertial Cartesian initial states, rotate each parent-equatorial moon orbit by the parent's spin-pole orientation into the common heliocentric frame. The moon catalogue is not itself a complete Cartesian state-vector file until parent pole orientations, body radii and masses are supplied.
+
+**CHANDRA period correction:** its two-body sidereal period must include the satellite mass in the planet–moon gravitational parameter. With Mmoon/Mearth-2319 = 0.0123, a=336,425 km, and Mearth-2319=0.64 Earth masses, the corrected period is approximately 27.92447 standard days. The CSV now records this value. The 33-local-day synodic target is 30.25 standard days and is not the sidereal orbital period.
+
+## 15. Recurring visitors — orbital interpretation refinement
+
+The recurrence periods are retained as canon observational/appearance intervals. The semimajor axes derived by treating each recurrence as a Keplerian orbital period are only first-pass interpretations.
+
+- DHUNI'S TARA can use a Halley-type, high-eccentricity orbit with perihelion near 0.8 AU; its exact inclination, node and phase remain open.
+- PANGA can use a high-eccentricity orbit with perihelion near 1 AU and a debris stream intersecting Earth's orbital path. Earth does not automatically capture its particles; close encounters and stream dynamics must be modelled.
+- DAMAK is described as one large body from the outer VARUN region. To avoid an unnecessarily planet-crossing orbit for a large body, adopt a first-pass perihelion near 33 AU with a≈41.15 AU (e≈0.198), placing it in the trans-Neptunian region rather than sending it through the inner planetary system. Its 263–265-year observed recurrence is a canon visibility/return interval; its precise orbit and phase still require confirmation.
+- MHRA's 6–7-year recurrence can be a short-period, high-eccentricity asteroid-belt-derived visitor with close planetary perturbations. Its recurrence should not be treated as an immutable Keplerian period after repeated encounters.
+
+The recurrence periods and names are canon; the derived orbital elements are working trajectories and may be refined to fit the story and dynamics without renaming the objects.
+
+## 16. Stellar and planetary spin conventions
+
+SUN-1268 uses a solar-analogue spin: approximately 25.4-day equatorial sidereal rotation, differential rotation by latitude, and a spin pole inclined approximately 7.25° to the planetary reference plane. This is a working solar-twin assumption.
+
+Planet orbital revolution and axial rotation are separate. All eight planets revolve prograde around SUN-1268. SHUKRA's axial rotation is retrograde. ARUN's 97.77° obliquity places its spin axis beyond 90° and gives it a retrograde spin convention; its regular moons can still orbit prograde relative to ARUN's equator. Do not confuse parent-equatorial satellite inclination with inclination to the heliocentric ecliptic.
+
