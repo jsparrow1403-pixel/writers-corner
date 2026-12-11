@@ -190,3 +190,16 @@ The 27-sector longitude grid, boundary table, epoch sky snapshot and treatment o
 ## 11. NUMERICAL VERIFICATION REPORT
 
 The reproducible Model B short/medium numerical screens are recorded in [Model B Numerical Verification — 100-Year Planetary and 2-Year Lunar Screens](RESEARCH_ARCHIVE/EARTH-2319_MODEL_B_NUMERICAL_VERIFICATION_REPORT.md). The report includes the exact integrator settings, timestep refinement, conservation errors, orbital-element ranges and limitations. The 100-year planetary screen is a bounded first-pass test, not proof of geological-time stability.
+
+
+---
+
+## 12. ACTIVE MODEL B TECHNICAL AUTHORITY — 11 DECEMBER 2026
+
+For the current working system, use `EARTH-2319_WORKING_SYSTEM_DYNAMICAL_ARCHITECTURE.md` for the planetary orbital configuration and `EARTH-2319_MOON_ORBITAL_CATALOGUE_106.csv` for the 106 canon-named moons' assigned working orbits.
+
+The active Earth branch is 0.64 Earth masses / 0.80 Earth radii, a=0.996290 AU, e=0.0167, and CHANDRA-2357 a=336,425 km / e=0.055. The 0.88-Earth-mass / 376,706-km Moon branch remains historical and is not to be mixed with the active Model B.
+
+The active planetary-only 1,000-year screen is `EARTH-2319_ACTIVE_MODEL_B_1000_YEAR_PLANETARY_NBODY_SCREEN.md`. It supports bounded planetary elements over that finite interval only. It does not validate all moons, dwarf planets, comets, ring dynamics, resonances or geological-time stability.
+
+The active Model B tropical/equinox-year calibration remains open. This register's original orbital elements and phase values remain preserved as the common reference-epoch input set; the new architecture documents the derived periods, perihelia/aphelia, Hill scales, moon orbits and open validation gates.
