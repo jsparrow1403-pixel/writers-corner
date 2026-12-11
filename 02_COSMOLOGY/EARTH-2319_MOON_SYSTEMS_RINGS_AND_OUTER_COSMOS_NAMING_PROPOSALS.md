@@ -333,3 +333,24 @@ The next worldbuilding stage is **PLANETARY GEOLOGY**, beginning with EARTH-2319
 
 **End of naming proposal record.**  
 **Current disposition:** Nakshatra names are creator-locked. Other names in this document remain proposals pending explicit creator approval.
+
+
+---
+
+# CREATOR CANON CONFIRMATION — 11 DECEMBER 2026
+
+**Creator decision:** All moon names and astronomical names in this document are hereby CANON for the current project continuity. They are not temporary proposals. The creator may explicitly revise them in the future, but no changes are authorized without that instruction.
+
+This canon confirmation includes:
+- RAKTIMA-4216 and CHHAYA-8073 for MANGAL-7682.
+- All 75 named moons of BRIHASPATI-1432.
+- The 12 major named moons of SHANI-7714, with VIRAJ-2199 as the destroyed former moon in the ring-origin history.
+- VIRAJ VALAYA and its five divisions PRATHAM, MADHYAM, DEEPTA, SHWETA and ANANT.
+- The eight major named moons of ARUN-1332 and seven major named moons of VARUN-3324.
+- KALA-6822 as the moon of YAMA-6821.
+- ASHMA-PATTI, HIM-VARTUL, VIKSHIPTA-MANDAL and ANANT-MEGH.
+- YAMA-6821 as the Pluto-like dwarf planet, additional to RAHU-3553 and KETU-4958.
+- AGNI-9001 as the distant supernova remnant and MEGHAVAN-9002 as the separate star-forming nebula.
+- All original traditional Hindu Nakshatra names remain separately creator-locked and unchanged.
+
+The system layout and all relative placements are documented in `EARTH-2319_PLANETARY_SYSTEM_CANON_AND_LAYOUT.md`. Exact orbital elements, detailed moon dynamics, ring parameters and exact coordinates remain technical details not yet assigned; their absence does not make the names provisional.
