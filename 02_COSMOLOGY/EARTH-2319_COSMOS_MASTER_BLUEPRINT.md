@@ -606,3 +606,20 @@ The dedicated naming register and proposal addendum now supersede earlier statem
 **Canon status:** The 75-moon BRIHASPATI inventory is a fictional creator-requested count. Other newly listed moon names, SHANI's ring-origin scenario, outer-region names, YAMA-6821, AGNI-9001 and MEGHAVAN-9002 remain proposals until explicitly approved by the creator. The 12 / 8 / 7 counts are proposed named major moons for SHANI / ARUN / VARUN, not complete moon populations.
 
 **Stage handoff:** Cosmology naming proposals are recorded. The next stage is planetary geology, beginning with EARTH-2319. Astronomical reference lines are to be developed alongside the Earth geology/geography work. No general-purpose orbital recalculation is reopened by this handoff.
+
+
+---
+
+# CANON UPDATE — 11 DECEMBER 2026
+
+The creator has explicitly canonized the moon inventories, SHANI's VIRAJ VALAYA ring system and divisions, outer-system region names, YAMA-6821 and KALA-6822, AGNI-9001 and MEGHAVAN-9002. These are no longer tentative proposals. Future changes require explicit creator instruction.
+
+**Authoritative spatial and moon register:** `EARTH-2319_PLANETARY_SYSTEM_CANON_AND_LAYOUT.md`.  
+**Detailed moon/ring/outer-cosmos history:** `EARTH-2319_MOON_SYSTEMS_RINGS_AND_OUTER_COSMOS_NAMING_PROPOSALS.md`.  
+**Naming register:** `EARTH-2319_COSMOLOGY_NAMING_REGISTER.md`.
+
+The main orbital sequence remains SUN-1268 → BUDH-2311 → SHUKRA-9058 → EARTH-2319 → MANGAL-7682 → ASHMA-PATTI → BRIHASPATI-1432 → SHANI-7714 → ARUN-1332 → VARUN-3324 → HIM-VARTUL → VIKSHIPTA-MANDAL → ANANT-MEGH. YAMA-6821 is in HIM-VARTUL. RAHU-3553 and KETU-4958 remain canon dwarf planets with exact orbital slots not yet assigned. AGNI-9001 and MEGHAVAN-9002 are distant objects within ANTARIKSH-0314, not members of the SUN-1268 planetary system.
+
+All original Nakshatra names remain creator-locked and unchanged. Exact orbital elements, moon dynamics, ring dimensions and precise galactic coordinates remain technical details for later only if materially needed.
+
+**Next stage:** EARTH-2319 planetary geology.
