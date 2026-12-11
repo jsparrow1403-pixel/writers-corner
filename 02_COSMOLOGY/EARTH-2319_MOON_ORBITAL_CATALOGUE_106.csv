@@ -1,5 +1,5 @@
 parent,moon,semimajor_axis_km,eccentricity,inclination_deg,kepler_period_days,orbit_family,reference_plane,ascending_node_deg,arg_periapsis_deg,mean_anomaly_epoch_deg
-EARTH-2319,CHANDRA-2357,336425,0.055,5.1,28.095683,Single major moon,heliocentric reference plane,30,60,276.299
+EARTH-2319,CHANDRA-2357,336425,0.055,5.1,27.924472,Single major moon,heliocentric reference plane,30,60,276.299
 MANGAL-7682,RAKTIMA-4216,12000,0.015,1,0.461925,Inner irregular prograde,parent equator,271.756,205.143,222.492
 MANGAL-7682,CHHAYA-8073,34000,0.025,1.8,2.203020,Outer irregular prograde,parent equator,183.512,50.285,84.984
 BRIHASPATI-1432,DEVIKA-1001,420000,0.001,0.3,1.758631,Principal regular prograde,BRIHASPATI equator,271.756,205.143,222.492
