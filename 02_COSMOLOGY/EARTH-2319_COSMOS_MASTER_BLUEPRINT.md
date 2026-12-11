@@ -589,3 +589,20 @@ The Milky Way is named AAKASH GANGA-0618; the SUN-1268 system remains in ANTARIK
 - **MHRA** — approximately every 6–7 years; asteroid-derived visitor from the belt between MANGAL-7682 and BRIHASPATI-1432, attributed to an asteroid collision; visibility varies as it may fragment into dust.
 
 The above intervals are approximate worldbuilding recurrence ranges. Classification, trajectories, exact visibility locations and viewing dates remain open for later development. PANGA is a fragment stream/meteor-shower event, DAMAK is a single large body, MHRA is collision-derived debris, and DHUNI'S TARA is the naked-eye symbolic visitor. See the Cosmology Naming Register for the full creator-provided descriptions.
+
+
+---
+
+# NAMING-STAGE UPDATE — 11 DECEMBER 2026
+
+The dedicated naming register and proposal addendum now supersede earlier statements in this blueprint that the home galaxy, other planetary moons, dwarf planets, celestial divisions or ring features remain unnamed.
+
+**Reference documents**
+- `EARTH-2319_COSMOLOGY_NAMING_REGISTER.md` — creator-established names and recurring celestial visitors.
+- `EARTH-2319_MOON_SYSTEMS_RINGS_AND_OUTER_COSMOS_NAMING_PROPOSALS.md` — Nakshatra lock, proposed moon inventories, SHANI ring concept, outer-system regions, YAMA-6821, AGNI-9001 and MEGHAVAN-9002.
+
+**Creator clarification:** all original traditional Hindu Nakshatra names are locked and sealed. Do not rename or replace them.
+
+**Canon status:** The 75-moon BRIHASPATI inventory is a fictional creator-requested count. Other newly listed moon names, SHANI's ring-origin scenario, outer-region names, YAMA-6821, AGNI-9001 and MEGHAVAN-9002 remain proposals until explicitly approved by the creator. The 12 / 8 / 7 counts are proposed named major moons for SHANI / ARUN / VARUN, not complete moon populations.
+
+**Stage handoff:** Cosmology naming proposals are recorded. The next stage is planetary geology, beginning with EARTH-2319. Astronomical reference lines are to be developed alongside the Earth geology/geography work. No general-purpose orbital recalculation is reopened by this handoff.
