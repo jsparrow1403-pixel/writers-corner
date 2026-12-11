@@ -209,3 +209,14 @@ Before any satellite or dwarf-planet proposal becomes canon:
 
 **End of document.**  
 **Status:** Proposal only. Creator review required.
+
+
+---
+
+## 12. HISTORICAL CATALOGUE STATUS AND CURRENT CANON ORBIT AUTHORITY — 11 DECEMBER 2026
+
+This document is retained unchanged as historical design work. Its former temporary labels and proposal status are not the current canon naming authority. Canon names are held in the cosmology naming register and the creator-approved system canon layout.
+
+For current technical working orbits of the 106 canon-named moons, consult `EARTH-2319_MOON_ORBITAL_CATALOGUE_106.csv` and `EARTH-2319_WORKING_SYSTEM_DYNAMICAL_ARCHITECTURE.md`. Those documents add working orbital elements without deleting or replacing this older catalogue.
+
+The new orbital values are analytic initial conditions, not completed full satellite-system integrations. Individual moon masses and radii, parent J₂ values, tidal histories and long-term stability remain open. The 75 BRIHASPATI moons, 12 SHANI major moons, 8 ARUN major moons and 7 VARUN major moons remain the creator-approved named inventory.
