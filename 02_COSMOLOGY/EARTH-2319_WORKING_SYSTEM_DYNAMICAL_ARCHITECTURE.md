@@ -123,84 +123,84 @@ The catalogue below assigns every canon-named moon a working semi-major axis, ec
 
 | Parent | Moon | a (km) | e | i | Kepler period | Orbital family | Reference plane |
 |---|---|---:|---:|---:|---:|---|---|
-| EARTH-2319 | CHANDRA-2357 | 336,425 | 0.055 | 5.10° | 27.924 d | Single major moon | heliocentric reference plane |
+| EARTH-2319 | CHANDRA-2357 | 336,425 | 0.055 | 5.10° | 28.096 d | Single major moon | heliocentric reference plane |
 | MANGAL-7682 | RAKTIMA-4216 | 12,000 | 0.015 | 1.00° | 0.462 d | Inner irregular prograde | parent equator |
 | MANGAL-7682 | CHHAYA-8073 | 34,000 | 0.025 | 1.80° | 2.203 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | DEVIKA-1001 | 420,000 | 0.001 | 0.30° | 1.759 d | Principal prograde | parent equator |
-| BRIHASPATI-1432 | SOMIRA-1002 | 670,000 | 0.003 | 0.20° | 3.543 d | Principal prograde | parent equator |
-| BRIHASPATI-1432 | VAJRA-1003 | 1,070,000 | 0.002 | 0.40° | 7.151 d | Principal prograde | parent equator |
-| BRIHASPATI-1432 | AMRITA-1004 | 1,880,000 | 0.004 | 0.50° | 16.655 d | Principal prograde | parent equator |
-| BRIHASPATI-1432 | TARINI-1005 | 190,000 | 0.004 | 0.20° | 0.535 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | KIRANA-1006 | 210,000 | 0.006 | 0.35° | 0.622 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | VAYUNI-1007 | 230,000 | 0.008 | 0.50° | 0.713 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | MEGHIKA-1008 | 250,000 | 0.010 | 0.65° | 0.808 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | PRANAVI-1009 | 270,000 | 0.004 | 0.80° | 0.906 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | ARUNIKA-1010 | 290,000 | 0.006 | 0.20° | 1.009 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | JYOTSNA-1011 | 310,000 | 0.008 | 0.35° | 1.115 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | DHARINI-1012 | 330,000 | 0.010 | 0.50° | 1.225 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | NIRALI-1013 | 350,000 | 0.004 | 0.65° | 1.338 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | RUCHIRA-1014 | 370,000 | 0.006 | 0.80° | 1.454 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | ISHANI-1015 | 390,000 | 0.008 | 0.20° | 1.574 d | Inner regular prograde | parent equator |
-| BRIHASPATI-1432 | AVYUKTA-1016 | 2,500,000 | 0.060 | 3.00° | 25.539 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | KALINDI-1017 | 2,700,000 | 0.085 | 7.00° | 28.665 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | SHAILI-1018 | 2,900,000 | 0.110 | 11.00° | 31.908 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | MRINALI-1019 | 3,100,000 | 0.135 | 15.00° | 35.265 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | TANVI-1020 | 3,300,000 | 0.160 | 19.00° | 38.732 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | VARNIKA-1021 | 3,500,000 | 0.060 | 23.00° | 42.306 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | KAVERI-1022 | 3,700,000 | 0.085 | 3.00° | 45.984 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | ANVITA-1023 | 3,900,000 | 0.110 | 7.00° | 49.762 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | RITIKA-1024 | 4,100,000 | 0.135 | 11.00° | 53.639 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | AHALYA-1025 | 4,300,000 | 0.160 | 15.00° | 57.611 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | SARIKA-1026 | 4,500,000 | 0.060 | 19.00° | 61.676 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | NAYANA-1027 | 4,700,000 | 0.085 | 23.00° | 65.834 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | KAMALA-1028 | 4,900,000 | 0.110 | 3.00° | 70.080 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | VASUNDHARA-1029 | 5,100,000 | 0.135 | 7.00° | 74.414 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | MALLIKA-1030 | 5,300,000 | 0.160 | 11.00° | 78.834 d | Middle irregular prograde | parent equator |
-| BRIHASPATI-1432 | ADHIRA-1031 | 6,000,000 | 0.100 | 8.00° | 94.957 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | BHAVIKA-1032 | 6,400,000 | 0.130 | 12.00° | 104.609 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | CHANDRIKA-1033 | 6,800,000 | 0.160 | 16.00° | 114.568 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | DEEPTI-1034 | 7,200,000 | 0.190 | 20.00° | 124.824 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | ESHANA-1035 | 7,600,000 | 0.220 | 24.00° | 135.370 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | GAURI-1036 | 8,000,000 | 0.100 | 28.00° | 146.196 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | HARINI-1037 | 8,400,000 | 0.130 | 32.00° | 157.297 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | INDIRA-1038 | 8,800,000 | 0.160 | 8.00° | 168.665 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | JIVIKA-1039 | 9,200,000 | 0.190 | 12.00° | 180.295 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | KALYANI-1040 | 9,600,000 | 0.220 | 16.00° | 192.180 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | LAVANYA-1041 | 10,000,000 | 0.100 | 20.00° | 204.315 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | MADHAVI-1042 | 10,400,000 | 0.130 | 24.00° | 216.696 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | NANDINI-1043 | 10,800,000 | 0.160 | 28.00° | 229.317 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | OJASVI-1044 | 11,200,000 | 0.190 | 32.00° | 242.174 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | PADMAJA-1045 | 11,600,000 | 0.220 | 8.00° | 255.263 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | QIRANI-1046 | 12,000,000 | 0.100 | 12.00° | 268.579 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | RASHMI-1047 | 12,400,000 | 0.130 | 16.00° | 282.120 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | SAMIRA-1048 | 12,800,000 | 0.160 | 20.00° | 295.880 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | TRISHALA-1049 | 13,200,000 | 0.190 | 24.00° | 309.857 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | URVASHI-1050 | 13,600,000 | 0.220 | 28.00° | 324.048 d | Outer irregular prograde | parent equator |
-| BRIHASPATI-1432 | VEDIKA-1051 | 15,000,000 | 0.120 | 150.00° | 375.351 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | YAMINI-1052 | 15,400,000 | 0.150 | 154.00° | 390.465 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | ZARINA-1053 | 15,800,000 | 0.180 | 158.00° | 405.776 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | ABHIRA-1054 | 16,200,000 | 0.210 | 162.00° | 421.282 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | BHAIRAVI-1055 | 16,600,000 | 0.240 | 166.00° | 436.981 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | CHITRALI-1056 | 17,000,000 | 0.270 | 170.00° | 452.871 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | DAKSHINI-1057 | 17,400,000 | 0.120 | 150.00° | 468.948 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | ESHITA-1058 | 17,800,000 | 0.150 | 154.00° | 485.211 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | FALGUNI-1059 | 18,200,000 | 0.180 | 158.00° | 501.658 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | GUNJIKA-1060 | 18,600,000 | 0.210 | 162.00° | 518.287 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | HEMALI-1061 | 19,000,000 | 0.240 | 166.00° | 535.095 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | ILAVATI-1062 | 19,400,000 | 0.270 | 170.00° | 552.082 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | JANHAVI-1063 | 19,800,000 | 0.120 | 150.00° | 569.244 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | KSHAMA-1064 | 20,200,000 | 0.150 | 154.00° | 586.581 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | LEKHIKA-1065 | 20,600,000 | 0.180 | 158.00° | 604.090 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | MOKSHITA-1066 | 21,000,000 | 0.210 | 162.00° | 621.770 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | NIRUPAMA-1067 | 21,400,000 | 0.240 | 166.00° | 639.619 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | PARINITA-1068 | 21,800,000 | 0.270 | 170.00° | 657.636 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | RANJANA-1069 | 22,200,000 | 0.120 | 150.00° | 675.819 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | SHARVANI-1070 | 22,600,000 | 0.150 | 154.00° | 694.166 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | TULIKA-1071 | 23,000,000 | 0.180 | 158.00° | 712.677 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | VAIDEHI-1072 | 23,400,000 | 0.210 | 162.00° | 731.349 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | YASHASVI-1073 | 23,800,000 | 0.240 | 166.00° | 750.181 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | ANURADHA-1074 | 24,200,000 | 0.270 | 170.00° | 769.173 d | Distant irregular retrograde | parent equator |
-| BRIHASPATI-1432 | BHUMIKA-1075 | 24,600,000 | 0.120 | 150.00° | 788.322 d | Distant irregular retrograde | parent equator |
+| BRIHASPATI-1432 | DEVIKA-1001 | 420,000 | 0.001 | 0.30° | 1.759 d | Principal regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | SOMIRA-1002 | 670,000 | 0.003 | 0.20° | 3.543 d | Principal regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | VAJRA-1003 | 1,070,000 | 0.002 | 0.40° | 7.151 d | Principal regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | AMRITA-1004 | 1,880,000 | 0.004 | 0.50° | 16.655 d | Principal regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | TARINI-1005 | 2,400,000 | 0.002 | 0.20° | 24.022 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | KIRANA-1006 | 2,600,000 | 0.003 | 0.35° | 27.087 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | VAYUNI-1007 | 2,800,000 | 0.004 | 0.50° | 30.272 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | MEGHIKA-1008 | 3,000,000 | 0.005 | 0.65° | 33.572 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | PRANAVI-1009 | 3,200,000 | 0.002 | 0.80° | 36.985 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | ARUNIKA-1010 | 3,400,000 | 0.003 | 0.20° | 40.506 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | JYOTSNA-1011 | 3,600,000 | 0.004 | 0.35° | 44.132 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | DHARINI-1012 | 3,800,000 | 0.005 | 0.50° | 47.860 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | NIRALI-1013 | 4,000,000 | 0.002 | 0.65° | 51.688 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | RUCHIRA-1014 | 4,200,000 | 0.003 | 0.80° | 55.613 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | ISHANI-1015 | 4,400,000 | 0.004 | 0.20° | 59.632 d | Inner regular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | AVYUKTA-1016 | 6,000,000 | 0.005 | 3.00° | 94.957 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | KALINDI-1017 | 6,400,000 | 0.008 | 5.00° | 104.609 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | SHAILI-1018 | 6,800,000 | 0.011 | 7.00° | 114.568 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | MRINALI-1019 | 7,200,000 | 0.014 | 9.00° | 124.824 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | TANVI-1020 | 7,600,000 | 0.005 | 11.00° | 135.370 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | VARNIKA-1021 | 8,000,000 | 0.008 | 13.00° | 146.196 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | KAVERI-1022 | 8,400,000 | 0.011 | 3.00° | 157.297 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | ANVITA-1023 | 8,800,000 | 0.014 | 5.00° | 168.665 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | RITIKA-1024 | 9,200,000 | 0.005 | 7.00° | 180.295 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | AHALYA-1025 | 9,600,000 | 0.008 | 9.00° | 192.180 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | SARIKA-1026 | 10,000,000 | 0.011 | 11.00° | 204.315 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | NAYANA-1027 | 10,400,000 | 0.014 | 13.00° | 216.696 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | KAMALA-1028 | 10,800,000 | 0.005 | 3.00° | 229.317 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | VASUNDHARA-1029 | 11,200,000 | 0.008 | 5.00° | 242.174 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | MALLIKA-1030 | 11,600,000 | 0.011 | 7.00° | 255.263 d | Middle irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | ADHIRA-1031 | 12,500,000 | 0.005 | 10.00° | 285.539 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | BHAVIKA-1032 | 12,800,000 | 0.007 | 13.00° | 295.880 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | CHANDRIKA-1033 | 13,100,000 | 0.009 | 16.00° | 306.343 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | DEEPTI-1034 | 13,400,000 | 0.011 | 19.00° | 316.926 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | ESHANA-1035 | 13,700,000 | 0.005 | 22.00° | 327.629 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | GAURI-1036 | 14,000,000 | 0.007 | 25.00° | 338.449 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | HARINI-1037 | 14,300,000 | 0.009 | 28.00° | 349.386 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | INDIRA-1038 | 14,600,000 | 0.011 | 10.00° | 360.438 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | JIVIKA-1039 | 14,900,000 | 0.005 | 13.00° | 371.604 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | KALYANI-1040 | 15,200,000 | 0.007 | 16.00° | 382.883 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | LAVANYA-1041 | 15,500,000 | 0.009 | 19.00° | 394.274 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | MADHAVI-1042 | 15,800,000 | 0.011 | 22.00° | 405.776 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | NANDINI-1043 | 16,100,000 | 0.005 | 25.00° | 417.388 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | OJASVI-1044 | 16,400,000 | 0.007 | 28.00° | 429.108 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | PADMAJA-1045 | 16,700,000 | 0.009 | 10.00° | 440.936 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | QIRANI-1046 | 17,000,000 | 0.011 | 13.00° | 452.871 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | RASHMI-1047 | 17,300,000 | 0.005 | 16.00° | 464.911 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | SAMIRA-1048 | 17,600,000 | 0.007 | 19.00° | 477.057 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | TRISHALA-1049 | 17,900,000 | 0.009 | 22.00° | 489.306 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | URVASHI-1050 | 18,200,000 | 0.011 | 25.00° | 501.658 d | Outer irregular prograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | VEDIKA-1051 | 19,000,000 | 0.002 | 150.00° | 535.095 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | YAMINI-1052 | 19,233,333 | 0.003 | 153.00° | 544.983 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | ZARINA-1053 | 19,466,667 | 0.004 | 156.00° | 554.930 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | ABHIRA-1054 | 19,700,000 | 0.005 | 159.00° | 564.937 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | BHAIRAVI-1055 | 19,933,333 | 0.006 | 162.00° | 575.004 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | CHITRALI-1056 | 20,166,667 | 0.002 | 165.00° | 585.130 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | DAKSHINI-1057 | 20,400,000 | 0.003 | 150.00° | 595.314 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | ESHITA-1058 | 20,633,333 | 0.004 | 153.00° | 605.557 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | FALGUNI-1059 | 20,866,667 | 0.005 | 156.00° | 615.858 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | GUNJIKA-1060 | 21,100,000 | 0.006 | 159.00° | 626.217 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | HEMALI-1061 | 21,333,333 | 0.002 | 162.00° | 636.633 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | ILAVATI-1062 | 21,566,667 | 0.003 | 165.00° | 647.106 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | JANHAVI-1063 | 21,800,000 | 0.004 | 150.00° | 657.636 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | KSHAMA-1064 | 22,033,333 | 0.005 | 153.00° | 668.223 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | LEKHIKA-1065 | 22,266,667 | 0.006 | 156.00° | 678.865 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | MOKSHITA-1066 | 22,500,000 | 0.002 | 159.00° | 689.564 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | NIRUPAMA-1067 | 22,733,333 | 0.003 | 162.00° | 700.318 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | PARINITA-1068 | 22,966,667 | 0.004 | 165.00° | 711.128 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | RANJANA-1069 | 23,200,000 | 0.005 | 150.00° | 721.993 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | SHARVANI-1070 | 23,433,333 | 0.006 | 153.00° | 732.912 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | TULIKA-1071 | 23,666,667 | 0.002 | 156.00° | 743.886 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | VAIDEHI-1072 | 23,900,000 | 0.003 | 159.00° | 754.914 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | YASHASVI-1073 | 24,133,333 | 0.004 | 162.00° | 765.997 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | ANURADHA-1074 | 24,366,667 | 0.005 | 165.00° | 777.132 d | Distant irregular retrograde | BRIHASPATI equator |
+| BRIHASPATI-1432 | BHUMIKA-1075 | 24,600,000 | 0.006 | 150.00° | 788.322 d | Distant irregular retrograde | BRIHASPATI equator |
 | SHANI-7714 | NIRJARA-2101 | 186,000 | 0.002 | 0.30° | 0.947 d | Regular prograde | parent equator |
 | SHANI-7714 | PRATYUSHA-2102 | 238,000 | 0.003 | 0.40° | 1.371 d | Regular prograde | parent equator |
 | SHANI-7714 | SHAILENDRA-2103 | 295,000 | 0.004 | 0.50° | 1.892 d | Regular prograde | parent equator |
@@ -403,3 +403,8 @@ RAHU's orbit is non-crossing in a simple radial sense relative to VARUN's nomina
 The companion CSV assigns a, e, i and reproducible angular phase seeds to each named moon. These are initial orbital elements, not a finished integration. Individual moon masses, diameters, densities, parent-planet J₂ values and spin-pole orientations must be assigned before the full satellite systems can be integrated together.
 
 The outermost BRIHASPATI retrograde moon has a=24.6 million km and e=0.27, giving an apocentre of approximately 31.24 million km (about 0.59 of BRIHASPATI's approximate Hill radius). This is a deliberately wide retrograde candidate and requires explicit long-term stability testing; do not call it validated from the Hill-radius screen alone.
+
+
+## 13. SATELLITE ORBIT CATALOGUE REFINEMENT — 11 DECEMBER 2026
+
+A validation pass found that the first draft's BRIHASPATI inner regular moon group overlapped the four principal moons in radial distance. The moon CSV and Section 6 table have therefore been refined additively: the four principal moons remain at 0.42, 0.67, 1.07 and 1.88 million km; the 11 inner regular moons are now at 2.4–4.4 million km; the 15 middle irregular prograde moons at 6.0–11.6 million km; the 20 outer irregular prograde moons at 12.5–18.2 million km; and the 25 distant irregular retrograde moons at 19.0–24.6 million km with low eccentricities (0.002–0.006). Their Kepler periods have been recalculated using the active BRIHASPATI mass. This removes the obvious radial overlap in the earlier draft but does not prove mutual stability; the full 75-moon N-body test remains open.
