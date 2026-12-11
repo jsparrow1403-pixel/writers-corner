@@ -623,3 +623,18 @@ The main orbital sequence remains SUN-1268 → BUDH-2311 → SHUKRA-9058 → EAR
 All original Nakshatra names remain creator-locked and unchanged. Exact orbital elements, moon dynamics, ring dimensions and precise galactic coordinates remain technical details for later only if materially needed.
 
 **Next stage:** EARTH-2319 planetary geology.
+
+
+---
+
+# ACTIVE TECHNICAL BASELINE — 11 DECEMBER 2026
+
+The current additive technical authority is `EARTH-2319_WORKING_SYSTEM_DYNAMICAL_ARCHITECTURE.md`, supported by `EARTH-2319_MOON_ORBITAL_CATALOGUE_106.csv`, `EARTH-2319_ORBITAL_CALIBRATION_AUDIT_AND_GEOLOGY_HANDOFF.md`, and `EARTH-2319_ACTIVE_MODEL_B_1000_YEAR_PLANETARY_NBODY_SCREEN.md`.
+
+**Active physical branch:** SUN-1268 = 1 solar mass; EARTH-2319 = 0.64 Earth masses and 0.80 Earth radii; Earth orbit a=0.996290 AU, e=0.0167; CHANDRA-2357 a=336,425 km, e=0.055. The older 0.88-Earth-mass / 5,989-km-radius / 376,706-km-Moon simulations remain preserved historical experiments and are not active Model B validation.
+
+The new technical architecture assigns working orbital elements to all eight planets, all 106 canon-named moons, YAMA-6821, RAHU-3553 and KETU-4958, the five VIRAJ VALAYA radial divisions, and the four recurring visitors' implied semimajor axes. It includes a 1,000-year planetary-only active-Model-B numerical screen. That screen found bounded sampled planetary elements and small energy drift; it is not a full-system or geological-time certificate.
+
+**Calibration warning:** the 396/397-day civil calendar is close to the isolated Keplerian sidereal year, but active Model B's multi-year tropical/equinox return has not yet passed a dedicated calibration gate. Do not publish precision seasonal dates or Milankovitch cycles from the current first-pass values.
+
+**Preservation:** all historical files, older satellite catalogues, prior orbital elements, stability screens, calibration failures and research notes remain in place. The new technical authority is additive and takes precedence only for the current working configuration where older values conflict.
