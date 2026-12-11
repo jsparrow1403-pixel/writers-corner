@@ -321,3 +321,16 @@ Progress is measured by completed and documented work, not by the number of idea
 | WC-057 | Begin planetary geology with EARTH-2319; establish interior structure before tectonics, minerals, surface processes and named landforms | ChatGPT + Creator | NEXT STAGE — COSMOLOGY NAMING PROPOSALS RECORDED; CREATOR APPROVAL AND GEOLOGY WORK TO FOLLOW |
 
 **Continuity note:** The 75-moon BRIHASPATI inventory is a fictional creator-requested count, not a claim about real Jupiter. The 12 / 8 / 7 counts for SHANI / ARUN / VARUN refer only to proposed individually named major moons, not complete satellite populations. All new names remain proposals unless the creator explicitly seals them. The original Nakshatra names are already creator-locked.
+
+
+---
+
+## AG. Creator canon confirmation and planetary system layout
+
+| ID | Task | Owner | Status |
+|---|---|---|---|
+| WC-058 | Promote the previously proposed moon names, SHANI ring name/divisions, outer-system region names, YAMA-6821 / KALA-6822, AGNI-9001 and MEGHAVAN-9002 to canon by explicit creator instruction | Creator / ChatGPT (continuity record) | CANON — 11 DEC 2026; future changes require explicit creator instruction |
+| WC-059 | Create an authoritative spatial layout showing SUN-1268, eight planets, asteroid belt, dwarf planets, moon parentage, outer regions, supernova remnant and nebula | ChatGPT (cosmology documentation) | RECORDED — schematic is not to scale; exact orbital elements and unspecified dwarf-planet or galactic coordinates remain open |
+| WC-060 | Begin EARTH-2319 planetary geology, starting with interior structure | ChatGPT + Creator | NEXT STAGE — cosmology naming and spatial-layout canon recorded |
+
+**Canon note:** BRIHASPATI-1432 has 75 named moons by creator decision. SHANI-7714, ARUN-1332 and VARUN-3324 have 12, 8 and 7 individually named major moons respectively; these are not assertions that no smaller satellites exist. RAHU-3553 and KETU-4958 are canon dwarf planets whose exact orbital slots remain unassigned. YAMA-6821 is canonically placed in HIM-VARTUL. AGNI-9001 and MEGHAVAN-9002 are distant objects within ANTARIKSH-0314, not objects orbiting SUN-1268. All original Nakshatra names remain locked and sealed.
