@@ -101,3 +101,12 @@ The geology work must not depend on unverified exact Milankovitch periods, a pre
 ## 8. Satellite-catalogue refinement note
 
 A first draft placed some BRIHASPATI inner regular moons at radii overlapping the four principal moons. This was identified and corrected in the current moon CSV and dynamical architecture. The refined radial bands are: four principal moons at 0.42 / 0.67 / 1.07 / 1.88 million km; 11 inner regular at 2.4–4.4 million km; 15 middle irregular prograde at 6.0–11.6 million km; 20 outer irregular prograde at 12.5–18.2 million km; 25 distant irregular retrograde at 19.0–24.6 million km with e=0.002–0.006. Periods have been recalculated. This improves the initial geometry but is not a full 75-moon mutual-stability test.
+
+
+## 9. Final orbital-convention corrections
+
+- The CHANDRA-2357 sidereal orbital period in the CSV now includes the moon's mass in the two-body gravitational parameter: approximately 27.924472 standard days. Its synodic target remains 30.25 standard days / 33 local days.
+- Moon phase angles in the CSV are defined in their row's reference plane. Parent-equatorial satellite orbits must be rotated into the common inertial frame using each planet's spin pole before full-system integration.
+- YAMA's spin-pole orientation is not yet specified, so KALA's parent-equatorial elements are not yet a complete inertial state.
+- DAMAK's earlier trial perihelion near 0.9 AU would have made a large outer-system body cross the inner planetary region. The current working interpretation places its perihelion near 33 AU, with the canon 263–265-year recurrence retained as an observed return interval pending orbital fit.
+- The four visitor recurrence intervals do not automatically equal fixed Keplerian orbital periods; repeated perturbations can shift apparition intervals.
