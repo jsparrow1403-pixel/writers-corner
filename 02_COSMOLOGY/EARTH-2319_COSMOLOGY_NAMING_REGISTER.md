@@ -102,3 +102,47 @@ The first recorded DAMAK appearance in Earth-2319's historical chronology is pla
 - The phrase “outer belt of VARUN-3324” is retained as the creator's current source-region concept; its exact physical definition and boundary can be developed later.
 - The exact part of Earth-2319 from which each event is visible is not fixed. Viewing regions will change with rotation, season, orbit and the event's path; calculate or map them only when needed.
 - No exact orbital periods, impact probabilities, meteor counts, brightness magnitudes or dates are assigned in this stage.
+
+
+---
+
+## 8. Creator clarification — Nakshatras sealed
+
+**Creator decision: LOCKED AND SEALED.** All original traditional Hindu Nakshatra names are to remain exactly as recorded in the existing celestial-division documents. No renaming, replacement, modernization or invented substitute names are permitted. Preserve the established 27-sector framework and the separately documented special 28th concept. See `EARTH-2319_MOON_SYSTEMS_RINGS_AND_OUTER_COSMOS_NAMING_PROPOSALS.md` for the full decision note.
+
+## 9. Proposed planetary moon inventory and SHANI ring system
+
+The detailed list of proposed names is maintained in the companion document `EARTH-2319_MOON_SYSTEMS_RINGS_AND_OUTER_COSMOS_NAMING_PROPOSALS.md`.
+
+| Parent / feature | Proposed named inventory | Disposition |
+|---|---|---|
+| MANGAL-7682 | RAKTIMA-4216; CHHAYA-8073 | Proposed |
+| BRIHASPATI-1432 | 75 proposed names, DEVIKA-1001 through BHUMIKA-1075 | Proposed; fictional count retained by creator request |
+| SHANI-7714 | 12 proposed major moons; VIRAJ-2199 as destroyed parent-moon concept | Proposed |
+| SHANI ring system | VIRAJ VALAYA; divisions PRATHAM, MADHYAM, DEEPTA, SHWETA, ANANT | Proposed |
+| ARUN-1332 | 8 proposed major named moons | Proposed |
+| VARUN-3324 | 7 proposed major named moons | Proposed |
+| YAMA-6821 | KALA-6822 | Proposed |
+| EARTH-2319 | CHANDRA-2357 | Existing creator-established name retained |
+| BUDH-2311 / SHUKRA-9058 | No natural moons in the Solar System analogue baseline | Working baseline |
+
+The counts of 12, 8 and 7 are proposed named major-moon selections, not claims that these planets have no additional small satellites. No moon orbital parameters or stability claims are implied.
+
+## 10. Proposed outer-system regions and additional objects
+
+| Object / region | Proposed designation | Placement / role |
+|---|---|---|
+| Main asteroid belt | ASHMA-PATTI | Between MANGAL-7682 and BRIHASPATI-1432 |
+| Kuiper Belt analogue | HIM-VARTUL | Beyond VARUN-3324 |
+| Scattered-disc analogue | VIKSHIPTA-MANDAL | Distant scattered trans-Neptunian population |
+| Oort-cloud analogue | ANANT-MEGH | Very distant comet reservoir |
+| Pluto-like dwarf planet | YAMA-6821 | Proposed in HIM-VARTUL |
+| YAMA moon | KALA-6822 | One proposed small satellite |
+| Supernova remnant | AGNI-9001 | Distant region of ANTARIKSH-0314; provisional separation about 25,000 light-years |
+| Star-forming nebula | MEGHAVAN-9002 | Separate distant star-forming region in ANTARIKSH-0314 |
+
+All entries in this section are working proposals, not creator-sealed names. YAMA-6821 is additional to the existing RAHU-3553 and KETU-4958. Exact coordinates, physical parameters and orbital architecture remain open.
+
+## 11. Naming-stage handoff
+
+The creator has directed that the next stage be **planetary geology**, beginning with EARTH-2319. Astronomical reference lines and Earth-2319's geographic reference framework will be developed alongside the Earth geology work. Do not reopen the already locked Nakshatra names.
