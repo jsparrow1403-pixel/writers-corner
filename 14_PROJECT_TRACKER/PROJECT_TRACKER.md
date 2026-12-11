@@ -350,3 +350,13 @@ Progress is measured by completed and documented work, not by the number of idea
 | WC-066 | Begin EARTH-2319 geology using active Model B physical and orbital baseline | ChatGPT + Creator | READY FOR FIRST-PASS GEOLOGY — carry orbital calibration caveats forward |
 
 **Archive protection:** no historical cosmology file is to be deleted or overwritten. The current dynamical architecture, moon orbital CSV, calibration audit and 1,000-year Model B screen are additive references. The 0.88-mass simulation branch remains historical evidence, not active Model B validation.
+
+
+## AI. Satellite orbital refinement and final pre-geology check
+
+| ID | Task | Owner | Status |
+|---|---|---|---|
+| WC-067 | Remove BRIHASPATI principal/inner moon radial overlap, recalculate all 75 satellite periods and verify the complete 106-row moon catalogue | ChatGPT (orbital architecture) | COMPLETE — 106 CSV records verified; orbital bands refined; full satellite N-body validation remains open |
+| WC-068 | Verify all new orbital files and ensure old historical records remain intact | ChatGPT (repository continuity) | COMPLETE — all new technical files and linked master/tracker documents retrieved successfully; no historical file deleted |
+
+**Current technical authority:** `EARTH-2319_WORKING_SYSTEM_DYNAMICAL_ARCHITECTURE.md`; `EARTH-2319_MOON_ORBITAL_CATALOGUE_106.csv`; `EARTH-2319_ACTIVE_MODEL_B_1000_YEAR_PLANETARY_NBODY_SCREEN.md`; `EARTH-2319_ORBITAL_CALIBRATION_AUDIT_AND_GEOLOGY_HANDOFF.md`.
