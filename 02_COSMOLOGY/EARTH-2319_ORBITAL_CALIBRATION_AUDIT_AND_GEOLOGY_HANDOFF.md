@@ -96,3 +96,8 @@ The geology work must not depend on unverified exact Milankovitch periods, a pre
 **Archive protection statement:** No old document was deleted or replaced by this update. The new files are additive and point back to the prior records for historical reference.
 
 **End of audit and handoff.**
+
+
+## 8. Satellite-catalogue refinement note
+
+A first draft placed some BRIHASPATI inner regular moons at radii overlapping the four principal moons. This was identified and corrected in the current moon CSV and dynamical architecture. The refined radial bands are: four principal moons at 0.42 / 0.67 / 1.07 / 1.88 million km; 11 inner regular at 2.4–4.4 million km; 15 middle irregular prograde at 6.0–11.6 million km; 20 outer irregular prograde at 12.5–18.2 million km; 25 distant irregular retrograde at 19.0–24.6 million km with e=0.002–0.006. Periods have been recalculated. This improves the initial geometry but is not a full 75-moon mutual-stability test.
