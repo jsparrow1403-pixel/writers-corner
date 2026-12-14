@@ -16,7 +16,8 @@
 | 06_Plant_Biodiversity | Plant biodiversity |
 | 07_Extinct_Species | Extinct species and prehistoric life |
 | 08_Ecology_and_Restoration | Ecological relationships, evolution and restoration |
-| A09_Geology_and_Geochemistry | Planetary interior, elemental distribution, mineral chemistry and thermal evolution |\n| 09_Source_Archive | Cross-assignment sources and reference material |
+| A09_Geology_and_Geochemistry | Planetary interior, elemental distribution, mineral chemistry and thermal evolution 
+| 09_Source_Archive | Cross-assignment sources and reference material |
 
 ## Working rules
 
