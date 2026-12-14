@@ -16,6 +16,7 @@
 | 06 | Plant Biodiversity | To be added | Awaiting | Not started |
 | 07 | Extinct Species | To be added | Awaiting | Not started |
 | 08 | Ecology and Restoration | To be added | Awaiting | Not started |
+| 09 | Geology and Geochemistry | This conversation / source review | Working framework created | Initial framework recorded; source verification ongoing |
 
 ## Review workflow
 
