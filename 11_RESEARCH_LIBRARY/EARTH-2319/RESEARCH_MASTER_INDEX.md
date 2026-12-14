@@ -1,7 +1,7 @@
 # Earth-2319 — Research Master Index
 
 **Project:** Writer's Corner  
-**Research status:** Collection phase  
+**Research status:** Collection and verification phase  
 **Canon status:** Research only; no findings are approved canon by default.
 
 ## Assignment tracker
@@ -16,8 +16,17 @@
 | 06 | Plant Biodiversity | To be added | Awaiting | Not started |
 | 07 | Extinct Species | To be added | Awaiting | Not started |
 | 08 | Ecology and Restoration | To be added | Awaiting | Not started |
-| 09 | Geology and Geochemistry | This conversation / source review | Working framework created | Initial framework recorded; source verification ongoing |
+| 09 | Geology and Geochemistry | This conversation / source review | A09 foundation | Integrated programme established; ongoing |
 | 09.1 | Elemental Distribution and Planetary Heat Sources | This conversation / literature review | A09.1 research record | First-pass distribution and heat framework recorded; quantitative model pending |
+| 09.2 | Integrated Chemistry, Geology and Mineral Geography Programme | This conversation / source review | A09.2 research record | Research pathway and geographic targeting framework recorded |
+| 09.3 | Master Element and Isotope Register | This conversation / literature review | A09.3 research record | First-pass register recorded; bulk composition and partitioning pending |
+
+## Geology and geochemistry research files
+
+- [A09 — Geology & Geochemistry Foundation](A09_GEOLOGY_GEOCHEMISTRY_FOUNDATION.md)
+- [A09.1 — Elemental Distribution and Planetary Heat Sources](A09_1_ELEMENTAL_DISTRIBUTION_AND_HEAT_SOURCES.md)
+- [A09.2 — Integrated Chemistry, Geology & Mineral Geography Programme](A09_2_INTEGRATED_CHEMISTRY_GEOLOGY_MINERAL_GEOGRAPHY_PROGRAMME.md)
+- [A09.3 — Master Element & Isotope Register](A09_3_MASTER_ELEMENT_AND_ISOTOPE_REGISTER.md)
 
 ## Review workflow
 
