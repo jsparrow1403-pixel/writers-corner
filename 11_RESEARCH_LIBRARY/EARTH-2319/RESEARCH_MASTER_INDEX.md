@@ -17,6 +17,7 @@
 | 07 | Extinct Species | To be added | Awaiting | Not started |
 | 08 | Ecology and Restoration | To be added | Awaiting | Not started |
 | 09 | Geology and Geochemistry | This conversation / source review | Working framework created | Initial framework recorded; source verification ongoing |
+| 09.1 | Elemental Distribution and Planetary Heat Sources | This conversation / literature review | A09.1 research record | First-pass distribution and heat framework recorded; quantitative model pending |
 
 ## Review workflow
 
