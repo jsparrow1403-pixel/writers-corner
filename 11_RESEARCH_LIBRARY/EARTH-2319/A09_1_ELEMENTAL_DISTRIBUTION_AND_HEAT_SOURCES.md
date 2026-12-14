@@ -167,3 +167,28 @@ These require targeted evidence and a coherent model. No decorative precision.
 7. “The Lithophile Element Budget of Earth's Core” (2022). *Geochemistry, Geophysics, Geosystems*. https://doi.org/10.1029/2021GC009986
 
 **Source note:** These references describe Earth and comparative planetary science. They establish the method and plausible candidates, not the final EARTH-2319 composition.
+
+
+## 12. Source verification update — radiogenic power and core partitioning
+
+The following details have now been checked against the primary literature:
+
+- A 2020 Earth thermal-budget model estimates present-day radiogenic power at **19.9 ± 3.0 TW**. In that model, 99.5% of radiogenic heat comes from K-40, Th-232, U-235 and U-238. This is an Earth reference only; it must not be scaled directly to EARTH-2319.
+- The same work reports that radiogenic heating in Earth-like material at Solar System formation was roughly 10^3–10^4 times the present-day rate, largely because of short-lived Al-26 in the silicate fraction. Al-26 is therefore relevant to early differentiation and melting, not the present-day heat budget.
+- A 2017 evaluation of radioactive heat production stresses that not all decay energy becomes heat: energy carried away by neutrinos must be excluded. This is why heat-production calculations must use evaluated decay-energy data rather than total nuclear mass-energy differences.
+- Metal-silicate partitioning experiments and planetary-growth models published in 2022 show that some nominally lithophile elements can enter metallic cores under high-pressure/high-temperature conditions. Their model cores contain several ppb U in some scenarios; the study estimates that its high-end value of 11 ppb U could produce about 4 TW at 4.56 Ga. This is a model-dependent early-Earth estimate, not a present-day EARTH-2319 prediction.
+- The same 2022 study finds modelled K concentrations in the core are generally low (up to roughly 8 ppm in its cases), and too low to be a major core heat source. It also stresses that K-40 is only about 0.012% of natural potassium today. Thus, total potassium in the core is not equivalent to a large radiogenic heat source.
+
+### Updated interpretation
+
+The statement that U and Th are expected mainly in silicate reservoirs remains the correct first-order rule, but it must not be simplified to “none can enter the core.” Small, condition-dependent U (and possibly Th) partitioning is scientifically plausible in some formation scenarios. For EARTH-2319, the amount is unresolved and should be bounded by formation conditions and experimental partition coefficients.
+
+For the first model, assign the dominant long-lived radiogenic inventory to mantle and crust. Treat any core U/Th/K contribution as a sensitivity case, not a default source of core heating. The core's long-term energy budget must still be assessed through primordial heat, secular cooling, latent heat, compositional/gravitational energy and heat extraction across the core-mantle boundary.
+
+### Verified primary literature links
+
+- Gando et al. (2020), “Radiogenic Power and Geoneutrino Luminosity of the Earth and Other Terrestrial Bodies Through Time,” *Geochemistry, Geophysics, Geosystems*: https://doi.org/10.1029/2019GC008865
+- Ruedas (2017), “Radioactive heat production of six geologically important nuclides,” *Geochemistry, Geophysics, Geosystems*: https://doi.org/10.1002/2017GC006997
+- Chidester et al. / Campbell et al. (2022), “The Lithophile Element Budget of Earth's Core,” *Geochemistry, Geophysics, Geosystems*: https://doi.org/10.1029/2021GC009986
+
+These are Earth-focused reference studies. They constrain possible mechanisms and ranges; they do not determine the abundance or heat output of EARTH-2319.
