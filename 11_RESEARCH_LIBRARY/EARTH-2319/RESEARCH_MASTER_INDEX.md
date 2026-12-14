@@ -20,6 +20,7 @@
 | 09.1 | Elemental Distribution and Planetary Heat Sources | This conversation / literature review | A09.1 research record | First-pass distribution and heat framework recorded; quantitative model pending |
 | 09.2 | Integrated Chemistry, Geology and Mineral Geography Programme | This conversation / source review | A09.2 research record | Research pathway and geographic targeting framework recorded |
 | 09.3 | Master Element and Isotope Register | This conversation / literature review | A09.3 research record | First-pass register recorded; bulk composition and partitioning pending |
+| 09.4 | Bulk Composition and Planetary Differentiation | This conversation / literature review | A09.4 research record | First-pass scenarios and differentiation framework recorded; interior and thermal validation pending |
 
 ## Geology and geochemistry research files
 
@@ -27,6 +28,7 @@
 - [A09.1 — Elemental Distribution and Planetary Heat Sources](A09_1_ELEMENTAL_DISTRIBUTION_AND_HEAT_SOURCES.md)
 - [A09.2 — Integrated Chemistry, Geology & Mineral Geography Programme](A09_2_INTEGRATED_CHEMISTRY_GEOLOGY_MINERAL_GEOGRAPHY_PROGRAMME.md)
 - [A09.3 — Master Element & Isotope Register](A09_3_MASTER_ELEMENT_AND_ISOTOPE_REGISTER.md)
+- [A09.4 — Bulk Composition & Planetary Differentiation](A09_4_BULK_COMPOSITION_AND_PLANETARY_DIFFERENTIATION.md)
 
 ## Review workflow
 
