@@ -75,3 +75,5 @@ For each completed assignment, add a dated review document containing:
 - Do not store passwords, private credentials or unrelated personal information.
 
 | 09.7.4 | Official Four-Ocean Naming Register and Renaming History | This conversation / creator correction | A09.7 Section 9E | Previous-to-current names and geographic reasoning recorded; current names supersede earlier labels in present-day references |
+
+| 09.5.1 | Density and 65.1% Core Scenario Audit | This conversation / literature review | A09.5 Section 14 | 65.1% retained as a plausible high-core test case, not validated; realistic EOS and bulk chemistry required before selecting an interior model |
