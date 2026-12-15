@@ -192,6 +192,71 @@ Keep the ~30% figure as a creator-provided historical value; do not convert it i
 - Do not assign exact geological ages, rock types, mineral deposits or tectonic boundaries without evidence and creator review.
 - Do not alter the DAMAK family recurrence record (263–265 years) or the DAMAK classification system.
 
+
+## 9A. DAMAK-Y55 — first-pass mass, gravity and impact-duration calculation
+
+**Creator-provided starting assumption:** DAMAK-Y55 had an initial mass comparable to Earth's Moon (CHANDRA-2357). Approximately half of its mass struck EARTH-2319; approximately half continued onward after the encounter. This is a modelling assumption for the event, not a claim that the two halves necessarily separated cleanly before first contact.
+
+### Reference inputs
+
+- EARTH-2319 mass: 0.64 Earth masses = approximately 3.8222 × 10^24 kg.
+- EARTH-2319 mean radius: 0.8 Earth radii = approximately 5,096.8 km.
+- DAMAK-Y55 initial mass: lunar reference mass = approximately 7.346 × 10^22 kg.
+- Assumed impacting share: 50% = approximately 3.673 × 10^22 kg.
+- Assumed density for a rough size estimate: lunar mean density, approximately 3,344 kg/m³. Actual DAMAK density/composition is unknown.
+
+### Derived first-pass values
+
+- Full DAMAK-Y55 mass / EARTH-2319 mass: approximately 1.92%.
+- Impacting half / EARTH-2319 mass: approximately 0.96%.
+- Radius of a spherical half-mass fragment at lunar mean density: approximately 1,379 km.
+- EARTH-2319 surface gravity from the adopted mass and radius: approximately 9.82 m/s².
+- EARTH-2319 escape velocity: approximately 10.0 km/s.
+
+The escape velocity is the speed an object needs at the surface to escape the planet's gravity. It is not automatically the impact speed. If DAMAK-Y55 approached with a far-field relative speed, gravity would accelerate it according to energy conservation:
+
+v_impact = sqrt(v_far² + v_escape²)
+
+Illustrative impact speeds:
+- Far-field relative speed 5 km/s gives surface impact speed about 11.2 km/s.
+- Far-field relative speed 10 km/s gives surface impact speed about 14.2 km/s.
+- Far-field relative speed 15 km/s gives surface impact speed about 18.0 km/s.
+
+### Impact-energy range
+
+Using only the assumed impacting half-mass, kinetic energy is E = 1/2 m v²:
+
+| Impact speed | Approximate kinetic energy |
+|---:|---:|
+| 10 km/s | 1.84 × 10^30 J |
+| 15 km/s | 4.13 × 10^30 J |
+| 20 km/s | 7.35 × 10^30 J |
+
+These are illustrative energies, not a final event solution. The actual energy deposited into EARTH-2319 depends on impact angle, speed, composition, fragmentation, coupling efficiency and how much material escapes or remains gravitationally bound.
+
+### What does “duration” mean?
+
+There is no single duration for a giant impact. Separate the event into timescales:
+
+1. **Initial contact and shock generation:** minutes. With a roughly 1,379 km-radius impacting fragment and a 10–20 km/s impact speed, the fragment's own diameter-crossing time is roughly 2–5 minutes. The time to traverse a distance comparable to the combined planet-plus-fragment radii is roughly 5–11 minutes. These are simple kinematic scales, not a full hydrodynamic simulation.
+2. **Major deformation, ejecta expansion and gravitational re-equilibration:** hours or longer. Published giant-impact energy-budget modelling describes expansion/decompression on an approximately hour scale in representative cases, while the full re-equilibration time varies by scenario.
+3. **Crustal and mantle response, rifting and continental reorganisation:** potentially thousands to millions of years or longer. This is not the duration of the collision itself; it is the geological aftermath and the time needed for a new continental/ocean-basin arrangement to develop.
+
+### Orbital clarification
+
+The half that continued onward should not automatically be described as captured into a stable orbit around EARTH-2319. Passing through or crossing the planet's orbital region is different from becoming gravitationally bound to the planet. Capture requires an energy-loss mechanism or a suitable multi-body interaction. The surviving mass may instead have continued on a heliocentric orbit altered by the encounter.
+
+Likewise, the impactor's mass and gravity alone do not establish a major change to EARTH-2319's orbit around its star. Any orbital change depends on the impact momentum vector and the mass and velocity of the surviving fragment. Rotation, axial tilt, crustal stress and internal thermal state are more direct quantities to examine in the impact aftermath.
+
+### Provisional conclusion
+
+The adopted lunar-mass DAMAK-Y55 and half-mass impact assumption are large enough to define a planetary-scale giant-impact scenario, not an ordinary comet crater event. A reasonable first-pass narrative timescale is:
+- collision and primary shock: several minutes;
+- ejecta expansion and early global readjustment: hours to days;
+- geological fragmentation and establishment of the later continental arrangement: a much longer, presently undated interval.
+
+Do not canonise a single exact impact velocity, angle, impact site, orbital capture, or continental-drift duration until the next modelling decisions are made.
+
 ## 10. Open research questions
 
 1. What was the planet's tectonic regime immediately before the impact?
