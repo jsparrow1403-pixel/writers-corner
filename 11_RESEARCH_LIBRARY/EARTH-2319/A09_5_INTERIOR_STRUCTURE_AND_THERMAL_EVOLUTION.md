@@ -1,0 +1,265 @@
+# EARTH-2319 — Interior Structure & Thermal Evolution
+
+**Record ID:** A09.5  
+**Status:** FIRST-PASS INTERIOR / THERMAL FRAMEWORK — NOT CANON  
+**Purpose:** Test plausible core–mantle structures, pressure and temperature profiles, internal heat sources, mantle convection and magnetic-field sustainability.  
+**Authority:** Creator retains final authority over all fictional canon.  
+**Predecessor:** A09.4 — Bulk Composition & Planetary Differentiation.
+
+---
+
+## 1. Executive finding
+
+EARTH-2319's fixed radius (0.8 Earth radii), mass (0.64 Earth masses) and near-1 g surface gravity imply a mean density of approximately 6.89 g/cm³. This is substantially denser than Earth on average. The planet therefore requires a relatively metal-rich composition, an unusual silicate composition, or some combination of both. The mass and radius alone do not uniquely determine its internal layering.
+
+The former 65.1% core-mass estimate is a useful high-metal test case, but it produces a very large core and a comparatively thin mantle. A simple constant-density diagnostic using the old layer dimensions gives a core–mantle boundary pressure of roughly 55 GPa and a central pressure near 282 GPa. These are not validated predictions: compressibility, temperature, mineral phases and realistic density gradients are omitted. The figures demonstrate why Earth layer depths and pressure boundaries cannot be copied directly.
+
+**Current conclusion:** no final core fraction, core radius, mantle thickness, inner-core state, thermal profile, tectonic regime or magnetic-field strength is selected by this assignment. The next modelling step must compare self-consistent composition and interior scenarios.
+
+## 2. Fixed constraints and open variables
+
+| Parameter | Working value | Status |
+|---|---:|---|
+| Mean radius | 5,096.8 km | Fixed project constraint |
+| Mass | 0.64 Earth masses | Fixed project constraint |
+| Mean density | ~6.89 g/cm³ | Derived from mass and radius |
+| Surface gravity | ~1 g | Derived |
+| Rotation period | 22 hours | Fixed project constraint |
+| Axial tilt | 23.44° | Fixed project constraint |
+| Planet formation age | Not fixed | Open |
+| Core mass fraction / radius | Not fixed; 65.1% is provisional test case | Open |
+| Core alloy | Fe-Ni plus possible light elements | Open |
+| Outer-core physical state | Likely liquid in a working geodynamo scenario; not confirmed | Open |
+| Inner-core existence / size | Not fixed | Open |
+| Mantle mineralogy and phase boundaries | Not fixed | Open |
+| Crustal thickness and tectonic regime | Not fixed | Open |
+| Present-day magnetic field | Desired possibility, not established | Open |
+
+The accepted four-layer conceptual architecture—crust, mantle, outer core and inner core—remains a useful reference diagram. It does **not** mean that the inner core must already exist or that all four layers have Earth-like proportions.
+
+## 3. Why mass and radius are not enough
+
+A proper interior model solves the coupled relationships for:
+- mass enclosed at each radius;
+- pressure with depth;
+- density as a function of pressure, temperature and composition;
+- temperature and heat transport;
+- changes in mineral phases and solid/liquid state.
+
+In simplified form, hydrostatic structure follows:
+
+**Mass conservation:** the enclosed mass increases with the density of each spherical shell.
+
+**Hydrostatic balance:** pressure increases inward because each layer supports the weight of the material above it.
+
+A realistic model also needs equations of state for Fe-Ni alloy and silicate materials, thermal expansion, compressibility, phase transitions and possible partial melting. A simple two-layer constant-density fit is only a diagnostic approximation.
+
+Recent interior modelling demonstrates that mineralogy, equations of state, non-adiabatic temperature structure and simultaneous solid/liquid layers can materially change the inferred radius and internal boundaries. Therefore, the earlier two-density calculation must not be promoted to a final planetary model.
+
+## 4. Audit of the 65.1% core scenario
+
+The historical simplified model used:
+- core mass fraction: approximately 65.1%;
+- core radius: approximately 3,839 km;
+- mantle thickness: approximately 1,258 km;
+- effective core density: 10.5 g/cm³;
+- effective mantle density: 4.2 g/cm³.
+
+Under a deliberately simplified model of uniform density within each layer, these dimensions imply:
+- core–mantle boundary pressure: approximately 55 GPa;
+- central pressure: approximately 282 GPa.
+
+These estimates are calculated from the assumed layer densities and geometry, not from high-pressure equations of state. They are not measurements and should not be used to set mantle phase boundaries.
+
+### Consequences to investigate
+
+1. **Thin silicate mantle:** a relatively small mantle volume may constrain the amount of crust that can be produced and recycled.
+2. **Heat-transfer bottleneck:** mantle thickness, viscosity and convective vigour determine how efficiently core heat escapes.
+3. **Tectonic viability:** a thin mantle does not automatically prevent tectonics, but it changes the thermal and mechanical system.
+4. **Dynamo longevity:** the core can only sustain a convective dynamo if its energy and buoyancy sources remain adequate.
+5. **Chemical budget:** a very large core requires a strongly metal-rich bulk composition and changes the amount of Fe, Ni, siderophile elements and light elements left in the silicate reservoir.
+
+**Status:** retain 65.1% only as a high-core comparison scenario. Do not use it as a fixed assumption in later geology.
+
+## 5. Interior architecture: candidate models
+
+The following are model families, not final selections.
+
+### Model I — Large metallic core / thin mantle
+- Tests the old 65.1% core scenario.
+- Requires a metal-rich starting composition and an internally consistent density profile.
+- Risks a restricted silicate reservoir and a challenging mantle heat-transfer system.
+- Must demonstrate adequate crust production, mantle convection and core cooling.
+
+### Model II — Moderate core / thicker silicate mantle
+- Reduces the core fraction relative to Model I.
+- Requires the mantle and crust composition to help explain the high mean planetary density.
+- Offers a larger silicate reservoir for melting, volcanism, crust formation and long-term geochemical cycling.
+- Must still match the planet's high mean density; it cannot simply assume Earth-like composition.
+
+### Model III — Compositionally layered or chemically complex interior
+- Allows a Fe-Ni core with multiple light elements and a mantle with realistic compositional layering.
+- May include a chemically distinct basal mantle layer or other stable compositional boundary if supported by the formation and thermal model.
+- More flexible, but must not become an arbitrary solution used to fit every desired feature.
+
+**Recommended modelling strategy:** compare all three at low complexity first. Reject models that cannot jointly satisfy mass, radius, plausible material properties and the required long-lived surface geology. Do not run elaborate numerical simulations until the composition inputs are better constrained.
+
+## 6. Core composition and physical state
+
+The leading core-forming material remains an Fe-Ni alloy. Candidate light elements include sulfur, silicon, oxygen, carbon and hydrogen. Their abundances affect density, melting relations, electrical and thermal properties, and the crystallisation path.
+
+No Earth core percentages should be copied directly. Experimental and theoretical work shows that the partitioning and final alloy composition depend on pressure, temperature, redox state, sulfur and the compositions of both metal and silicate liquids.
+
+### Outer core
+A liquid, electrically conductive outer core is required for the conventional thermochemical dynamo model used in this project. Its existence and thickness are not yet derived. It must remain sufficiently fluid and convecting to generate electrical currents.
+
+### Inner core
+A solid inner core is not a prerequisite for every possible dynamo. A liquid core can convect through secular cooling and other buoyancy sources. If an inner core forms, its growth can release latent heat and expel light elements into the liquid, creating compositional buoyancy. The timing of inner-core nucleation depends on the core's cooling path, composition and melting curve.
+
+For EARTH-2319, the inner core could be absent, small or substantial depending on age and thermal history. No choice is made here.
+
+### Core crystallisation alternatives
+- **Bottom-up crystallisation:** solid inner-core growth at depth, with latent heat and light-element release.
+- **Top-down / iron-snow regimes:** under some alloy compositions and thermal gradients, iron-rich crystals can form near the top of the core and move through the liquid. This is a specialised possibility, not the default.
+- **No substantial present inner core:** possible if the core has not crossed the relevant liquidus boundary.
+
+These alternatives must be evaluated against the final alloy and temperature profile.
+
+## 7. Mantle structure, mineral phases and convection
+
+The mantle is expected to consist mainly of Mg-Fe silicates and oxides, with mineral phases changing as pressure and temperature increase.
+
+Earth's familiar 410 km and 660 km mantle transition depths are not universal planetary boundaries. They arise from phase transitions at particular pressures and temperatures in Earth's mantle composition. EARTH-2319 has a different radius, density and likely pressure profile, so any phase boundaries must be derived from its own mineral physics.
+
+### Mantle convection
+Mantle convection is driven by internal heat and cooling from above. Its strength depends on:
+- mantle thickness and density;
+- temperature contrast;
+- viscosity and how viscosity changes with temperature and pressure;
+- thermal conductivity and diffusivity;
+- internal radiogenic heat;
+- water and volatile content;
+- compositional layering and phase boundaries;
+- heat flow across the core–mantle boundary.
+
+Convection is not identical to plate tectonics. A planet may convect beneath a stagnant outer lid, experience episodic overturn, or sustain mobile plates. A convecting mantle alone does not prove Earth-style plate tectonics.
+
+### Working tectonic outcomes to compare later
+1. Mobile-lid / plate tectonics.
+2. Stagnant-lid tectonics with volcanic and tectonic resurfacing.
+3. Episodic overturn or intermittent mobile-lid phases.
+4. A mixed regime that changes through geological time.
+
+No tectonic outcome is selected by A09.5. A09.6 will connect the interior results to crustal architecture and the creator-established continents.
+
+## 8. Thermal evolution and heat inventory
+
+The interior's thermal history is a balance between stored and generated heat and the rate at which heat escapes.
+
+### Heat sources
+
+| Source | Physical origin | Main location / effect | EARTH-2319 status |
+|---|---|---|---|
+| Primordial heat | Energy retained from accretion, impacts and early formation | Whole interior; contributes to early melting and later cooling | Required in the model; amount unknown |
+| Differentiation energy | Gravitational energy released as dense metal sinks and reservoirs separate | Strong during early core formation | Required in formation history; amount unknown |
+| Radiogenic heat | Decay of K-40, U-238, U-235, Th-232 and smaller contributors | Mainly silicate mantle and crust under ordinary partitioning | Isotopes listed in A09.3; abundance and heat output unknown |
+| Latent heat | Release of heat during crystallisation | Core if/when solidification occurs; also mantle crystallisation | Conditional |
+| Compositional / gravitational energy | Buoyancy and gravitational energy from light-element rejection or other chemical separation | Core convection during crystallisation | Conditional |
+| Tidal dissipation | Repeated deformation from orbital/rotational forcing | Interior, if orbital forcing is sufficiently strong | Not assumed; requires orbital evidence |
+
+Stable isotopes and ordinary chemical reactions are not automatically radiogenic heat sources. Heat production must be calculated from radioactive isotope abundance, half-life, decay energy and reservoir mass.
+
+### Long-lived radiogenic sources
+The principal present-day Earth-reference contributors are K-40, U-238, U-235 and Th-232. Rb-87 and Sm-147 are smaller contributors. Al-26 and Fe-60 are short-lived nuclides important mainly during early planetary formation.
+
+Uranium and thorium are generally lithophile, so their main reservoirs are expected to be silicate mantle and crust. Some partitioning into metal under particular high-temperature conditions has been investigated, but a large radioactive core must not be assumed without evidence.
+
+### Heat-loss pathways
+- Mantle convection transports heat upward.
+- Volcanism and magmatic intrusion transfer heat and material toward the surface.
+- Conduction carries heat through the lithosphere and boundary layers.
+- Core heat crosses the core–mantle boundary into the mantle.
+- Surface radiation ultimately removes heat to space.
+
+A smaller planet can cool differently from Earth because its surface-area-to-volume ratio and interior geometry differ. However, EARTH-2319's high density and potentially large core complicate any simple size-only cooling rule.
+
+## 9. Magnetic-field sustainability
+
+A planetary magnetic dynamo requires:
+1. electrically conductive fluid, most plausibly liquid Fe-rich metal;
+2. sustained fluid motion and convection or another effective stirring mechanism;
+3. a suitable energy and buoyancy source;
+4. rotation that helps organise the flow.
+
+The 22-hour rotation is favourable to organised rotating fluid motion, but rotation alone does not power a dynamo. The core must continue to lose heat or gain compositional buoyancy in a way that sustains convection.
+
+### Possible dynamo power sources
+- secular cooling of the core;
+- latent heat released by inner-core growth;
+- compositional buoyancy from light-element rejection;
+- other crystallisation processes under appropriate alloy conditions;
+- mechanical stirring or tidal/precessional effects only if the orbital and interior conditions justify them.
+
+A dynamo can weaken or cease if heat flow across the core–mantle boundary becomes insufficient to sustain convection, or if crystallisation inhibits fluid motion. A magnetic field is therefore a result of the thermal and chemical evolution, not an automatic consequence of having a metallic core.
+
+**Current status:** a long-lived magnetic field is a plausible design target, not a scientifically established property. The model must first demonstrate a liquid convecting core and a viable heat-flow history.
+
+## 10. Climate and surface conditions — governing constraint
+
+**No present-day anthropogenic global-warming scenario is assumed.** The planet can still experience natural climate variation due to volcanic degassing, orbital cycles, solar variation, ocean circulation, weathering and biological carbon cycling.
+
+Interior heat and volcanism may influence climate through natural gas release and surface renewal, but they do not automatically produce a global warming crisis. Climate modelling belongs to the coupled atmosphere–ocean–geology work and must use EARTH-2319's own natural conditions.
+
+This assignment does not change the established ice-covered Dakhkan Himdweep, ocean colours, continent positions or the creator-reserved history of the Forgotten Kingdom.
+
+## 11. Consequences for geology and mineral geography
+
+The interior model sets the conditions under which geological provinces may form. It does not by itself prove that any deposit exists.
+
+- A vigorous mantle and suitable melting can support magmatic provinces and crust generation.
+- Subduction, if established in a later tectonic model, can support arc magmatism and associated hydrothermal systems.
+- Rifting can create basins, magmatism and fluid pathways.
+- Metamorphism and deformation can remobilise elements and form new mineral assemblages.
+- Hydrothermal circulation requires heat, fluids, permeability and a chemical source.
+- Ocean-floor hydrothermal systems require suitable crust, seawater circulation and heat supply.
+
+No specific ore body, grade, reserve, mineral wealth or regional deposit is assigned by this document. The existing continent and ocean geography remains unchanged.
+
+## 12. First-pass findings and decisions
+
+| Question | Current finding | Status |
+|---|---|---|
+| Is the 65.1% core fraction confirmed? | No; it is a high-core test scenario | Provisional |
+| Can Earth mantle phase depths be copied? | No; phase boundaries depend on pressure, temperature and composition | Rejected |
+| Must the inner core already exist? | No; its state depends on thermal history and alloy liquidus | Open |
+| Does a 22-hour rotation guarantee a magnetic field? | No; a convecting conductive liquid core is also required | Rejected |
+| Does mantle convection guarantee plate tectonics? | No; lid mechanics and other conditions matter | Rejected |
+| Are radiogenic elements mainly in the core? | No; K, U and Th are expected mainly in silicate reservoirs | Established general tendency |
+| Is present-day global warming part of the setting? | No assumed anthropogenic warming scenario | Creator constraint |
+| Is a long-lived dynamo possible? | Plausible, but not yet demonstrated | Research |
+| Is the final interior architecture selected? | No | Open |
+
+## 13. Next assignment — A09.6: Crustal Architecture & Tectonic Regime
+
+A09.6 will use the results of the interior comparison to investigate:
+1. crust types and thickness ranges;
+2. lithosphere and mantle-lid behaviour;
+3. mobile-lid, stagnant-lid or episodic tectonics;
+4. cratons, rifts, arcs, collision belts and sedimentary basins as hypotheses;
+5. how these provinces can fit the existing continents without moving or redesigning them;
+6. which mineral systems become geologically plausible in each region.
+
+Before A09.6 is treated as settled, the most important unresolved input is the interior scenario. A09.5 therefore leaves the three candidate model families open rather than manufacturing a false precision.
+
+---
+
+## Selected scientific references
+
+1. **Rice, D. R. et al. (2026).** “A validated low-to-intermediate mass planetary interior structure model and new mass–radius relations.” *Monthly Notices of the Royal Astronomical Society*, 550(3), stag1076. https://doi.org/10.1093/mnras/stag1076. Demonstrates the need for equations of state, realistic mineralogy, phase changes and non-adiabatic thermal structure.
+2. **Shahar, A., Young, E. D., Hirose, K. & Yokoo, S. (2026).** “The Compositions of Planetary Cores.” *Annual Review of Earth and Planetary Sciences*, 54, 559–584. https://doi.org/10.1146/annurev-earth-040722-094945. Reviews core light elements, differentiation, pressure-temperature-redox controls and implications for planetary evolution.
+3. **Hirose, K., Wood, B. & Vočadlo, L. (2021).** “Light elements in the Earth’s core.” *Nature Reviews Earth & Environment*, 2, 645–658. https://doi.org/10.1038/s43017-021-00203-6. Reviews candidate light elements and their effects on core properties.
+4. **Tikoo, S. M. & Evans, A. J. (2022).** “Dynamos in the Inner Solar System.” *Annual Review of Earth and Planetary Sciences*, 50, 99–122. https://doi.org/10.1146/annurev-earth-032320-102418. Reviews thermochemical convection, core cooling, compositional buoyancy and dynamo cessation.
+5. **Chidester, B. A. et al. (2022).** “The Lithophile Element Budget of Earth's Core.” *Geochemistry, Geophysics, Geosystems*. https://doi.org/10.1029/2021GC009986. Experimental and model constraints on metal-silicate partitioning at high pressure and temperature.
+6. **O'Rourke, J. G. et al. (2025).** “Evolution of Terrestrial Planetary Bodies and Implications for Habitability.” *Reviews of Geophysics*. https://doi.org/10.1029/2025RG000902. Comparative planetary thermal, magnetic and geological evolution.
+
+**Reference note:** Earth and Solar System bodies are physical analogues, not direct measurements of EARTH-2319. All numerical estimates in this document are explicitly provisional.
