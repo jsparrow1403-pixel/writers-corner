@@ -1,0 +1,288 @@
+# EARTH-2319 — Crustal Architecture & Tectonic Regime
+
+**Record ID:** A09.6  
+**Status:** FIRST-PASS GEOLOGICAL FRAMEWORK — NOT CANON  
+**Purpose:** Connect the interior and thermal framework (A09.5) to crust formation, lithosphere behaviour, tectonic regimes and the geological development of the creator-established continents.  
+**Authority:** Creator retains final authority over all fictional canon.  
+**Geographical authority:** The existing continent and ocean register is binding. This document does not move, rename, join or separate any landmass or ocean.
+
+---
+
+## 1. Executive finding
+
+A rocky planet can have mantle convection without having Earth-style plate tectonics. The outer rocky shell may behave as a mobile lid, stagnant lid, sluggish/squishy lid or episodic lid. The regime depends on the balance between mantle-driving stresses and lithospheric strength, and it can change as the planet cools.
+
+For EARTH-2319, the tectonic regime cannot yet be selected because A09.5 has not resolved the core fraction, mantle thickness, viscosity structure or long-term heat flow.
+
+Two principal working paths remain:
+
+- **Path A — Mobile-lid planet:** more plausible if the final interior has a sufficiently substantial and convecting silicate mantle, and if lithospheric strength can be overcome so that subduction and plate recycling are sustained.
+- **Path B — Sluggish / episodic-lid planet:** remains possible if the mantle is thinner or hotter, or the lithosphere is too strong for continuous plate tectonics. Broad deformation, local recycling, magmatism and episodes of overturn could still build complex geological provinces.
+
+The old 65.1% core-mass estimate would make Path B a particularly important test, but does not prove it. The creator-established continents and oceans can be retained under either path; their underlying geological histories remain to be worked out.
+
+**No specific plate map, tectonic boundary, craton, volcanic arc, rift, mountain belt or mineral deposit is established as canon in this assignment.**
+
+## 2. Fixed geography and physical constraints
+
+The following geographical layout is inherited without alteration:
+
+- Dakhkan Himdweep: isolated southern polar continent, surrounded by Dakhkan Mahasagar and completely ice-covered.
+- Dakhkan Mahadweep: southeast of Suvarna Mahadweep, with the established island-mediated/scattered-island relationship and navigable ocean route.
+- Midland: land-connected to Uttar Himdweep and Suvarna Mahadweep; east of Wetland and Wasteland; surrounded by water on its east, south and west, with an island-rich Paschim-facing northwest coast.
+- Uttar Himdweep: northern continent at the North Pole, sharing a land border with Suvarna Mahadweep.
+- Suvarna Mahadweep: land-connected to Uttar Himdweep and Midland; north of Suvarna Mahasagar and northwest of Dakhkan Mahadweep.
+- Wetland: north of Wasteland; connected to Kaal, Paschim and Suvarna Mahasagars, with the established navigable routes to Uttar Himdweep and Midland.
+- Wasteland: south of Wetland and land-connected to it; Kaal-facing west and Suvarna-facing east, with the established navigable route to Midland.
+- Forgotten Kingdom: submerged former continent beneath Suvarna Mahasagar; ruins at approximately 300–400 m depth; its submergence cause, chronology and history remain creator-reserved.
+
+The four oceans and their established colour, position, connections and visible colour boundaries remain unchanged. Ocean colour is not evidence of crust type, tectonic setting or mineral abundance.
+
+Physical constraints inherited from the project:
+- Radius: approximately 5,096.8 km.
+- Mass: 0.64 Earth masses.
+- Surface gravity: approximately 1 g.
+- Rotation: 22 hours.
+- Axial tilt: 23.44°.
+- The 65.1% core scenario remains provisional and unapproved.
+- No anthropogenic global-warming scenario is assumed for the present-day setting. Natural climate variability remains possible.
+
+## 3. What the crust is
+
+The crust is the outermost solid silicate layer. It is chemically and mechanically distinct from the mantle below, but the boundary between crust and mantle is not always a simple visual or chemical line.
+
+For first-pass modelling, distinguish two broad crustal families:
+
+### Continental-type crust
+- Commonly thicker and less dense than oceanic-type crust.
+- Often compositionally evolved through repeated melting, crystallisation, metamorphism and recycling.
+- Can contain ancient stable blocks, younger mobile belts, volcanic provinces and sedimentary basins.
+- May preserve very old rocks where later tectonic recycling and erosion have not destroyed them.
+
+### Oceanic-type crust
+- Commonly thinner and denser, with basaltic and gabbroic compositions.
+- Often formed by partial melting of mantle at spreading centres or other extensional/magmatic settings.
+- Can be modified by seawater circulation, hydrothermal alteration, sediment cover, magmatism and subduction.
+- May be recycled into the mantle where subduction operates.
+
+These are compositional and geological end-members, not a claim that every continental landmass has only continental crust beneath every part or that every ocean floor has uniform oceanic crust.
+
+Earth-reference values illustrate the contrast: modern oceanic crust is commonly around 6–7 km thick, while continental crust is much more variable and generally thicker. These values are comparison points only; EARTH-2319's crustal thicknesses must be derived from its own gravity, composition, thermal state and geological history.
+
+## 4. Lithosphere and asthenosphere
+
+The **lithosphere** is the mechanically strong outer shell, including crust and the uppermost mantle. The **asthenosphere** is a weaker, deformable region of mantle beneath it in the classic Earth model.
+
+Important distinctions:
+- The crust–mantle boundary is a compositional boundary.
+- The lithosphere–asthenosphere boundary is primarily a mechanical/rheological transition.
+- The two boundaries do not have to coincide.
+- Lithosphere thickness varies with temperature, age, composition, water content and tectonic setting.
+- A planet can have a convecting mantle under a thick stagnant lid.
+
+EARTH-2319's lithosphere thickness cannot be set by scaling Earth's depths by 0.8. It must be constrained by its thermal and mechanical model.
+
+## 5. Tectonic regime options
+
+### A. Mobile lid / plate tectonics
+A linked system of plates moves relative to one another. Narrow deformation zones include divergent boundaries, convergent boundaries and transform faults. Subduction recycles dense lithosphere into the mantle and can provide a major driver of plate motion.
+
+Potential geological products:
+- mid-ocean ridges and new oceanic crust;
+- subduction zones and volcanic arcs;
+- collision belts and mountain ranges;
+- back-arc and forearc basins;
+- rifts and transform systems;
+- metamorphic belts and large hydrothermal systems.
+
+Requirements to test:
+- mantle convection and adequate driving stresses;
+- lithosphere capable of fracturing and weakening;
+- sufficiently dense oceanic lithosphere to sink;
+- mechanisms that initiate and sustain subduction;
+- long-term thermal and mechanical feedbacks.
+
+### B. Stagnant lid
+A strong, largely unbroken lithosphere overlies a convecting mantle. The surface does not undergo continuous global plate recycling.
+
+Potential geological products:
+- long-lived volcanic provinces and large igneous regions;
+- rifts and local extension;
+- intrusive magmatic complexes;
+- impact-modified and ancient crustal terrains;
+- local lithospheric drips or delamination;
+- sedimentary basins and erosion surfaces.
+
+A stagnant lid does not mean a geologically dead planet. Volcanism, mantle plumes, crustal deformation and local recycling may continue.
+
+### C. Sluggish / squishy lid
+The lithosphere is mobile or deformable, but deformation is distributed over broad zones rather than concentrated entirely at narrow, rigid plate boundaries. Recycling can be intermittent and less efficient than modern Earth-style plate tectonics.
+
+Potential geological products:
+- broad uplift and subsidence;
+- diffuse rifting and fault systems;
+- magmatic weakening and intrusive belts;
+- localised subduction-like recycling;
+- wide metamorphic and deformation zones.
+
+### D. Episodic lid
+The planet alternates between relatively quiet periods and major tectonic mobilisation or overturn. Such behaviour can create a complicated record: old stable crust may survive beside younger resurfaced regions.
+
+Potential geological products:
+- widespread unconformities and erosion surfaces;
+- regional volcanic resurfacing;
+- disrupted and reworked older crust;
+- short-lived mountain-building or subduction episodes;
+- multiple generations of basins and metamorphic belts.
+
+**Key rule:** mantle convection does not automatically prove plate tectonics. The strength of the lithosphere and the coupling between mantle and surface are decisive.
+
+## 6. Crust-forming and crust-modifying processes
+
+These processes are available to the EARTH-2319 model, but each must be tied to a plausible geological setting.
+
+| Process | What it does | Geological products |
+|---|---|---|
+| Partial melting | Melts part of mantle or crust; melt composition differs from source | Basaltic magma, evolved magmas, new crust |
+| Fractional crystallisation | Early minerals crystallise and separate from melt | Layered intrusions, differentiated igneous rocks, residual melts |
+| Magma mixing / assimilation | Magmas mix or interact with surrounding rocks | Chemically diverse plutons and volcanic suites |
+| Subduction-related melting | Water and other volatiles from a sinking slab promote melting in the overlying mantle | Volcanic arcs, plutons, metamorphic belts |
+| Continental collision | Crust shortens, thickens and may partially melt | Mountain belts, high-grade metamorphism, crustal roots |
+| Rifting | Lithosphere stretches and thins | Fault basins, volcanism, sedimentary basins and potentially new ocean basins |
+| Metamorphism | Existing rocks change under pressure, temperature and fluids without necessarily melting | Metamorphic belts, recrystallised minerals, fluid mobilisation |
+| Weathering and erosion | Surface rocks break down and material is transported | Regolith, soils, river sediment, coastal deposits |
+| Sedimentation and burial | Sediments accumulate, compact and cement | Clastic, chemical and organic sedimentary rocks |
+| Hydrothermal circulation | Heated fluids react with rocks and transport dissolved elements | Veins, alteration zones, some ore systems |
+| Delamination / lithospheric dripping | Dense lower lithosphere detaches and sinks | Uplift, magmatism, mantle compositional change |
+
+No one process is assumed to occur everywhere or at all times.
+
+## 7. Geological province vocabulary
+
+These terms will be used consistently when later building the continent-by-continent geological map.
+
+- **Craton:** long-lived, relatively stable part of continental lithosphere, commonly with ancient basement and a deep lithospheric root.
+- **Shield:** exposed area of ancient crystalline basement, commonly part of a craton.
+- **Platform:** cratonic basement covered by comparatively undeformed sedimentary strata.
+- **Greenstone belt:** a package of ancient volcanic and sedimentary rocks, often metamorphosed; some host important mineral systems.
+- **Orogen / orogenic belt:** region formed by tectonic convergence, collision, accretion and/or mountain building.
+- **Volcanic arc:** chain or province of volcanoes associated with subduction-related magmatism.
+- **Rift:** region where lithosphere is extended and thinned.
+- **Ocean basin:** broad depression underlain by oceanic or otherwise distinct basin crust and filled by water and sediment.
+- **Passive margin:** continental edge not currently acting as an active plate boundary; often accumulates thick sediment.
+- **Foreland basin:** basin formed by loading and flexure adjacent to a growing mountain belt.
+- **Intracratonic basin:** sedimentary basin within a relatively stable continental interior.
+- **Large igneous province:** extensive magmatic province formed by unusually large volumes of magma over a geologically short interval.
+- **Ophiolite:** tectonically emplaced fragment of oceanic lithosphere; its presence requires an appropriate tectonic history.
+
+These are possible province types, not pre-assigned features of any specific continent.
+
+## 8. First-pass regional geological hypotheses
+
+The table below preserves geography and identifies questions to investigate. It does not declare that a particular province or deposit exists.
+
+| Region | Plausible province hypotheses to test | Evidence required before confirmation |
+|---|---|---|
+| Dakhkan Himdweep | Ancient shield beneath ice; polar rift or volcanic province; glacially modified basement | Crustal age, heat flow, seismic structure, volcanic history, ice erosion and subglacial geology |
+| Dakhkan Mahadweep | Fragmented continental blocks, oceanic plateaus, island arcs or mixed island crust | Crustal composition and age, island geology, volcanic geochemistry, ocean-floor structure and tectonic reconstruction |
+| Midland | Ancient craton/shield, mobile belts, rifts and sedimentary basins | Basement age, metamorphic history, structural trends, magmatic suites and basin stratigraphy |
+| Uttar Himdweep | Ancient northern basement, polar rift systems, collision/accretion zones near Suvarna boundary | Crustal age, boundary structure, glacial cover, deformation and magmatic record |
+| Suvarna Mahadweep | Composite continental crust, collision belts, magmatic provinces and sedimentary basins | Basement terranes, sutures, metamorphic ages, plutons, volcanic rocks and basin records |
+| Wetland | River-fed sedimentary basins, floodplains, coastal basins and possible ancient basement blocks | Drainage evolution, sediment provenance, stratigraphy, bedrock mapping and natural climate history |
+| Wasteland | Rift basins, stable basement, aeolian sedimentary regions and closed-basin deposits where conditions allow | Structural geology, basin geometry, sedimentology, water balance and evaporite evidence |
+| Forgotten Kingdom | Buried former continental crust beneath the established ocean; possible preserved basement and sediment cover | Submerged crustal structure, seabed mapping and creator-approved historical framework. Do not infer its submergence cause or chronology. |
+
+### Regional cautions
+- Polar ice does not prove that Dakhkan Himdweep is tectonically inactive.
+- An island chain does not automatically mean a volcanic arc.
+- A desert does not automatically contain evaporites or mineral wealth.
+- A wetland does not automatically contain coal, peat or any particular ore.
+- A large continent does not automatically contain a craton.
+- The Forgotten Kingdom's submergence remains a creator-reserved mystery. This assignment does not propose an explanation.
+
+## 9. Continental crust and ocean-floor production
+
+If EARTH-2319 has mobile-lid tectonics, oceanic crust may be created at spreading centres and recycled at subduction zones. Continental crust can grow through arc magmatism, accretion of crustal fragments, melting of older crust and collision-related processes.
+
+If the planet has a sluggish or episodic lid, crust can still form through mantle melting, volcanic resurfacing, intrusion, local recycling and crustal reworking. The resulting crust may be more spatially uneven in age and composition.
+
+A planet's present continental map is the result of a long history, not a direct imprint of its current tectonic regime. Ancient continents may survive from earlier tectonic states, and a continent can contain several crustal terranes with different origins.
+
+The present map of EARTH-2319 is already creator-established. A geological reconstruction must explain that map; it must not redraw it.
+
+## 10. Climate, ice and surface geology
+
+No present-day anthropogenic global-warming scenario is assumed.
+
+Natural climate history still influences geological processes:
+- Ice sheets erode bedrock, transport sediment and leave glacial deposits.
+- Rivers sort and move sediment, build floodplains and deltas, and can concentrate resistant heavy minerals.
+- Rainfall and groundwater drive chemical weathering and soil formation.
+- Aridity can support aeolian transport and, in restricted evaporating basins, evaporite formation.
+- Ocean circulation and seawater chemistry influence marine sedimentation and hydrothermal alteration.
+- Volcanic degassing and natural carbon cycling can influence climate over geological time.
+
+Climate is not a substitute for geological evidence. A mineral system still requires a source, transport, pathway, trap and preservation.
+
+## 11. Mineral-system implications — still conditional
+
+The tectonic framework helps identify where mineral systems could form, but it does not confirm deposits.
+
+| Geological setting | Mineral-system families that may be plausible if the setting is confirmed |
+|---|---|
+| Ancient craton / greenstone belt | Orogenic gold, komatiite-associated Ni-Cu-PGE, iron formations, some base-metal systems |
+| Subduction arc | Porphyry Cu-Mo-Au, epithermal systems, skarns, volcanic-hosted systems |
+| Rift / extensional province | Magmatic Ni-Cu, Fe-Ti-V, sediment-hosted systems, geothermal/hydrothermal systems |
+| Collision / metamorphic belt | Orogenic gold, metamorphic graphite, gem-bearing pegmatites, remobilised veins |
+| Sedimentary basin | Evaporites, sediment-hosted Cu, phosphate, iron, hydrocarbons only if organic and thermal history support them |
+| Weathering profile | Laterite, bauxite, residual and ion-adsorption systems where climate, bedrock and drainage are appropriate |
+| Ocean floor | Hydrothermal sulfides, ferromanganese deposits, phosphorites and metal-rich sediments where seabed conditions permit |
+| Glacial terrain | Glacially transported and reworked heavy-mineral accumulations; source must be identified upstream |
+
+A deposit is not assigned until its source rock, energy, transport medium, pathway, trap, concentration process, age and preservation history are established.
+
+## 12. Working model assessment
+
+| Question | Current answer | Evidence status |
+|---|---|---|
+| Does mantle convection guarantee plate tectonics? | No | Established general principle |
+| Can a stagnant-lid world remain geologically active? | Yes; volcanism, local deformation and recycling may continue | Established general principle |
+| Can tectonic regime change over planetary history? | Yes, regime transitions and episodic behaviour are modelled | Established as a plausible planetary process |
+| Is EARTH-2319's global tectonic regime known? | No; depends on A09.5 interior and thermal results | Open |
+| Are the continents assigned cratons, arcs or rifts? | No; only regional hypotheses are listed | Research |
+| Are any mineral deposits confirmed? | No | Not established |
+| Has the creator's geography changed? | No | Preserved |
+| Is anthropogenic global warming assumed? | No | Creator constraint |
+
+### Provisional modelling preference
+
+For subsequent tests, treat a **mixed geological history** as the most useful hypothesis to investigate: EARTH-2319 may have experienced different tectonic behaviours at different times, with some ancient crust preserved and other regions reworked by later magmatism, deformation, erosion and sedimentation.
+
+This is a research preference, not a canon decision. It avoids forcing the planet into a perfect Earth copy and is consistent with the fact that tectonic regimes can evolve. Whether its present-day state is mobile, sluggish or relatively quiet must wait for the interior model.
+
+## 13. Next assignment — A09.7: Geological History & Continental Evolution
+
+A09.7 should reconstruct the sequence of events that produces the present geography:
+1. Early crust formation and differentiation.
+2. Formation and preservation of ancient continental nuclei, if supported.
+3. Growth, collision, accretion and breakup of crustal blocks.
+4. Development of ocean basins and continental margins.
+5. Natural volcanic, tectonic and sedimentary episodes.
+6. Glacial and climate-driven surface modification.
+7. Geological development of each continent and ocean basin.
+8. A separate creator-controlled treatment of the Forgotten Kingdom, with no invented explanation for its submergence.
+
+Only after this history is sufficiently developed should A09.8 begin the regional mineral-system atlas in detail.
+
+---
+
+## Selected scientific references
+
+1. **Lyu, T. et al. (2025).** “Dissecting the puzzle of tectonic lid regimes in terrestrial planets.” *Nature Communications*. https://doi.org/10.1038/s41467-025-65943-1. Compares mobile, stagnant, sluggish, plutonic-squishy and episodic tectonic regimes using mantle-convection models.
+2. **O'Neill, C., Jellinek, A. M. & Lenardic, A. (2007).** “Conditions for the onset of plate tectonics on terrestrial planets and moons.” *Earth and Planetary Science Letters*. https://doi.org/10.1016/j.epsl.2007.05.038. Explains the competition between convective stresses and lithospheric strength.
+3. **O'Neill, C. et al. (2016).** “A window for plate tectonics in terrestrial planet evolution?” *Physics of the Earth and Planetary Interiors*. https://doi.org/10.1016/j.pepi.2016.04.002. Shows how tectonic regimes can change with thermal evolution and initial conditions.
+4. **Stern, R. J. et al. (2025/2026).** “Evolution of Terrestrial Planetary Bodies and Implications for Habitability.” *Reviews of Geophysics*. https://doi.org/10.1029/2025RG000902. Reviews terrestrial planet tectonic modes and the links among lithosphere, mantle, crust and evolution.
+5. **Hawkesworth, C. J. et al. (2023).** “Secular Evolution of Continents and the Earth System.” *Reviews of Geophysics*. https://doi.org/10.1029/2022RG000789. Reviews continental crust composition, thickness, growth and recycling.
+6. **USGS, Mineral Deposit Models and Mineral Systems references.** https://www.usgs.gov/centers/geology-energy-and-minerals-science-center. Use as a process reference when regional mineral-system mapping begins.
+
+**Reference note:** Earth and other Solar System bodies are analogues. Their crustal thicknesses, tectonic regimes and geological provinces are not automatically transferable to EARTH-2319.
