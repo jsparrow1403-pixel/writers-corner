@@ -73,3 +73,5 @@ For each completed assignment, add a dated review document containing:
 - Keep original PDFs unchanged; do not replace them with edited summaries.
 - Use descriptive filenames beginning with the assignment number.
 - Do not store passwords, private credentials or unrelated personal information.
+
+| 09.7.4 | Official Four-Ocean Naming Register and Renaming History | This conversation / creator correction | A09.7 Section 9E | Previous-to-current names and geographic reasoning recorded; current names supersede earlier labels in present-day references |
