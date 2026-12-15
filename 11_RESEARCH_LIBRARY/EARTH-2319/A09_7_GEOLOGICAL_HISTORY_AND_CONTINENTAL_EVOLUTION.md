@@ -444,3 +444,32 @@ The present continental map remains the working surface geography. The underwate
 
 These are deferred measurements, not reasons to delay the geological-history framework.
 
+
+
+## 9E. Creator correction — official ocean renaming register (15 December 2026)
+
+**Creator-confirmed naming history. This section supersedes any earlier assistant summary that mapped the old names incorrectly.**
+
+| Previous name | Current official name |
+|---|---|
+| Kaal Mahasagar | **Kaal Mahasagar** |
+| Paschim Mahasagar | **Dakhkan Mahasagar** |
+| Uttar Mahasagar | **Paschim Mahasagar** |
+| Suvarna Mahasagar | **Suvarna Mahasagar** |
+
+### Geographic reasoning for the renamed oceans
+
+- **Dakhkan Mahasagar** surrounds Dakhkan Himdweep and lies south of Dakhkan Mahadweep.
+- **Paschim Mahasagar** lies west of Uttar Himdweep and Midland.
+
+### Recordkeeping and continuity rules
+
+1. The four names in the **Current official name** column are the names to use in all present-day geography, maps, research tables and future assignments.
+2. Previous names are retained as historical labels in this register; do not use them as current names.
+3. In particular, the previous **Paschim Mahasagar** is now **Dakhkan Mahasagar**, while the previous **Uttar Mahasagar** is now **Paschim Mahasagar**.
+4. Kaal Mahasagar and Suvarna Mahasagar retain their names.
+5. This is a creator-confirmed correction to the naming record, not a change to the already established ocean geography, colours, connections, depths or protected mysteries.
+6. Where older notes use the previous names, interpret them through this mapping unless the note is explicitly describing the historical naming stage.
+
+**Current four-ocean roster:** Kaal Mahasagar · Dakhkan Mahasagar · Paschim Mahasagar · Suvarna Mahasagar.
+
