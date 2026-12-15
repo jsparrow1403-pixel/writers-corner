@@ -257,6 +257,32 @@ The adopted lunar-mass DAMAK-Y55 and half-mass impact assumption are large enoug
 
 Do not canonise a single exact impact velocity, angle, impact site, orbital capture, or continental-drift duration until the next modelling decisions are made.
 
+
+## 9B. Creator clarification — DAMAK-Y55 impact site and cryosphere aftermath
+
+**Creator-established additions:**
+- DAMAK-Y55 struck at the location of present-day Uttar Himdweep, in the northern polar region.
+- Uttar Himdweep is not wholly ice-covered: it contains green/living regions as well as ice-covered regions. Dakhkan Himdweep remains the fully ice-covered southern polar continent.
+- DAMAK-Y55 remnants were dispersed globally. Some material travelled or was deposited to the south and later became incorporated into island groups in south-eastern Midland. Some northern remnants entered or were deposited beneath the surrounding northern ocean, including the Kaal Mahasagar region; recovering them requires dangerous deep-ocean exploration.
+- The impact occurred in an ice-rich region. The creator attributes the subsequent long-term ocean-level rise to impact heating and melting of ice.
+- DAMAK-Y55 and its remnants remained hot and cooled over a period of years, as a creator-established historical description.
+- Rare minerals are associated with DAMAK-Y55 material and its remnants.
+
+**Scientific interpretation and qualifications:**
+1. Comets are volatile-rich icy bodies, not normally bodies made of inherently hot gases. Heating near a star causes sublimation; impact kinetic energy produces the extreme shock heating and melting/vaporisation in this event.
+2. Impact ejecta can be distributed over regional and global scales. Its exact pattern depends on impact angle, velocity, target geology, atmospheric effects, planetary rotation and ejecta size. Global dispersal is compatible with an impact at Uttar Himdweep, but the exact distribution cannot be calculated without those inputs.
+3. The impact would likely melt and vaporise some surface material and water, while also melting ice. A portion of vaporised water could later condense and return to the surface. The long-term net sea-level change depends on the balance of land-ice melt, water loss to space, basin geometry, crustal deformation and water redistribution.
+4. The survival of ice on Uttar Himdweep is compatible with regional variation in impact heating, topography, ice thickness, distance from the impact centre and later climate evolution. Dakhkan Himdweep remains the fully ice-covered southern polar continent by creator-established geography.
+5. The years-long cooling statement is retained as creator-established history. Scientifically, different components cool on different timescales: ejecta and exposed melt can cool relatively quickly, while thick impact-melt bodies, buried hot crust, and a transient hot atmosphere can persist much longer. A single cooling duration should not be assigned to all DAMAK material.
+
+### Sea-level calculation — scale check, not a canon number
+
+The current 30% figure is not yet mathematically defined. A 30% increase in ocean-water volume is very different from a 30% rise in sea-level height or a 30% increase in ocean-covered area.
+
+For scale only, if EARTH-2319 had an ocean-water inventory equal to 64% of Earth's present ocean mass (an illustrative same-ocean-fraction/same-average-depth scaling, not an established property), a 30% volume increase would require approximately 2.56 × 10^20 kg of additional water. Melting that much ice initially at 0°C would require roughly 8.6 × 10^25 J of latent heat alone, excluding warming subzero ice and losses. This is a small fraction of the illustrative DAMAK-Y55 impact kinetic-energy budget, but energy availability does not prove that this much land ice existed or melted; coupling efficiency and the planet's actual ice inventory must be established.
+
+**Open definition required:** The creator's “approximately 30% ocean-level rise” remains preserved, but the quantity represented by 30% must be specified before converting it into metres, water mass or inundated area.
+
 ## 10. Open research questions
 
 1. What was the planet's tectonic regime immediately before the impact?
