@@ -263,3 +263,62 @@ Before A09.6 is treated as settled, the most important unresolved input is the i
 6. **O'Rourke, J. G. et al. (2025).** “Evolution of Terrestrial Planetary Bodies and Implications for Habitability.” *Reviews of Geophysics*. https://doi.org/10.1029/2025RG000902. Comparative planetary thermal, magnetic and geological evolution.
 
 **Reference note:** Earth and Solar System bodies are physical analogues, not direct measurements of EARTH-2319. All numerical estimates in this document are explicitly provisional.
+
+
+---
+
+## 14. Research checkpoint A09.5.1 — Density and the 65.1% core scenario
+
+**Checkpoint status:** First-pass literature comparison completed; no interior parameters approved as canon.
+
+### 14.1 Fixed planetary constraints
+
+- Radius: 0.80 Earth radii (approximately 5,096.8 km).
+- Mass: 0.64 Earth masses.
+- Mean density: approximately 6.89 g/cm³.
+- Surface gravity: approximately 1 g.
+- Rotation: 22 hours.
+
+The mean density is approximately 1.25 times Earth's mean density. This indicates a dense bulk planet, but does not by itself determine a unique core mass fraction.
+
+### 14.2 Audit result — do not reject 65.1% prematurely
+
+The historical two-layer calculation gave a core mass fraction of approximately 65.1%, a core radius of approximately 3,839 km (about 75.3% of planetary radius), and a mantle thickness of approximately 1,258 km. These values came from a constant-density fit using effective core and mantle densities. They are not a pressure-dependent interior solution.
+
+A high core fraction of this general magnitude is not physically unprecedented. Mercury is the Solar System's metal-rich end-member; published Mercury interior studies and recent comparative reviews place its core mass fraction around two-thirds, with model-dependent ranges. Thus, the old 65.1% value is a legitimate high-metal comparison scenario, not an automatically impossible result.
+
+However, Mercury is much less massive than EARTH-2319. Pressure compression, equations of state, thermal structure, core alloy composition and mantle mineralogy differ with planetary mass and interior conditions. Mercury's core fraction cannot simply be transferred to EARTH-2319, and the similarity in core fraction does not validate the old model.
+
+### 14.3 What the literature changes in our method
+
+Modern interior models solve mass conservation and hydrostatic equilibrium while using pressure-, temperature- and composition-dependent equations of state. They account for realistic mineral assemblages, phase transitions, non-adiabatic thermal profiles, and potentially coexisting solid and liquid regions. These factors can materially change inferred radius, density and internal boundaries.
+
+Therefore:
+- A constant-density two-layer calculation is retained only as a transparent diagnostic.
+- The 65.1% value remains a candidate to test, not a baseline to build upon.
+- The model must jointly reproduce mass and radius using realistic material properties.
+- The core's light elements and the mantle's FeO content must be included in the chemical budget.
+- A large core must also leave a physically credible silicate mantle capable of the geological and thermal history required by the project.
+
+### 14.4 Current model comparison
+
+| Candidate | Purpose of test | Current status |
+|---|---|---|
+| Model I — large metallic core / thin mantle | Tests the historical 65.1% high-core case | Retained; not validated |
+| Model II — moderate core / thicker silicate mantle | Tests whether a larger mantle can coexist with the high mean density | Retained; not validated |
+| Model III — chemically layered interior | Tests whether realistic compositional layering and core light elements materially change the fit | Retained; not validated |
+
+No candidate is selected. A model must not be favoured merely because it makes later tectonic or story requirements easier.
+
+### 14.5 Next technical checkpoint
+
+Before assigning layer depths or temperatures, establish a defensible bulk Fe–Mg–Si–O composition envelope and plausible mantle FeO range. Then use those chemical inputs to compare the three interior model families against the fixed mass and radius. Only after that should we refine core radius, mantle thickness, pressure profile, mineral phase boundaries and thermal evolution.
+
+### 14.6 Verified references
+
+1. Baumeister, P. et al. (2025), “Fundamentals of Interior Modelling and Challenges in the Interpretation of Observed Rocky Exoplanets,” *Space Science Reviews* 221, 123. https://doi.org/10.1007/s11214-025-01248-5. Review of interior modelling, equations of state, compositional degeneracy and uncertainty.
+2. Rice, D. R. et al. (2026), “A validated low-to-intermediate mass planetary interior structure model and new mass–radius relations,” *Monthly Notices of the Royal Astronomical Society* 550(3), stag1076. https://doi.org/10.1093/mnras/stag1076. Uses updated equations of state, multi-species mineralogy, non-adiabatic temperature profiles and phase changes.
+3. Riner, M. A. et al. (2008), “Internal structure of Mercury: Implications of a molten core,” *Journal of Geophysical Research: Planets* 113, E08013. https://doi.org/10.1029/2007JE002993. Demonstrates the broad model dependence of Mercury's core structure and the need to account for molten and layered core materials.
+4. “Physicochemical Controls on the Compositions of the Earth and Planets” (2025), *Space Science Reviews*. https://doi.org/10.1007/s11214-025-01243-w. Comparative context for terrestrial-planet core fractions and composition.
+
+**Evidence boundary:** These sources establish modelling methods and Solar System comparison cases. They do not calculate EARTH-2319's final core fraction or interior structure.
