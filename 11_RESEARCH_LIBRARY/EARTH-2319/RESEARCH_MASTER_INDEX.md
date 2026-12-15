@@ -23,6 +23,7 @@
 | 09.4 | Bulk Composition and Planetary Differentiation | This conversation / literature review | A09.4 research record | First-pass scenarios and differentiation framework recorded; interior and thermal validation pending |
 | 09.5 | Interior Structure and Thermal Evolution | This conversation / literature review | A09.5 research record | First-pass interior, heat, convection and dynamo framework recorded; self-consistent structure model pending |
 | 09.6 | Crustal Architecture and Tectonic Regime | This conversation / literature review | A09.6 research record | First-pass crust and tectonic framework recorded; global regime and regional provinces remain provisional |\n| 09.7 | Geological History and Continental Evolution | This conversation / source review | A09.7 research record | First-pass geological sequence recorded; DAMAK-Y55 catastrophe is creator-established, mechanisms and chronology remain under research |
+| 09.7.1 | DAMAK-Y55 Impact Mass, Gravity and Duration | This conversation / calculation and source review | A09.7 calculation section | Lunar-reference mass model calculated; speed, angle, energy coupling and geological aftermath duration remain provisional |
 
 ## Geology and geochemistry research files
 
