@@ -309,3 +309,138 @@ Build a region-by-region mineral-system framework only after the major geologica
 - Provisional mechanisms remain hypotheses until reviewed.
 - Preserve all earlier A09 research files and historical records.
 - Update the research master index only after this file is successfully created.
+
+
+## 9C. Creator geography clarification — original continental area distribution
+
+**Creator-established:** Before the DAMAK-Y55 catastrophe, the original connected supercontinent comprised the land that later became all eight continental regions. The following percentages describe each region's share of the original total continental land area, not its share of the entire planetary surface.
+
+| Original rank | Continental region | Share of original continental land |
+|---:|---|---:|
+| 1 | Suvarna Mahadweep | 23% |
+| 2 | Midland | 19% |
+| 3 | Forgotten Kingdom | 16% |
+| 4 (tie) | Dakhkan Himdweep | 12% |
+| 4 (tie) | Uttar Himdweep | 12% |
+| 6 | Wetland | 8% |
+| 7 | Wasteland | 6% |
+| 8 | Dakhkan Mahadweep | 4% |
+| | **Total** | **100%** |
+
+Forgotten Kingdom would have been the third-largest continent if it had remained above sea level.
+
+### Polar ice-cover arithmetic
+
+- The original land areas of Uttar Himdweep and Dakhkan Himdweep together represented 24% of the original continental land area.
+- Dakhkan Himdweep is presently 100% ice-covered: equivalent to 12% of the original total continental land area.
+- Uttar Himdweep is presently 47% ice-covered: 47% of its 12% continental share, equivalent to 5.64% of the original total continental land area.
+- Combined present ice-covered land across these two continents is therefore 17.64% of the original total continental land area.
+- The remaining 6.36 percentage points represent the portion of Uttar Himdweep's original land area that is now ice-free.
+
+**Creator-established interpretation:** Uttar Himdweep's formerly ice-covered areas thawed over an extended period after DAMAK-Y55. The exposed regions eventually became the green landscapes found there today. Dakhkan Himdweep retained its complete ice cover.
+
+**Scientific qualification:** These are area-coverage figures, not ice-volume figures. Ice thickness, bedrock elevation, density, accumulation history and the amount of grounded versus floating ice are still unknown. The 47% coverage figure alone cannot tell us how much water entered the oceans.
+
+## 9D. Ocean and water-system framework — working model
+
+**Purpose:** Preserve the established geography and visual identity of all four connected oceans while creating a scientifically workable water budget and protecting the major exploration mysteries.
+
+### 9D.1 Creator-established ocean facts
+
+- EARTH-2319 has four named oceans: Kaal Mahasagar, Dakhkan Mahasagar, Paschim Mahasagar and Suvarna Mahasagar.
+- The oceans are connected through open water. Their meeting points can be visibly distinguished by their different colours.
+- Their waters do not immediately homogenise at those boundaries; the visible colour distinctions are persistent features of the world.
+- Kaal Mahasagar is black, the most dangerous ocean and the second deepest. Its deeper regions are unexplored and contain life adapted to darkness.
+- Dakhkan Mahasagar is turquoise and surrounds the completely ice-covered Dakhkan Himdweep. Its maximum depth remains unmeasured.
+- Paschim Mahasagar is cerulean and is the deepest known exploration frontier. Exploration has reached approximately 20,000 metres and found life; its maximum depth is unknown.
+- Suvarna Mahasagar is deep navy/ultramarine. The submerged Forgotten Kingdom lies beneath it; ruins are approximately 300–400 metres below the present sea surface. Its history and submergence mystery remain protected.
+- The visible ocean-colour boundaries and the four oceans' connections must both be preserved.
+
+### 9D.2 Working interpretation of the historical ocean rise
+
+The creator's earlier approximate 30% ocean-rise statement is retained as a historical description. For the working geographical model, interpret it as an approximate **increase in the ocean-covered surface footprint**, rather than a 30% increase in ocean-water volume or a 30% increase in vertical sea-level height.
+
+This is a modelling choice to preserve the broad historical idea of expanding seas without forcing an implausibly large water-mass increase. It is not a claim that the oceans gained 30% more water.
+
+The exact baseline area, modern global ocean coverage and resulting shoreline positions are not assigned yet. The original continental percentages describe shares of continental land, so they cannot by themselves establish the planet-wide land/ocean ratio.
+
+### 9D.3 Proposed physical pathway — provisional, not a new creator-established event
+
+A combined process can produce a substantial expansion of ocean-covered area:
+
+1. **Impact heating and ice loss:** DAMAK-Y55 deposits enormous energy in and around the ice-rich northern impact region. Local ice melts and some water is vaporised. Continued heat in impact melt, buried hot material and fractured crust contributes to a prolonged thaw.
+2. **Water returns to the surface:** Much of the atmospheric water vapour eventually condenses and returns as precipitation. Meltwater from grounded ice flows through rivers, lakes and drainage systems into the oceans.
+3. **Coastal and basin adjustment:** Impact-related fracturing and later tectonic movement alter elevations. Some continental margins subside, some areas rise, and ocean basins change shape. Lower coastal plains and marginal basins become inundated.
+4. **Long-term shoreline migration:** The combination of additional ocean water and changed basin/land elevations expands the mapped ocean footprint over time. This is distinct from the immediate tsunami and ejecta effects of the impact.
+5. **Continued geological evolution:** Erosion, sedimentation, glacial processes, tectonic movement and ocean circulation continue to reshape the coasts and seafloor after the initial catastrophe.
+
+### 9D.4 Water-budget safeguards
+
+- Melting grounded land ice adds water to the ocean and can raise global mean sea level.
+- Melting floating sea ice has little direct effect on sea level because it already displaces approximately its own mass of seawater.
+- Evaporation and vaporisation transfer water between surface, atmosphere and land; they do not create new planetary water. Water only contributes to lasting ocean expansion if it is retained by the planet and eventually reaches the ocean.
+- Some impact-generated water vapour may escape to space; the retained fraction is not yet known.
+- Ocean-covered area can increase substantially without an equivalent percentage increase in ocean-water volume, particularly where shallow coastal plains or subsiding continental margins are flooded.
+- Basin subsidence can increase available accommodation space, while uplift can reduce it. The net effect must be assessed regionally.
+- The 30% historical figure must not be converted into metres, cubic kilometres or water mass without a defined reference measurement and a mapped baseline.
+
+### 9D.5 Ocean identity and mystery-preservation rules
+
+**Kaal Mahasagar — the black and dangerous frontier**
+- Preserve its black appearance, danger and second-deepest status.
+- Keep the deepest regions unexplored.
+- Record the presence of DAMAK-Y55 remnants beneath parts of the northern ocean as a known exploration lead, not a complete map of their location or quantity.
+- Do not settle the cause of its colour, unusual hazards, deepest ecology or all remnant locations in this geological assignment.
+- Treat future discoveries as exploration findings, not facts to be filled in prematurely.
+
+**Dakhkan Mahasagar — the turquoise polar frontier**
+- Preserve its turquoise appearance and its relationship with the fully ice-covered Dakhkan Himdweep.
+- Keep its maximum depth unmeasured.
+- Its under-ice environment, circulation, seafloor, life and geological history remain open research areas.
+- Do not invent a complete explanation for its colour or declare its depths fully explored.
+
+**Suvarna Mahasagar — the submerged historical frontier**
+- Preserve its deep navy/ultramarine appearance.
+- Preserve the Forgotten Kingdom ruins at approximately 300–400 metres below the present sea surface and the surviving island-like remnant country.
+- The ocean may contain further structures, landscapes, sedimentary records and artefacts associated with the lost continent, but their presence and identity must be established through future exploration.
+- Do not invent the cause, exact chronology or circumstances of the Kingdom's submergence. Its mystery is creator-reserved.
+
+**Paschim Mahasagar — the deep-ocean research frontier**
+- Preserve its cerulean appearance and known exploration to approximately 20,000 metres, where life has been found.
+- Its maximum depth remains unknown.
+- Further depth, ecology and seafloor discoveries remain open research rather than predetermined answers.
+
+### 9D.6 Connected oceans and visible boundaries — research direction
+
+The oceans can exchange water while retaining recognisable water-mass differences. Persistent colour boundaries may be investigated through combinations of temperature, salinity, density structure, currents, suspended minerals, dissolved organic matter, biological pigments, light absorption and seafloor inputs.
+
+No single cause is selected yet. The visible boundaries are established; their detailed physical explanation remains a research question. Do not describe the oceans as permanently sealed from one another.
+
+### 9D.7 Exploration-space principle
+
+The post-impact ocean expansion is intended to create additional submerged margins, continental shelves, drowned valleys, deep basins and newly flooded landscapes. It must not be used to erase the established continents or close off the major exploration regions.
+
+The present continental map remains the working surface geography. The underwater geography is deliberately incomplete. Future oceanographic and geological assignments should map what is known, what has been explored, and what remains unknown separately.
+
+### 9D.8 Current verdict and unresolved measurements
+
+**Working verdict adopted for continued development:**
+- Keep the four-ocean arrangement, colour identities, connections and mystery boundaries.
+- Use the prolonged DAMAK-Y55 thaw plus tectonic/basin adjustment as the working explanation for the historical expansion of ocean coverage.
+- Interpret the approximate 30% historical rise as an approximate relative increase in ocean-covered surface footprint for now, not as a 30% increase in water volume or vertical sea-level height.
+- Do not assign absolute ocean volume, average depth, global ocean percentage, exact coastlines or a final water budget yet.
+- Preserve Kaal, Dakhkan and Suvarna Mahasagars as major unresolved exploration frontiers.
+- Keep the cause and chronology of Forgotten Kingdom's submergence creator-reserved.
+
+**Measurements required in a later dedicated ocean assignment:**
+1. EARTH-2319 total planetary surface area and actual present-day land/ocean fraction.
+2. Present-day ocean surface area for each of the four oceans.
+3. Basin hypsometry: how much area lies at each depth.
+4. Ocean-water volume and average depth by basin.
+5. Grounded ice area, thickness and volume on Uttar and Dakhkan Himdweep.
+6. Pre-impact versus post-impact shoreline and basin geometry.
+7. The fraction of impact-vaporised water retained by the planet.
+8. The time interval over which the historical ocean expansion occurred.
+
+These are deferred measurements, not reasons to delay the geological-history framework.
+
