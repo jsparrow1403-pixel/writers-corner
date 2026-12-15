@@ -22,6 +22,7 @@
 | 09.3 | Master Element and Isotope Register | This conversation / literature review | A09.3 research record | First-pass register recorded; bulk composition and partitioning pending |
 | 09.4 | Bulk Composition and Planetary Differentiation | This conversation / literature review | A09.4 research record | First-pass scenarios and differentiation framework recorded; interior and thermal validation pending |
 | 09.5 | Interior Structure and Thermal Evolution | This conversation / literature review | A09.5 research record | First-pass interior, heat, convection and dynamo framework recorded; self-consistent structure model pending |
+| 09.6 | Crustal Architecture and Tectonic Regime | This conversation / literature review | A09.6 research record | First-pass crust and tectonic framework recorded; global regime and regional provinces remain provisional |
 
 ## Geology and geochemistry research files
 
@@ -31,6 +32,7 @@
 - [A09.3 — Master Element & Isotope Register](A09_3_MASTER_ELEMENT_AND_ISOTOPE_REGISTER.md)
 - [A09.4 — Bulk Composition & Planetary Differentiation](A09_4_BULK_COMPOSITION_AND_PLANETARY_DIFFERENTIATION.md)
 - [A09.5 — Interior Structure & Thermal Evolution](A09_5_INTERIOR_STRUCTURE_AND_THERMAL_EVOLUTION.md)
+- [A09.6 — Crustal Architecture & Tectonic Regime](A09_6_CRUSTAL_ARCHITECTURE_AND_TECTONIC_REGIME.md)
 
 ## Review workflow
 
