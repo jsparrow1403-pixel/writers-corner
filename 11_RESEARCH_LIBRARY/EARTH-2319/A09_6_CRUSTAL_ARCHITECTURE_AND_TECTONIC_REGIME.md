@@ -707,3 +707,62 @@ Candidate exploration environments include uplifted and fractured crust, impact 
 
 **Evidence boundary:** These sources establish general mineralogical principles and terrestrial examples. They do not establish that any particular mineral occurs on EARTH-2319.
 
+
+
+## 16. G04 — The Three Major Rock Types and the Rock Cycle
+
+**Status:** First-pass scientific framework recorded. This section describes general geology and does not assign specific rock types, ages, thicknesses or distributions to EARTH-2319.
+
+### 16.1 Core distinction
+
+- **Element:** chemical constituent, e.g. Fe, Si, O, Mg.
+- **Mineral:** naturally occurring crystalline solid with characteristic structure and composition (with recognised exceptions/complexities in mineral definition).
+- **Rock:** naturally occurring aggregate of minerals and/or mineraloids, glass, organic material or other geological constituents.
+- **Ore:** material that can be extracted economically under specified technological, market and environmental conditions. Ore status is contextual, not an intrinsic mineral property.
+
+### 16.2 Igneous rocks
+
+Igneous rocks form when magma underground or lava at the surface cools and solidifies. Intrusive rocks commonly cool more slowly and develop coarser crystals; extrusive rocks commonly cool more rapidly and are finer-grained or glassy. Texture also depends on nucleation, volatile content, undercooling and cooling history. Composition controls mineral assemblage; cooling rate alone does not determine rock identity. Examples include granite and gabbro (intrusive), basalt and rhyolite (extrusive), and volcanic glass such as obsidian.
+
+### 16.3 Sedimentary rocks
+
+Three broad genetic groups:
+- **Clastic/detrital:** fragments produced by weathering, transported, deposited, buried and lithified through compaction and/or cementation; examples include conglomerate, sandstone, siltstone and shale/mudstone.
+- **Chemical:** minerals precipitated from solution, including some evaporites and chemical limestones.
+- **Biochemical/biogenic:** accumulated biological hard parts or biologically mediated material, including many limestones and some siliceous deposits.
+
+Weathering breaks down or alters material in place; erosion includes removal and transport. Deposition occurs when transported material settles or precipitates. Sedimentary rocks can preserve environments, fossils, water chemistry and surface history.
+
+### 16.4 Metamorphic rocks
+
+Metamorphism changes a pre-existing rock (protolith) through temperature, pressure/stress and chemically active fluids, generally without wholesale melting. It may change mineral assemblage, texture, fabric and chemistry. Examples: limestone to marble; shale/mudstone to slate, phyllite, schist or higher-grade assemblages; suitable granitic protoliths to gneiss. These are conditional pathways, not guaranteed one-to-one transformations. Partial melting (anatexis) marks a transition toward migmatitic and magmatic processes and must be treated separately from ordinary solid-state metamorphism.
+
+### 16.5 Rock cycle is a network, not a mandatory loop
+
+Any rock type can be weathered into sediment, buried and metamorphosed, melted to form magma, or altered by fluids. Sediments may be reworked repeatedly. Rocks can remain in one broad family while changing, and many paths bypass other families. The cycle is powered by internal energy (mantle heat, tectonics, magmatism) and external energy (solar-driven climate and hydrological processes), with gravity assisting transport and burial. Plate tectonics is a major Earth control but is not assumed as a fact about EARTH-2319 until its regime is established.
+
+### 16.6 Chemistry–physics–geology connection
+
+- **Chemistry:** bulk composition, oxidation state, element availability, mineral reactions, fluid chemistry and phase stability.
+- **Physics:** pressure, temperature, gravity, stress, strain, heat transfer, density, viscosity, fluid flow and melting/crystallisation kinetics.
+- **Geology:** the observed rock bodies, structures, textures, sequences, landforms and histories produced by those processes.
+
+For example, magma composition and pressure-temperature conditions determine which minerals can crystallise; cooling and nucleation influence texture; emplacement and later tectonics determine the body's geological setting; weathering may subsequently expose or alter it.
+
+### 16.7 EARTH-2319 and DAMAK-Y55 evidence boundaries
+
+No rock type, formation age, thickness, distribution, metamorphic grade, magma composition or sedimentary basin is assigned to any EARTH-2319 region in this checkpoint. DAMAK-Y55 remains a separate composite geological problem: possible impactor-derived material, uplifted native crust, impact melt/breccia and later alteration/mineralisation must be distinguished through evidence. The surrounding Uttar Himdweep forest is creator-established; its soil, hydrology, climate and ecological development require later investigation. Do not infer forest fertility directly from metal abundance.
+
+### 16.8 Handoff
+
+G05 will investigate geological provinces and tectonic settings. G06 will investigate mineralisation and ore-deposit mechanisms. Later regional mapping will test which rock assemblages and processes are plausible beneath each continent, ocean basin and DAMAK-associated zone.
+
+### 16.9 References
+
+1. British Geological Survey, “Rocks and minerals” — rock groups, formation and examples: https://www.bgs.ac.uk/discovering-geology/rocks-and-minerals/
+2. U.S. Geological Survey, “The Rock Cycle,” Open-File Report 94-636 — multiple possible pathways: https://pubs.usgs.gov/of/1994/0636/report.pdf
+3. U.S. Geological Survey, Bulletin 2195 — rock-cycle processes, rock occurrence and geological interpretation: https://pubs.usgs.gov/bul/2195/b2195.pdf
+4. Geological Survey / CEDD Hong Kong, “Minerals and Rocks – Geological Building Blocks” — rock-forming processes and non-linear rock-cycle pathways: https://hkss.cedd.gov.hk/hkss/en/publications-and-resources/educational-materials/hong-kong-geology/chapter-1/index.html
+5. Earle, S., “3.3 Crystallization of Magma,” Physical Geology, CC BY 4.0 — magma crystallisation and Bowen series: https://opentextbc.ca/physicalgeology2ed/chapter/3-3-crystallization-of-magma/
+
+**Evidence boundary:** terrestrial sources establish general geological principles, not the actual geology, composition or mineral reserves of EARTH-2319.
