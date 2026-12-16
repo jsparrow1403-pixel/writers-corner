@@ -572,3 +572,138 @@ This is compatible with a composite impact-uplift model but does not yet decide 
 
 **Evidence boundary:** Earth measurements and terrestrial-planet mineral physics provide comparison constraints only. No Earth-derived crustal thickness, mantle transition depth, lithosphere thickness or density is automatically assigned to EARTH-2319.
 
+---
+
+## 15. G03 — Rock-Forming Minerals and Mineral Classification
+
+**Checkpoint status:** Mineral classification and formation framework established. This is a reference foundation, not an exhaustive mineral catalogue and not a declaration that every listed mineral occurs on EARTH-2319.
+
+### 15.1 Terminology: element, mineral, rock and ore
+
+- **Element:** a chemical species defined by its atomic number, e.g. Fe, Mg, Si, O or Cu.
+- **Mineral:** a naturally formed, generally inorganic crystalline solid with an ordered atomic structure and characteristic chemical composition or an accepted compositional range. Mineral definitions have formal edge cases and are maintained by mineralogical bodies.
+- **Rock:** a naturally occurring aggregate of one or more minerals and/or mineraloids, glass or other geological material.
+- **Ore:** a geological material from which a useful substance can be extracted economically under specified technological, market, environmental and regulatory conditions.
+
+A common mineral is not automatically an ore. A mineral deposit is not automatically an economically mineable reserve. Concentration, tonnage, geometry, depth, recovery, infrastructure and environmental impacts all matter.
+
+### 15.2 Broad chemical mineral families
+
+Classification is commonly based on the dominant anion or anionic group and crystal chemistry. Major groups include:
+
+| Group | Chemical basis | Examples | Geological relevance |
+|---|---|---|---|
+| Silicates | Si–O tetrahedra and linked structures | Olivine, pyroxene, amphibole, mica, feldspar, quartz | Main rock-building family; crust and mantle |
+| Oxides and hydroxides | Oxygen and/or hydroxyl with cations | Hematite, magnetite, corundum, goethite | Fe, Al, Cr, Ti and other metal systems |
+| Sulfides | Sulfur with metal/metalloid cations | Pyrite, chalcopyrite, galena, sphalerite, pentlandite | Important Cu, Pb, Zn, Ni and other metal ores |
+| Carbonates | CO3 group | Calcite, dolomite, magnesite, siderite | Sedimentary rocks, metamorphism and carbon cycling |
+| Sulfates | SO4 group | Gypsum, anhydrite, barite | Evaporites, hydrothermal and sedimentary systems |
+| Phosphates | PO4 group | Apatite, monazite, xenotime | P resources and some REE-bearing systems |
+| Halides | Halogen anions | Halite, sylvite, fluorite | Evaporites and fluid-related mineral systems |
+| Native elements | Naturally occurring elemental form | Gold, silver, copper, sulfur, graphite, diamond | Native-metal and non-metal occurrences |
+| Other groups | Borates, nitrates, tungstates, molybdates and others | Tourmaline, nitratine, scheelite, powellite | Specialised geological and economic systems |
+
+**Classification caution:** quartz (SiO2) is a framework silicate, not an oxide mineral. A formula containing oxygen does not by itself make a mineral an oxide; the structural classification matters.
+
+### 15.3 Silicate structural classification
+
+The basic silicate building unit is the silicon–oxygen tetrahedron, SiO4. Silicate groups are classified by how these tetrahedra share oxygen atoms and connect:
+
+| Structural class | Arrangement | Typical examples |
+|---|---|---|
+| Nesosilicates (orthosilicates) | Isolated tetrahedra | Olivine, garnet, zircon |
+| Sorosilicates | Paired tetrahedra | Epidote group |
+| Cyclosilicates | Rings | Beryl, tourmaline |
+| Inosilicates | Single or double chains | Pyroxenes, amphiboles |
+| Phyllosilicates | Sheets | Micas, talc, clays, serpentine, chlorite |
+| Tectosilicates | Three-dimensional frameworks | Quartz, feldspars, zeolites |
+
+The structure affects cleavage, hardness, density, elasticity, weathering behaviour and possible ionic substitutions. In olivine, for example, Mg and Fe can substitute for one another because of their similar charge and ionic size. Mineral compositions can therefore vary within a mineral group or solid-solution series.
+
+### 15.4 First-pass mineral reference families by geological setting
+
+**Crustal rock-building minerals:** quartz, feldspars (plagioclase and K-feldspar), micas (biotite and muscovite), amphiboles, pyroxenes, calcite, dolomite, clay minerals and accessory minerals such as zircon, apatite and garnet.
+
+**Mantle reference minerals:** olivine, orthopyroxene, clinopyroxene, garnet and spinel in appropriate pressure-temperature-composition fields. At greater pressures, denser polymorphs and other high-pressure phases may become stable. Exact EARTH-2319 phase boundaries and proportions are unresolved.
+
+**Metal-bearing mineral examples:** magnetite and hematite (Fe), chromite (Cr), chalcopyrite (Cu), galena (Pb), sphalerite (Zn), pentlandite and other Ni-bearing sulfides, and PGE-bearing minerals or alloys. Their presence is controlled by source composition, redox state, temperature, pressure, melt/fluid chemistry and geological history.
+
+**Sedimentary/fluid-related examples:** calcite, dolomite, gypsum, anhydrite, halite, sylvite, barite, silica minerals and clay minerals. They may form through chemical precipitation, evaporation, diagenesis, fluid-rock reactions or weathering.
+
+These are Earth-based mineralogical reference examples only. Their presence, abundance, host rocks and geographical distribution on EARTH-2319 remain unassigned.
+
+### 15.5 Major pathways of mineral formation
+
+1. **Magmatic crystallisation:** minerals crystallise from cooling magma or lava. Composition, pressure, volatile content, cooling history and crystal-melt separation affect the assemblage.
+2. **Metamorphic recrystallisation and reaction:** existing minerals react or recrystallise as pressure, temperature, stress and fluid conditions change, commonly without wholesale melting.
+3. **Hydrothermal precipitation and replacement:** hot aqueous fluids transport dissolved components and precipitate or replace minerals when temperature, pressure, pH, redox state, fluid composition or mixing changes.
+4. **Chemical precipitation and evaporation:** dissolved ions precipitate as minerals when saturation conditions are reached, including during evaporation in restricted basins.
+5. **Weathering and supergene alteration:** surface water, oxygen, acids and biological processes break down primary minerals and form secondary minerals, including clays and Fe/Al oxides or hydroxides.
+6. **Sedimentary concentration and diagenesis:** physical sorting, chemical precipitation, burial and pore-fluid reactions can concentrate or transform minerals.
+7. **Impact processes:** shock, melting, brecciation and post-impact hydrothermal activity can transform mineral structures and redistribute existing elements. Impacts do not create new chemical elements.
+
+Processes can overprint one another. A single geological body can contain inherited magmatic minerals, metamorphic overprints, hydrothermal veins and later weathering products.
+
+### 15.6 Physics controls on mineral stability and texture
+
+| Control | Effect |
+|---|---|
+| Temperature | Controls phase stability, reaction rates, melting and crystallisation |
+| Pressure | Changes crystal structures, density and phase boundaries |
+| Composition and chemical potential | Determine which mineral phases can form and which elements substitute into them |
+| Cooling/heating rate | Influences crystal size, zoning, disequilibrium and glass formation |
+| Fluid composition and volatile content | Affect melting, transport, reaction and precipitation |
+| Stress and strain | Promote deformation, fracture, recrystallisation and metamorphic fabrics |
+| Gravity and density contrasts | Influence crystal settling, melt segregation and differentiation |
+| Time | Determines how far diffusion, reactions, crystallisation and alteration can proceed |
+
+### 15.7 Bowen's reaction series — useful but conditional
+
+Bowen's reaction series is a conceptual and experimental reference for crystallisation trends in suitable cooling magmas. The discontinuous branch commonly proceeds from olivine through pyroxene, amphibole and biotite as conditions permit; the plagioclase series shifts broadly from Ca-rich to Na-rich compositions. Lower-temperature minerals can include K-feldspar, muscovite and quartz.
+
+It is not a universal fixed timetable. The actual sequence depends on bulk magma composition, pressure, water/volatile content, cooling rate, equilibrium or fractional crystallisation, and whether early crystals remain in contact with the melt. EARTH-2319 magma systems must be modelled from their own chemistry and physical conditions.
+
+### 15.8 Mineral properties used for identification
+
+A mineral register should record, where applicable:
+- Chemical formula and accepted compositional range.
+- Crystal system and structure.
+- Hardness (Mohs scale), cleavage and fracture.
+- Density/specific gravity.
+- Luster, streak, colour and transparency.
+- Magnetic, optical, electrical or other diagnostic properties.
+- Stability fields and formation conditions.
+- Common host rocks, alteration associations and geological processes.
+- Potential economic significance, toxicity and environmental behaviour.
+
+Colour alone is not a reliable identifier. Trace impurities, defects and weathering can alter colour without changing the mineral species.
+
+### 15.9 Implications for DAMAK-Y55
+
+DAMAK-related mineral research must keep three origins separate:
+- inherited mineral grains and elemental inventory carried by the impactor;
+- shock, pressure and impact-melt transformations of target and impactor material;
+- later hydrothermal, metamorphic, weathering and sedimentary mineralisation.
+
+Candidate exploration environments include uplifted and fractured crust, impact breccias, impact-melt bodies, fracture networks, hydrothermal alteration zones and later sediments. No particular mineral species, ore grade, reserve, tonnage, depth or mining accessibility is selected by G03.
+
+### 15.10 EARTH-2319 status and next work
+
+**Established by G03:** terminology, broad mineral families, silicate structural classes, example minerals, formation pathways and physics connections.
+
+**Not established:** a complete planetary mineral inventory; mineral abundances; crust/mantle mineral proportions; mineral stability fields specific to EARTH-2319; rock compositions; geological provinces; DAMAK mineral species; ore grades, tonnages or depths.
+
+**Next:** G04 will connect mineral assemblages to igneous, sedimentary and metamorphic rock formation. Subsequent work will connect those rocks to tectonic settings, mineralisation and regional mapping.
+
+### 15.11 Scientific references
+
+1. **OpenStax/BCcampus Physical Geology.** “2.4 Silicate Minerals.” https://opentextbc.ca/geology/chapter/2-4-silicate-minerals/. Silicate tetrahedra, structural groups and ionic substitution.
+2. **University Grants Commission e-PG Pathshala / INFLIBNET.** “Mineralogy—Minerals, types.” https://ebooks.inflibnet.ac.in/esp04/chapter/16-mineralogy-minerals-types/. Broad mineral classification and common rock-forming silicates.
+3. **Australian Museum.** “Mineral groups.” https://australian.museum/learn/minerals/what-are-minerals/mineral-groups/. Chemical groups and ionic substitution.
+4. **Open University / eGyanKosh.** “Classification of Minerals.” https://egyankosh.ac.in/bitstream/123456789/58937/3/Unit-5.pdf. Silicate structural classification.
+5. **National Institute of Environmental Studies, Japan.** “General Introduction to Silicate Minerals.” https://www.nies.go.jp/kanko/kenkyu/pdf/972111-1.pdf. Silicate structural types and examples.
+6. **Earle, S. (2019).** “3.3 Crystallization of Magma.” *Physical Geology*, CC BY 4.0. https://opentextbc.ca/physicalgeology2ed/chapter/3-3-crystallization-of-magma/. Bowen reaction series and magma crystallisation.
+7. **Kerala Samagra, Higher Secondary Geology textbook.** “Minerals.” https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class_XI/Geology/XI_Geology_Eng.pdf. Mineral/ore terminology and mineral groups.
+
+**Evidence boundary:** These sources establish general mineralogical principles and terrestrial examples. They do not establish that any particular mineral occurs on EARTH-2319.
+
