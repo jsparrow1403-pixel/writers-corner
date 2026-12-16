@@ -719,3 +719,139 @@ Each reservoir will have its own mass and composition. For example, the core all
 5. **Tsutsumi, Y. et al. (2025).** “Core-mantle partitioning and the bulk Earth abundances of hydrogen and carbon: Implications for their origins.” *Nature Communications*. https://doi.org/10.1038/s41467-025-65729-5. Experimental and model-based illustration of volatile partitioning between core and silicate reservoirs.
 
 **Evidence boundary:** The dataset supplies comparison anchors and a rigorous accounting method. It does not determine the composition of EARTH-2319. No abundance, core fraction, volatile inventory or geological deposit is approved as canon by this checkpoint.
+
+
+---
+
+## 18. Research checkpoint A09.5.6 — Element Distribution Across Planetary Reservoirs
+
+**Checkpoint status:** Reservoir behaviour and element-partitioning controls reviewed. No EARTH-2319 layer percentages, heat-production values or volatile allocations are assigned.
+
+### 18.1 The central rule: elements distribute; they do not belong exclusively to a layer
+
+An element's location depends on its chemical affinity, oxidation state, pressure, temperature, phase, mineral structure, fluid chemistry and the planet's differentiation history. The labels lithophile, siderophile, chalcophile and atmophile describe useful tendencies, not unbreakable rules.
+
+For example, uranium and thorium are strongly lithophile under many ordinary planetary conditions and are expected mainly in silicate reservoirs. Yet experiments show that small amounts of nominally lithophile elements can enter metal under some high-pressure, high-temperature conditions. Conversely, volatile elements such as H, C, N and S can be distributed among metal, silicate, fluid and atmosphere during core formation.
+
+### 18.2 First-pass reservoir map
+
+| Element group | Expected tendency from Solar System evidence | Important qualification for EARTH-2319 |
+|---|---|---|
+| Fe, Ni, Co and many platinum-group elements | Strong metal affinity under suitable redox and pressure conditions; substantial core concentration after differentiation | The amount entering metal depends on oxygen fugacity, pressure, temperature, alloy composition and equilibration |
+| Mg, Ca and Al | Predominantly silicate-forming / lithophile | High-pressure metal partitioning is not necessarily zero; mineral phases and melting control later redistribution |
+| Si and O | Major silicate constituents; can also enter Fe-rich metal under core-forming conditions | Their core fractions are coupled to redox, pressure, temperature and alloy chemistry |
+| S | Can enter sulfide phases and metal; also occurs in silicates, fluids and surface reservoirs | Volatility and sulfide segregation can be as important as metal–silicate partitioning |
+| H, C and N | May enter core metal, silicate melts/minerals, fluids, oceans and atmosphere | Their distribution is highly sensitive to pressure, temperature, oxygen fugacity and magma-ocean evolution |
+| K, Rb, Na and other mobile/incompatible lithophile elements | Tend to concentrate in melts and later crustal reservoirs during silicate melting and differentiation | Their mobility depends on mineralogy, fluids, melting degree and crustal recycling; K can partition into metal under special high-temperature conditions |
+| U and Th | Strongly lithophile; concentrated in silicate Earth and especially enriched crustal products during melting | Small core partitioning is possible under some high-temperature conditions; quantify only with a selected formation model |
+| Rare-earth elements and many high-field-strength elements | Mostly remain in silicate reservoirs; many are incompatible in common mantle minerals | Their relative behaviour varies with mineral assemblage, melt composition and pressure |
+| Halogens and noble gases | Commonly associated with volatile, fluid and atmospheric reservoirs | Solubility, degassing, atmospheric escape and recycling determine retention; some may be trapped in minerals or deep reservoirs |
+
+This table is a directional map for research. It is not a universal periodic-table rulebook and does not prescribe exact reservoir fractions.
+
+### 18.3 Core: metal segregation and alloy chemistry
+
+The core is expected to be dominated by Fe-Ni metal, with candidate light elements such as Si, O, S, C, H and possibly N. The final alloy is controlled by the material that accreted, the redox state of that material, metal–silicate equilibration and later core evolution.
+
+High-pressure, high-temperature experiments demonstrate that some elements conventionally described as lithophile can enter metal. Partitioning is composition-dependent: changing the oxygen content of the metal or the composition of the silicate melt can change the result. Therefore a simple fixed partition coefficient must not be applied across the entire formation history.
+
+**Implication:** the core inventory must be calculated from the whole-planet starting budget and a defined sequence of equilibration events. It cannot be filled by assigning all iron to the core and all other elements to the mantle.
+
+### 18.4 Mantle: the main silicate reservoir and chemical engine
+
+The mantle is expected to hold most of the planet's Mg and a large share of its Si, O, FeO, Ca and Al, together with trace elements that were not extracted into metal or crust.
+
+Mantle melting separates elements according to their compatibility in the minerals that are actually present:
+- Compatible elements tend to remain in residual minerals during a particular melting event.
+- Incompatible elements preferentially enter the melt and can become concentrated in magmas and newly formed crust.
+- The same element can behave differently in different minerals, melts and pressure-temperature conditions.
+
+Repeated melting, crystallisation, metasomatism, subduction (if present), and mantle mixing can produce enriched and depleted mantle domains. The mantle should therefore not be represented as one perfectly uniform chemical tank.
+
+### 18.5 Crust: small mass, potentially large chemical influence
+
+Although a planet's crust is a comparatively small fraction of its total mass, it can hold a disproportionate share of elements that preferentially enter melts. Potassium, uranium, thorium, rubidium and many other incompatible elements may become concentrated in crustal rocks during differentiation.
+
+Earth provides a useful example, not a template: one recent review reports that continental crust contains roughly 40% of the bulk-silicate-Earth inventory of U and Th. The distribution is also vertically uneven: average upper and lower continental crust differ in their concentrations. This demonstrates why a single average crust composition cannot describe every geological province.
+
+For EARTH-2319, the eventual distribution will depend on its crustal generation, melting history, tectonic regime, weathering and sedimentary recycling. Those mechanisms are not yet selected.
+
+### 18.6 Heat-producing elements and the thermal budget
+
+The principal long-lived radiogenic heat contributors to track are:
+- potassium-40, present as a small radioactive fraction of natural potassium;
+- uranium-238 and uranium-235;
+- thorium-232.
+
+The abundance of the parent element alone is insufficient. Heat production also depends on isotope abundance, decay constant, energy released per decay and time elapsed.
+
+The distribution of K, U and Th matters because:
+1. their concentration in crust and mantle affects where heat is generated;
+2. their relative proportions change through geological time as isotopes decay;
+3. crustal enrichment can make local heat production differ from the planetary average;
+4. a small amount of U entering the core under particular formation conditions may need to be included in a detailed thermal model, even if the core is not expected to be its main reservoir.
+
+No Earth heat-flow value or present-day radiogenic power is assigned to EARTH-2319. Its isotope inventory, age and reservoir masses must be known first.
+
+### 18.7 Volatile reservoirs: do not equate the atmosphere with the total inventory
+
+Hydrogen, carbon, nitrogen, sulphur, chlorine and noble gases may be distributed among:
+- metallic core alloys;
+- mantle minerals and melts;
+- crustal minerals and organic/inorganic compounds;
+- magma and volcanic gases;
+- oceans, lakes, groundwater and pore fluids;
+- atmosphere and exosphere;
+- material lost to space during early evolution.
+
+Planetary differentiation can place a substantial share of accreted volatile elements in the core under some model conditions. Later mantle degassing, volcanic outgassing, ocean formation, weathering, biological cycling and atmospheric escape can redistribute the remainder.
+
+Thus, an atmospheric measurement or surface-ocean inventory would not by itself reveal the planet's total H, C, N or S budget.
+
+### 18.8 Required record structure for future element entries
+
+Every element or isotope record used in the planetary model should include:
+
+1. total planetary inventory or an explicitly unknown status;
+2. core, mantle, crust and surface/volatile reservoir allocations;
+3. chemical form or host phase in each reservoir;
+4. relevant partitioning controls and source evidence;
+5. whether the value is measured, modelled, inferred or hypothetical;
+6. uncertainty range and the assumptions behind it;
+7. contribution to radiogenic heating, if applicable;
+8. possible redistribution through melting, fluids, tectonics, volcanism or impact events.
+
+For minerals and deposits, add the present geological location, host rock, formation process and depth. The source reservoir and present deposit location must be recorded separately.
+
+### 18.9 DAMAK-Y55 accounting boundary
+
+DAMAK-Y55 remains a later impactor contribution and must be recorded as a separate geochemical and mineralogical overprint. Its material may be inherited, shock-transformed or remobilised by post-impact fluids. It must not be silently merged into the original planetary inventory.
+
+A future DAMAK study should compare impactor signatures against the background planetary composition using multiple independent tracers. No specific element concentration, isotope anomaly or deposit is assigned here.
+
+### 18.10 Findings and open variables
+
+| Question | Research finding | EARTH-2319 status |
+|---|---|---|
+| Are elements restricted to one planetary layer? | No; partitioning is conditional and can change during evolution | General rule established |
+| Is the core only Fe-Ni? | Fe-Ni is the main working alloy; light elements and minor components remain possible | Composition open |
+| Do all lithophile elements stay in the mantle? | No; some enter metal under high P-T conditions | General rule established |
+| Are U and Th mainly silicate-reservoir elements? | Yes, as a strong general tendency; crust can become enriched | Working expectation, not a fixed allocation |
+| Can volatile elements enter the core? | Yes; H, C, N and S partitioning can be significant in some models | Must be evaluated |
+| Does the crust matter despite its small mass? | Yes; incompatible elements and heat-producing elements can be concentrated there | General rule established |
+| Is the mantle chemically uniform? | Not necessarily; melting and recycling create enriched and depleted domains | Open |
+| How much heat comes from K, U and Th? | Depends on isotope inventories, age and reservoir masses | Open |
+| What is the total volatile inventory? | Cannot be inferred from atmosphere and ocean alone | Open |
+| What does DAMAK contribute? | Separate later impactor budget and overprint | Chemistry open |
+
+### 18.11 Selected scientific references
+
+1. **Chidester, B. A. et al. (2022).** “The Lithophile Element Budget of Earth's Core.” *Geochemistry, Geophysics, Geosystems* 23. https://doi.org/10.1029/2021GC009986. High-pressure/high-temperature partitioning experiments for Al, Ca, K, Mg, O, Si, Th, U and S; demonstrates compositional and thermal dependencies.
+2. **Dalou, C. et al. (2024).** “Review of experimental and analytical techniques to determine H, C, N, and S solubility and metal–silicate partitioning during planetary differentiation.” *Progress in Earth and Planetary Science* 11, 27. https://doi.org/10.1186/s40645-024-00629-8. Reviews volatile partitioning among core, mantle and atmosphere during magma-ocean evolution.
+3. **Bekaert, D. V. et al. (2021).** “Subduction-Driven Volatile Recycling: A Global Mass Balance.” *Annual Review of Earth and Planetary Sciences* 49, 37–70. https://doi.org/10.1146/annurev-earth-071620-055024. Reviews exchange of water, carbon, nitrogen, sulphur, halogens and noble gases between surface and mantle reservoirs.
+4. **Rudnick, R. L. & Gao, S. (2014).** “Composition of the Continental Crust.” In *Treatise on Geochemistry*, 2nd ed. Reviews upper, middle and lower continental crust composition and element distribution.
+5. **Huang, Y. et al. (2025).** “Ultra-hot origins of stable continents.” *Nature Geoscience*. https://doi.org/10.1038/s41561-025-01820-2. Reports vertical distribution of U and Th in continental crust and their contribution to crustal radiogenic heat.
+6. **Wipperfurth, S. A. et al. (2018).** “The distribution of thorium and uranium in the continental crust.” *Geochemistry, Geophysics, Geosystems*. Review and compilation of crustal Th/U systematics.
+7. **Arevalo, R. Jr. et al. (2021).** “K/U of the MORB Source and Silicate Earth.” *Journal of Geophysical Research: Solid Earth*. https://doi.org/10.1029/2020JB020245. Reviews K/U constraints and implications for the silicate Earth's radiogenic heat budget.
+
+**Evidence boundary:** The references establish mechanisms and Earth-based comparison cases. They do not determine EARTH-2319 reservoir fractions, crustal enrichment, volatile inventory, heat production or DAMAK chemistry. Those remain open until a consistent starting composition and planetary evolution scenario are selected.
