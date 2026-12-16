@@ -286,3 +286,70 @@ Only after this history is sufficiently developed should A09.8 begin the regiona
 6. **USGS, Mineral Deposit Models and Mineral Systems references.** https://www.usgs.gov/centers/geology-energy-and-minerals-science-center. Use as a process reference when regional mineral-system mapping begins.
 
 **Reference note:** Earth and other Solar System bodies are analogues. Their crustal thicknesses, tectonic regimes and geological provinces are not automatically transferable to EARTH-2319.
+
+---
+
+## 12. G01 — Geology entry: chemical inventory, periodic identity and physical controls
+
+**Checkpoint status:** Interdisciplinary foundation established. This is the entry framework for geology, not a completed geological map or a selected crustal/tectonic model.
+
+### 12.1 Three connected questions
+
+Geology must answer three connected but distinct questions:
+
+1. **Chemistry — what is available?** Which elements and isotopes are present, in what abundance, oxidation state and reservoir, and which mineral structures can host them?
+2. **Physics — what can happen to the material?** How do pressure, temperature, gravity, density, viscosity, melting relations, heat flow and fluid dynamics affect the material?
+3. **Geology — what happened and where?** Which rocks and minerals formed, how were they transported, deformed, altered, buried, exposed, concentrated or recycled, and where are they found today?
+
+Periodic-table placement provides the standard identity of each element. It does not determine how much of it EARTH-2319 contains or where it occurs.
+
+### 12.2 Element-to-geology pathway
+
+The working chain for future mineral and regional mapping is:
+
+**Element inventory → chemical speciation and partitioning → mineral/rock formation → physical transport and deformation → geological process → deposit or dispersed occurrence → present-day exposure/burial and accessibility.**
+
+Examples of the connections:
+- Fe, Mg, Si and O form major silicate and oxide mineral systems; pressure and temperature determine which phases are stable.
+- Fe and Ni can partition into metallic alloy during differentiation; gravity drives dense metal segregation, while P–T–X controls alloy properties.
+- S can form sulfides with metals and may affect core-alloy melting; its host depends on redox state and pressure-temperature conditions.
+- K, U and Th are generally lithophile and can become enriched in silicate melts and evolved crustal minerals; their radioactive isotopes contribute to heat production.
+- Water, carbon, sulfur, chlorine and fluorine can influence melting, fluid transport, alteration and mineral stability.
+- PGE and other siderophile elements may be concentrated in metal/sulfide systems; later magmatic, hydrothermal, metamorphic or sedimentary processes can further redistribute them.
+
+These are general geochemical mechanisms, not declarations of specific EARTH-2319 deposits.
+
+### 12.3 Physical controls to retain from P01–P05
+
+- Gravity and pressure govern density distribution, compaction, buoyancy and depth-dependent phase stability.
+- Temperature and heat transfer govern thermal gradients, melting, crystallisation, metamorphism and hydrothermal circulation.
+- Equations of state and material properties govern compression, density, elasticity and phase behaviour.
+- Rheology governs whether rock fractures, creeps, flows or resists deformation.
+- Core/mantle dynamics and tectonic-lid behaviour influence crust generation, recycling, volcanism and long-term heat flow.
+- Rotation and planetary-system dynamics remain a deferred research phase and must be integrated when their effects on tides, dynamo operation, climate and geological forcing are assessed.
+
+### 12.4 Geological processes to investigate
+
+The programme will examine igneous formation and differentiation, metamorphism, weathering, erosion, sedimentation, burial, diagenesis, hydrothermal circulation, tectonic deformation, impact processes and fluid–rock interaction. Each proposed regional feature must have a plausible process, material source, physical setting and time history.
+
+### 12.5 DAMAK-Y55 separation rule
+
+DAMAK-derived materials and impact products must be tracked separately from the planet's original bulk composition. Future work must distinguish:
+- inherited minerals/elements carried by the impactor;
+- impact-produced shock and pressure transformations;
+- post-impact hydrothermal, weathering and sedimentary redistribution.
+
+The creator-established DAMAK fragments and the Midland south-eastern island-group rare-mineral association remain important geographical constraints. No specific mineral species, ore grade, reserve, concentration or depth is assigned by this checkpoint.
+
+### 12.6 First geological work sequence
+
+1. Build the master element/periodic-table cross-reference and verify reservoir/host classifications.
+2. Establish crust–mantle compositional and mechanical distinctions.
+3. Reconcile crustal architecture with the still-open interior and tectonic-regime model.
+4. Identify rock-forming mineral families and the conditions under which they form.
+5. Build geological-process and mineral-deposit models.
+6. Only then map plausible geological provinces and mineral occurrences to creator-established regions.
+7. Calculate deposit depth, grade, tonnage and accessibility only when a defensible geological model supports those quantities.
+
+**Canon boundary:** No crust thickness, crust type beneath a named continent, plate map, geological province, mountain range, volcano, mineral deposit or mining depth is selected by G01.
+
