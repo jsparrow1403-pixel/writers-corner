@@ -119,3 +119,5 @@ For each completed assignment, add a dated review document containing:
 **Sequencing:** Complete the current planetary interior physics foundation first, including P04 Core Dynamics and Magnetic Field and P05 Mantle Dynamics. Then conduct the dedicated planetary rotation/orbital dynamics audit and connect the findings to the story and calendar systems.
 
 | P04 | Core Dynamics and Magnetic Field | This conversation / literature review | A09.5 Section 23 | Dynamo requirements, energy sources, rotation's organising role, magnetic Reynolds number and magnetosphere constraints recorded; no field state or strength assigned |
+
+| P05 | Mantle Dynamics and Planetary Tectonics | This conversation / literature review | A09.5 Section 24 | Mantle convection, Rayleigh diagnostic, tectonic-lid regimes, lithosphere mobilisation and core–mantle feedback recorded; no tectonic regime selected |
