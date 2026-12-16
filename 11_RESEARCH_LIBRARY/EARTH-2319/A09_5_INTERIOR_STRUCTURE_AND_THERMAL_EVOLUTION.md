@@ -1249,3 +1249,93 @@ The next quantitative interior model must solve mass conservation, hydrostatic e
 
 **Evidence boundary:** Earth mineral phases and experimental alloy results are reference systems. They do not establish EARTH-2319's core fraction, mineral assemblage, transition depths, viscosity, melting state or tectonic regime.
 
+---
+
+## 23. Physics checkpoint P04 — Core Dynamics and Magnetic Field
+
+**Checkpoint status:** Dynamo mechanism and required conditions established at framework level. EARTH-2319's actual dynamo state, magnetic-field strength, geometry, history and magnetosphere remain unassigned.
+
+### 23.1 Dynamo mechanism
+
+A self-sustaining planetary dynamo requires an electrically conducting fluid region in motion. Motion of the conductor through a magnetic field induces electric currents; those currents generate magnetic fields. If induction and field regeneration overcome magnetic diffusion and ohmic dissipation, the dynamo can sustain itself.
+
+For rocky planets, the conducting fluid is commonly a liquid iron-rich alloy in the core. A metallic composition by itself is insufficient: the material must be fluid and the flow must be sufficiently vigorous and appropriately structured.
+
+### 23.2 Energy sources for core motion
+
+Potential sources include:
+
+- **Thermal convection:** buoyancy caused by temperature differences and heat extraction from the core.
+- **Compositional convection:** buoyancy caused by chemical separation, such as light elements released as iron-rich material crystallises.
+- **Latent heat:** heat released during solidification; it contributes to the thermal budget but does not by itself guarantee convection.
+- **Mechanical stirring:** tidal or precessional forcing may contribute under suitable conditions, but requires specific orbital, structural and energy evidence.
+
+Earth's present dynamo is commonly modelled as thermochemical, with thermal and compositional buoyancy contributing. Their relative importance and the detailed long-term energy budget remain debated. An inner solid core is not a universal prerequisite for a dynamo: a sufficiently vigorous thermally driven liquid core could operate before inner-core nucleation.
+
+### 23.3 Role of rotation
+
+Rotation introduces Coriolis forces that can organise convective fluid motion into coherent structures, often approximately columnar and aligned with the rotation axis. This organisation can support efficient dynamo action and influence magnetic-field morphology.
+
+**Critical distinction:** rotation organises the fluid motion; it is not, by itself, the energy source that sustains the dynamo. A short rotation period does not guarantee a strong field, and a longer period does not automatically prohibit a dynamo. Conductivity, flow speed, geometry, buoyancy, magnetic diffusion and boundary conditions all matter.
+
+EARTH-2319's fixed 22-hour rotation is therefore a relevant input, but it is not enough to predict whether a dynamo operates or how strong its field is. The detailed system-wide planetary rotation audit is separately registered in the deferred Planetary Dynamics & Astronomy phase.
+
+### 23.4 Magnetic Reynolds number
+
+A useful diagnostic is:
+
+**Rm = U × L / λ**
+
+where U is characteristic fluid speed, L is characteristic flow length scale and λ is magnetic diffusivity. Rm compares magnetic induction by fluid motion with magnetic diffusion. Dynamo action generally requires Rm to be sufficiently large, but there is no single universal threshold independent of geometry and flow structure. A large Rm alone does not guarantee a self-sustaining dynamo.
+
+Magnetic diffusivity is related to electrical conductivity by:
+
+**λ = 1 / (μ₀σ)**
+
+where μ₀ is the magnetic permeability of free space and σ is electrical conductivity.
+
+EARTH-2319's Rm cannot currently be calculated: core flow velocity, conducting-region dimensions and alloy electrical conductivity have not been established.
+
+### 23.5 Magnetic-field morphology
+
+Planetary dynamos do not all produce the same field geometry. Solar System observations include dipole-dominated fields, highly axisymmetric fields and multipole-dominated fields. Field morphology depends on flow regime, rotation, geometry, electrical properties and boundary conditions.
+
+No dipole alignment, magnetic-axis tilt, multipole structure, field strength or reversal frequency is assigned to EARTH-2319.
+
+### 23.6 Magnetosphere and atmosphere
+
+A planetary magnetic field interacts with the stellar wind and can create a magnetosphere that redirects charged particles and changes particle/energy access to the upper atmosphere. Atmospheric retention cannot be inferred from magnetic-field presence alone. Gravity, atmospheric composition, temperature, stellar activity, escape mechanisms and geological replenishment must also be considered.
+
+A magnetic field is one component of the planet's space environment, not a standalone guarantee of atmospheric survival or habitability.
+
+### 23.7 EARTH-2319 assessment
+
+| Requirement | Present knowledge | Consequence |
+|---|---|---|
+| Planetary rotation | 22-hour day fixed | Relevant to Coriolis organisation; not sufficient to prove dynamo |
+| Metallic core candidate | Fe-Ni-rich component allowed by chemistry framework | Candidate conducting reservoir, but state unknown |
+| Core liquid fraction | Unknown | Cannot establish conducting-fluid geometry |
+| Core electrical conductivity | Unknown | Cannot evaluate magnetic diffusion quantitatively |
+| Core fluid velocity | Unknown | Cannot calculate magnetic Reynolds number |
+| Thermal/compositional buoyancy | Possible mechanisms identified | Available power and strength unknown |
+| Inner solid core | Not established | Must not be assumed as necessary for dynamo |
+| Magnetic-field strength and shape | Unknown | No magnetic canon selected |
+| Magnetosphere and atmospheric effects | Mechanism understood | Planet-specific consequences remain open |
+
+### 23.8 Inputs passed to P05 and later planetary dynamics work
+
+P05 must constrain mantle convection, viscosity, lithosphere behaviour and heat transfer across the core–mantle boundary. These determine how efficiently the mantle can cool the core and whether the core can sustain thermal or compositional buoyancy.
+
+The deferred Planetary Dynamics & Astronomy phase will audit rotation, axial tilt, moons, tidal interactions and orbital/precessional effects across all named planets. Those findings may later refine the dynamo assessment.
+
+### 23.9 Selected scientific references
+
+1. **Christensen, U. R. (2019).** “Planetary Magnetic Fields and Dynamos.” *Oxford Research Encyclopedia of Planetary Science*. https://doi.org/10.1093/acrefore/9780190647926.013.31. Reviews planetary dynamo requirements and the observed diversity of magnetic-field geometries.
+2. **Landeau, M. et al. (2022).** “Sustaining Earth’s magnetic dynamo.” *Nature Reviews Earth & Environment* 3, 255–269. https://doi.org/10.1038/s43017-022-00264-1. Reviews thermal, compositional, tidal and precessional mechanisms and uncertainties in the geodynamo energy budget.
+3. **Christensen, U. R. (2021).** “Dynamos in the Inner Solar System.” *Annual Review of Earth and Planetary Sciences*. https://doi.org/10.1146/annurev-earth-032320-102418. Reviews active and extinct dynamos and their connection to planetary thermal and chemical evolution.
+4. **Hirose, K., Wood, B. & Vočadlo, L. (2021).** “Light elements in the Earth’s core.” *Nature Reviews Earth & Environment* 2, 645–658. https://doi.org/10.1038/s43017-021-00203-6. Reviews possible light elements and their effects on core composition and dynamo-related processes.
+5. **Jones, C. A. (2011).** “Planetary Magnetic Fields and Fluid Dynamos.” *Annual Review of Fluid Mechanics* 43, 583–614. https://doi.org/10.1146/annurev-fluid-122109-160727. Reviews rotating fluid dynamo theory and numerical models.
+6. **Lowrie, W. (2023).** “The Geomagnetic Dynamo.” *The Earth's Magnetic Field*, Oxford University Press. https://doi.org/10.1093/oso/9780192862679.003.0004. Explains thermal/compositional buoyancy and rotational organisation in Earth's core.
+
+**Evidence boundary:** Earth and Solar System observations support the physical mechanisms and demonstrate diverse outcomes. They do not establish whether EARTH-2319 currently has an active dynamo, its magnetic strength, polarity history, field geometry or atmospheric protection.
+
