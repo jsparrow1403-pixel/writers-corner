@@ -855,3 +855,109 @@ A future DAMAK study should compare impactor signatures against the background p
 7. **Arevalo, R. Jr. et al. (2021).** “K/U of the MORB Source and Silicate Earth.” *Journal of Geophysical Research: Solid Earth*. https://doi.org/10.1029/2020JB020245. Reviews K/U constraints and implications for the silicate Earth's radiogenic heat budget.
 
 **Evidence boundary:** The references establish mechanisms and Earth-based comparison cases. They do not determine EARTH-2319 reservoir fractions, crustal enrichment, volatile inventory, heat production or DAMAK chemistry. Those remain open until a consistent starting composition and planetary evolution scenario are selected.
+
+
+---
+
+## 19. Research checkpoint A09.5.7 — Chemistry Closure Review and Interdisciplinary Handoff
+
+**Checkpoint status:** Initial chemistry framework closed at foundation level. This is a closure of the first-pass inventory, comparison and reservoir framework—not a claim that every chemical property of EARTH-2319 is known.
+
+### 19.1 What the chemistry foundation now contains
+
+| Foundation area | Work completed | What remains open |
+|---|---|---|
+| Element and isotope register | Major, minor, trace, volatile and radiogenic elements identified | Actual planetary abundances and isotope ratios |
+| Bulk composition and differentiation | Starting-material families and accretion/differentiation controls established | Which formation scenario best matches the fixed mass and radius |
+| Redox and iron budget | Fe/FeO accounting, oxygen fugacity and metal–silicate exchange framework recorded | Initial and evolving redox path; final metal/silicate allocation |
+| Comparative composition | Chondrite, differentiated meteorite and terrestrial-planet reference framework assembled | A defensible EARTH-2319 composition envelope |
+| Reservoir distribution | Core, mantle, crust, surface and volatile partitioning controls mapped | Reservoir mass fractions and detailed element allocations |
+| Thermal chemistry | K, U, Th and other radiogenic contributors identified | Isotope inventories, age, present and past heat production |
+| Impact contribution | DAMAK-Y55 separated from original planetary inventory | Impactor composition, mass contribution, mixing and local geochemical signature |
+
+### 19.2 Chemistry rules now carried forward
+
+1. No element abundance is canon merely because it is typical of Earth.
+2. The planet's fixed mass, radius and near-Earth surface gravity must be matched by the final interior model; composition cannot be adjusted casually to force an old core estimate.
+3. The historical 65.1% core scenario remains a comparison case only.
+4. Bulk planetary composition, bulk silicate composition, crustal composition and atmospheric/oceanic composition are different quantities.
+5. Every ratio must identify whether it is a mass ratio, atomic/molar ratio or oxide basis.
+6. Oxygen in rocks, water, carbonates and gases must be counted once in the total inventory.
+7. Element partition coefficients depend on conditions and must not be treated as universal constants across a planet's entire history.
+8. U, Th and K heat production must be calculated from isotope abundance and elapsed time, not simply from the presence of the parent element.
+9. DAMAK-Y55 is a separate later addition and geological overprint. It does not define the original planet's bulk composition.
+10. A geological deposit's present location is not necessarily the location or reservoir from which its elements originated.
+
+### 19.3 Heat-producing elements: what can safely be carried into physics
+
+The main long-lived radiogenic heat sources to track are K-40, U-238, U-235 and Th-232. Rb-87 and Sm-147 may contribute smaller amounts depending on abundance and age. Short-lived radionuclides such as Al-26 and Fe-60 matter chiefly during early formation and differentiation.
+
+The distribution is not guaranteed to match Earth's. High-pressure/high-temperature experiments show that even nominally lithophile elements, including uranium and potassium, can enter metallic core material under some core-formation conditions. For Earth, one experimental modelling study estimates that several parts per billion of uranium in the core are possible for particular growth histories; this is a conditional result, not a default value for EARTH-2319.
+
+The next thermal model must therefore consider:
+- isotope inventory and decay through time;
+- element partitioning between core and silicate reservoirs;
+- heat production in each reservoir;
+- primordial and differentiation heat;
+- latent and compositional energy if core crystallisation occurs;
+- the rate at which mantle and crust transport heat outward.
+
+No heat-flow value, core radiogenic power or present-day interior temperature is assigned here.
+
+### 19.4 DAMAK-Y55: chemistry handoff
+
+The impactor's chemical contribution must be evaluated in three separate categories:
+
+**A. Inherited material:** minerals and chemical phases that survived from DAMAK's original body.
+
+**B. Shock-produced phases:** minerals or structures created when impact pressure and temperature transformed the original material. The impact rearranges atoms and crystal structures; it does not create new chemical elements.
+
+**C. Post-impact alteration:** minerals formed or remobilised later by cooling, fluids, groundwater, hydrothermal circulation, weathering or burial.
+
+The creator-established geographic facts remain the targeting framework: DAMAK material contributed to the foundations of the Wetland, Wasteland, Dakhkan Mahadweep and Dakhkan Himdweep regions; fragments were spread more widely; remnants remain beneath northern waters including Kaal Mahasagar; and the south-eastern Midland island groups contain rare minerals associated with DAMAK material.
+
+No specific mineral species, grade, deposit volume or element concentration is named by this checkpoint. Those require mineralogical and geological evidence.
+
+### 19.5 What passes into the next disciplines
+
+| Discipline | Chemistry input | Question for the next stage |
+|---|---|---|
+| Physics | Density, composition, equations of state, thermal properties, radiogenic inventory | What pressure, temperature and heat-flow profiles are physically possible? |
+| Interior/geodynamics | Mantle and core composition, viscosity-sensitive phases, melting relations | Can the interior convect, and what kind of lid or tectonic regime can it support? |
+| Geology | Melt chemistry, element mobility, redox, fluids and mineral stability | Which crustal rocks, volcanic provinces, faults and basins can form? |
+| Mineralogy/economic geology | Element sources, partitioning and mineral-forming conditions | Which minerals can occur, where, at what depth and through which process? |
+| Oceanography | Water/volatile inventory, dissolved ions, seafloor rocks and hydrothermal inputs | How can each ocean acquire and maintain its chemistry? |
+| Ecology | Nutrient elements, trace-element availability, soil and water chemistry, toxicity | Which organisms and ecosystems can be supported in each environment? |
+
+### 19.6 Outstanding questions retained for later work
+
+These are deliberately carried forward rather than solved with unsupported assumptions:
+
+- Which C1–C4 starting-material scenario, or carefully constrained combination, best fits EARTH-2319?
+- What bulk Fe/O, Fe/Mg and Mg/Si ratios are compatible with the fixed mass and radius?
+- What redox path and metal–silicate equilibration history produce the required interior?
+- What core mass fraction and alloy composition result?
+- Does the planet have an inner core, and what is its present thermal state?
+- How much K, U and Th reside in the core, mantle and crust?
+- What is the total volatile inventory and how much remains in the interior?
+- What is the age and thermal evolution of the planet?
+- What are DAMAK-Y55's source composition and its regional geochemical fingerprints?
+
+### 19.7 Closure decision
+
+**A09.5 initial chemistry foundation: CLOSED FOR NOW.**
+
+This means the foundational categories, comparison materials, accounting rules, reservoir behaviour, heat-producing elements and DAMAK separation rules are recorded. It does not mean numerical composition or thermal modelling is complete.
+
+Chemistry will reopen as a supporting discipline when a specific later task needs it—for example, ocean salinity, atmospheric gases, volcanic products, mineral deposits, soil nutrients, groundwater or biological trace-element requirements.
+
+**Next programme:** move into the physics/interior constraint pass, then connect the results to crustal architecture and tectonics. Preserve the existing creator-established continents, oceans, DAMAK geography and other canon. Do not use this handoff to redesign them.
+
+### 19.8 Selected scientific references added for closure
+
+1. **Chidester, B. A. et al. (2022).** “The Lithophile Element Budget of Earth's Core.” *Geochemistry, Geophysics, Geosystems* 23. https://doi.org/10.1029/2021GC009986. Shows pressure-, temperature- and composition-dependent partitioning of nominally lithophile elements, including U and K.
+2. **Dalou, C. et al. (2024).** “Review of experimental and analytical techniques to determine H, C, N, and S solubility and metal–silicate partitioning during planetary differentiation.” *Progress in Earth and Planetary Science* 11, 27. https://doi.org/10.1186/s40645-024-00629-8. Reviews volatile redistribution during magma-ocean evolution and core formation.
+3. **Huang, Y. et al. (2025).** “Ultra-hot origins of stable continents.” *Nature Geoscience*. https://doi.org/10.1038/s41561-025-01820-2. Reviews crustal distribution of radiogenic heat-producing elements and the enrichment of U and Th in continental crust.
+4. **Shahar, A. et al. (2026).** “The Compositions of Planetary Cores.” *Annual Review of Earth and Planetary Sciences* 54, 559–584. https://doi.org/10.1146/annurev-earth-040722-094945. Reviews core alloy diversity and pressure-temperature-redox controls.
+
+**Evidence boundary:** This closure records transferable scientific mechanisms and a disciplined research framework. It does not select fictional numerical composition, interior, heat-flow, tectonic, oceanic or ecological properties. Those remain subject to later integrated modelling and explicit creator decisions.
