@@ -93,3 +93,5 @@ For each completed assignment, add a dated review document containing:
 | P01 | Gravity and Planetary Pressure | This conversation / calculation and literature review | A09.5 Section 20 | Global gravity, rotation correction and hydrostatic-pressure framework recorded; uniform-density central-pressure diagnostic explicitly non-predictive; realistic interior profile remains open |
 
 | P02 | Temperature and Heat Transfer | This conversation / literature review and calculation | A09.5 Section 21 | Planetary energy budget, heat sources, conduction/convection/advection, material properties and geometry constraints recorded; temperatures and heat flows remain open |
+
+| P03 | Material Behaviour Under Pressure and Temperature | This conversation / literature review | A09.5 Section 22 | P–T–X framework, mantle mineral transitions, core alloy behaviour, rheology and melting constraints recorded; no layer composition or phase boundary selected |
