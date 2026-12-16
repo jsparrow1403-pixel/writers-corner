@@ -81,3 +81,5 @@ For each completed assignment, add a dated review document containing:
 
 | 09.5.2 | Bulk Composition, Elemental Distribution and Planetary Differentiation | This conversation / literature review | A09.5 Sections 15 and related A09.3–A09.4 registers | Expanded elemental inventory and reservoir framework integrated; no abundances assigned |
 | 09.5.3 | Oxidation State, Iron Budget and Core Formation | This conversation / literature review | A09.5 Section 15 | Redox, Fe/FeO balance, staged accretion and metal–silicate exchange reviewed; 65.1% rejected as target and retained only as historical comparison; final core fraction remains open |
+
+| 09.5.4 | Quantitative Composition Scenarios and Starting-Material Constraints | This conversation / literature review | A09.5 Section 16 | Chondritic and planetary comparison variability documented; CI limits and differentiated building blocks reviewed; C1–C4 scenario families established as research cases only; EARTH-2319 abundances and core fraction remain open |
