@@ -1166,3 +1166,86 @@ No absolute temperature, heat-flow value, heat-production total, cooling rate, p
 
 **Evidence boundary:** These references support the energy-balance framework and physical mechanisms. Earth measurements are comparison data only. They do not establish EARTH-2319's present-day temperatures, radiogenic power, surface heat flow or cooling rate.
 
+---
+
+## 22. Physics checkpoint P03 — Material Behaviour Under Pressure and Temperature
+
+**Checkpoint status:** First-pass material-behaviour framework established. No actual core alloy, mantle mineral proportions, phase-boundary depths, viscosity profile, melting temperature or interior density profile is selected.
+
+### 22.1 Governing principle: P–T–X
+
+Material behaviour depends on pressure (P), temperature (T) and composition (X). An equation of state (EOS) describes how volume/density responds to pressure and temperature for a specified material or mixture. A phase diagram describes which solid, liquid or mixed phases are stable under specified conditions. A realistic planetary model must therefore couple the pressure profile, temperature profile and chemical composition rather than assign one constant density to each layer.
+
+The isothermal bulk modulus is:
+
+**K_T = −V(∂P/∂V)_T**
+
+It measures resistance to compression. Thermal expansion and temperature-dependent elastic properties must also be included for a full P–V–T description. EOS parameters measured at ambient conditions cannot simply be extrapolated to extreme planetary conditions without an appropriate high-pressure model and uncertainty assessment.
+
+### 22.2 Mantle mineral phases
+
+Earth's mantle mineralogy provides candidate phases and experimental analogues, not fixed depths or a mandatory mineral inventory for EARTH-2319.
+
+In the Mg2SiO4 end-member system, olivine can transform to wadsleyite and then ringwoodite as pressure rises, with transition conditions depending on temperature and composition. At still higher pressure, ringwoodite can dissociate into bridgmanite plus ferropericlase. Iron content and other chemical components alter the phase relations. Bridgmanite itself accommodates multiple cations and has complex phase relations in realistic multicomponent mantle compositions.
+
+These transitions change density, elasticity, seismic properties and potentially rheology. They can influence mantle flow and may create or modify thermal/chemical boundaries.
+
+**Canon boundary:** Earth's nominal 410 km and 660 km transition depths are not assigned to EARTH-2319. The planet's transition pressures and depths must be derived from its own pressure-temperature profile and composition. The existence, thickness and mineralogy of any transition zone remain open.
+
+### 22.3 Metallic core material
+
+The working chemistry framework permits an Fe–Ni-rich metallic component with possible light elements such as S, Si, O, C and H. Their amounts and distribution remain unknown.
+
+Core-relevant alloys can adopt different solid crystal structures or liquid states. Alloying affects density, compressibility, sound velocities, melting relations and thermal/electrical properties. Effects are composition- and pressure-dependent; no single correction factor can represent all Fe–Ni–light-element mixtures.
+
+Experimental and computational studies constrain parts of the relevant pressure-temperature range, but significant uncertainty remains, especially when extrapolating to conditions beyond direct experiments. A solid inner core is not assumed: its existence depends on the actual thermal profile, composition and liquidus/solidus relations.
+
+### 22.4 Solid-state deformation and rheology
+
+A solid mantle does not need to be molten to flow over geological time. It can deform by creep, including diffusion creep and dislocation creep. Behaviour depends on temperature, pressure, stress, grain size, water content, mineralogy and deformation mechanism.
+
+A simplified Newtonian relationship is:
+
+**τ = η × ε̇**
+
+where τ is shear stress, η is dynamic viscosity and ε̇ is strain rate. Mantle rocks commonly exhibit non-Newtonian, temperature-dependent and stress-dependent behaviour, so this equation is only a conceptual starting point. A more realistic constitutive law is required before calculating convection or plate behaviour.
+
+Near the surface, cool rocks may respond in a brittle manner and fracture. At greater temperature and pressure, ductile deformation and creep become increasingly important. The transition is not represented by one universal depth; it depends on local conditions, composition, fluids, strain rate and geological structure.
+
+### 22.5 Melting and phase boundaries
+
+The melting temperature is not a universal constant for a chemical substance inside a planet. It varies with pressure and composition. Realistic rocks and alloys have solidus and liquidus boundaries; between them, partial melt and solid material may coexist.
+
+For mantle silicates, water and other volatiles can lower melting temperatures. For metallic alloys, light elements can shift melting relations. Partial melting changes density and chemistry, and melt migration can redistribute heat and elements. These effects will matter later for volcanism, crust formation, ore systems and thermal evolution.
+
+### 22.6 Consequences for EARTH-2319 modelling
+
+| Model requirement | Why it matters | Current status |
+|---|---|---|
+| Pressure-dependent density | Determines mass distribution and gravity profile | Required; not yet solved |
+| Temperature-dependent density | Thermal expansion changes density and structure | Required; profile unknown |
+| Core alloy EOS | Constrains core density, radius and pressure | Composition unknown |
+| Mantle mineral phase relations | Constrains mineralogy and density transitions | Must be recalculated for planet conditions |
+| Viscosity law | Controls mantle deformation and convection | Unknown |
+| Solidus/liquidus | Determines partial melt and core/mantle phase states | Unknown |
+| Brittle/ductile behaviour | Influences lithosphere strength and tectonic possibilities | To be connected in geology phase |
+| Grain size and water content | Can strongly influence rheology | Unknown |
+
+### 22.7 P01–P03 integration
+
+P01 supplies total mass, radius, surface gravity and the governing hydrostatic equations. P02 supplies the energy-balance framework and identifies heat sources and transport mechanisms. P03 supplies the material laws needed to turn these frameworks into a physically meaningful interior model.
+
+The next quantitative interior model must solve mass conservation, hydrostatic equilibrium, an EOS and thermal evolution together. A guessed core fraction or constant layer density is not sufficient to close the problem.
+
+### 22.8 Selected scientific references
+
+1. **Fundamentals of Interior Modelling and Challenges in the Interpretation of Observed Rocky Exoplanets (2025).** Open-access review. https://pmc.ncbi.nlm.nih.gov/articles/PMC12675577/. Reviews EOS, compressibility and high-pressure modelling for rocky exoplanets.
+2. **Katsura, T. (2025).** “Phase relations of bridgmanite, the most abundant mineral in Earth’s lower mantle.” *Communications Chemistry* 8, 28. https://doi.org/10.1038/s42004-024-01389-8. Reviews bridgmanite phase relations and compositional complexity.
+3. **Komabayashi, T. (2021).** “Phase Relations of Earth’s Core-Forming Materials.” *Crystals* 11, 581. https://doi.org/10.3390/cryst11060581. Reviews Fe-alloy systems and phase relations under high pressure and temperature.
+4. **“Metastable structural transformations and pressure-induced amorphization in natural (Mg,Fe)2SiO4 olivine under static compression” (2016).** *American Mineralogist*. https://doi.org/10.2138/am-2016-5389CCBY. Experimental reference for olivine-related high-pressure transformations.
+5. **“Melting Curve and Phase Relations of Fe-Ni Alloys: Implications for the Earth’s Core Composition” (2020).** *Geophysical Research Letters*. https://doi.org/10.1029/2020GL088169. Experimental constraints on Fe–Ni melting and solid-state phase relations.
+6. **“Thermal Properties of Liquid Iron at Conditions of Planetary Cores” (2022).** *Journal of Geophysical Research: Planets*. https://doi.org/10.1029/2021JE007015. Illustrates the importance and uncertainty of liquid iron properties at core conditions.
+7. **“A Revised Adiabatic Temperature Profile for the Mantle” (2022).** *Journal of Geophysical Research: Solid Earth*. https://doi.org/10.1029/2021JB023562. Provides P–V–T constraints for major mantle minerals.
+
+**Evidence boundary:** Earth mineral phases and experimental alloy results are reference systems. They do not establish EARTH-2319's core fraction, mineral assemblage, transition depths, viscosity, melting state or tectonic regime.
+
