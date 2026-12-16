@@ -353,3 +353,74 @@ The creator-established DAMAK fragments and the Midland south-eastern island-gro
 
 **Canon boundary:** No crust thickness, crust type beneath a named continent, plate map, geological province, mountain range, volcano, mineral deposit or mining depth is selected by G01.
 
+---
+
+## 13. DAMAK-Y55 — Integrated Mountain Remnant and Uttar Himdweep Forest (Creator-established setting; geological mechanism under development)
+
+### 13.1 Creator-established landscape facts
+
+The creator establishes the following for DAMAK-Y55 and its present-day setting:
+
+- DAMAK-Y55 is treated as a huge comet/icy impactor in the planet's past.
+- Its ice melted during/after the event; the surviving and redistributed DAMAK material became integrated with EARTH-2319's crust rather than remaining as a loose body sitting on top of it.
+- A major DAMAK-associated formation developed into a huge mountain-like geological structure connected to the surrounding crust.
+- The modern landscape surrounding this formation is the largest forest area of Uttar Himdweep.
+- The forest is rich in mineral reserves and supports a wide variety of plant species, animals and reptiles.
+- This is a modern, established ecological landscape, not merely a freshly formed impact site.
+
+These are creator-established setting facts. Their exact dimensions, age, elevation, mineral species, grades, geological boundaries and ecological inventory have not yet been specified.
+
+### 13.2 Scientific interpretation: composite impact-uplift mountain
+
+A physically stronger interpretation than an intact comet simply landing and remaining as a mountain is a **composite impact structure**. A sufficiently large impact can:
+- excavate, fracture, shock and melt target crust;
+- cause deep crustal rocks to rebound and become structurally uplifted;
+- produce a central uplift or, at larger scales, a peak-ring structure;
+- mix impactor-derived material with target rocks;
+- leave impact melt, melt-bearing breccia and fractured rock bodies;
+- allow later erosion, tectonic modification, sedimentation and mineral alteration to reshape the structure.
+
+For DAMAK-Y55, the present mountain-like formation can therefore be interpreted as a long-lived composite of uplifted native crust, shocked/fractured target rock, impactor-derived matter, impact melt products and later geological alteration. DAMAK material is integrated with the crust; the mountain is not an intact comet or a loose pile of ice/meteorite material.
+
+This interpretation is a proposed physical mechanism for the creator's established landscape, not a final reconstruction of the impact geometry. Whether the main structure is best classified as a central uplift, peak-ring remnant, uplifted impact basin, or a hybrid structure remains open until impact scale and regional cross-section are developed.
+
+### 13.3 Mineral-reserve mechanisms to investigate
+
+Impact structures can create favourable conditions for mineralisation, but do not automatically create rich ore deposits. Three separate material pathways must be tracked:
+
+1. **Inherited DAMAK material:** elements and minerals originally carried by the impactor. Their abundance and mineral hosts are not yet known.
+2. **Impact-generated material:** shock transformations, impact melt, melt differentiation, brecciation and mixing can create new textures and redistribute existing elements. Impacts do not create new chemical elements.
+3. **Post-impact mineralisation:** residual heat, fractured/permeable rock and circulating water can establish hydrothermal systems. Fluids may leach elements from DAMAK material and target rocks, transport them and precipitate minerals where temperature, pressure, chemistry, pH, redox state or fluid mixing changes.
+
+Potential deposit settings to test include the uplifted core, margins of the uplift, impact-melt bodies, breccia zones, fracture networks, crater/rim structures and later sedimentary or hydrothermal systems. These are exploration hypotheses only. No specific DAMAK mineral species, ore grade, tonnage, reserve or mining depth is canonised by this entry.
+
+### 13.4 Ecological development of the Uttar Himdweep forest
+
+The present forest is a long-term ecological outcome, not a direct product of the impact heat itself. A plausible broad sequence is:
+
+- cooling and stabilisation after the impact;
+- return, recharge and redistribution of surface and subsurface water;
+- long-term weathering of impact-modified and uplifted rocks;
+- soil formation from mineral breakdown, sediments and biological inputs;
+- colonisation by microbes, fungi and pioneer plants;
+- ecological succession and development of increasingly complex food webs;
+- long-term diversification and adaptation of plants, animals and reptiles under the region's climate, topography, hydrology and soil conditions.
+
+The mineral-rich geology may influence soil chemistry and habitat diversity, but mineral abundance alone does not cause a forest. Some elements are essential nutrients at low concentrations and toxic at high concentrations. Forest development requires suitable climate, water, soil structure, nutrient cycling, dispersal and ecological timescales.
+
+**Creator-established:** this is the largest forest area of Uttar Himdweep and has abundant mineral reserves and diverse plant/animal/reptile life.
+
+**Still open:** forest area, climate zones, rainfall, elevation range, hydrological network, soil classes, species lists, endemism, ecological age and the exact relationship between ore bodies and habitats.
+
+### 13.5 Scientific analogues and references
+
+1. **Kring, D. A. (2023), Lunar and Planetary Institute.** Impact-crater illustrations and explanations of complex-crater central uplifts, peak rings, impact melt and breccia. https://www.lpi.usra.edu/publications/books/astronaut_training_impactcraters/Kring_AstronautTraining2023_AppendixF_ImpactCraterIllustrations.pdf
+2. **Morgan, J. V. et al. (2016).** “The formation of peak rings in large impact craters.” *Science* 354, 878–882. https://doi.org/10.1126/science.aah6561. Chicxulub peak-ring evidence for uplifted, fractured and shocked basement rocks.
+3. **Osinski, G. R. et al. (2020).** “The Role of Meteorite Impacts in the Origin of Life.” *Astrobiology*. https://pmc.ncbi.nlm.nih.gov/articles/PMC7499892/. Reviews central uplift, excavation of deeper rocks, ejecta and impact-generated habitats.
+4. **Abramov, O. & Kring, D. A. (2013).** “Impact-generated hydrothermal systems on Earth and Mars.” *Icarus* 224, 347–363. https://doi.org/10.1016/j.icarus.2012.08.030. Reviews hydrothermal circulation and possible mineral-deposit settings in impact structures.
+5. **Pirajno, F. (2005).** “Hydrothermal processes associated with meteorite impact structures: evidence from three Australian examples and implications for economic resources.” *Australian Journal of Earth Sciences* 52, 587–605. https://doi.org/10.1080/08120090500170468. Connects impact heat, central uplift and hydrothermal circulation.
+6. **Morgan, J. V. et al. (2017).** “The Habitat of the Nascent Chicxulub Crater.” *Geophysical Research*. https://doi.org/10.1029/2020AV000208. Examines post-impact water/rock interactions and habitability.
+7. **IUCN, Vredefort Dome Conservation Outlook (2020).** Describes the eroded central-uplift remnant and its impact-related geological features. https://obapao.org/sites/default/files/2020-12/Vredefort%20Dome%20-%202020%20COA%20-%20en.pdf
+
+**Evidence boundary:** These Earth impact structures demonstrate that uplifted impact remnants, melt/breccia bodies, hydrothermal alteration, mineralisation and long-lived habitats are scientifically grounded possibilities. They do not determine DAMAK-Y55's exact structure, mineral inventory, forest ecology or dimensions.
+
