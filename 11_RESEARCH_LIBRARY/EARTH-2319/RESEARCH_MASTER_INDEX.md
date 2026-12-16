@@ -129,3 +129,5 @@ For each completed assignment, add a dated review document containing:
 | G02 | Crust, Mantle and Lithosphere Architecture | This conversation / geology literature review | A09.6 Section 14 | Compositional versus mechanical structure, crust types, Moho, mantle mineralogy, LAB and physics connections recorded; no regional thicknesses or tectonic regime assigned |
 
 | G03 | Rock-Forming Minerals and Mineral Classification | This conversation / mineralogy and petrology literature review | A09.6 Section 15 | Mineral/rock/ore terminology, chemical families, silicate structures, formation processes, physical controls and DAMAK separation rules recorded; no EARTH-2319 mineral occurrence or reserve assigned |
+
+| G04 | Three Major Rock Types and the Rock Cycle | British Geological Survey, USGS and open geology references | A09.6 Section 16 | Igneous, sedimentary and metamorphic formation; rock-cycle pathways; chemistry–physics–geology connections; DAMAK evidence boundaries recorded; no regional rock distribution or ages assigned |
