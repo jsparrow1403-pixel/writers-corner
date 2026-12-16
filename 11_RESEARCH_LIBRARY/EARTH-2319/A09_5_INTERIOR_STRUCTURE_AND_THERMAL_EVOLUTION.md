@@ -1054,3 +1054,115 @@ No core fraction, core radius, mantle thickness, central pressure, mantle transi
 
 **Evidence boundary:** The equations and diagnostic values are scientific constraints. They do not supply an actual EARTH-2319 pressure profile until a physically consistent density, temperature and composition model is built.
 
+---
+
+## 21. Physics checkpoint P02 — Temperature and Heat Transfer
+
+**Checkpoint status:** First-pass thermal-energy framework established. No absolute interior temperature, present-day heat flow, cooling rate, thermal age or core temperature is assigned. These require a selected composition, age, initial conditions and material-property model.
+
+### 21.1 Planetary energy balance
+
+The interior's thermal evolution is governed by energy conservation. In a simplified whole-interior form:
+
+**dE_internal/dt = H_internal − Q_out**
+
+Here, H_internal includes heat generated or released by radiogenic decay, latent heat, differentiation or chemical/gravitational separation, and any justified tidal dissipation. Q_out is the rate at which energy leaves the interior through the surface. A complete model separates the core, mantle, crust and any additional molten or chemically distinct layers, accounting for heat exchanged between them.
+
+A layer's thermal energy change depends on its mass, heat capacity and temperature change. A simplified sensible-heat term is:
+
+**ΔE ≈ M × Cp × ΔT**
+
+This does not include phase-change energy, chemical separation, pressure work or changes in heat capacity with pressure and temperature. Those must be added when the model becomes quantitative.
+
+### 21.2 Heat sources carried into the model
+
+| Source | Mechanism | EARTH-2319 treatment |
+|---|---|---|
+| Primordial heat | Retained energy from accretion, impacts and early high-temperature formation | Must be included; initial amount unknown |
+| Differentiation energy | Gravitational energy released as dense metal separates and sinks | Important during early formation; amount unknown |
+| Radiogenic heat | Decay of K-40, U-238, U-235 and Th-232; smaller contributors may include Rb-87 and Sm-147 | Isotope inventories and reservoir locations unknown |
+| Latent heat | Energy released or absorbed during melting and crystallisation | Conditional on phase changes |
+| Chemical/gravitational energy | Redistribution or rejection of light elements during differentiation or crystallisation | Conditional on composition and phase history |
+| Tidal dissipation | Orbital/rotational forcing deforms the planet and dissipates mechanical energy | Not assumed; requires orbital and rheological evidence |
+
+Radiogenic heat production changes through time as parent isotopes decay. It cannot be calculated from the mere presence of potassium, uranium or thorium: isotope abundance, reservoir mass, decay constant and elapsed time are required. Short-lived radionuclides such as Al-26 are important mainly in early planetary evolution, not as a default present-day heat source.
+
+### 21.3 How heat moves
+
+Three major pathways must be distinguished:
+
+1. **Conduction:** energy passes through material without bulk movement. It is especially important through the rigid lithosphere and thermal boundary layers. Fourier's law in one dimension is q = −k(dT/dx), where k is thermal conductivity.
+2. **Convection:** warmer, less-dense material moves and transports energy. It may occur in the mantle and liquid outer core if the material is sufficiently mobile and buoyantly unstable.
+3. **Advection by magma and fluids:** moving melts, magmas, hydrothermal fluids and volcanic products carry heat and chemical material through the crust and toward the surface.
+
+Convection is not automatically present just because the interior is hot. It depends on temperature gradients, buoyancy, viscosity, geometry and material properties. A very viscous mantle can convect slowly; a rigid lithosphere can remain conductive while the mantle beneath it convects.
+
+### 21.4 Chemistry and material properties
+
+The thermal model must eventually use different properties for different materials:
+
+- Fe-Ni alloy and its light elements: heat capacity, thermal conductivity, electrical conductivity, density and melting relations.
+- Silicate mantle: heat capacity, conductivity, thermal expansion, viscosity, mineral phase transitions and partial-melting behaviour.
+- Crustal rocks: composition-dependent conductivity, heat capacity, radiogenic-element concentration, porosity and fluids.
+- Water, ice and atmosphere: heat capacity, latent heat, circulation and surface heat exchange.
+
+Core and mantle conductivity arise from different physical processes. In metals, electrons are important heat carriers; in silicates and oxides, lattice vibrations and, under some conditions, radiative transfer contribute. High-pressure core conductivity remains uncertain even for Earth, so a single Earth value must not be copied into EARTH-2319.
+
+### 21.5 Geometry: what the smaller radius changes
+
+From the fixed radius and mass:
+
+- Surface area = 0.64 Earth surface areas.
+- Volume = 0.512 Earth volumes.
+- Surface-area-to-volume ratio = 1.25 times Earth's.
+- Surface-area-to-mass ratio = approximately Earth's, because both area and mass are 0.64 of Earth's in the adopted scaling.
+
+The higher surface-area-to-volume ratio means there is more external area per unit interior volume than on Earth. This is a geometric influence on cooling, not a cooling-rate prediction. The actual rate depends on conductivity, mantle convection, lithosphere thickness, heat sources, composition and thermal history. The equal surface-area-to-mass ratio also means that a simple claim that the planet must cool faster solely because it is smaller would be unjustified.
+
+### 21.6 Heat-flow accounting
+
+The model must distinguish:
+
+- Heat generated within the mantle and crust.
+- Heat generated within the core, if any radiogenic or other sources are demonstrated.
+- Heat crossing the core–mantle boundary.
+- Heat transported through the mantle and lithosphere.
+- Heat escaping at the surface.
+
+The Urey ratio is a useful Earth-science comparison: it relates radiogenic heat production to heat loss. It is not a universal constant and must not be assigned to EARTH-2319 without its own radiogenic inventory and heat-flow estimate.
+
+### 21.7 Findings and boundaries
+
+| Question | Finding | Status |
+|---|---|---|
+| Does the planet retain primordial heat? | Yes, as a necessary formation-energy component | Established physical requirement |
+| Does radioactive decay contribute heat? | Yes, if the relevant isotopes are present | Established mechanism; amount unknown |
+| Does a smaller radius prove faster cooling? | No; geometry matters but material properties and heat transport control the rate | Rejected simplification |
+| Does a hot mantle necessarily convect? | No; viscosity and buoyancy conditions matter | Established constraint |
+| Is mantle heat transfer purely conductive? | No; convection and melt/fluid transport may contribute | Established mechanism |
+| Is present-day internal temperature known? | No | Open |
+| Is current surface heat flow known? | No | Open |
+| Is tidal heating significant? | Not established; orbital evidence required | Open |
+| Is the thermal evolution model complete? | No; initial conditions, age, material properties and layer geometry are still missing | Open |
+
+### 21.8 Inputs passed to P03–P05
+
+P03 must establish pressure- and temperature-dependent material properties, equations of state, heat capacity, thermal conductivity, viscosity and melting/phase relations.
+
+P04 must evaluate electrical and thermal conductivity of core alloy, core liquid state, core–mantle boundary heat flow and possible sources of convective buoyancy.
+
+P05 must evaluate mantle viscosity, thermal gradients, convection efficiency, lithosphere thickness and how the heat budget changes through time.
+
+No absolute temperature, heat-flow value, heat-production total, cooling rate, planet age or tectonic regime is selected by P02.
+
+### 21.9 Selected scientific references
+
+1. **Breuer, D. & Spohn, T. (2023).** “Terrestrial Planets: Interior Structure, Dynamics, and Evolution.” *Oxford Research Encyclopedia of Planetary Science*. https://doi.org/10.1093/acrefore/9780190647926.013.28. Reviews heat sources, cooling, convection, volcanism and differences among terrestrial planets.
+2. **Exoplanets and planetary interior structure review (2019).** “Exoplanet interiors and habitability.” https://doi.org/10.1080/23746149.2019.1630316. Reviews early cooling, long-term thermal evolution, conduction, convection and viscosity controls.
+3. **Williams, Q. (2018).** “The Thermal Conductivity of Earth's Core: A Key Geophysical Parameter's Constraints and Uncertainties.” *Annual Review of Earth and Planetary Sciences* 46, 47–66. https://doi.org/10.1146/annurev-earth-082517-010154. Reviews uncertainty in high-pressure iron-alloy thermal conductivity and implications for core cooling.
+4. **Terasaki, H. & Fischer, R. A. (2016).** “Heat Transfer in the Core and Mantle.” *Geophysical Monograph Series*. https://doi.org/10.1002/9781118992487.ch3. Reviews the different physical mechanisms of heat conduction in metallic cores and silicate mantles.
+5. **Korenaga, J. (2008).** “Urey ratio and the structure and evolution of Earth's mantle.” *Reviews of Geophysics* 46. https://doi.org/10.1029/2007RG000241. Explains the relationship between radiogenic heat production and planetary heat loss.
+6. **Jaupart, C., Mareschal, J.-C. & Iarotsky, L. (2016).** “Radiogenic heat production in the continental crust.” *Lithos* 262, 398–427. https://doi.org/10.1016/j.lithos.2016.07.017. Reviews crustal radiogenic heating and its thermal/geological effects.
+
+**Evidence boundary:** These references support the energy-balance framework and physical mechanisms. Earth measurements are comparison data only. They do not establish EARTH-2319's present-day temperatures, radiogenic power, surface heat flow or cooling rate.
+
