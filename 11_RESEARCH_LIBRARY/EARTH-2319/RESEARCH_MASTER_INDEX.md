@@ -89,3 +89,5 @@ For each completed assignment, add a dated review document containing:
 | 09.5.6 | Element Distribution Across Planetary Reservoirs | This conversation / literature review | A09.5 Section 18 | Core, mantle, crust and volatile-reservoir partitioning controls reviewed; radiogenic heat-element distribution and volatile accounting framework recorded; no EARTH-2319 reservoir fractions assigned |
 
 | 09.5.7 | Chemistry Closure Review and Interdisciplinary Handoff | This conversation / literature review | A09.5 Section 19 | Initial chemistry foundation closed for now; unresolved composition, redox, isotope, thermal and DAMAK questions carried forward; physics/geology/mineralogy/oceanography/ecology handoff recorded |
+
+| P01 | Gravity and Planetary Pressure | This conversation / calculation and literature review | A09.5 Section 20 | Global gravity, rotation correction and hydrostatic-pressure framework recorded; uniform-density central-pressure diagnostic explicitly non-predictive; realistic interior profile remains open |
