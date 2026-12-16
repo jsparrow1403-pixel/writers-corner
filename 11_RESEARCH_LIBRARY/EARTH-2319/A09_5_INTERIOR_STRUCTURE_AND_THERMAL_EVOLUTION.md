@@ -961,3 +961,96 @@ Chemistry will reopen as a supporting discipline when a specific later task need
 4. **Shahar, A. et al. (2026).** “The Compositions of Planetary Cores.” *Annual Review of Earth and Planetary Sciences* 54, 559–584. https://doi.org/10.1146/annurev-earth-040722-094945. Reviews core alloy diversity and pressure-temperature-redox controls.
 
 **Evidence boundary:** This closure records transferable scientific mechanisms and a disciplined research framework. It does not select fictional numerical composition, interior, heat-flow, tectonic, oceanic or ecological properties. Those remain subject to later integrated modelling and explicit creator decisions.
+
+---
+
+## 20. Physics checkpoint P01 — Gravity and Planetary Pressure
+
+**Checkpoint status:** First-pass gravity and pressure constraints established. This is a physics handoff and diagnostic baseline, not a completed numerical interior model and not new canon.
+
+### 20.1 Fixed inputs and derived global values
+
+Using the creator-established planetary mass and radius:
+
+| Quantity | Value | Status |
+|---|---:|---|
+| Mass | 3.8222 × 10^24 kg | Derived from fixed 0.64 Earth masses |
+| Mean radius | 5,096.8 km | Fixed project constraint |
+| Mean density | 6,891.8 kg/m³ (~6.89 g/cm³) | Derived |
+| Spherical surface gravity | 9.8203 m/s² | Derived from GM/R² |
+| Escape velocity | 10.005 km/s | Derived from √(2GM/R) |
+| Rotation period | 22 hours | Fixed project constraint |
+| Equatorial centrifugal acceleration | ~0.0321 m/s² | Derived from rotation and radius |
+| Centrifugal/surface-gravity ratio | ~0.00327 (0.327%) | First-order scale comparison |
+
+The global mass, radius and mean density are mutually consistent. The near-Earth surface gravity is not an independent extra degree of freedom: it follows from the chosen mass and radius.
+
+### 20.2 Gravity inside the planet
+
+For a spherically symmetric first-pass model:
+
+**g(r) = Gm(r)/r²**
+
+Here m(r) is the mass enclosed within radius r. Only the mass inside a given radius contributes to the net gravitational acceleration there in the spherical approximation. Gravity therefore cannot be calculated at depth from total mass and radius alone; it requires a radial density or enclosed-mass profile.
+
+At the exact centre, spherical symmetry makes the net gravitational acceleration zero. This does not mean central pressure is zero: pressure is supported by the overlying material and reaches its maximum at the centre in a stable, ordinary hydrostatic model.
+
+### 20.3 Hydrostatic pressure
+
+The basic hydrostatic relation is:
+
+**dP/dr = −ρ(r)g(r)**
+
+Pressure rises inward because each layer supports the weight of the material above it. To calculate the actual pressure profile, the model must solve this together with mass conservation and an equation of state:
+
+- dm/dr = 4πr²ρ
+- dP/dr = −Gmρ/r²
+- ρ = ρ(P,T,composition)
+
+The equation of state is where chemistry re-enters physics: Fe-Ni alloy composition, silicate mineralogy, compressibility, thermal expansion and phase changes all affect density under pressure and temperature. A realistic model must solve the coupled relationships rather than assign a pressure from depth alone.
+
+### 20.4 Uniform-density pressure diagnostic — not a prediction
+
+For comparison only, a hypothetical sphere with the planet's mean density everywhere has central pressure:
+
+**Pcentre = (2π/3)Gρ²R² ≈ 172.5 GPa**
+
+This is a deliberately unrealistic diagnostic. Real planets are differentiated and compressible; density generally changes with depth, and a metal-rich core can strongly alter the pressure profile. The value must not be treated as EARTH-2319's actual central pressure or as a cap on it.
+
+The earlier simplified 65.1%-core scenario produced a different central-pressure estimate (~282 GPa) under its own constant-density-per-layer assumptions. Neither value is validated. Their difference demonstrates that pressure depends strongly on the assumed internal mass distribution.
+
+### 20.5 Rotation correction
+
+At a 22-hour rotation period, the estimated equatorial centrifugal acceleration is ~0.0321 m/s², around 0.33% of spherical surface gravity. This is small compared with gravity, so a spherical model is a reasonable first-pass baseline.
+
+However, rotation is not exactly zero: a refined model should account for rotational flattening and the latitude dependence of effective gravity. The first-order estimate is not a geodetic model and does not establish the planet's exact shape.
+
+### 20.6 Findings and boundaries
+
+| Question | Finding | Status |
+|---|---|---|
+| Is surface gravity close to 1 g? | Yes, ~9.82 m/s² from fixed mass and radius | Derived |
+| Does gravity continually increase towards the centre? | No; it depends on enclosed mass and reaches zero at the exact centre under spherical symmetry | Established physics |
+| Can central pressure be calculated from mass and radius alone? | No; a density profile and equation of state are required | Established constraint |
+| Is ~172.5 GPa the actual central pressure? | No; it is a uniform-density diagnostic only | Not a prediction |
+| Does 22-hour rotation dominate gravity? | No; the centrifugal acceleration is ~0.33% of surface gravity | First-pass estimate |
+| Is the interior structure now selected? | No; core fraction, density profile, phase boundaries and thermal state remain open | Open |
+
+### 20.7 Inputs required for the next physics checkpoints
+
+- P02 temperature and heat transfer: initial temperature profile, thermal conductivity, heat capacity, radiogenic isotope inventory and heat sources.
+- P03 material behaviour: pressure- and temperature-dependent equations of state, compressibility, viscosity, melting curves and mineral phase relations.
+- P04 core dynamics: core alloy conductivity, liquid fraction, heat flow across the core–mantle boundary, buoyancy sources and rotation effects.
+- P05 mantle dynamics: mantle viscosity, thermal gradient, thickness, compositional layering and boundary conditions.
+
+No core fraction, core radius, mantle thickness, central pressure, mantle transition depth, tectonic regime or magnetic-field strength is selected by P01.
+
+### 20.8 Selected scientific references
+
+1. **Exoplanets and planetary interior structure review (2019).** “Exoplanet interiors and habitability.” *The Astrophysical Journal* / review article. https://doi.org/10.1080/23746149.2019.1630316. Summarises hydrostatic balance and the dependence of internal pressure on density and gravity.
+2. **A framework for quantifying the degeneracies of exoplanet interior compositions (2010).** *The Astrophysical Journal*. https://doi.org/10.1088/0004-637X/712/2/974. Sets out coupled mass conservation, hydrostatic equilibrium and equation-of-state requirements.
+3. **Kong et al. (2013).** Planetary hydrostatic equilibrium with rotational correction. *The Astrophysical Journal*, 763:116. https://iopscience.iop.org/article/10.1088/0004-637X/763/2/116. Describes first-order rotational contributions to planetary hydrostatic balance.
+4. **Rice, D. R. et al. (2026).** “A validated low-to-intermediate mass planetary interior structure model and new mass–radius relations.” *Monthly Notices of the Royal Astronomical Society*, 550(3), stag1076. https://doi.org/10.1093/mnras/stag1076. Illustrates the need for coupled structure equations and realistic equations of state.
+
+**Evidence boundary:** The equations and diagnostic values are scientific constraints. They do not supply an actual EARTH-2319 pressure profile until a physically consistent density, temperature and composition model is built.
+
