@@ -77,3 +77,7 @@ For each completed assignment, add a dated review document containing:
 | 09.7.4 | Official Four-Ocean Naming Register and Renaming History | This conversation / creator correction | A09.7 Section 9E | Previous-to-current names and geographic reasoning recorded; current names supersede earlier labels in present-day references |
 
 | 09.5.1 | Density and 65.1% Core Scenario Audit | This conversation / literature review | A09.5 Section 14 | 65.1% retained as a plausible high-core test case, not validated; realistic EOS and bulk chemistry required before selecting an interior model |
+
+
+| 09.5.2 | Bulk Composition, Elemental Distribution and Planetary Differentiation | This conversation / literature review | A09.5 Sections 15 and related A09.3–A09.4 registers | Expanded elemental inventory and reservoir framework integrated; no abundances assigned |
+| 09.5.3 | Oxidation State, Iron Budget and Core Formation | This conversation / literature review | A09.5 Section 15 | Redox, Fe/FeO balance, staged accretion and metal–silicate exchange reviewed; 65.1% rejected as target and retained only as historical comparison; final core fraction remains open |
