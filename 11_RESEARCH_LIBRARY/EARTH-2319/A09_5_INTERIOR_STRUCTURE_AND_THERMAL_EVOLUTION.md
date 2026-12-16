@@ -322,3 +322,154 @@ Before assigning layer depths or temperatures, establish a defensible bulk Fe–
 4. “Physicochemical Controls on the Compositions of the Earth and Planets” (2025), *Space Science Reviews*. https://doi.org/10.1007/s11214-025-01243-w. Comparative context for terrestrial-planet core fractions and composition.
 
 **Evidence boundary:** These sources establish modelling methods and Solar System comparison cases. They do not calculate EARTH-2319's final core fraction or interior structure.
+
+
+---
+
+## 15. Research checkpoint A09.5.3 — Oxidation State, Iron Budget and Core Formation
+
+**Checkpoint status:** Literature review and conceptual iron-budget framework completed. No fictional bulk composition, oxygen fugacity, mantle FeO abundance or core mass fraction is selected.
+
+### 15.1 Governing rule
+
+The core estimate must be derived from the planet's chemistry and differentiation history. The historical 65.1% core-mass fraction remains a comparison case only. It is not a target, constraint or preferred answer.
+
+EARTH-2319's fixed mass (0.64 Earth masses) and radius (0.80 Earth radii) remain constraints for later interior modelling. They do not uniquely determine core mass fraction because composition, compression, temperature, mineralogy and alloy chemistry also affect the mass–radius relationship.
+
+### 15.2 Iron must be tracked across all reservoirs
+
+The planetary iron budget must account for iron in:
+- metallic Fe-Ni alloy in the core;
+- silicate mantle minerals, including ferrous iron represented in bulk composition as FeO;
+- crustal silicates and oxides;
+- sulphide and other minor reservoirs;
+- surface reservoirs such as oceans and sediments where relevant to later geological evolution.
+
+A conceptual mass balance is:
+
+**Total planetary Fe = core Fe + mantle Fe + crustal Fe + other reservoir Fe.**
+
+This is an elemental iron balance. FeO is a compound containing iron and oxygen; its weight percentage is not equal to the weight percentage of elemental iron. Any quantitative calculation must convert oxide abundances to elemental inventories and include the other iron-bearing phases.
+
+For Earth, the bulk silicate Earth (mantle plus crust reference) contains approximately 8.1 wt.% FeO. A 2025 comparative review reports a model result of 8.33 wt.% FeO and a core mass fraction of 0.315 for a single-stage Earth-composition case at 40 GPa and 3150 K; the model's comparison values are approximately 8.1 wt.% FeO and 0.325 core mass fraction. These are Earth reference results, not EARTH-2319 inputs.
+
+### 15.3 Oxygen fugacity and redox state
+
+Oxygen fugacity (fO2) expresses the effective chemical potential of oxygen in a system. It is not the same as the amount of free oxygen gas in the atmosphere. In a differentiated rocky planet, the balance between metallic iron and FeO in silicate material is a major redox indicator.
+
+The iron-wüstite reference reaction is:
+
+**Fe (metal) + 1/2 O2 = FeO (silicate)**
+
+Oxygen fugacity is commonly expressed relative to the iron-wüstite buffer as ΔIW. More negative ΔIW values indicate more reducing conditions relative to that buffer; less negative or higher values indicate more oxidising conditions.
+
+A 2025 comparative review gives approximate reference values of ΔIW −2.2 for Earth, −1.7 for Mars and −1.3 for small asteroid-belt differentiated bodies, while Mercury is substantially more reducing. These are Solar System comparisons only. No ΔIW value is assigned to EARTH-2319.
+
+### 15.4 Starting composition is not the final redox state
+
+The initial Fe/O inventory is important, but the redox state can evolve during accretion and core formation. Metal and silicate liquids exchange elements under pressure and temperature; incoming material may also differ in oxidation state through time.
+
+Two important competing reactions are:
+
+1. **Silicon transfer / iron oxidation:**
+
+   SiO2 (silicate) + 2 Fe (metal) = Si (metal) + 2 FeO (silicate)
+
+   This reaction transfers silicon into the metallic phase while increasing FeO in the silicate reservoir. Under conditions where this reaction dominates, the metallic core mass can decrease because iron is converted to mantle FeO.
+
+2. **Oxygen transfer into metal:**
+
+   FeO (silicate) = Fe (metal) + O (metal)
+
+   This reaction transfers both iron and oxygen from the silicate reservoir into the metallic phase. It can increase the mass of the core.
+
+The balance between these pathways depends on bulk Fe/O, pressure, temperature, oxygen fugacity, alloy composition and the degree of metal–silicate equilibration. Thus, 'more reduced means a larger core' is a useful first-order tendency, not a universal calculation rule.
+
+### 15.5 Accretion and equilibration history
+
+A single-stage model assumes that the relevant metal and silicate reservoirs equilibrate under one representative set of conditions. A staged or continuous-growth model allows incoming building blocks to have different compositions and to equilibrate at different pressures and temperatures.
+
+Earth modelling by Chidester et al. (2022) found that starting-material oxygen fugacity strongly affects modelled core mass. In their particular continuous-growth experiments, models with late-accreted oxidised material produced cores 88–93% of Earth's core mass, while models with all reduced impactors produced cores 96–102% of Earth's core mass. The same study showed that pressure, temperature, equilibration efficiency and light-element partitioning complicate the relationship. These percentages compare modelled Earth core masses; they are not universal core-fraction rules and must not be transferred to EARTH-2319.
+
+A 2025 review also shows that even initially reduced iron-bearing material can develop substantial mantle FeO during high-pressure, high-temperature core–mantle equilibration. Starting oxidation state therefore cannot be used alone to predict final mantle FeO or core mass.
+
+### 15.6 Three redox / formation cases for comparison
+
+These are research cases only; none is canon.
+
+| Case | Starting-material tendency | Expected first-order effect | Main test |
+|---|---|---|---|
+| R1 — Reduced | Higher metallic Fe relative to available O | Greater potential metallic iron inventory; lower initial silicate FeO tendency | Can the resulting core and mantle jointly match mass, radius and geological requirements? |
+| R2 — Mixed / evolving | Accretion from building blocks with different redox states and staged equilibration | Core and mantle chemistry evolve through growth; intermediate outcomes are possible | Can a realistic accretion history reproduce the final iron budget without arbitrary tuning? |
+| R3 — Oxidised | More iron initially bound in silicate/oxide material | More FeO available to the silicate reservoir and generally less metallic iron available initially | Does the resulting core remain large enough to satisfy the density constraint? |
+
+**Research priority:** test R2 first as a flexible formation-history framework, while retaining R1 and R3 as comparison cases. This is a modelling priority, not a selected formation history or canon decision.
+
+### 15.7 What the comparative evidence does and does not tell us
+
+The 2025 comparative review reports approximate core mass fractions of 0.67 ± 0.06 for Mercury, 0.325 for Earth and 0.204 ± 0.015 for Mars. These demonstrate that differentiated rocky bodies can have substantially different core-to-mantle ratios. Mercury is a high-metal comparison, not a direct analogue for EARTH-2319.
+
+The same review reports a bulk Earth total iron abundance near 32 wt.% and a bulk Fe/O mass ratio near 1.06. It also explains that the core–mantle ratio is, to first order, related to the Fe/O inventory, while giant impacts, material sorting and chemical differentiation can shift the result away from simple chondritic expectations.
+
+No Earth bulk Fe abundance, Fe/O ratio, mantle FeO value, ΔIW value or core mass fraction is copied into EARTH-2319.
+
+### 15.8 Other elements that must remain in the iron-budget model
+
+Iron cannot be modelled in isolation. The following elements affect metal–silicate partitioning or the final core alloy:
+
+- **Ni and Co:** important metal-loving elements and useful constraints on differentiation.
+- **Si and O:** can enter metallic liquid at high pressure and temperature; they affect core mass and alloy density.
+- **S:** can enter metal and sulphide phases; its partitioning depends on pressure, temperature, alloy and redox conditions.
+- **C, H and N:** volatile elements that may distribute among core, silicate melt and atmosphere; partitioning and solubility are condition-dependent.
+- **Cr, V, Mn, W, Mo and other trace elements:** their metal/silicate preferences can change with redox, pressure, temperature and composition.
+- **U and Th:** predominantly silicate-loving in ordinary models, but a small core contribution cannot be ruled out without testing the relevant formation conditions.
+
+The core's mass must include all alloy components, not just iron. A high light-element fraction can change alloy density and the amount of metallic iron required by a structural model.
+
+### 15.9 DAMAK-Y55 boundary
+
+DAMAK-Y55 remains a separate impactor contribution to the geological record. Its fragments can add extraterrestrial elements and minerals, create shock-transformed phases, and support later local hydrothermal or impact-related mineralisation.
+
+Unless evidence supports deep penetration and substantial exchange with the mantle or core, DAMAK-derived material must not be used to set the planet's original bulk Fe/O ratio or initial core mass. The default research treatment is:
+- original planetary inventory and differentiation are modelled first;
+- DAMAK material is then tracked as an impact-related addition and local geological overprint;
+- any deep transfer is a separate hypothesis requiring evidence.
+
+This preserves the creator-established DAMAK-Y55 fragmentation and distribution history without assuming an unproven change to the core.
+
+### 15.10 Current findings and unresolved inputs
+
+| Question | Finding | Status |
+|---|---|---|
+| Does 65.1% remain the target? | No; it is only a historical high-core comparison case | Rejected as target |
+| Does mass and radius uniquely determine core mass? | No; composition and equations of state are also required | Established modelling constraint |
+| Is mantle FeO important? | Yes; it records part of the iron left in silicate reservoirs and constrains redox/core formation | Established |
+| Does initial redox alone determine final core size? | No; pressure, temperature, Si/O transfer and equilibration history also matter | Established |
+| Is R2 selected as canon? | No; it is the first scenario to investigate | Research priority only |
+| Is EARTH-2319's ΔIW known? | No | Open |
+| Is its bulk Fe/O ratio known? | No | Open |
+| Is mantle FeO known? | No | Open |
+| Is the core mass fraction known? | No | Open |
+| Does DAMAK set the original core chemistry? | Not established; treat it separately unless deep exchange is supported | Open boundary |
+
+### 15.11 Next technical steps
+
+1. Establish broad, defensible bulk elemental composition envelopes for Fe, O, Mg, Si, Ni, S, Ca and Al, using meteorite and terrestrial-planet analogues without copying a single reference body.
+2. Compare the three redox cases using Fe/O inventory and staged versus single-stage differentiation.
+3. Track the iron balance between metal, silicate FeO, crust and minor reservoirs.
+4. Include Ni, Co, Si, O and S in the alloy mass budget; test C, H and N as secondary volatile candidates.
+5. Only then compare resulting core-mass fractions and mantle compositions against EARTH-2319's fixed mass and radius.
+6. After chemistry is constrained, revisit realistic equations of state, core radius, mantle thickness, pressure and thermal evolution.
+
+**Decision rule:** chemistry and physical constraints determine the core estimate. No desired tectonic, magnetic or narrative feature may be used to force a preferred core fraction.
+
+### 15.12 Selected scientific references
+
+1. **Sossi, P. A. et al. (2025).** “Physicochemical Controls on the Compositions of the Earth and Planets.” *Space Science Reviews* 221, 118. https://doi.org/10.1007/s11214-025-01243-w. Comparative planetary compositions, Fe/O, oxygen fugacity, mantle FeO, core mass fraction and high-pressure core–mantle equilibration.
+2. **Chidester, B. A. et al. (2022).** “The Lithophile Element Budget of Earth's Core.” *Geochemistry, Geophysics, Geosystems* 23, e2021GC009986. https://doi.org/10.1029/2021GC009986. Experimental and model constraints on metal–silicate partitioning and the effects of starting redox state, pressure, temperature and equilibration.
+3. **Shahar, A., Young, E. D., Hirose, K. & Yokoo, S. (2026).** “The Compositions of Planetary Cores.” *Annual Review of Earth and Planetary Sciences* 54, 559–584. https://doi.org/10.1146/annurev-earth-040722-094945. Current review of core light elements and planetary differentiation.
+4. **Dalou, C. et al. (2024).** “Review of experimental and analytical techniques to determine H, C, N, and S solubility and metal–silicate partitioning during planetary differentiation.” *Progress in Earth and Planetary Science* 11, 27. https://doi.org/10.1186/s40645-024-00629-8. Volatile-element partitioning, magma-ocean degassing and the effects of pressure, temperature and oxygen fugacity.
+5. **Jing, Z. (2025).** “Metal-Silicate Partitioning of Si, O, and Mg at High Pressures and High Temperatures: Implications to the Compositional Evolution of Core-Forming Metallic Melts.” *Geochemistry, Geophysics, Geosystems*. https://doi.org/10.1029/2024GC011940. High-pressure experimental constraints on Si, O and Mg partitioning.
+6. **Rubie, D. C., Gessmann, C. K. & Frost, D. J. (2004).** “Partitioning of oxygen during core formation on the Earth and Mars.” *Nature* 429, 58–61. https://doi.org/10.1038/nature02473. Experimental basis for oxygen transfer and mantle FeO differences.
+
+**Evidence boundary:** The sources constrain mechanisms and provide Solar System comparison cases. They do not calculate EARTH-2319's final composition or core fraction. All numerical planetary composition values remain open.
