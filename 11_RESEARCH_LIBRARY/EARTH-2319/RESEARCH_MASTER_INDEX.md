@@ -121,3 +121,5 @@ For each completed assignment, add a dated review document containing:
 | P04 | Core Dynamics and Magnetic Field | This conversation / literature review | A09.5 Section 23 | Dynamo requirements, energy sources, rotation's organising role, magnetic Reynolds number and magnetosphere constraints recorded; no field state or strength assigned |
 
 | P05 | Mantle Dynamics and Planetary Tectonics | This conversation / literature review | A09.5 Section 24 | Mantle convection, Rayleigh diagnostic, tectonic-lid regimes, lithosphere mobilisation and core–mantle feedback recorded; no tectonic regime selected |
+
+| G01 | Geology Entry: Chemical Inventory, Periodic Identity and Physical Controls | This conversation / periodic-table and geology literature review | A09.3 Section 9; A09.6 Section 12 | Element identities and periodic positions cross-referenced; chemistry–physics–geology pathway and geological work sequence recorded; no new canon assigned |
