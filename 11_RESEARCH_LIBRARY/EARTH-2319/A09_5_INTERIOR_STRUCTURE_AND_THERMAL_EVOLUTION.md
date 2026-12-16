@@ -601,3 +601,121 @@ DAMAK may contribute unusual mineral phases and enrich local geological settings
 6. **Murakami, M. et al. (2024).** “The Composition of Earth's Lower Mantle.” *Annual Review of Earth and Planetary Sciences* 52, 605–638. https://doi.org/10.1146/annurev-earth-031621-075657. Reviews lower-mantle and bulk-silicate-Earth major-element constraints.
 
 **Evidence boundary:** These studies constrain Solar System comparison materials and formation mechanisms. They do not establish EARTH-2319's original composition. The numerical variation ranges above describe cited comparison materials only; no fictional elemental abundance or core fraction has been selected.
+
+
+---
+
+## 17. Research checkpoint A09.5.5 — Comparative Elemental Dataset and Mass-Budget Construction
+
+**Checkpoint status:** Comparative reference dataset assembled and accounting rules established. This checkpoint does not assign EARTH-2319 elemental abundances, oxide percentages, volatile inventory or core mass fraction.
+
+### 17.1 Purpose and accounting rule
+
+The purpose of this checkpoint is to establish a consistent comparison base before calculating any fictional planetary mass budget. Three different kinds of data must remain separate:
+
+1. **Elemental mass abundance** — mass of an element divided by total sample or reservoir mass.
+2. **Atomic / molar ratio** — number of atoms or moles of one element relative to another.
+3. **Oxide composition** — mass or mole percentage of compounds such as FeO, MgO and SiO₂.
+
+An oxide percentage is not an elemental percentage. For example, FeO contains oxygen as well as iron; its mass cannot be entered as elemental iron. Any conversion must use formula weights and preserve the oxygen contribution exactly once.
+
+### 17.2 Comparison dataset: what each reference material can tell us
+
+| Reference material | Best use in the comparison | Main limitation |
+|---|---|---|
+| CI carbonaceous chondrites | Solar-system reference for many non-volatile elemental ratios; useful for refractory and trace-element normalisation | Volatile-rich relative to rocky planets; not a direct planet recipe |
+| Other carbonaceous chondrites (CM, CO, CV, etc.) | Test volatile depletion, alteration and refractory-element variation | Groups differ substantially; aqueous alteration can redistribute some elements |
+| Ordinary chondrites (H, L, LL) | Compare metal/ silicate proportions and differing Fe inventories | Not interchangeable with one another; parent-body processing matters |
+| Enstatite chondrites (EH, EL) | Reduced, low-FeO silicate and metal-rich comparison cases | Highly reduced end-members do not automatically represent a whole planet |
+| Iron meteorites and differentiated achondrites | Investigate separated metal, core-forming alloys and differentiated parent bodies | Represent segregated reservoirs, not bulk starting planets |
+| Bulk silicate Earth (BSE) estimates | Compare the silicate portion after core separation; useful for mantle chemistry | Excludes the metallic core and is a reconstructed Earth reference |
+| Bulk Earth estimates | Compare the integrated Earth inventory, including core and silicate reservoirs | Model-dependent; not a direct sample of the whole planet |
+| Mercury, Venus, Earth and Mars | Compare differentiated planetary outcomes and core/silicate proportions | Solar System-specific outcomes; cannot be copied onto EARTH-2319 |
+
+### 17.3 Quantitative comparison anchors
+
+The following values are retained as **reference observations or published estimates**, not as proposed EARTH-2319 values.
+
+| Comparison | Published reference | Correct interpretation |
+|---|---|---|
+| O + Fe + Mg + Si | At least 90% of chondritic mass and atomic proportions in the cited planetary-composition review | These four dominate the first-pass rocky-planet budget |
+| Chondritic Mg/Si | Approximately 25% variation among comparison materials | A real compositional spread exists; no fictional target follows from it |
+| Chondritic Fe/Si | At least factor-of-two variation | Metal inventory can vary strongly among source materials |
+| Chondritic Fe/O | At least factor-of-three variation | Redox and metallic-iron budgets cannot be inferred from a single analogue |
+| CI Mg/Si (atomic) | 0.906 | One reference-group ratio, not a universal planetary value |
+| Carbonaceous Mg/Si (atomic) | 0.91 ± 0.04 | Group-average comparison |
+| Ordinary Mg/Si (atomic) | 0.81 ± 0.03 | Group-average comparison |
+| Enstatite Mg/Si (atomic) | 0.70 ± 0.07 | Group-average comparison |
+| Earth Fe/O (mass) | 1.06 in the 2025 physicochemical review | Earth-specific bulk reference; not an EARTH-2319 target |
+| Present-Earth BSE FeO | 8.13 wt.% in a 2025 core–mantle partitioning study's comparison table | Silicate-Earth reference only; not whole-Earth Fe abundance |
+
+The Mg/Si values above are **atomic ratios**. They must not be compared numerically with mass ratios without conversion. The Earth Fe/O value is explicitly a **mass ratio**. The BSE FeO figure is an **oxide wt.%**. These data types are deliberately not combined into one column or one synthetic average.
+
+### 17.4 What the comparison teaches us
+
+- CI material is a useful normalisation reference, but the terrestrial planets are volatile-depleted and chemically differentiated relative to solar-nebula material.
+- Carbonaceous, ordinary and enstatite chondrites span meaningfully different metal, silicate and volatile characteristics.
+- Differentiated bodies add another level of complexity: metal and silicate can be physically separated before material is incorporated into a growing planet.
+- Recent reviews conclude that no simple mixture of currently known meteorite groups necessarily reproduces all the chemical and isotopic properties of Earth.
+- A planet's final chemistry reflects source materials **and** the processes acting during accretion, melting, metal segregation, impact erosion, volatile delivery and loss.
+
+This supports retaining C1–C4 as scenario families rather than choosing a single meteorite group as EARTH-2319's template.
+
+### 17.5 Mass-budget architecture for EARTH-2319
+
+When the composition is eventually selected, the accounting must close at two levels.
+
+**Whole-planet elemental balance**
+
+For each element (i):
+
+`M_i^{total} = M_i^{core} + M_i^{mantle} + M_i^{crust} + M_i^{surface/volatile} + M_i^{other}`
+
+The categories are reservoirs, not independent sources. The same atom must appear once and only once in the whole-planet total.
+
+**Reservoir composition**
+
+Each reservoir will have its own mass and composition. For example, the core alloy will be expressed as elemental mass fractions; silicate reservoirs may be reported in both oxide wt.% and converted elemental inventories; atmosphere and ocean inventories will be tracked as compounds and then converted to elemental totals when closing the whole-planet budget.
+
+**Required closure checks**
+1. All elemental masses sum to the planetary mass within stated rounding.
+2. Oxygen in oxides, water, carbonates and gases is counted once.
+3. Fe in Fe metal, FeO and other Fe-bearing phases is converted to elemental Fe before totals are combined.
+4. Sulphur in metal, sulphides, mantle minerals, ocean and atmosphere is not duplicated.
+5. Trace and radioactive elements are retained even when their mass contribution is small.
+6. Uncertainty ranges and unassigned residuals are reported; no unexplained remainder is silently distributed among elements.
+
+### 17.6 Data quality and model-selection rules
+
+- Prefer peer-reviewed reviews and primary analytical datasets; record the material group, analytical basis and publication date.
+- Do not average unlike meteorite groups into a fictitious universal chondrite.
+- Do not average elemental wt.%, oxide wt.% and atomic ratios together.
+- Use CI normalisation for appropriate trace-element comparisons, not as a direct bulk-planet recipe.
+- Keep bulk silicate composition separate from bulk planetary composition.
+- Keep the original planet's starting inventory separate from later additions such as DAMAK-Y55.
+- Do not infer core mass fraction from Fe abundance alone: metal–silicate partitioning, oxidation state, light elements and the density/EOS model also matter.
+
+### 17.7 Current result and remaining unknowns
+
+| Item | Result of this checkpoint | EARTH-2319 status |
+|---|---|---|
+| Major-element comparison basis | O, Fe, Mg and Si dominate; Ca, Al, Ni and S are essential next-tier elements | Research framework established |
+| Chondrite comparison groups | CI/carbonaceous, ordinary and enstatite groups are distinct useful references | Comparison set established |
+| Differentiated materials | Iron meteorites and differentiated achondrites add separated-reservoir evidence | Comparison set established |
+| Ratio conventions | Atomic/molar, mass and oxide bases must be labelled separately | Mandatory accounting rule |
+| Whole-planet budget equation | Reservoir-by-reservoir elemental closure defined | Method established |
+| EARTH-2319 elemental percentages | Not assigned | Open |
+| EARTH-2319 oxide composition | Not assigned | Open |
+| EARTH-2319 volatile mass | Not assigned | Open |
+| Core mass fraction | Not derived | Open |
+| DAMAK-Y55 contribution | Separate later impactor budget | Open |
+
+### 17.8 Selected scientific references
+
+1. **Sossi, P. A. et al. (2025).** “Physicochemical Controls on the Compositions of the Earth and Planets.” *Space Science Reviews* 221, 118. https://doi.org/10.1007/s11214-025-01243-w. Recent synthesis of planetary bulk chemistry, redox, volatile depletion and limitations of simple chondrite mixtures.
+2. **McDonough, W. F. & Yoshizaki, T. (2021).** “Terrestrial planet compositions controlled by accretion disk magnetic field.” *Progress in Earth and Planetary Science* 8, 39. https://doi.org/10.1186/s40645-021-00429-4. Comparative major-element variability and differentiation of terrestrial planets.
+3. **Lodders, K., Bergemann, M. & Palme, H. (2025).** “Solar System Elemental Abundances from the Solar Photosphere and CI-Chondrites.” *Space Science Reviews* 221, 23. https://doi.org/10.1007/s11214-025-01146-w. Solar and CI abundance reference; chondrite group and volatility distinctions.
+4. **McDonough, W. F. & Sun, S.-s. (1995).** “The composition of the Earth.” *Chemical Geology* 120, 223–253. https://doi.org/10.1016/0009-2541(94)00140-4. Classic comparative elemental ratios for CI, carbonaceous, ordinary and enstatite chondrites.
+5. **Tsutsumi, Y. et al. (2025).** “Core-mantle partitioning and the bulk Earth abundances of hydrogen and carbon: Implications for their origins.” *Nature Communications*. https://doi.org/10.1038/s41467-025-65729-5. Experimental and model-based illustration of volatile partitioning between core and silicate reservoirs.
+
+**Evidence boundary:** The dataset supplies comparison anchors and a rigorous accounting method. It does not determine the composition of EARTH-2319. No abundance, core fraction, volatile inventory or geological deposit is approved as canon by this checkpoint.
