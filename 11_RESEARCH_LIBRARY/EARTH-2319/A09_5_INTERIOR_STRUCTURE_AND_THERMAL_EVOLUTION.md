@@ -1339,3 +1339,118 @@ The deferred Planetary Dynamics & Astronomy phase will audit rotation, axial til
 
 **Evidence boundary:** Earth and Solar System observations support the physical mechanisms and demonstrate diverse outcomes. They do not establish whether EARTH-2319 currently has an active dynamo, its magnetic strength, polarity history, field geometry or atmospheric protection.
 
+---
+
+## 24. Physics checkpoint P05 — Mantle Dynamics and Planetary Tectonics
+
+**Checkpoint status:** First-pass mantle-convection and tectonic-regime framework established. No mantle temperature profile, viscosity profile, convection speed, lithosphere thickness, tectonic regime, plate map or volcanic rate is selected.
+
+### 24.1 Mantle convection
+
+Mantle convection is solid-state flow over geological timescales, driven by buoyancy arising from thermal and compositional differences. Warmer or compositionally buoyant material can rise; cooler or denser material can sink. The mantle transports heat through a combination of conduction and convection, with magma and fluids also carrying heat and chemical components where present.
+
+Convection is not a set of permanent conveyor belts. Flow patterns depend on viscosity, temperature, pressure, composition, phase transitions, internal and basal heating, geometry and boundary conditions. Solid-state mantle flow does not imply that the mantle is globally molten.
+
+### 24.2 Rayleigh number
+
+A useful first diagnostic for buoyancy-driven convection relative to thermal diffusion is:
+
+**Ra = (ρ × g × α × ΔT × D³) / (κ × η)**
+
+where ρ is representative density, g gravity, α thermal expansivity, ΔT temperature contrast, D characteristic layer thickness, κ thermal diffusivity and η representative dynamic viscosity.
+
+A larger Rayleigh number generally favours convection relative to diffusion in the model framework. However, realistic mantle viscosity varies strongly with temperature, pressure, composition and deformation mechanism. A single bulk Rayleigh number is therefore only a diagnostic; a realistic model needs temperature-/pressure-dependent rheology, appropriate internal and basal heating, and boundary conditions.
+
+No EARTH-2319 Rayleigh number is calculated because mantle thickness, temperature contrast, thermal diffusivity and viscosity have not been determined.
+
+### 24.3 Tectonic-lid regimes
+
+Numerical models and comparative planetary studies identify a range of possible surface-lid behaviours:
+
+- **Mobile lid:** the outer shell moves relative to the mantle. Plate tectonics is a specific form involving relatively rigid plates, focused boundaries and recycling by subduction.
+- **Stagnant lid:** the outer shell is largely immobile while mantle convection may continue beneath it. Heat crosses the lid mainly by conduction; volcanism and local deformation can still occur.
+- **Episodic lid:** long periods of relative stability are interrupted by episodes of lithospheric mobilisation or resurfacing.
+- **Sluggish/mobile transitional lid:** the shell moves but deforms broadly, with less sharply focused plate boundaries and less efficient recycling than a rigid plate system. Terms such as squishy or plutonic-squishy lid are used for particular modelled behaviours.
+
+These are physical possibilities, not a required evolutionary ladder. A planet can change regimes through time; spatially mixed or transitional behaviours are also explored in models. No regime is selected for EARTH-2319.
+
+### 24.4 What controls lithosphere mobilisation?
+
+Mantle convection alone does not guarantee plate tectonics. The stresses imposed by mantle flow must overcome the integrated strength of the lithosphere, and the lithosphere must be able to deform, fracture, bend and, in a subduction system, sink.
+
+Relevant controls include:
+
+- Temperature-dependent mantle and lithosphere viscosity.
+- Lithosphere thickness and thermal structure.
+- Friction, cohesion, yield strength and pre-existing weaknesses.
+- Water and other volatiles, which can influence melting and rheology.
+- Magma intrusion, volcanism and weakening of the lithosphere.
+- Density contrasts between lithosphere and underlying mantle.
+- The ability of cold, dense lithosphere to initiate and sustain recycling.
+
+In mobile plate tectonics, negative buoyancy of sinking lithosphere (slab pull) can be an important driving force. It cannot be assumed to operate unless the lithosphere can fail and subduct.
+
+### 24.5 Feedback with the core and thermal evolution
+
+The mantle's ability to transport heat controls the thermal boundary condition at the core–mantle boundary. Mantle circulation, viscosity, temperature and tectonic-lid behaviour therefore influence core cooling and the heat available to drive a core dynamo.
+
+This links P05 directly to P02 and P04:
+- P02 established the energy budget and heat-transfer mechanisms.
+- P04 established the conditions needed for a self-sustaining dynamo.
+- P05 identifies mantle convection and lithosphere behaviour as major controls on core heat loss.
+
+This is a coupled system: mantle and surface evolution influence the core's thermal history, while core heat influences mantle dynamics.
+
+### 24.6 Geological and chemical consequences
+
+The tectonic regime will influence:
+- Crust formation, recycling, thickening and destruction.
+- Mountain belts, basins, rifts, trenches and ridges.
+- Magma generation, volcanic activity and intrusive systems.
+- Element redistribution and possible concentration of mineral deposits.
+- Seafloor generation, hydrothermal circulation and ocean-basin evolution.
+- Long-term exchange of volatiles among mantle, crust, oceans and atmosphere.
+
+Water, carbon dioxide and other volatiles can affect melting and lithosphere strength. Their inventories and distributions remain open; no specific effect or tectonic outcome is assigned yet.
+
+### 24.7 EARTH-2319 status
+
+| Parameter | Current status |
+|---|---|
+| Surface gravity | Fixed at approximately 9.82 m/s² |
+| Planetary radius | Fixed at approximately 5,096.8 km |
+| Mantle composition | Qualitative framework only; numerical proportions open |
+| Mantle temperature profile | Unknown |
+| Mantle viscosity profile | Unknown |
+| Mantle convection strength and velocity | Unknown |
+| Lithosphere thickness and strength | Unknown |
+| Tectonic regime | Not selected |
+| Plate boundaries and plate map | Not created |
+| Volcanic rate and distribution | Not assigned |
+| Core–mantle boundary heat flow | Unknown |
+| Crust recycling rate | Depends on future tectonic model |
+
+### 24.8 Physics foundation sequence: first-pass closure
+
+The planned first-pass physics checkpoints P01–P05 are now recorded:
+
+- **P01 — Gravity and planetary pressure:** fixed mass/radius gravity and hydrostatic framework; realistic pressure profile remains open.
+- **P02 — Temperature and heat transfer:** energy balance, heat sources and transport mechanisms; temperatures and heat flows remain open.
+- **P03 — Material behaviour:** P–T–X, equations of state, phase changes, rheology and melting; compositions and phase boundaries remain open.
+- **P04 — Core dynamics and magnetic field:** dynamo requirements, buoyancy sources, rotation's organising role and magnetic Reynolds number; actual field remains unknown.
+- **P05 — Mantle dynamics:** convection, lithosphere strength and tectonic regimes; actual regime remains unselected.
+
+**Closure qualification:** This completes the planned conceptual first pass, not a numerical interior solution or a claim that all planetary physics is finished. The integrated interior model still requires a justified age and initial thermal state, numerical composition, equations of state, material properties, layer geometry, heat production and boundary conditions. The separately registered Planetary Dynamics & Astronomy phase will audit rotations, axial tilts, orbital/tidal interactions and their effects across the system. Physics will also be revisited when geology, oceans, atmosphere and ecology introduce new constraints.
+
+### 24.9 Selected scientific references
+
+1. **Evolution of Terrestrial Planetary Bodies and Implications for Habitability (2025).** *Reviews of Geophysics*. https://doi.org/10.1029/2025RG000902. Reviews planetary thermal evolution, mobile/stagnant/sluggish/episodic lids and geological consequences.
+2. **Dynamics and Evolution of Venus’ Mantle Through Time (2022).** *Space Science Reviews*. https://doi.org/10.1007/s11214-022-00937-9. Reviews mantle convection, temperature-dependent viscosity and tectonic-lid regimes.
+3. **Hüttig, C. & Breuer, D. (2011).** “Regime classification and planform scaling for internally heated mantle convection.” *Physics of the Earth and Planetary Interiors* 186, 111–124. https://doi.org/10.1016/j.pepi.2011.03.011. Numerical models identify mobile, sluggish, low-degree and stagnant regimes.
+4. **O’Neill, C. et al. (2016).** “A window for plate tectonics in terrestrial planet evolution?” *Physics of the Earth and Planetary Interiors*. https://doi.org/10.1016/j.pepi.2016.04.002. Demonstrates sensitivity of tectonic evolution to initial thermal state, heating and cooling history.
+5. **O’Neill, C., Jellinek, A. M. & Lenardic, A. (2007).** “Conditions for the onset of plate tectonics on terrestrial planets and moons.” *Earth and Planetary Science Letters*. https://doi.org/10.1016/j.epsl.2007.05.038. Examines the competition between convective stress and lithospheric strength.
+6. **Faccenda, M. & Dal Zilio, L. (2017).** “The role of solid–solid phase transitions in mantle convection.” *Lithos* 268–271, 198–224. https://doi.org/10.1016/j.lithos.2016.11.007. Reviews how phase changes influence buoyancy, latent heat, rheology and mantle flow.
+7. **Dissecting the puzzle of tectonic lid regimes in terrestrial planets (2025).** *Nature Communications*. https://doi.org/10.1038/s41467-025-65943-1. Recent modelling explores multiple tectonic regimes and transitions during planetary cooling.
+
+**Evidence boundary:** Earth, Venus and numerical-model results provide comparative constraints. They do not establish EARTH-2319's tectonic regime, plate configuration, mantle temperature, viscosity, volcanic activity or core–mantle heat flow.
+
