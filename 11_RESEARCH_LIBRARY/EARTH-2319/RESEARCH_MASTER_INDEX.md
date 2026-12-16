@@ -125,3 +125,5 @@ For each completed assignment, add a dated review document containing:
 | G01 | Geology Entry: Chemical Inventory, Periodic Identity and Physical Controls | This conversation / periodic-table and geology literature review | A09.3 Section 9; A09.6 Section 12 | Element identities and periodic positions cross-referenced; chemistry–physics–geology pathway and geological work sequence recorded; no new canon assigned |
 
 | DAMAK-Y55 | Integrated Mountain Remnant and Uttar Himdweep Forest | Creator-established setting + impact-geology analogues | A09.6 Section 13 | Mountain-like crust-integrated remnant and largest Uttar Himdweep forest recorded; composite uplift, impact material, hydrothermal mineralisation and ecological succession treated as mechanisms to test; no dimensions or specific ores assigned |
+
+| G02 | Crust, Mantle and Lithosphere Architecture | This conversation / geology literature review | A09.6 Section 14 | Compositional versus mechanical structure, crust types, Moho, mantle mineralogy, LAB and physics connections recorded; no regional thicknesses or tectonic regime assigned |
