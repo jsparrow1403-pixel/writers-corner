@@ -85,3 +85,5 @@ For each completed assignment, add a dated review document containing:
 | 09.5.4 | Quantitative Composition Scenarios and Starting-Material Constraints | This conversation / literature review | A09.5 Section 16 | Chondritic and planetary comparison variability documented; CI limits and differentiated building blocks reviewed; C1–C4 scenario families established as research cases only; EARTH-2319 abundances and core fraction remain open |
 
 | 09.5.5 | Comparative Elemental Dataset and Mass-Budget Construction | This conversation / literature review | A09.5 Section 17 | Chondrite and planetary comparison anchors assembled; ratio bases corrected and labelled; reservoir mass-balance rules established; no EARTH-2319 abundance or core fraction assigned |
+
+| 09.5.6 | Element Distribution Across Planetary Reservoirs | This conversation / literature review | A09.5 Section 18 | Core, mantle, crust and volatile-reservoir partitioning controls reviewed; radiogenic heat-element distribution and volatile accounting framework recorded; no EARTH-2319 reservoir fractions assigned |
