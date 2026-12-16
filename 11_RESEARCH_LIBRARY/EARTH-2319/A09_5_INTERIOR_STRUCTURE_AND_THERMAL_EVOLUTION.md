@@ -642,14 +642,14 @@ The following values are retained as **reference observations or published estim
 | Chondritic Mg/Si | Approximately 25% variation among comparison materials | A real compositional spread exists; no fictional target follows from it |
 | Chondritic Fe/Si | At least factor-of-two variation | Metal inventory can vary strongly among source materials |
 | Chondritic Fe/O | At least factor-of-three variation | Redox and metallic-iron budgets cannot be inferred from a single analogue |
-| CI Mg/Si (atomic) | 0.906 | One reference-group ratio, not a universal planetary value |
-| Carbonaceous Mg/Si (atomic) | 0.91 ± 0.04 | Group-average comparison |
-| Ordinary Mg/Si (atomic) | 0.81 ± 0.03 | Group-average comparison |
-| Enstatite Mg/Si (atomic) | 0.70 ± 0.07 | Group-average comparison |
+| CI Mg/Si (mass ratio) | 0.906 | One reference-group ratio, not a universal planetary value |
+| Carbonaceous Mg/Si (mass ratio) | 0.91 ± 0.04 | Group-average comparison |
+| Ordinary Mg/Si (mass ratio) | 0.81 ± 0.03 | Group-average comparison |
+| Enstatite Mg/Si (mass ratio) | 0.70 ± 0.07 | Group-average comparison |
 | Earth Fe/O (mass) | 1.06 in the 2025 physicochemical review | Earth-specific bulk reference; not an EARTH-2319 target |
 | Present-Earth BSE FeO | 8.13 wt.% in a 2025 core–mantle partitioning study's comparison table | Silicate-Earth reference only; not whole-Earth Fe abundance |
 
-The Mg/Si values above are **atomic ratios**. They must not be compared numerically with mass ratios without conversion. The Earth Fe/O value is explicitly a **mass ratio**. The BSE FeO figure is an **oxide wt.%**. These data types are deliberately not combined into one column or one synthetic average.
+The Mg/Si values from McDonough and Sun (1995) are **mass ratios**, as specified in the paper's table notes. They must not be relabelled as atomic ratios. The Earth Fe/O value is also explicitly a **mass ratio**. The BSE FeO figure is an **oxide wt.%**. These data types are deliberately not combined into one column or one synthetic average.
 
 ### 17.4 What the comparison teaches us
 
