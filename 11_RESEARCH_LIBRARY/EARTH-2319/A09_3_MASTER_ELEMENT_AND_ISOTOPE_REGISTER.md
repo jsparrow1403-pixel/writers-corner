@@ -169,3 +169,98 @@ The exact positions of all geological provinces remain open. No tectonic boundar
 ---
 
 **Record note:** A09.3 is a research register and geographic targeting framework. It does not change the creator's map, approve a specific mineral deposit, establish exact planetary abundances, or finalize the interior model.
+
+---
+
+## 9. Periodic-table cross-reference for the EARTH-2319 research register
+
+**Purpose:** Identify the standard chemical identity and periodic-table position of elements already discussed in the planetary chemistry, interior, mineral and isotope work. This is an identity/indexing register, not a composition or abundance assignment.
+
+**How to read:** Atomic number (Z) identifies the element. Group is the modern IUPAC column number (1–18), period is the row, and block refers to the s, p, d or f electron-configuration block. For lanthanoids and actinoids, table layouts differ; they are conventionally shown in detached f-block rows and group placement is not consistently assigned.
+
+| Element | Symbol | Z | Group | Period | Block |
+|---|---:|---:|---:|---:|---|
+| Hydrogen | H | 1 | 1 | 1 | s |
+| Lithium | Li | 3 | 1 | 2 | s |
+| Beryllium | Be | 4 | 2 | 2 | s |
+| Boron | B | 5 | 13 | 2 | p |
+| Carbon | C | 6 | 14 | 2 | p |
+| Nitrogen | N | 7 | 15 | 2 | p |
+| Oxygen | O | 8 | 16 | 2 | p |
+| Fluorine | F | 9 | 17 | 2 | p |
+| Neon | Ne | 10 | 18 | 2 | p |
+| Sodium | Na | 11 | 1 | 3 | s |
+| Magnesium | Mg | 12 | 2 | 3 | s |
+| Aluminium | Al | 13 | 13 | 3 | p |
+| Silicon | Si | 14 | 14 | 3 | p |
+| Phosphorus | P | 15 | 15 | 3 | p |
+| Sulfur | S | 16 | 16 | 3 | p |
+| Chlorine | Cl | 17 | 17 | 3 | p |
+| Argon | Ar | 18 | 18 | 3 | p |
+| Potassium | K | 19 | 1 | 4 | s |
+| Calcium | Ca | 20 | 2 | 4 | s |
+| Scandium | Sc | 21 | 3 | 4 | d |
+| Titanium | Ti | 22 | 4 | 4 | d |
+| Vanadium | V | 23 | 5 | 4 | d |
+| Chromium | Cr | 24 | 6 | 4 | d |
+| Manganese | Mn | 25 | 7 | 4 | d |
+| Iron | Fe | 26 | 8 | 4 | d |
+| Cobalt | Co | 27 | 9 | 4 | d |
+| Nickel | Ni | 28 | 10 | 4 | d |
+| Copper | Cu | 29 | 11 | 4 | d |
+| Zinc | Zn | 30 | 12 | 4 | d |
+| Gallium | Ga | 31 | 13 | 4 | p |
+| Selenium | Se | 34 | 16 | 4 | p |
+| Bromine | Br | 35 | 17 | 4 | p |
+| Krypton | Kr | 36 | 18 | 4 | p |
+| Rubidium | Rb | 37 | 1 | 5 | s |
+| Strontium | Sr | 38 | 2 | 5 | s |
+| Zirconium | Zr | 40 | 4 | 5 | d |
+| Niobium | Nb | 41 | 5 | 5 | d |
+| Molybdenum | Mo | 42 | 6 | 5 | d |
+| Ruthenium | Ru | 44 | 8 | 5 | d |
+| Rhodium | Rh | 45 | 9 | 5 | d |
+| Palladium | Pd | 46 | 10 | 5 | d |
+| Iodine | I | 53 | 17 | 5 | p |
+| Caesium | Cs | 55 | 1 | 6 | s |
+| Lanthanum | La | 57 | 3* | 6 | f |
+| Samarium | Sm | 62 | 3* | 6 | f |
+| Lutetium | Lu | 71 | 3* | 6 | f |
+| Tungsten | W | 74 | 6 | 6 | d |
+| Osmium | Os | 76 | 8 | 6 | d |
+| Iridium | Ir | 77 | 9 | 6 | d |
+| Platinum | Pt | 78 | 10 | 6 | d |
+| Lead | Pb | 82 | 14 | 6 | p |
+| Thorium | Th | 90 | — | 7 | f |
+| Uranium | U | 92 | — | 7 | f |
+
+*The lanthanoids are displayed in the f-block; some periodic-table conventions associate the series with group 3, while the exact group assignment is layout-dependent. Actinoids are likewise displayed in the f-block without a conventional individual group number.
+
+### 9.1 Named element families in the research
+
+- **Platinum-group elements (PGE):** Ru, Rh, Pd, Os, Ir and Pt. These are six distinct elements, commonly grouped because of related geochemical and industrial behaviour.
+- **Rare-earth elements (REE):** the lanthanoids, together with Sc and Y in common geochemical usage. La, Sm and Lu are specifically represented in the table; other REEs may be added to regional mineral studies.
+- **Noble gases:** He, Ne and Ar are relevant to volatile inventories, trapped gases, degassing and planetary evolution. He-4 is also a product of U/Th decay chains.
+- **Radioactive heat and chronology isotopes discussed:** K-40 belongs to K; U-238 and U-235 belong to U; Th-232 belongs to Th; Rb-87 belongs to Rb; Sm-147 belongs to Sm; Al-26 belongs to Al; Fe-60 belongs to Fe; Lu-176 belongs to Lu; Re-187 belongs to Re; La-138 belongs to La. Isotopes are not separate periodic-table elements.
+
+### 9.2 Chemistry–physics connection
+
+Periodic-table position and electron structure help determine bonding, oxidation states, ionic size, coordination preferences and chemical reactivity. These influence which minerals form and how elements partition between metal, silicate, sulfide, melt, fluid and atmosphere.
+
+Physics then constrains how those minerals and materials behave under planetary conditions:
+- **Pressure and equations of state:** atomic packing, compressibility, density and phase stability.
+- **Temperature and thermodynamics:** mineral stability, melting, crystallisation and thermal expansion.
+- **Rheology:** viscosity, creep, fracture and deformation.
+- **Transport:** thermal/electrical conductivity, diffusion and movement in melts or fluids.
+- **Gravity and buoyancy:** density-driven separation, sinking, uplift and differentiation.
+- **Fluid dynamics:** mantle convection, magma ascent, hydrothermal circulation and ocean/atmosphere transport.
+
+Geology joins these controls through time: it records where elements were concentrated, which minerals formed, how rocks were moved or altered, and how deposits became accessible or buried.
+
+**Boundary:** Periodic-table identity is fixed scientific reference. Presence, abundance, oxidation state, isotope ratio, mineral host and geographical concentration on EARTH-2319 remain separate questions and are not implied by this table.
+
+### 9.3 Periodic-table references
+
+1. **National Institute of Standards and Technology (NIST).** Periodic Table of the Elements. https://www.nist.gov/pml/periodic-table-elements. Standard element identities and atomic numbers.
+2. **American Chemical Society.** Interactive Periodic Table. https://www.acs.org/explore/periodictable.html. Element groups, periods and periodic-table layout.
+
