@@ -127,3 +127,5 @@ For each completed assignment, add a dated review document containing:
 | DAMAK-Y55 | Integrated Mountain Remnant and Uttar Himdweep Forest | Creator-established setting + impact-geology analogues | A09.6 Section 13 | Mountain-like crust-integrated remnant and largest Uttar Himdweep forest recorded; composite uplift, impact material, hydrothermal mineralisation and ecological succession treated as mechanisms to test; no dimensions or specific ores assigned |
 
 | G02 | Crust, Mantle and Lithosphere Architecture | This conversation / geology literature review | A09.6 Section 14 | Compositional versus mechanical structure, crust types, Moho, mantle mineralogy, LAB and physics connections recorded; no regional thicknesses or tectonic regime assigned |
+
+| G03 | Rock-Forming Minerals and Mineral Classification | This conversation / mineralogy and petrology literature review | A09.6 Section 15 | Mineral/rock/ore terminology, chemical families, silicate structures, formation processes, physical controls and DAMAK separation rules recorded; no EARTH-2319 mineral occurrence or reserve assigned |
