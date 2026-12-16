@@ -83,3 +83,5 @@ For each completed assignment, add a dated review document containing:
 | 09.5.3 | Oxidation State, Iron Budget and Core Formation | This conversation / literature review | A09.5 Section 15 | Redox, Fe/FeO balance, staged accretion and metal–silicate exchange reviewed; 65.1% rejected as target and retained only as historical comparison; final core fraction remains open |
 
 | 09.5.4 | Quantitative Composition Scenarios and Starting-Material Constraints | This conversation / literature review | A09.5 Section 16 | Chondritic and planetary comparison variability documented; CI limits and differentiated building blocks reviewed; C1–C4 scenario families established as research cases only; EARTH-2319 abundances and core fraction remain open |
+
+| 09.5.5 | Comparative Elemental Dataset and Mass-Budget Construction | This conversation / literature review | A09.5 Section 17 | Chondrite and planetary comparison anchors assembled; ratio bases corrected and labelled; reservoir mass-balance rules established; no EARTH-2319 abundance or core fraction assigned |
