@@ -424,3 +424,151 @@ The mineral-rich geology may influence soil chemistry and habitat diversity, but
 
 **Evidence boundary:** These Earth impact structures demonstrate that uplifted impact remnants, melt/breccia bodies, hydrothermal alteration, mineralisation and long-lived habitats are scientifically grounded possibilities. They do not determine DAMAK-Y55's exact structure, mineral inventory, forest ecology or dimensions.
 
+---
+
+## 14. G02 — Crust, Mantle and Lithosphere Architecture
+
+**Checkpoint status:** First-pass compositional and mechanical architecture recorded. No crustal thickness, mantle-layer depth, lithosphere thickness, LAB depth, crustal type by region, or tectonic regime is assigned to EARTH-2319.
+
+### 14.1 Two complementary ways to divide the outer planet
+
+The outer planet must be described using two different classifications:
+
+1. **Compositional/chemical structure:** surface cover, crust, mantle and core. These regions are distinguished by material composition and mineralogy.
+2. **Mechanical/rheological structure:** lithosphere, asthenosphere and deeper mantle. These regions are distinguished by strength, temperature, viscosity and deformation behaviour.
+
+The lithosphere is not synonymous with the crust. It includes the crust and the mechanically strong uppermost mantle. The asthenosphere is weaker mantle beneath the lithosphere, capable of slow solid-state deformation. It is not necessarily a global magma ocean; most asthenospheric material can remain solid, although partial melt may occur locally.
+
+### 14.2 Working outer-planet architecture
+
+| Region | Scientific meaning | Important controls |
+|---|---|---|
+| Surface cover | Soil, sediment, ice, regolith and loose deposits | Weathering, climate, transport, biological activity |
+| Crust | Outer chemically differentiated silicate shell | Bulk chemistry, melting, crystallisation, tectonic history |
+| Mantle | Thick silicate-rock region below crust | Pressure, temperature, mineral phases, convection, composition |
+| Lithosphere | Crust plus mechanically strong uppermost mantle | Temperature, strength, viscosity, deformation and age |
+| Asthenosphere | Weaker, deformable upper mantle beneath lithosphere | Temperature, pressure, rheology, volatile content and possible partial melt |
+| Deeper mantle | Mantle below the shallow mechanical boundary | High-pressure mineral phases, heat transport and convection |
+| Core | Metallic interior | Alloy composition, phase state, heat flow and dynamo physics |
+
+These are conceptual regions, not a claim that every boundary is sharp or globally uniform. Planetary interiors can contain gradual transitions, compositional heterogeneity and locally complex structures.
+
+### 14.3 Crustal reference types
+
+Earth provides two useful comparison endmembers, not mandatory templates:
+
+- **Continental-type crust:** generally thicker and compositionally varied; includes evolved silica-rich igneous rocks, metamorphic rocks and sedimentary cover, as well as mafic and intermediate components.
+- **Oceanic-type crust:** generally thinner and more mafic; basalt and gabbro are common products of mantle-derived magma crystallisation.
+
+Other crustal structures are possible, including transitional margins, volcanic plateaus, thickened crust, rifted crust, impact-modified crust and mixed or reworked terranes. EARTH-2319's crust must be classified from its own composition, formation history, tectonic regime and geophysical structure.
+
+### 14.4 Chemistry and density
+
+Crust and mantle differ in their typical elemental and mineralogical proportions. Mantle rocks are generally ultramafic and rich in Mg- and Fe-bearing silicates. Crustal rocks are compositionally more diverse and commonly include more evolved, silica-rich assemblages.
+
+Density is not determined by elemental composition alone. It also depends on:
+- mineral proportions and crystal structure;
+- pressure and temperature;
+- porosity, fractures and fluids;
+- chemical alteration and metamorphic history;
+- partial melting and melt extraction.
+
+Density contrasts influence buoyancy and isostasy. A relatively buoyant crustal column can stand higher than a denser neighbouring column, all else equal. This is relevant to continental elevation, ocean basins, mountain roots and large impact structures.
+
+### 14.5 The Moho: compositional/seismic boundary
+
+The Mohorovičić discontinuity (Moho) is the seismically identified boundary at the base of the crust. It is commonly associated with a change from crustal lithologies to mantle peridotite and a corresponding increase in seismic wave velocities.
+
+The Moho is not necessarily a perfectly sharp, flat or purely chemical boundary everywhere. In some tectonic settings the transition is gradational, structurally repeated or otherwise complicated. Seismic Moho and petrological crust–mantle transition are related concepts but need not coincide exactly in every region.
+
+For EARTH-2319, Moho depth must eventually be mapped independently beneath continental regions, ocean basins, transitional margins and impact-modified terrain. No numerical depth is assigned in G02.
+
+### 14.6 Mantle mineralogy and pressure-dependent phases
+
+Earth's upper mantle is dominated by ultramafic rocks, particularly peridotite. Common minerals include:
+- Olivine: (Mg,Fe)2SiO4.
+- Orthopyroxene and clinopyroxene: Mg-, Fe- and Ca-bearing silicates.
+- Garnet and spinel: aluminium-bearing phases whose stability depends on pressure, temperature and composition.
+
+With increasing pressure, minerals can transform into denser crystal structures while remaining solid. Such solid-state phase transitions affect density, elasticity, seismic velocity, thermal properties and deformation. The exact phase assemblage depends on pressure-temperature-composition conditions.
+
+Earth's mantle transition depths and mineral boundaries must not be copied into EARTH-2319. Its different mass, radius, density and potentially different composition require independent phase-equilibrium and equation-of-state calculations.
+
+### 14.7 Lithosphere–asthenosphere boundary (LAB)
+
+The lithosphere is the relatively strong outer mechanical shell; the asthenosphere beneath it is weaker and more readily deformable over geological timescales. The LAB is therefore principally a rheological/thermal transition, not the same type of boundary as the Moho.
+
+The LAB may be gradual rather than a single exact depth. It depends on the geotherm, composition, water/volatile content, grain size, deformation mechanism and temperature-dependent viscosity. Lithospheric thickness can vary laterally with tectonic and thermal age.
+
+**Critical distinction:**
+- Moho: crust-to-mantle compositional/seismic transition.
+- LAB: strong-lithosphere to weaker-mantle rheological transition.
+
+They are not the same boundary and must be mapped separately.
+
+### 14.8 Physics connection
+
+| Physical property/process | Geological consequence |
+|---|---|
+| Gravity and pressure | Compaction, buoyancy, isostasy and pressure-dependent mineral phases |
+| Temperature and heat flow | Melting, crystallisation, metamorphism and thermal weakening |
+| Density | Uplift/subsidence, sinking, differentiation and crustal elevation |
+| Viscosity and rheology | Mantle flow, lithosphere deformation and tectonic mobility |
+| Thermal conductivity and heat capacity | Cooling rates and lithospheric thermal structure |
+| Elastic properties | Seismic wave speeds and geophysical imaging |
+| Stress, strain and strength | Faulting, earthquakes, folding, fracture networks and mountain building |
+
+A mountain or plateau must therefore be explained using its mass distribution, crustal/lithospheric thickness, strength, thermal state and formation history—not merely its visible surface rocks.
+
+### 14.9 Implications for DAMAK-Y55
+
+DAMAK's present mountain-like remnant must be examined as a crust-integrated, impact-modified structure. The eventual cross-section should distinguish:
+- native crust uplifted or deformed by the impact;
+- shocked/fractured target rocks and impact breccias;
+- impactor-derived material;
+- impact-melt bodies and later intrusive products;
+- post-impact hydrothermal alteration and mineralised fractures;
+- later erosion, sedimentation, weathering and ecological soil development.
+
+This is compatible with a composite impact-uplift model but does not yet decide whether the main architecture is a central uplift, peak-ring remnant, uplifted basin or hybrid. No DAMAK layer thickness, material fraction, mineral species or reserve depth is assigned.
+
+### 14.10 EARTH-2319 open parameters
+
+| Parameter | Status |
+|---|---|
+| Continental-type crust thickness | Unknown |
+| Oceanic-type crust thickness | Unknown |
+| Crustal composition by region | Unknown |
+| Crustal density profiles | Unknown |
+| Moho depth and geometry | Unknown |
+| Upper/lower crust subdivisions | Not selected |
+| Mantle mineral proportions | Not numerically selected |
+| Pressure-dependent mantle phase boundaries | Unknown |
+| Lithosphere thickness | Unknown |
+| LAB depth and geometry | Unknown |
+| Asthenosphere rheology and partial-melt fraction | Unknown |
+| Crustal roots beneath mountain belts | Unknown |
+| DAMAK structure and cross-section | Conceptual model only |
+
+### 14.11 Next geological tasks
+
+1. Establish crustal material families and their chemical compositions.
+2. Determine what evidence is needed to distinguish crustal provinces and map the Moho.
+3. Build mantle mineral assemblages using EARTH-2319 pressure-temperature-composition constraints.
+4. Estimate lithospheric strength and thermal structure after P02/P03/P05 inputs are sufficiently constrained.
+5. Reconcile crustal architecture with the eventual tectonic regime.
+6. Construct the DAMAK-Y55 regional cross-section without assuming its internal proportions.
+7. Proceed to rock-forming mineral classification and petrogenesis.
+
+### 14.12 Scientific references
+
+1. **Mooney, W. D. (2007).** “Crust and lithospheric structure – Global crustal structure.” *Treatise on Geophysics*. https://doi.org/10.1016/B978-044452748-6.00011-0. Global crustal structure, seismic models and regional thickness variation.
+2. **Compositional Attributes of the Deep Continental Crust Inferred From Geochemical and Geophysical Data (2022).** *Journal of Geophysical Research: Solid Earth*. https://doi.org/10.1029/2022JB024041. Continental crustal density, thickness and compositional variability.
+3. **Searle, R. (2013).** “The oceanic lithosphere.” *Mid-Ocean Ridges*, Cambridge University Press. https://doi.org/10.1017/CBO9781139084260.004. Distinguishes compositional crust/mantle layers from mechanical lithosphere/asthenosphere.
+4. **Chemical Mohometry: Assessing Crustal Thickness of Ancient Orogens Using Geochemical and Isotopic Data (2022).** *Reviews of Geophysics*. https://doi.org/10.1029/2021RG000753. Discusses seismic and petrological definitions of the Moho.
+5. **O'Reilly, S. Y. & Griffin, W. L. (2013).** “Moho vs crust–mantle boundary: Evolution of an idea.” *Tectonophysics*. https://doi.org/10.1016/j.tecto.2012.12.031. Explains why seismic and petrological boundaries may differ.
+6. **Structure, Materials and Processes in the Earth's Core and Mantle (2021).** *Surveys in Geophysics*. https://doi.org/10.1007/s10712-021-09684-y. Mantle mineralogy and high-pressure phases.
+7. **National Geographic Education.** “Mantle.” https://education.nationalgeographic.org/resource/mantle/. Introductory reference for Moho, peridotite and asthenosphere.
+
+**Evidence boundary:** Earth measurements and terrestrial-planet mineral physics provide comparison constraints only. No Earth-derived crustal thickness, mantle transition depth, lithosphere thickness or density is automatically assigned to EARTH-2319.
+
