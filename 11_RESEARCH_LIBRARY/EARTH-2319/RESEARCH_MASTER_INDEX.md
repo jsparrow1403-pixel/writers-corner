@@ -95,3 +95,26 @@ For each completed assignment, add a dated review document containing:
 | P02 | Temperature and Heat Transfer | This conversation / literature review and calculation | A09.5 Section 21 | Planetary energy budget, heat sources, conduction/convection/advection, material properties and geometry constraints recorded; temperatures and heat flows remain open |
 
 | P03 | Material Behaviour Under Pressure and Temperature | This conversation / literature review | A09.5 Section 22 | P–T–X framework, mantle mineral transitions, core alloy behaviour, rheology and melting constraints recorded; no layer composition or phase boundary selected |
+
+---
+
+## Deferred research register — Planetary Dynamics & Astronomy
+
+**Status:** Parked for the dedicated post-foundation astronomy/system-dynamics pass. Do not interrupt the current interior physics sequence (P04/P05) to resolve these items.
+
+**Reason for registration:** Orbital periods and orbital positions have been recorded, but the system-wide axial rotation audit and associated physical consequences have not yet been completed. Orbital period does not determine axial rotation period.
+
+**Scope:**
+- Record sidereal rotation period and rotation direction for every planet in the SUN-1268 system: BUDH-2311, SHUKRA-9058, EARTH-2319, MANGAL-7682, BRIHASPATI-1432, SHANI-7714, ARUN-1332 and VARUN-3324.
+- Derive solar day length separately from sidereal rotation and orbital motion; distinguish prograde and retrograde cases.
+- Convert each planet's rotation and solar day into EARTH-2319 days once the reference day definition is fixed.
+- Audit axial tilt, rotational flattening, equatorial/polar dimensions, spin-axis evolution and seasonal effects.
+- Audit moons, tidal interactions, spin-orbit resonances and tidal-locking possibilities.
+- Connect rotation and interior fluid dynamics to magnetic dynamo operation; distinguish dynamo energy sources from rotational organisation.
+- Examine consequences for atmosphere, circulation, climate, surface conditions and long-term system stability.
+- Record evidence, equations, assumptions, uncertainty and canon status separately for each body.
+
+**Boundary:** No rotation periods, day-length conversions, new axial tilts, magnetic strengths or atmospheric consequences are to be invented or silently assigned during this deferred registration. Existing user-established values remain unchanged. Research and any proposed canon changes will be presented for review.
+
+**Sequencing:** Complete the current planetary interior physics foundation first, including P04 Core Dynamics and Magnetic Field and P05 Mantle Dynamics. Then conduct the dedicated planetary rotation/orbital dynamics audit and connect the findings to the story and calendar systems.
+
